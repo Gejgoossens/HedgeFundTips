@@ -64,4 +64,12 @@ class StockStateTest {
         assertEquals(false, KeyStats("AAA", currency = "EUR").hasAnyShown())
         assertEquals(true, KeyStats("AAA", peRatio = java.math.BigDecimal.TEN).hasAnyShown())
     }
+
+    @Test
+    fun onlyAPastEarningsDateLeavesNoKeyStatsBlock() {
+        val stats = KeyStats("AAA", nextEarnings = Instant.parse("2026-12-01T21:00:00Z"))
+        val state = stockState("AAA", null, StockData(stats = stats), ChartRange.Month, clock)
+        // The screen checks the state's (already filtered) stats, so the block is left out.
+        assertEquals(false, state.stats?.hasAnyShown())
+    }
 }
