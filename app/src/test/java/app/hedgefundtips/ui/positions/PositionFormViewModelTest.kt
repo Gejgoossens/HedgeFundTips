@@ -8,8 +8,10 @@ import app.hedgefundtips.domain.market.ChartRange
 import app.hedgefundtips.domain.market.ChartSeries
 import app.hedgefundtips.domain.market.Instrument
 import app.hedgefundtips.domain.market.InstrumentType
+import app.hedgefundtips.domain.market.KeyStats
 import app.hedgefundtips.domain.market.MarketQuote
 import app.hedgefundtips.domain.market.MarketRepository
+import app.hedgefundtips.domain.market.NewsItem
 import app.hedgefundtips.domain.portfolio.FxRates
 import app.hedgefundtips.domain.portfolio.Position
 import app.hedgefundtips.domain.portfolio.PositionInputError
@@ -70,6 +72,10 @@ private class FakeMarket(
         searches += query
         return searchResult
     }
+
+    override suspend fun keyStats(symbol: String): Cached<KeyStats?> = error("unused")
+
+    override suspend fun news(symbol: String): Cached<List<NewsItem>> = error("unused")
 
     override suspend fun quotes(symbols: List<String>, forceRefresh: Boolean): Cached<Map<String, MarketQuote>> {
         quoted += symbols

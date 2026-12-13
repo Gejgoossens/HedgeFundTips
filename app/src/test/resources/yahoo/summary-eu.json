@@ -1,0 +1,6 @@
+{"quoteSummary":{"result":[{
+ "summaryDetail":{"currency":"EUR","marketCap":{"raw":2.5E11},"trailingPE":{"raw":31.2},"dividendYield":{"raw":0.009},
+  "fiftyTwoWeekLow":{"raw":580.1},"fiftyTwoWeekHigh":{"raw":780}},
+ "assetProfile":{"sector":"Technology","industry":"Semiconductor Equipment & Materials","country":"Netherlands"},
+ "price":{"currency":"EUR","quoteType":"EQUITY"}
+}],"error":null}}

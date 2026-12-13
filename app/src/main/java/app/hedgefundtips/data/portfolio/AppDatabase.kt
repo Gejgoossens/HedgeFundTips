@@ -9,7 +9,9 @@ import app.hedgefundtips.data.episodes.EpisodeSectorEntity
 import app.hedgefundtips.data.episodes.EpisodeTickerEntity
 import app.hedgefundtips.data.market.ChartCacheEntity
 import app.hedgefundtips.data.market.FxCacheEntity
+import app.hedgefundtips.data.market.KeyStatsCacheEntity
 import app.hedgefundtips.data.market.MarketCacheDao
+import app.hedgefundtips.data.market.NewsCacheEntity
 import app.hedgefundtips.data.market.QuoteCacheEntity
 
 /** The app's single database. Schemas are exported to app/schemas/; migrations are in [Migrations]. */
@@ -22,8 +24,10 @@ import app.hedgefundtips.data.market.QuoteCacheEntity
         QuoteCacheEntity::class,
         ChartCacheEntity::class,
         FxCacheEntity::class,
+        KeyStatsCacheEntity::class,
+        NewsCacheEntity::class,
     ],
-    version = 3,
+    version = 4,
     exportSchema = true,
 )
 @TypeConverters(Converters::class)

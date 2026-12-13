@@ -75,6 +75,9 @@ Out of scope: broker API connections, buy/sell signals, per-transaction history 
 - Only tickers are sent, never quantities or values.
 - Cached in Room. Refreshed when the app opens (if older than a few minutes) and by the background job. Shows the cached value with its time when offline.
 - Default cache ages: quotes and the 1D chart 5 minutes, other chart ranges 6 hours, FX rates 1 hour. Quotes come from Yahoo's v8 chart endpoint (no cookie or crumb needed); FX from pairs such as `USDEUR=X`. A failed refresh never crashes: the screen gets the cached value, its time and the error.
+- Key stats (market cap, P/E, dividend yield, 52-week range, next earnings, sector, industry) come from Yahoo's v10 `quoteSummary`, which needs a cookie (from `fc.yahoo.com`) and a crumb (`v1/test/getcrumb`); both are kept in memory only and renewed once when Yahoo refuses them. Cached for 24 hours. Fields Yahoo doesn't have (an ETF has no P/E or sector) stay empty.
+- News comes from the v1 search endpoint (up to 10 stories, newest first, https links only), cached for 1 hour. Links open in the browser; the app never fetches articles.
+- Sector names: `domain/market/Sectors` is the one table from Yahoo's sector and industry to the pipeline's lower-case sector names. A holding belongs to its broad sector (`Technology` -> `technology`) and, where the industry is more specific, that name too (`Semiconductors` -> `semiconductors`). Signal names are normalised the same way (`semis`, `chips` -> `semiconductors`).
 
 ## Insights (phase 1)
 

@@ -5,8 +5,10 @@ import app.hedgefundtips.domain.market.Cached
 import app.hedgefundtips.domain.market.ChartRange
 import app.hedgefundtips.domain.market.ChartSeries
 import app.hedgefundtips.domain.market.Instrument
+import app.hedgefundtips.domain.market.KeyStats
 import app.hedgefundtips.domain.market.MarketQuote
 import app.hedgefundtips.domain.market.MarketRepository
+import app.hedgefundtips.domain.market.NewsItem
 import app.hedgefundtips.domain.portfolio.FxRates
 import app.hedgefundtips.domain.portfolio.Position
 import app.hedgefundtips.domain.portfolio.PositionType
@@ -52,6 +54,10 @@ private class RecordingMarket(private val quoteError: String? = null) : MarketRe
     }
 
     override suspend fun search(query: String): Result<List<Instrument>> = error("unused")
+
+    override suspend fun keyStats(symbol: String): Cached<KeyStats?> = error("unused")
+
+    override suspend fun news(symbol: String): Cached<List<NewsItem>> = error("unused")
 }
 
 class HeldMarketDataRefresherTest {
