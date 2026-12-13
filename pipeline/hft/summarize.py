@@ -1,5 +1,6 @@
 """Ask Claude (Claude Code CLI on the owner's subscription) to turn show notes into episode JSON."""
 import json
+import re
 import subprocess
 
 from .store import PIPELINE_DIR
@@ -25,7 +26,7 @@ def build_prompt(item, notes):
 
 def fence_safe(text):
     """Notes are web text: keep them from closing the <show_notes> fence early."""
-    return text.replace("<show_notes>", "(show_notes)").replace("</show_notes>", "(/show_notes)")
+    return re.sub(r"<\s*(/?)\s*show_notes\s*>", r"(\1show_notes)", text, flags=re.IGNORECASE)
 
 
 def parse_reply(text):
