@@ -45,6 +45,11 @@ jobs:
             and open a PR using the PR template with "Closes #${{ github.event.issue.number }}".
             If the issue is unclear or too big, comment with questions or a proposed split,
             add the needs:human label, and stop.
+            Whenever you stop without opening a PR, for any reason, comment on the issue
+            saying why, so the human and the orchestrator can see what happened.
+            If a push is refused because it changes files under .github/workflows/, move those
+            files to pipeline/workflows/ instead and say in the PR body that the human must
+            move them into .github/workflows/ after merging.
           claude_args: |
             --max-turns 80
             --allowedTools "Bash(./gradlew:*),Bash(git:*),Bash(gh:*),Edit,Write,Read,Glob,Grep"
