@@ -31,6 +31,7 @@ private class MutableClock(var now: Instant) : Clock() {
 private class FakeSource : MarketDataSource {
     var price = BigDecimal("10")
     var failing = false
+    val failingSymbols = mutableSetOf<String>()
     val calls = mutableListOf<String>()
 
     private fun check(call: String) {
@@ -45,7 +46,15 @@ private class FakeSource : MarketDataSource {
 
     override suspend fun quotes(symbols: List<String>): List<MarketQuote> {
         check("quotes:${symbols.joinToString()}")
-        return symbols.map { MarketQuote(it, price, BigDecimal("9"), "USD", Instant.EPOCH) }
+        return symbols.filter { it !in failingSymbols }.map {
+            MarketQuote(
+                it,
+                price,
+                BigDecimal("9"),
+                "USD",
+                Instant.EPOCH,
+            )
+        }
     }
 
     override suspend fun chart(symbol: String, range: ChartRange): ChartSeries {
@@ -55,6 +64,7 @@ private class FakeSource : MarketDataSource {
 
     override suspend fun fxRate(from: String, to: String): FxQuote {
         check("fx:$from$to")
+        if (from in failingSymbols) throw MarketDataException("no rate")
         return FxQuote(from, to, BigDecimal("0.5"), Instant.EPOCH)
     }
 }
@@ -175,5 +185,48 @@ class CachedMarketRepositoryTest {
     fun blankSearchSendsNothing() = runTest {
         assertEquals(emptyList<Instrument>(), repository.search("  ").getOrThrow())
         assertEquals(emptyList<String>(), source.calls)
+    }
+
+    @Test
+    fun partialFailureIsReportedAndKeepsTheOldQuote() = runTest {
+        repository.quotes(listOf("AAA", "BBB"))
+        clock.now = start.plus(Duration.ofMinutes(10))
+        source.price = BigDecimal("12")
+        source.failingSymbols += "BBB"
+
+        val result = repository.quotes(listOf("AAA", "BBB"))
+        assertEquals(BigDecimal("12"), result.value.getValue("AAA").price)
+        assertEquals(BigDecimal("10"), result.value.getValue("BBB").price)
+        assertEquals(start, result.fetchedAt)
+        assertEquals("No fresh quote for BBB", result.error)
+    }
+
+    @Test
+    fun corruptCacheRowIsAMissNotACrash() = runTest {
+        dao.quotes["AAA"] = QuoteCacheEntity("AAA", "not a number", null, "USD", 0, start.toEpochMilli())
+        dao.charts["AAA" to "MONTH"] = ChartCacheEntity("AAA", "MONTH", "USD", "{broken", start.toEpochMilli())
+        dao.fx["USD"] = FxCacheEntity("USD", "x", start.toEpochMilli())
+
+        assertEquals(BigDecimal("10"), repository.quotes(listOf("AAA")).value.getValue("AAA").price)
+        assertEquals(1, repository.chart("AAA", ChartRange.MONTH).value?.points?.size)
+        assertEquals(BigDecimal("5.0"), repository.eurRates(setOf("USD")).value.toEur(Money(BigDecimal("10"), "USD")))
+    }
+
+    @Test
+    fun cacheFromTheFutureCountsAsStale() = runTest {
+        clock.now = start.plus(Duration.ofDays(1))
+        repository.quotes(listOf("AAA"))
+        clock.now = start
+        repository.quotes(listOf("AAA"))
+        assertEquals(2, source.calls.size)
+    }
+
+    @Test
+    fun missingFxRateIsUnknownNotOne() = runTest {
+        source.failingSymbols += "CHF"
+        val result = repository.eurRates(setOf("USD", "CHF"))
+        assertNull(result.value.toEur(Money(BigDecimal("10"), "CHF")))
+        assertEquals(BigDecimal("5.0"), result.value.toEur(Money(BigDecimal("10"), "USD")))
+        assertEquals("No fresh FX rate for CHF", result.error)
     }
 }

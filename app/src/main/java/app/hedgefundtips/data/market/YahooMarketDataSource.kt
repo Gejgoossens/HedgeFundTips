@@ -14,6 +14,7 @@ import java.time.Instant
 import javax.inject.Inject
 import javax.inject.Named
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.ensureActive
 import kotlinx.coroutines.withContext
 import kotlinx.serialization.DeserializationStrategy
 import kotlinx.serialization.SerializationException
@@ -44,12 +45,14 @@ class YahooMarketDataSource @Inject constructor(
 
     override suspend fun quotes(symbols: List<String>): List<MarketQuote> {
         var lastError: MarketDataException? = null
-        val quotes = symbols.distinct().mapNotNull { symbol ->
+        val quotes = mutableListOf<MarketQuote>()
+        for (symbol in symbols.distinct()) {
             try {
-                quote(symbol)
+                quotes += quote(symbol)
             } catch (e: MarketDataException) {
                 lastError = e
-                null
+                // After a rate limit, stop asking; the caller keeps cached quotes for the rest.
+                if (e.rateLimited) break
             }
         }
         if (quotes.isEmpty()) lastError?.let { throw it }
@@ -97,11 +100,12 @@ class YahooMarketDataSource @Inject constructor(
         val request = Request.Builder().url(url).header("User-Agent", USER_AGENT).build()
         try {
             client.newCall(request).execute().use { response ->
-                if (response.code == HTTP_TOO_MANY_REQUESTS) throw MarketDataException("Rate limited by Yahoo")
+                if (response.code == HTTP_TOO_MANY_REQUESTS) throw MarketDataException(RATE_LIMITED)
                 if (!response.isSuccessful) throw MarketDataException("HTTP ${response.code} from Yahoo")
                 YahooJson.decodeFromString(strategy, response.body?.string().orEmpty())
             }
         } catch (e: IOException) {
+            ensureActive() // a cancelled call is cancellation, not a market data error
             throw MarketDataException("Network error", e)
         } catch (e: SerializationException) {
             throw MarketDataException("Unreadable Yahoo response", e)
@@ -114,6 +118,7 @@ class YahooMarketDataSource @Inject constructor(
         const val YAHOO_BASE_URL_NAME = "yahooBaseUrl"
         private const val USER_AGENT = "Mozilla/5.0 (Linux; Android 15) HedgeFundTips"
         private const val HTTP_TOO_MANY_REQUESTS = 429
+        internal const val RATE_LIMITED = "Rate limited by Yahoo"
     }
 }
 
@@ -134,3 +139,5 @@ private fun SearchQuoteDto.toInstrument(): Instrument? {
     }
     return Instrument(symbol, longname ?: shortname ?: symbol, exchDisp ?: exchange.orEmpty(), type)
 }
+
+private val MarketDataException.rateLimited get() = message == YahooMarketDataSource.RATE_LIMITED

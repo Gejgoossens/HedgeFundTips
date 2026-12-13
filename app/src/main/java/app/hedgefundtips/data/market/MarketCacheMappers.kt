@@ -17,8 +17,31 @@ internal fun Long.toInstant(): Instant = Instant.ofEpochMilli(this)
 
 internal fun oldestFetch(fetchedAt: List<Long>): Instant? = fetchedAt.minOrNull()?.toInstant()
 
-internal fun isStale(fetchedAt: Long?, maxAge: Duration, now: Instant) =
-    fetchedAt == null || Duration.between(Instant.ofEpochMilli(fetchedAt), now) > maxAge
+/** Missing, too old, or from the future (the phone's clock moved back) all count as stale. */
+internal fun isStale(fetchedAt: Long?, maxAge: Duration, now: Instant): Boolean {
+    if (fetchedAt == null) return true
+    val age = Duration.between(Instant.ofEpochMilli(fetchedAt), now)
+    return age.isNegative || age > maxAge
+}
+
+/** Reads a cache row back; null when it is corrupt (bad number, range or JSON), so it counts as a miss. */
+internal fun QuoteCacheEntity.decoded(): MarketQuote? = try {
+    toDomain()
+} catch (ignored: IllegalArgumentException) {
+    null
+}
+
+internal fun ChartCacheEntity.decoded(): ChartSeries? = try {
+    toDomain()
+} catch (ignored: IllegalArgumentException) {
+    null
+}
+
+internal fun FxCacheEntity.decoded(): BigDecimal? = try {
+    BigDecimal(eurPerUnit)
+} catch (ignored: NumberFormatException) {
+    null
+}
 
 internal fun MarketQuote.toEntity(now: Instant) = QuoteCacheEntity(
     symbol = symbol,

@@ -35,62 +35,70 @@ class CachedMarketRepository @Inject constructor(
     override suspend fun quotes(symbols: List<String>, forceRefresh: Boolean): Cached<Map<String, MarketQuote>> {
         val wanted = symbols.distinct()
         val now = clock.instant()
-        val cached = dao.quotes(wanted).associateBy { it.symbol }.toMutableMap()
-        val stale = wanted.filter { forceRefresh || isStale(cached[it]?.fetchedAt, policy.quoteMaxAge, now) }
+        // A row that can't be read back counts as a cache miss, never as a crash.
+        val cached = dao.quotes(wanted).mapNotNull { row -> row.decoded()?.let { row.symbol to (it to row.fetchedAt) } }
+            .toMap().toMutableMap()
+        val stale = wanted.filter { forceRefresh || isStale(cached[it]?.second, policy.quoteMaxAge, now) }
         var error: String? = null
         if (stale.isNotEmpty()) {
             try {
-                val fresh = source.quotes(stale).map { it.toEntity(now) }
-                dao.upsertQuotes(fresh)
-                fresh.forEach { cached[it.symbol] = it }
+                val fresh = source.quotes(stale)
+                dao.upsertQuotes(fresh.map { it.toEntity(now) })
+                fresh.forEach { cached[it.symbol] = it to now.toEpochMilli() }
+                val missing = stale - fresh.map { it.symbol }.toSet()
+                if (missing.isNotEmpty()) error = "No fresh quote for ${missing.joinToString()}"
             } catch (e: MarketDataException) {
                 error = e.message
             }
         }
-        val shown = wanted.mapNotNull { cached[it] }
-        return Cached(shown.associate { it.symbol to it.toDomain() }, oldestFetch(shown.map { it.fetchedAt }), error)
+        val shown = wanted.mapNotNull { symbol -> cached[symbol]?.let { symbol to it } }
+        return Cached(
+            shown.associate { (symbol, v) -> symbol to v.first },
+            oldestFetch(shown.map { it.second.second }),
+            error,
+        )
     }
 
     override suspend fun chart(symbol: String, range: ChartRange): Cached<ChartSeries?> {
         val now = clock.instant()
-        val cached = dao.chart(symbol, range.name)
+        val row = dao.chart(symbol, range.name)
+        val cached = row?.decoded()
+        val cachedAt = row?.fetchedAt?.takeIf { cached != null }
         val maxAge = if (range == ChartRange.DAY) policy.quoteMaxAge else policy.chartMaxAge
-        if (!isStale(cached?.fetchedAt, maxAge, now)) return Cached(cached?.toDomain(), cached?.fetchedAt?.toInstant())
+        if (!isStale(cachedAt, maxAge, now)) return Cached(cached, cachedAt?.toInstant())
         return try {
-            val fresh = source.chart(symbol, range).toEntity(now)
-            dao.upsertChart(fresh)
-            Cached(fresh.toDomain(), now)
+            val fresh = source.chart(symbol, range)
+            dao.upsertChart(fresh.toEntity(now))
+            Cached(fresh, now)
         } catch (e: MarketDataException) {
-            Cached(cached?.toDomain(), cached?.fetchedAt?.toInstant(), e.message)
+            Cached(cached, cachedAt?.toInstant(), e.message)
         }
     }
 
     override suspend fun eurRates(currencies: Set<String>, forceRefresh: Boolean): Cached<FxRates> {
         val wanted = currencies.map { Money(BigDecimal.ONE, it).normalized().currency }.filter { it != EUR }.distinct()
         val now = clock.instant()
-        val cached = dao.fx(wanted).associateBy { it.currency }.toMutableMap()
-        val stale = wanted.filter { forceRefresh || isStale(cached[it]?.fetchedAt, policy.fxMaxAge, now) }
-        var error: String? = null
+        val cached = dao.fx(wanted).mapNotNull { row -> row.decoded()?.let { row.currency to (it to row.fetchedAt) } }
+            .toMap().toMutableMap()
+        val stale = wanted.filter { forceRefresh || isStale(cached[it]?.second, policy.fxMaxAge, now) }
+        val failed = mutableListOf<String>()
         val fresh = stale.mapNotNull { currency ->
             try {
-                FxCacheEntity(currency, source.fxRate(currency, EUR).rate.toPlainString(), now.toEpochMilli())
-            } catch (e: MarketDataException) {
-                error = e.message
+                currency to source.fxRate(currency, EUR).rate
+            } catch (ignored: MarketDataException) {
+                failed += currency
                 null
             }
         }
-        if (fresh.isNotEmpty()) dao.upsertFx(fresh)
-        fresh.forEach { cached[it.currency] = it }
-        val shown = wanted.mapNotNull { cached[it] }
-        return Cached(
-            FxRates(
-                shown.associate {
-                    it.currency to BigDecimal(it.eurPerUnit)
-                },
-            ),
-            oldestFetch(shown.map { it.fetchedAt }),
-            error,
-        )
+        if (fresh.isNotEmpty()) {
+            dao.upsertFx(fresh.map { (c, rate) -> FxCacheEntity(c, rate.toPlainString(), now.toEpochMilli()) })
+        }
+        fresh.forEach { (c, rate) -> cached[c] = rate to now.toEpochMilli() }
+        val shown = wanted.mapNotNull { c -> cached[c]?.let { c to it } }
+        // A currency without any rate is simply absent: FxRates.toEur gives null and the position shows "no price".
+        val error = if (failed.isEmpty()) null else "No fresh FX rate for ${failed.joinToString()}"
+        val rates = FxRates(shown.associate { (c, v) -> c to v.first })
+        return Cached(rates, oldestFetch(shown.map { it.second.second }), error)
     }
 
     override suspend fun search(query: String): Result<List<Instrument>> = try {

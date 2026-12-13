@@ -104,4 +104,13 @@ class YahooMarketDataSourceTest {
         respond("""{"chart": "something else"}""")
         source.chart("DEMO", ChartRange.DAY)
     }
+
+    @Test
+    fun quotesStopAfterARateLimit() = runTest {
+        respond(yahoo("chart-quote.json"))
+        respond("Too Many Requests", code = 429)
+        respond(yahoo("chart-quote.json"))
+        assertEquals(listOf("DEMO.AS"), source.quotes(listOf("DEMO.AS", "B", "C")).map { it.symbol })
+        assertEquals(2, server.requestCount)
+    }
 }
