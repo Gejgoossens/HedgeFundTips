@@ -16,7 +16,7 @@ class PositionInputTest {
 
     @Test
     fun rejectsNegativesExponentsAndText() {
-        listOf("", "-1", "1e5", "abc", "1,2,3", ",5").forEach { assertNull(it, parseAmount(it)) }
+        listOf("", "-1", "1e5", "abc", "1,2,3", ",5", "1,234.56").forEach { assertNull(it, parseAmount(it)) }
     }
 
     @Test
