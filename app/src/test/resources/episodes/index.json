@@ -1,0 +1,7 @@
+{
+  "updated": "2026-12-11T08:00:00Z",
+  "episodes": [
+    { "episode": 101, "date": "2026-12-04", "sha": "aaa111" },
+    { "episode": 102, "date": "2026-12-11", "sha": "bbb222" }
+  ]
+}

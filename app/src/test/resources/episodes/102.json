@@ -1,0 +1,12 @@
+{
+  "episode": 102,
+  "date": "2026-12-11",
+  "url": "https://example.com/demo-episode-102/",
+  "title_nl": "Voorbeeldaflevering met nieuwe velden",
+  "summary_nl": ["Een.", "Twee.", "Drie."],
+  "new_field_from_pipeline": { "anything": true },
+  "tickers": [
+    { "ticker": "DEMO", "sentiment": "very-bullish", "note_nl": "Onbekende waarde.", "extra": 1 }
+  ],
+  "sectors": []
+}
