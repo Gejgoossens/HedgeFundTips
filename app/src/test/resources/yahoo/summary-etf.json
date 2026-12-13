@@ -1,0 +1,6 @@
+{"quoteSummary":{"result":[{
+ "summaryDetail":{"currency":"EUR","marketCap":{},"trailingPE":{},"yield":{"raw":0.0185,"fmt":"1.85%"},
+  "fiftyTwoWeekLow":{"raw":88.1},"fiftyTwoWeekHigh":{"raw":104.9}},
+ "calendarEvents":{"earnings":{"earningsDate":[]}},
+ "price":{"currency":"EUR","quoteType":"ETF","marketCap":{}}
+}],"error":null}}

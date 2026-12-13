@@ -52,16 +52,22 @@ Out of scope: broker API connections, buy/sell signals, per-transaction history 
 
 ## Episodes in the app
 
-- One WorkManager job runs about twice a day (network required). It fetches `index.json`, downloads new or changed episode files and stores them in Room.
-- A new episode (one not seen before) shows one local notification: the episode title plus a line about holdings he mentioned, if any. Tapping it opens the episode. No notification when nothing is new. The first sync after install (backfill) does not notify.
+- One WorkManager job runs about every 12 hours (network required). It fetches `index.json`, downloads new or changed episode files and stores them in Room, then decides what to notify.
+- A new episode shows one local notification: the episode title plus "Tom mentioned ..." for holdings he named, if any. Tapping it opens the episode. The lock screen shows only the title. No notification when nothing is new.
+- The job remembers the highest episode number it has handled. The first sync after install (backfill) only sets that mark and notifies nothing; each later episode notifies at most once, and older episodes that arrive later (pipeline backfill) never notify. At most 3 notifications per run (the newest).
+- The notification permission is asked on launch; without it the app works and shows no notifications. Episodes that arrive while the permission is off are not notified later when it is turned on (the mark still moves), so turning it on never brings a burst of old notifications.
 - Episodes are kept offline; the app works without network on what it has.
+- Opening Today also runs an episode sync (no notification), so new episodes show up even before the background job exists.
+- The episode screen opens from an explicit intent to `MainActivity` with data `hedgefundtips://episode/<number>`; the new-episode notification (#5) builds that intent. There is deliberately no manifest intent filter, so other apps and web pages can't open it.
+- Sync is tolerant: unknown JSON fields are ignored, an unknown sentiment is stored as "unknown", and an episode file that can't be fetched or read is skipped and retried on the next sync. If `index.json` can't be fetched, nothing stored changes.
 
 ## Portfolio
 
 - A position: ticker (Yahoo symbol), exchange, name, type (stock / ETF), quantity, average buy price, currency. Stored in Room on the phone only (ADR 0004).
-- Add by hand: search by ticker or name (Yahoo search), then enter quantity and average price. Edit and delete.
+- Add by hand: search by ticker or name (Yahoo search), then enter quantity and average price. Edit and delete. Only stocks and ETFs are offered. Amounts accept a Dutch decimal comma (`12,5`, `1.234,56`) or a decimal dot (`12.5`); ambiguous input such as `1.000` or `1,234.56` is refused; quantity must be above 0 and the price 0 or more. The currency comes from the instrument's quote and can be changed (pence codes such as `GBp` keep their case). A holding is identified by its ticker (the Yahoo symbol, which already names the listing, e.g. `ASML.AS`), so there is one position per ticker; adding one that is already held shows an error. Until the stock screen (#12) exists, its placeholder has an "Edit position" button.
 - Import: a Saxo Invest positions export (Excel or CSV). The importer maps known Saxo columns; when columns are not recognised it shows a column-mapping step. Shows a preview before saving; import replaces or merges (owner chooses). **Exact columns to be confirmed from a sample export** (`needs:human`).
 - Totals in EUR: value = quantity × last price, converted with the latest FX rate. Return = value − cost (quantity × average price, converted at today's rate), absolute and %. Day change from the previous close.
+- Pence quotes (`GBp`, `GBX`) are divided by 100 and treated as GBP. A position without a quote (or without an FX rate) shows "no price" and is left out of the totals, which report how many were left out. Return % is empty when cost is zero.
 - Money is exact (`BigDecimal`); amounts are shown with the currency symbol and Dutch formatting (`€ 48.210,40`).
 
 ## Market data
@@ -69,12 +75,17 @@ Out of scope: broker API connections, buy/sell signals, per-transaction history 
 - `MarketDataSource` interface; first implementation: Yahoo Finance unofficial endpoints (ADR 0005). Provides: search, quotes (price, previous close, currency), chart series per range, key stats, news, FX rates, and later ETF top holdings and earnings dates.
 - Only tickers are sent, never quantities or values.
 - Cached in Room. Refreshed when the app opens (if older than a few minutes) and by the background job. Shows the cached value with its time when offline.
+- Default cache ages: quotes and the 1D chart 5 minutes, other chart ranges 6 hours, FX rates 1 hour. Quotes come from Yahoo's v8 chart endpoint (no cookie or crumb needed); FX from pairs such as `USDEUR=X`. A failed refresh never crashes: the screen gets the cached value, its time and the error.
+- Key stats (market cap, P/E, dividend yield, 52-week range, next earnings, sector, industry) come from Yahoo's v10 `quoteSummary`, which needs a cookie (from `fc.yahoo.com`) and a crumb (`v1/test/getcrumb`); both are kept in memory only and renewed once when Yahoo refuses them. Cached for 24 hours. Fields Yahoo doesn't have (an ETF has no P/E or sector) stay empty.
+- News comes from the v1 search endpoint (up to 10 stories, newest first, https links only), cached for 1 hour. Links open in the browser; the app never fetches articles.
+- Sector names: `domain/market/Sectors` is the one table from Yahoo's sector and industry to the pipeline's lower-case sector names. A holding belongs to its broad sector (`Technology` -> `technology`) and, where the industry is more specific, that name too (`Semiconductors` -> `semiconductors`). Signal names are normalised the same way (`semis`, `chips` -> `semiconductors`).
 
 ## Insights (phase 1)
 
-- **View changed**: for each ticker in a new episode, compare its sentiment with the most recent earlier episode that mentioned it. A different sentiment is a view change ("was positive, now negative"). Shown on the episode and the stock.
-- **Sector signals**: a sector entry touches a holding when the holding's sector (from market data) matches; shown on the episode and the stock.
-- **Headwind alert**: when a new episode is negative on a holding, or on a holding's sector, show a separate notification (own channel, on by default, switch in settings).
+- **View changed**: for each ticker in a new episode, compare its sentiment with the most recent earlier episode that mentioned it. A different sentiment is a view change ("was positive, now negative"). A first-ever mention is "new", not a change; an unknown sentiment is never a change. When an episode names a ticker twice, its first mention counts. Shown on the episode and the stock.
+- **Sector signals**: a sector entry touches a holding when the holding's sector or industry (from key stats, mapped by `Sectors`) matches; shown on the episode and the stock (the stock looks at the last 10 episodes). ETFs have no sector and are never touched.
+- **Ticker matching** (`SymbolMatcher`, used everywhere episodes meet positions): case, share-class spelling (`BRK.B` = `BRK-B`) and Yahoo exchange suffixes don't matter, so Tom's `ASML` matches a holding `ASML.AS`. The rare cost: two different companies with the same root on different exchanges (`AI` and `AI.PA`) also match. Two positions with the same root count as one holding when matching episodes. `L`, `F`, `T` and `V` are treated as exchanges, while `.PR` stays a preferred share.
+- **Headwind alert**: when a new episode is negative on a holding, or on a holding's sector, show a separate notification (own channel "Headwind alerts", on by default, switch in Settings, reachable from Today). It comes in addition to the new-episode notification, for the same episodes only: never for backfilled episodes, and at most once per episode. The title lists the affected holdings; the text says what Tom said ("Tom was negative on AAA", "Tom was negative on semiconductors (BBB)"), never advice. The lock screen shows only "Headwind alerts". Sectors are only looked up (cached key stats) when the episode is negative on a sector. If key stats can't be fetched at that moment and aren't cached (offline), a sector-only headwind for that episode is lost, because each episode is handled only once. A headwind on the ticker itself needs no lookup.
 - All three are pure domain logic in `domain/`, unit tested.
 
 ## Screens (design v3)
@@ -84,8 +95,8 @@ Floating pill navigation with three tabs (Today, Portfolio, Episodes) plus an or
 - **Today**: orange header block with greeting, total value, today's change and total return; three coloured tiles (mentioned by Tom, stocks, ETFs); portfolio value chart with range chips; the dark "new episode" card with title, short line and a gradient "Read summary" button; list of holdings (badge when Tom mentioned it).
 - **Episode**: title, date, link to the show notes, summary points, holdings mentioned (sentiment + note), view changes, sector signals, new ideas, and the "not investment advice" line.
 - **Episodes**: list of episodes, newest first.
-- **Portfolio**: holdings with value, day change and return; totals.
-- **Stock detail**: price, day change, chart with ranges, key stats, what Tom said over time, news.
+- **Portfolio**: totals in EUR (value, day change, return) with the prices' "as of" time, then holdings split into Stocks and ETFs (filter chips All / Stocks / ETFs), largest value first, each with ticker, name, value, day change and return. Pull down to refresh prices now, whatever the cache age; offline it keeps the cached prices and says some could not be refreshed. Nothing is hidden yet (hide-amounts is phase 3).
+- **Stock detail**: price and day change in the instrument's currency with the prices' "as of" time (and a stale note offline), chart with 1D/1W/1M/1Y/Max, the position (quantity, average price, value and return in EUR), key stats (fields the source lacks are left out; a next-earnings date in the past is hidden), "What Tom said" (every episode mentioning the ticker, newest first, with sentiment, note and "was …" when his view changed; plus recent sector signals touching it; each opens the episode), and recent news (opens the browser). Edit opens the position form; Delete asks for confirmation, then goes back.
 - **Add / Import**: search and manual entry; Saxo import with mapping and preview.
 
 Design v3 (confirmed by the owner, 2026-12-13): playful but clean. Orange header block (#F07A1A), white cards with a 2px black border and a hard offset shadow (3×4), coloured tiles (orange, purple, teal gradients), soft blue-to-peach background, a dark card with an orange outline and a blue-to-orange gradient button for the new episode, chart line in a blue-to-orange gradient, Poppins. Gains green, losses red, always with a sign. Mockups: https://claude.ai/artifact/SvcwqQ1vHJb48wcYHxK6Uw (private canvas). Tokens: `app/src/main/java/app/hedgefundtips/ui/theme/`.

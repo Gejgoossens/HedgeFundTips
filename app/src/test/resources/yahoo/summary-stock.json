@@ -1,0 +1,7 @@
+{"quoteSummary":{"result":[{
+ "summaryDetail":{"currency":"USD","marketCap":{"raw":123456789012,"fmt":"123.46B"},"trailingPE":{"raw":24.51,"fmt":"24.51"},
+  "dividendYield":{"raw":0.0123,"fmt":"1.23%"},"fiftyTwoWeekLow":{"raw":81.5,"fmt":"81.50"},"fiftyTwoWeekHigh":{"raw":142.25,"fmt":"142.25"}},
+ "assetProfile":{"sector":"Technology","industry":"Semiconductors","country":"United States"},
+ "calendarEvents":{"earnings":{"earningsDate":[{"raw":1770076800,"fmt":"2026-02-03"},{"raw":1770422400,"fmt":"2026-02-07"}]}},
+ "price":{"currency":"USD","quoteType":"EQUITY","marketCap":{"raw":123456789012}}
+}],"error":null}}

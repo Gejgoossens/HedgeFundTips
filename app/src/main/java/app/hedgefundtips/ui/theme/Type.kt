@@ -2,16 +2,20 @@ package app.hedgefundtips.ui.theme
 
 import androidx.compose.material3.Typography
 import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.text.font.Font
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.em
 import androidx.compose.ui.unit.sp
+import app.hedgefundtips.R
 
-/**
- * Design v3 uses Poppins (OFL). The font files are not bundled yet: the screens issue adds them under
- * `res/font/` (with the licence in `docs/licenses/`) and swaps this for `FontFamily(Font(R.font.poppins_*))`.
- */
-val AppFont: FontFamily = FontFamily.SansSerif
+/** Design v3 uses Poppins (OFL, licence in docs/licenses/). */
+val AppFont: FontFamily = FontFamily(
+    Font(R.font.poppins_regular, FontWeight.Normal),
+    Font(R.font.poppins_medium, FontWeight.Medium),
+    Font(R.font.poppins_semibold, FontWeight.SemiBold),
+    Font(R.font.poppins_bold, FontWeight.Bold),
+)
 
 private fun style(size: Int, line: Int, weight: FontWeight, tracking: Double = 0.0) = TextStyle(
     fontFamily = AppFont,

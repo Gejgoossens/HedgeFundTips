@@ -13,5 +13,6 @@ build/
 keystore.properties
 .claude/settings.local.json
 
-# Python
+# Python bytecode (pipeline tests)
 __pycache__/
+*.pyc

@@ -1,0 +1,5 @@
+{"explains":[],"count":3,"quotes":[
+ {"exchange":"AMS","shortname":"DEMO HOLDING","quoteType":"EQUITY","symbol":"DEMO.AS","index":"quotes","score":20000,"typeDisp":"Equity","longname":"Demo Holding N.V.","exchDisp":"Amsterdam","isYahooFinance":true},
+ {"exchange":"GER","shortname":"DEMO WORLD ETF","quoteType":"ETF","symbol":"DEMW.DE","typeDisp":"ETF","exchDisp":"XETRA"},
+ {"index":"quotes","score":1}
+],"news":[],"nav":[]}
