@@ -26,6 +26,7 @@ data class EpisodeDetail(
     val number: Int,
     val date: LocalDate,
     val title: String,
+    /** Only http(s) links; empty when the episode file has anything else, so the link is hidden. */
     val url: String,
     val summary: List<String>,
     val yourHoldings: List<MentionRow>,
@@ -49,7 +50,7 @@ fun episodeDetail(episode: Episode, positions: List<Position>): EpisodeDetail = 
     number = episode.number,
     date = episode.date,
     title = episode.titleNl,
-    url = episode.url,
+    url = episode.url.takeIf { it.startsWith("https://") || it.startsWith("http://") }.orEmpty(),
     summary = episode.summaryNl,
     yourHoldings = HoldingMentions.mentioned(episode, positions).map {
         MentionRow(it.mention.ticker, it.position.name, it.mention.sentiment.toUi(), it.mention.noteNl)

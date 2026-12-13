@@ -55,7 +55,7 @@ Out of scope: broker API connections, buy/sell signals, per-transaction history 
 - A new episode (one not seen before) shows one local notification: the episode title plus a line about holdings he mentioned, if any. Tapping it opens the episode. No notification when nothing is new. The first sync after install (backfill) does not notify.
 - Episodes are kept offline; the app works without network on what it has.
 - Opening Today also runs an episode sync (no notification), so new episodes show up even before the background job exists.
-- The episode screen can be opened with the deep link `hedgefundtips://episode/<number>` (an intent to `MainActivity`); the new-episode notification uses it.
+- The episode screen opens from an explicit intent to `MainActivity` with data `hedgefundtips://episode/<number>`; the new-episode notification (#5) builds that intent. There is deliberately no manifest intent filter, so other apps and web pages can't open it.
 - Sync is tolerant: unknown JSON fields are ignored, an unknown sentiment is stored as "unknown", and an episode file that can't be fetched or read is skipped and retried on the next sync. If `index.json` can't be fetched, nothing stored changes.
 
 ## Portfolio

@@ -28,4 +28,10 @@ class EpisodeStatesTest {
         assertEquals(Sentiment.Neutral, detail.newIdeas.single().sentiment)
         assertEquals(3, detail.summary.size)
     }
+
+    @Test
+    fun onlyWebLinksAreKept() {
+        assertEquals("https://example.com/5/", episodeDetail(episode(5), positions).url)
+        assertEquals("", episodeDetail(episode(5).copy(url = "intent://evil"), positions).url)
+    }
 }
