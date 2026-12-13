@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">Hedge Fund Tips</string>
+  <string name="placeholder_title">Coming soon</string>
+  <string name="placeholder_body">New Hedge Fund Tips episodes, summarised in Dutch, with what Tom said about your holdings.</string>
+  <string name="not_investment_advice">Summaries of public show notes, for personal use. Not investment advice.</string>
+</resources>
