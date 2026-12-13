@@ -61,6 +61,7 @@ Out of scope: broker API connections, buy/sell signals, per-transaction history 
 - Add by hand: search by ticker or name (Yahoo search), then enter quantity and average price. Edit and delete.
 - Import: a Saxo Invest positions export (Excel or CSV). The importer maps known Saxo columns; when columns are not recognised it shows a column-mapping step. Shows a preview before saving; import replaces or merges (owner chooses). **Exact columns to be confirmed from a sample export** (`needs:human`).
 - Totals in EUR: value = quantity × last price, converted with the latest FX rate. Return = value − cost (quantity × average price, converted at today's rate), absolute and %. Day change from the previous close.
+- Pence quotes (`GBp`, `GBX`) are divided by 100 and treated as GBP. A position without a quote (or without an FX rate) shows "no price" and is left out of the totals, which report how many were left out. Return % is empty when cost is zero.
 - Money is exact (`BigDecimal`); amounts are shown with the currency symbol and Dutch formatting (`€ 48.210,40`).
 
 ## Market data
