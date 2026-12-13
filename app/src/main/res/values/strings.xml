@@ -68,4 +68,11 @@
   <string name="channel_new_episodes">New episodes</string>
   <string name="notification_new_episode_text">New Hedge Fund Tips episode. Tap to read the summary.</string>
   <string name="notification_tom_mentioned">Tom mentioned %1$s</string>
+  <string name="channel_headwinds">Headwind alerts</string>
+  <string name="notification_headwind_title">Headwind: %1$s</string>
+  <string name="notification_headwind_ticker">Tom was negative on %1$s</string>
+  <string name="notification_headwind_sector">Tom was negative on %1$s (%2$s)</string>
+  <string name="settings">Settings</string>
+  <string name="settings_headwind_title">Headwind alerts</string>
+  <string name="settings_headwind_body">A separate notification when a new episode is negative on something you hold, or on its sector.</string>
 </resources>
