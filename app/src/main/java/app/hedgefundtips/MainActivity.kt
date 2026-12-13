@@ -6,8 +6,8 @@ import androidx.activity.ComponentActivity
 import androidx.activity.SystemBarStyle
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
+import app.hedgefundtips.ui.navigation.HftApp
 import app.hedgefundtips.ui.theme.HedgeFundTipsTheme
-import app.hedgefundtips.ui.today.TodayPlaceholderScreen
 import dagger.hilt.android.AndroidEntryPoint
 
 @AndroidEntryPoint
@@ -19,7 +19,7 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge(statusBarStyle = bars, navigationBarStyle = bars)
         setContent {
             HedgeFundTipsTheme {
-                TodayPlaceholderScreen()
+                HftApp()
             }
         }
     }

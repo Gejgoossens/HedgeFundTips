@@ -1,7 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-  <string name="app_name">Hedge Fund Tips</string>
+  <string name="app_name" translatable="false">Hedge Fund Tips</string>
   <string name="placeholder_title">Coming soon</string>
   <string name="placeholder_body">New Hedge Fund Tips episodes, summarised in Dutch, with what Tom said about your holdings.</string>
   <string name="not_investment_advice">Summaries of public show notes, for personal use. Not investment advice.</string>
+  <string name="tab_today">Today</string>
+  <string name="tab_portfolio">Portfolio</string>
+  <string name="tab_episodes">Episodes</string>
+  <string name="screen_episode">Episode</string>
+  <string name="screen_stock">Stock</string>
+  <string name="add_position">Add</string>
+  <string name="sentiment_positive">Positive</string>
+  <string name="sentiment_neutral">Neutral</string>
+  <string name="sentiment_negative">Negative</string>
 </resources>
