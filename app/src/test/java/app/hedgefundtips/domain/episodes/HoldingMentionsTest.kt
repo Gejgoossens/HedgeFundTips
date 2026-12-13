@@ -18,9 +18,10 @@ class HoldingMentionsTest {
     }
 
     @Test
-    fun exchangeSuffixMustMatch() {
-        val ep = episode(1, "TEST" to Sentiment.POSITIVE)
-        assertFalse(HoldingMentions.mentionsAnyHolding(ep, positions))
+    fun exchangeSuffixDoesNotMatter() {
+        // Tom names the US listing; the owner may hold the European one (SymbolMatcher, #14).
+        assertTrue(HoldingMentions.mentionsAnyHolding(episode(1, "TEST" to Sentiment.POSITIVE), positions))
         assertTrue(HoldingMentions.mentionsAnyHolding(episode(2, "test.as" to Sentiment.POSITIVE), positions))
+        assertFalse(HoldingMentions.mentionsAnyHolding(episode(3, "TESTX" to Sentiment.POSITIVE), positions))
     }
 }
