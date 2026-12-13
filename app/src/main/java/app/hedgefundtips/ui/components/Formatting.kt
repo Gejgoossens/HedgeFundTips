@@ -59,6 +59,8 @@ fun formatMoney(value: BigDecimal, currency: String): String {
     return "$currency $sign" + format.format(rounded.abs())
 }
 
+private val THOUSAND = BigDecimal(1000)
+
 private val COMPACT_STEPS = listOf(
     BigDecimal("1000000000000") to "T",
     BigDecimal("1000000000") to "B",
@@ -67,10 +69,15 @@ private val COMPACT_STEPS = listOf(
 
 /** A large amount shortened for key stats: "USD 123,5B". */
 fun formatCompact(value: BigDecimal, currency: String?): String {
-    // Pick the step on the rounded value, so 999.96M shows as "1B" and never as "1.000M".
-    val (step, suffix) = COMPACT_STEPS.firstOrNull { (step, _) ->
-        value.abs().divide(step).setScale(1, RoundingMode.HALF_UP) >= BigDecimal.ONE
-    } ?: (BigDecimal.ONE to "")
+    // The largest step the value reaches, one step up when rounding would show 1.000 (999.96M -> "1B").
+    val index = COMPACT_STEPS.indexOfFirst { value.abs() >= it.first }
+    val bumpUp = index > 0 &&
+        value.abs().divide(COMPACT_STEPS[index].first).setScale(1, RoundingMode.HALF_UP) >= THOUSAND
+    val (step, suffix) = when {
+        index < 0 -> BigDecimal.ONE to ""
+        bumpUp -> COMPACT_STEPS[index - 1]
+        else -> COMPACT_STEPS[index]
+    }
     val format = DecimalFormat("#,##0.#", DUTCH_SYMBOLS)
     val prefix = currency?.let { if (it == "EUR") "€ " else "$it " }.orEmpty()
     val sign = if (value.signum() < 0) MINUS.toString() else ""
