@@ -41,4 +41,12 @@ class PortfolioStateTest {
         assertNull(state.totals)
         assertEquals(true, state.refreshing)
     }
+
+    @Test
+    fun totalsForAnOlderSetOfHoldingsAreHidden() {
+        val afterAdd = positions + position(4, "NEW")
+        val state = portfolioState(afterAdd, null, MarketSnapshot(portfolio), HoldingFilter.All, refreshing = false)
+        assertNull(state.totals)
+        assertEquals(3, state.stocks.size)
+    }
 }

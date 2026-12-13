@@ -2,12 +2,15 @@
 
 package app.hedgefundtips.ui.components
 
+import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
@@ -16,9 +19,11 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.unit.dp
 import app.hedgefundtips.R
 import app.hedgefundtips.domain.portfolio.PortfolioTotals
+import app.hedgefundtips.ui.theme.HftBrushes
 import app.hedgefundtips.ui.theme.HftColors
 import java.math.BigDecimal
 import java.time.Instant
@@ -82,6 +87,8 @@ fun PricesLine(pricesAt: Instant?, stale: Boolean, noPriceCount: Int) {
 fun HoldingCard(row: HoldingRow, onOpenStock: (String) -> Unit) {
     OutlinedBlock(Modifier.fillMaxWidth().clickable(role = Role.Button) { onOpenStock(row.ticker) }) {
         Row(verticalAlignment = Alignment.CenterVertically) {
+            TickerTile(row.ticker)
+            Spacer(Modifier.width(12.dp))
             Column(Modifier.weight(1f)) {
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     Text(row.ticker, style = MaterialTheme.typography.titleMedium, color = HftColors.Ink)
@@ -103,5 +110,26 @@ fun HoldingCard(row: HoldingRow, onOpenStock: (String) -> Unit) {
                 }
             }
         }
+    }
+}
+
+private val tileBrushes = listOf(HftBrushes.OrangeTile, HftBrushes.PurpleTile, HftBrushes.TealTile)
+
+/** A small coloured tile with the ticker's first letters; the colour stays the same for a ticker. */
+@Composable
+fun TickerTile(ticker: String, modifier: Modifier = Modifier) {
+    val brush = tileBrushes[Math.floorMod(ticker.hashCode(), tileBrushes.size)]
+    Box(
+        modifier
+            .size(40.dp)
+            .background(brush, MaterialTheme.shapes.small)
+            .clearAndSetSemantics {},
+        contentAlignment = Alignment.Center,
+    ) {
+        Text(
+            ticker.filter { it.isLetterOrDigit() }.take(2).uppercase(),
+            style = MaterialTheme.typography.labelLarge,
+            color = HftColors.Ink,
+        )
     }
 }
