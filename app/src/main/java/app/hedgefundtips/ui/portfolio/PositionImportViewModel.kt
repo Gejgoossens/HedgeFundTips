@@ -10,9 +10,10 @@ import javax.inject.Inject
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.launch
 
-/** The outcome of the last import, shown under the Portfolio header. Nothing about the file leaves the phone. */
+/** The outcome of the last import, shown under the Portfolio header until the next one. Nothing about the file leaves the phone. */
 sealed interface ImportOutcome {
     data class Imported(val count: Int, val skippedLines: List<Int>) : ImportOutcome
 
@@ -35,13 +36,15 @@ class PositionImportViewModel @Inject constructor(
             outcome.value = if (parsed == null || !parsed.headerOk) {
                 ImportOutcome.Unreadable
             } else {
-                positions.merge(parsed.positions)
-                ImportOutcome.Imported(parsed.positions.size, parsed.skippedLines)
+                // One position per ticker: a later row wins, and an existing holding keeps its exchange, so a
+                // hand-added position is overwritten instead of doubled.
+                val held = positions.observePositions().first().associateBy { it.ticker }
+                val incoming = parsed.positions.associateBy { it.ticker }.values.map { position ->
+                    held[position.ticker]?.let { position.copy(exchange = it.exchange) } ?: position
+                }
+                positions.merge(incoming)
+                ImportOutcome.Imported(incoming.size, parsed.skippedLines)
             }
         }
-    }
-
-    fun dismiss() {
-        outcome.value = null
     }
 }
