@@ -3,11 +3,15 @@ package app.hedgefundtips.ui.portfolio
 import app.hedgefundtips.TestData.episode
 import app.hedgefundtips.TestData.position
 import app.hedgefundtips.domain.episodes.Sentiment
+import app.hedgefundtips.domain.market.Cached
+import app.hedgefundtips.domain.market.MarketQuote
+import app.hedgefundtips.domain.market.MarketRepository
 import app.hedgefundtips.domain.portfolio.PositionType
 import app.hedgefundtips.fakes.TestEpisodes
 import app.hedgefundtips.fakes.TestMarket
 import app.hedgefundtips.fakes.TestPositions
 import java.math.BigDecimal
+import kotlinx.coroutines.CompletableDeferred
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.launch
@@ -100,5 +104,31 @@ class PortfolioViewModelTest {
         backgroundScope.launch(UnconfinedTestDispatcher(testScheduler)) { vm.state.collect {} }
         assertFalse(vm.state.value.hasPositions)
         assertTrue(market.quoteCalls.isEmpty())
+    }
+
+    @Test
+    fun anOlderLoadFinishingLateNeverOverwritesAFresherOne() = runTest {
+        val slow = SlowFirstMarket()
+        val vm = PortfolioViewModel(positions, TestEpisodes(), slow)
+        backgroundScope.launch(UnconfinedTestDispatcher(testScheduler)) { vm.state.collect {} }
+        vm.refresh() // forced load answers at once with the fresh price
+        assertEquals(0, BigDecimal("160").compareTo(vm.state.value.totals?.value))
+        slow.release.complete(Unit) // the first (cached) load finishes late
+        assertEquals(0, BigDecimal("160").compareTo(vm.state.value.totals?.value))
+    }
+}
+
+/** The first, non-forced quotes call waits for [release] and answers price 10; forced calls answer 20 at once. */
+private class SlowFirstMarket(private val market: TestMarket = TestMarket()) : MarketRepository by market {
+    val release = CompletableDeferred<Unit>()
+
+    override suspend fun quotes(symbols: List<String>, forceRefresh: Boolean): Cached<Map<String, MarketQuote>> {
+        if (!forceRefresh) {
+            release.await()
+            market.price = BigDecimal("10")
+        } else {
+            market.price = BigDecimal("20")
+        }
+        return market.quotes(symbols, forceRefresh)
     }
 }
