@@ -21,7 +21,12 @@ import app.hedgefundtips.ui.theme.HftColors
 
 /** Stand-in for a screen a later issue fills in (#11, #12, #13). Shows [title] in the orange header block. */
 @Composable
-fun PlaceholderScreen(title: String, modifier: Modifier = Modifier, detail: String? = null) {
+fun PlaceholderScreen(
+    title: String,
+    modifier: Modifier = Modifier,
+    detail: String? = null,
+    action: (@Composable () -> Unit)? = null,
+) {
     Column(
         modifier
             .fillMaxSize()
@@ -46,6 +51,7 @@ fun PlaceholderScreen(title: String, modifier: Modifier = Modifier, detail: Stri
                 color = HftColors.Ink,
             )
         }
+        action?.invoke()
         Text(
             stringResource(R.string.not_investment_advice),
             style = MaterialTheme.typography.bodySmall,

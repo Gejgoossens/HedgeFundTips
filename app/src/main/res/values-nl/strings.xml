@@ -42,4 +42,24 @@
   <string name="episode_new_ideas">Nieuwe ideeën</string>
   <string name="episode_not_found">Deze aflevering is niet beschikbaar.</string>
   <string name="back">Terug</string>
+  <string name="position_add_title">Positie toevoegen</string>
+  <string name="position_edit_title">Positie bewerken</string>
+  <string name="position_search_label">Ticker of naam</string>
+  <string name="position_search_failed">Zoeken mislukt. Controleer je verbinding en probeer het opnieuw.</string>
+  <string name="position_search_empty">Geen aandelen of ETF\'s gevonden.</string>
+  <string name="position_change">Wijzigen</string>
+  <string name="position_quantity">Aantal</string>
+  <string name="position_price">Gemiddelde aankoopprijs</string>
+  <string name="position_currency">Valuta</string>
+  <string name="position_save">Opslaan</string>
+  <string name="position_delete">Positie verwijderen</string>
+  <string name="position_delete_confirm">%1$s uit je portefeuille verwijderen?</string>
+  <string name="position_delete_yes">Verwijderen</string>
+  <string name="cancel">Annuleren</string>
+  <string name="position_not_found">Deze positie bestaat niet meer.</string>
+  <string name="position_local_only">Je posities blijven op deze telefoon. Alleen de zoektekst gaat naar Yahoo Finance.</string>
+  <string name="position_error_instrument">Kies eerst een aandeel of ETF.</string>
+  <string name="position_error_quantity">Vul een aantal boven 0 in, bijvoorbeeld 12,5.</string>
+  <string name="position_error_price">Vul een prijs van 0 of meer in, bijvoorbeeld 48,20.</string>
+  <string name="position_error_currency">Gebruik een code van drie letters, zoals EUR of USD.</string>
 </resources>

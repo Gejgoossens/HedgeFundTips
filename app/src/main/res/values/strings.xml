@@ -43,4 +43,24 @@
   <string name="episode_new_ideas">New ideas</string>
   <string name="episode_not_found">This episode is not available.</string>
   <string name="back">Back</string>
+  <string name="position_add_title">Add position</string>
+  <string name="position_edit_title">Edit position</string>
+  <string name="position_search_label">Ticker or name</string>
+  <string name="position_search_failed">Search failed. Check your connection and try again.</string>
+  <string name="position_search_empty">No stocks or ETFs found.</string>
+  <string name="position_change">Change</string>
+  <string name="position_quantity">Quantity</string>
+  <string name="position_price">Average price paid</string>
+  <string name="position_currency">Currency</string>
+  <string name="position_save">Save</string>
+  <string name="position_delete">Delete position</string>
+  <string name="position_delete_confirm">Delete %1$s from your portfolio?</string>
+  <string name="position_delete_yes">Delete</string>
+  <string name="cancel">Cancel</string>
+  <string name="position_not_found">This position no longer exists.</string>
+  <string name="position_local_only">Your positions stay on this phone. Only the search text goes to Yahoo Finance.</string>
+  <string name="position_error_instrument">Pick a stock or ETF first.</string>
+  <string name="position_error_quantity">Enter a quantity above 0, for example 12,5.</string>
+  <string name="position_error_price">Enter a price of 0 or more, for example 48,20.</string>
+  <string name="position_error_currency">Use a three-letter code such as EUR or USD.</string>
 </resources>

@@ -26,3 +26,7 @@ data class StockRoute(val ticker: String)
 
 @Serializable
 data object AddRoute
+
+/** Edit or delete the position in [ticker]; the argument name matches EDIT_TICKER_ARG. */
+@Serializable
+data class EditPositionRoute(val ticker: String)

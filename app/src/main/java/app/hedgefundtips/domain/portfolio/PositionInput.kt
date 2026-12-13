@@ -1,0 +1,52 @@
+package app.hedgefundtips.domain.portfolio
+
+import java.math.BigDecimal
+
+/** Which field of the add/edit position form is wrong. */
+enum class PositionInputError { INSTRUMENT, QUANTITY, PRICE, CURRENCY }
+
+/** Valid form input, ready to become a [Position]. */
+data class PositionAmounts(val quantity: BigDecimal, val averageBuyPrice: BigDecimal, val currency: String)
+
+/** [amounts] is set only when [errors] is empty. */
+data class PositionInputResult(val amounts: PositionAmounts?, val errors: Set<PositionInputError>)
+
+private val PLAIN_NUMBER = Regex("""\d+(\.\d+)?""")
+private val CURRENCY_CODE = Regex("[A-Za-z]{3}")
+
+/**
+ * An amount as the owner types it: a Dutch decimal comma ("12,5"), Dutch thousands dots with a comma ("1.234,56")
+ * or a plain dot ("12.5"). A dot without a comma is a decimal point. Null for anything else, including negatives.
+ */
+fun parseAmount(text: String): BigDecimal? {
+    val compact = text.filterNot { it.isWhitespace() || it == ' ' }
+    val plain = if (',' in compact) compact.replace(".", "").replace(',', '.') else compact
+    return if (PLAIN_NUMBER.matches(plain)) BigDecimal(plain) else null
+}
+
+/** A three-letter currency code in upper case, except Yahoo's pence codes, which keep their case. Null if invalid. */
+fun parseCurrency(text: String): String? {
+    val code = text.trim()
+    return when {
+        code in PENCE_CODES -> code
+        CURRENCY_CODE.matches(code) -> code.uppercase()
+        else -> null
+    }
+}
+
+/** Rules: quantity > 0, average price ≥ 0, a valid currency code. */
+fun validatePositionInput(quantity: String, price: String, currency: String): PositionInputResult {
+    val qty = parseAmount(quantity)?.takeIf { it.signum() > 0 }
+    val avg = parseAmount(price)
+    val code = parseCurrency(currency)
+    val errors = buildSet {
+        if (qty == null) add(PositionInputError.QUANTITY)
+        if (avg == null) add(PositionInputError.PRICE)
+        if (code == null) add(PositionInputError.CURRENCY)
+    }
+    val amounts = if (qty != null && avg != null && code != null) PositionAmounts(qty, avg, code) else null
+    return PositionInputResult(amounts, errors)
+}
+
+/** An amount shown back in the form, with a Dutch decimal comma: 12.50 becomes "12,5". */
+fun formatAmountInput(value: BigDecimal): String = value.stripTrailingZeros().toPlainString().replace('.', ',')
