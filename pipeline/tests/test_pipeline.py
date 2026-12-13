@@ -196,8 +196,8 @@ class ProcessTest(unittest.TestCase):
 
     def test_page_without_notes_is_skipped_for_good(self):
         items = [i for i in self.items if i.episode == 102]  # feed text is too short as well
-        _, failed = process(items, self.data, get=lambda url: "<html><body></body></html>", run=self.claude_ok,
-                            log=lambda _: None)
+        empty_post = "<html><body><article><h1></h1></article></body></html>"
+        _, failed = process(items, self.data, get=lambda url: empty_post, run=self.claude_ok, log=lambda _: None)
         self.assertEqual([102], list(failed))
         self.assertEqual([102], DataDir(self.data).load_index()["skipped"])
         self.assertEqual([], DataDir(self.data).validate_all())
@@ -210,6 +210,14 @@ class ProcessTest(unittest.TestCase):
 
         items = [i for i in self.items if i.episode == 102]
         process(items, self.data, get=broken_get, run=self.claude_ok, log=lambda _: None)
+        self.assertNotIn("skipped", DataDir(self.data).load_index())
+        published, _ = process(items, self.data, get=self.get, run=self.claude_ok, log=lambda _: None)
+        self.assertEqual([102], published)
+
+    def test_page_that_is_not_a_post_is_retried(self):
+        items = [i for i in self.items if i.episode == 102]
+        challenge = "<html><body><div>Checking your browser...</div></body></html>"
+        process(items, self.data, get=lambda url: challenge, run=self.claude_ok, log=lambda _: None)
         self.assertNotIn("skipped", DataDir(self.data).load_index())
         published, _ = process(items, self.data, get=self.get, run=self.claude_ok, log=lambda _: None)
         self.assertEqual([102], published)

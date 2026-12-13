@@ -17,6 +17,7 @@ class _TextExtractor(HTMLParser):
         self.article_parts = []
         self.body_parts = []
         self.articles_seen = 0
+        self.content_found = False
 
     def _in(self, index):
         return any(entry[index] for entry in self.stack)
@@ -28,6 +29,7 @@ class _TextExtractor(HTMLParser):
         is_first_article = tag == "article" and self.articles_seen == 0
         if tag == "article":
             self.articles_seen += 1
+        self.content_found = self.content_found or is_content or is_first_article
         if tag in _BLOCK:
             self._add("\n")
         if tag not in _VOID:
@@ -59,14 +61,19 @@ def _clean(text):
     return "\n".join(line for line in lines if line)
 
 
-def extract_notes(html):
-    """Text of the post content only, capped at MAX_CHARS: the entry-content block, or else the first <article>.
-    Empty when neither is found: the rest of a page (sidebars, teasers of other episodes) must never be
+def post_notes(html):
+    """(notes, found): the post content only, capped at MAX_CHARS: the entry-content block, or else the first
+    <article>. found tells whether the page had such a block at all (a challenge or error page has none).
+    Notes are empty when not found: the rest of a page (sidebars, teasers of other episodes) must never be
     summarised as Tom's words."""
     parser = _TextExtractor()
     parser.feed(html)
     content = _clean("".join(parser.content_parts)) or _clean("".join(parser.article_parts))
-    return content[:MAX_CHARS]
+    return content[:MAX_CHARS], parser.content_found
+
+
+def extract_notes(html):
+    return post_notes(html)[0]
 
 
 def extract_text(html):

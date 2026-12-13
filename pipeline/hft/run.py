@@ -11,7 +11,7 @@ import sys
 import urllib.request
 
 from .feed import FEED_URL, parse_feed
-from .notes import extract_notes, extract_text
+from .notes import extract_text, post_notes
 from .store import DataDir, episode_errors
 from .summarize import SummaryError, claude_cli, summarize
 
@@ -31,15 +31,16 @@ def http_get(url, timeout=60):
 
 
 def notes_for(item, get):
-    """(show notes, page_read): notes from the episode page, or the feed's own description if the page
-    can't be read or has little text. page_read is False when fetching the page failed (maybe temporarily)."""
-    page_read = True
+    """(show notes, is_post): notes from the episode page, or the feed's own description if the page can't be read
+    or has little text. is_post is True only when the page was read and has a post block: only then is
+    "no notes" final. A failed fetch or a page without a post block (error or bot-check page) is retried."""
+    notes, is_post = "", False
     try:
-        notes = extract_notes(get(item.url)) if item.url else ""
+        if item.url:
+            notes, is_post = post_notes(get(item.url))
     except FETCH_ERRORS as e:
         print(f"  page for episode {item.episode} not readable ({e}); using the feed text")
-        notes, page_read = "", False
-    return (notes if len(notes) > 200 else extract_text(item.description) or notes), page_read
+    return (notes if len(notes) > 200 else extract_text(item.description) or notes), is_post
 
 
 def pending_items(items, index, limit):
@@ -68,11 +69,11 @@ def process(items, data_dir, get=http_get, run=claude_cli, log=print, limit=MAX_
     for item in pending:
         log(f"episode {item.episode}: {item.title}")
         try:
-            notes, page_read = notes_for(item, get)
+            notes, is_post = notes_for(item, get)
             if len(notes) < MIN_NOTES_CHARS:
                 # Nothing to summarise: never let the model fill the gap under Tom's name.
-                if page_read:
-                    # The page was there and has no notes: that won't change, so stop retrying it every day.
+                if is_post:
+                    # The post is there and has no notes: that won't change, so stop retrying it every day.
                     index["skipped"] = sorted(set(index.get("skipped", [])) | {item.episode})
                     store.save_index(index)
                 raise SummaryError(f"no usable show notes ({len(notes)} characters)")
