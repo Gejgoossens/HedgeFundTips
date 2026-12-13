@@ -7,6 +7,10 @@ import app.hedgefundtips.data.episodes.EpisodeDao
 import app.hedgefundtips.data.episodes.EpisodeEntity
 import app.hedgefundtips.data.episodes.EpisodeSectorEntity
 import app.hedgefundtips.data.episodes.EpisodeTickerEntity
+import app.hedgefundtips.data.market.ChartCacheEntity
+import app.hedgefundtips.data.market.FxCacheEntity
+import app.hedgefundtips.data.market.MarketCacheDao
+import app.hedgefundtips.data.market.QuoteCacheEntity
 
 /** The app's single database. Schemas are exported to app/schemas/; migrations are in [Migrations]. */
 @Database(
@@ -15,8 +19,11 @@ import app.hedgefundtips.data.episodes.EpisodeTickerEntity
         EpisodeEntity::class,
         EpisodeTickerEntity::class,
         EpisodeSectorEntity::class,
+        QuoteCacheEntity::class,
+        ChartCacheEntity::class,
+        FxCacheEntity::class,
     ],
-    version = 2,
+    version = 3,
     exportSchema = true,
 )
 @TypeConverters(Converters::class)
@@ -24,4 +31,6 @@ abstract class AppDatabase : RoomDatabase() {
     abstract fun positionDao(): PositionDao
 
     abstract fun episodeDao(): EpisodeDao
+
+    abstract fun marketCacheDao(): MarketCacheDao
 }
