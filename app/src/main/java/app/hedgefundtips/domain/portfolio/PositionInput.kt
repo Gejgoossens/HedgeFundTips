@@ -13,7 +13,7 @@ data class PositionInputResult(val amounts: PositionAmounts?, val errors: Set<Po
 
 private val PLAIN_NUMBER = Regex("""\d+(\.\d+)?""")
 private val CURRENCY_CODE = Regex("[A-Za-z]{3}")
-private val AMBIGUOUS_DOT = Regex("""\d{1,3}(\.\d{3})+""")
+private val AMBIGUOUS_DOT = Regex("""[1-9]\d{0,2}(\.\d{3})+""") // a leading 0 is never a thousands group
 
 /**
  * An amount as the owner types it: a Dutch decimal comma ("12,5"), Dutch thousands dots with a comma ("1.234,56")

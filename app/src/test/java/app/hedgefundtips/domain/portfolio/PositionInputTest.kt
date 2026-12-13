@@ -14,6 +14,7 @@ class PositionInputTest {
         assertEquals(BigDecimal("7"), parseAmount("7"))
         assertEquals(BigDecimal("1.25"), parseAmount("1.25"))
         assertEquals(BigDecimal("1.2345"), parseAmount("1.2345"))
+        assertEquals(BigDecimal("0.125"), parseAmount("0.125"))
         assertEquals(BigDecimal("1000"), parseAmount("1.000,00"))
     }
 
