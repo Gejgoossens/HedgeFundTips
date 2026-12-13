@@ -138,7 +138,7 @@ class BackfillTest(unittest.TestCase):
             published, failed, skipped = backfill(
                 self.tmp.name, start=270, limit=10, get=self.site(missing={271}), process_items=self.fake_process(), log=lambda _: None
             )
-            self.assertEqual({271: "no episode page found"}, failed)
+            self.assertEqual({} if run == MAX_ATTEMPTS - 1 else {271: "no episode page found"}, failed)
             self.assertEqual([271] if run == MAX_ATTEMPTS - 1 else [], skipped)
         self.assertEqual([272, 270], self.processed[0])
         idx = self.store.load_index()
@@ -154,7 +154,8 @@ class BackfillTest(unittest.TestCase):
             store.save_index(idx)
             return [], {272: "no show notes"}
 
-        _, _, skipped = backfill(self.tmp.name, start=272, limit=10, get=self.site(), process_items=process_that_skips, log=lambda _: None)
+        _, failed, skipped = backfill(self.tmp.name, start=272, limit=10, get=self.site(), process_items=process_that_skips, log=lambda _: None)
+        self.assertEqual({}, failed)  # a final outcome, so the workflow stays green
         idx = self.store.load_index()
         self.assertEqual([272], idx["skipped"])
         self.assertNotIn("backfill_attempts", idx)
@@ -165,7 +166,7 @@ class BackfillTest(unittest.TestCase):
             _, failed, skipped = backfill(
                 self.tmp.name, start=272, limit=10, get=self.site(), process_items=self.fake_process(fail={272}), log=lambda _: None
             )
-            self.assertEqual({272: "boom"}, failed)
+            self.assertEqual({} if run == MAX_ATTEMPTS - 1 else {272: "boom"}, failed)
         self.assertEqual([272], skipped)
         idx = self.store.load_index()
         self.assertEqual([272], idx["skipped"])

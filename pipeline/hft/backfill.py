@@ -125,7 +125,9 @@ def backfill(data_dir, start=DEFAULT_START, limit=DEFAULT_LIMIT, get=http_get, p
     given_up = count_attempts(store, published, failed)
     for number in given_up:
         log(f"episode {number}: failed {MAX_ATTEMPTS} runs in a row, skipped for good")
-    return published, failed, given_up
+    # A number that is now skipped (given up, or no show notes) is a final outcome, not a failure of this run.
+    final = set(store.load_index().get("skipped", []))
+    return published, {n: e for n, e in failed.items() if n not in final}, given_up
 
 
 def count_attempts(store, published, failed):
