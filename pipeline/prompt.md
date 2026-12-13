@@ -16,8 +16,10 @@ Rules:
 
 Answer with only the JSON object, no explanation and no code fence, in exactly this shape:
 
-{"episode": 0, "date": "YYYY-MM-DD", "url": "", "title_nl": "", "summary_nl": [""],
- "tickers": [{"ticker": "", "sentiment": "positive", "note_nl": "", "theme": ""}],
- "sectors": [{"sector": "", "sentiment": "neutral", "horizon": "", "note_nl": ""}]}
+{"episode": 373, "date": "2026-12-11", "url": "https://...", "title_nl": "...", "summary_nl": ["...", "...", "..."],
+ "tickers": [{"ticker": "PYPL", "sentiment": "positive", "note_nl": "...", "theme": "value"},
+             {"ticker": "ASML.AS", "sentiment": "neutral", "note_nl": "..."}],
+ "sectors": [{"sector": "semiconductors", "sentiment": "negative", "horizon": "2027", "note_nl": "..."}]}
 
-Leave out `theme` or `horizon` when there is none. `episode`, `date` and `url` are given below; copy them.
+`theme` and `horizon` are optional: leave the key out when there is none, never send an empty string.
+`episode`, `date` and `url` are given below; copy them.

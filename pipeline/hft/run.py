@@ -4,6 +4,7 @@ Usage: python -m hft.run <data-dir>       (process new episodes from the feed)
        python -m hft.run --validate <dir>  (only validate what is there)
 Exit code 1 when any episode failed; valid episodes from the same run are still written.
 """
+import subprocess
 import sys
 import urllib.request
 
@@ -41,7 +42,7 @@ def process(items, data_dir, get=http_get, run=claude_cli, log=print):
         log(f"episode {item.episode}: {item.title}")
         try:
             data = summarize(item, notes_for(item, get), run=run)
-        except (SummaryError, OSError, ValueError) as e:
+        except (SummaryError, OSError, ValueError, subprocess.SubprocessError) as e:
             failed[item.episode] = str(e)
             log(f"  failed: {e}")
             continue
@@ -51,10 +52,10 @@ def process(items, data_dir, get=http_get, run=claude_cli, log=print):
             log(f"  invalid, not published: {failed[item.episode]}")
             continue
         store.publish(index, data, item.date)
+        # Save after every episode, so a crash later in the run never leaves a file without its index entry.
+        store.save_index(index)
         published.append(item.episode)
         log("  published")
-    if published:
-        store.save_index(index)
     return published, failed
 
 

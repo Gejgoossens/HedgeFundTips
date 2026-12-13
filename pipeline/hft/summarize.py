@@ -5,6 +5,10 @@ import subprocess
 from .store import PIPELINE_DIR
 
 
+NO_TOOLS = "Bash,Edit,Write,MultiEdit,NotebookEdit,Read,Glob,Grep,WebFetch,WebSearch,Task,TodoWrite"
+OPTIONAL_FIELDS = ("theme", "horizon")
+
+
 class SummaryError(Exception):
     pass
 
@@ -30,14 +34,18 @@ def parse_reply(text):
 
 def claude_cli(prompt, timeout=600):
     """Runs `claude -p` with the prompt on stdin. Needs CLAUDE_CODE_OAUTH_TOKEN in the environment."""
-    result = subprocess.run(
-        ["claude", "-p", "--output-format", "text", "--max-turns", "1"],
-        input=prompt,
-        capture_output=True,
-        text=True,
-        timeout=timeout,
-        check=False,
-    )
+    try:
+        result = subprocess.run(
+            # No tools: the prompt contains untrusted web text, and the job only needs a text answer.
+            ["claude", "-p", "--output-format", "text", "--max-turns", "1", "--disallowedTools", NO_TOOLS],
+            input=prompt,
+            capture_output=True,
+            text=True,
+            timeout=timeout,
+            check=False,
+        )
+    except subprocess.SubprocessError as e:  # includes TimeoutExpired
+        raise SummaryError(f"claude did not finish: {e}") from e
     if result.returncode != 0:
         raise SummaryError(f"claude exited with {result.returncode}: {result.stderr.strip()[:500]}")
     return result.stdout
@@ -49,4 +57,10 @@ def summarize(item, notes, run=claude_cli):
     if not isinstance(data, dict):
         raise SummaryError("Claude's reply is not a JSON object")
     data["episode"], data["date"], data["url"] = item.episode, item.date, item.url
+    # An empty optional field means "none": drop it rather than fail the schema.
+    for entry in (data.get("tickers") or []) + (data.get("sectors") or []):
+        if isinstance(entry, dict):
+            for field in OPTIONAL_FIELDS:
+                if entry.get(field) in ("", None):
+                    entry.pop(field, None)
     return data

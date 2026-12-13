@@ -1,4 +1,5 @@
 import json
+import subprocess
 import tempfile
 import unittest
 from pathlib import Path
@@ -127,6 +128,30 @@ class ProcessTest(unittest.TestCase):
         self.assertEqual([101], list(failed))
         self.assertFalse(DataDir(self.data).episode_path(101).exists())
         self.assertEqual([], DataDir(self.data).validate_all())
+
+    def test_timeout_fails_that_episode_only_and_index_stays_consistent(self):
+        def claude_slow(prompt):
+            if "episode: 102" in prompt:
+                raise subprocess.TimeoutExpired("claude", 600)
+            return self.claude_ok(prompt)
+
+        published, failed = process(self.items, self.data, get=self.get, run=claude_slow, log=lambda _: None)
+        self.assertEqual([101], published)
+        self.assertEqual([102], list(failed))
+        self.assertEqual([], DataDir(self.data).validate_all())
+
+    def test_empty_optional_fields_are_dropped(self):
+        def claude_empty(prompt):
+            data = valid_episode(101)
+            data["tickers"][0]["theme"] = ""
+            data["sectors"][0]["horizon"] = ""
+            return json.dumps(data)
+
+        published, _ = process(self.items[1:], self.data, get=self.get, run=claude_empty, log=lambda _: None)
+        self.assertEqual([101], published)
+        stored = json.loads(DataDir(self.data).episode_path(101).read_text())
+        self.assertNotIn("theme", stored["tickers"][0])
+        self.assertNotIn("horizon", stored["sectors"][0])
 
     def test_unreadable_page_falls_back_to_feed_text(self):
         def broken_get(url):

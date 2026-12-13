@@ -37,7 +37,8 @@ jobs:
         name: Install tools
         run: |
           pip install -r pipeline/requirements.txt
-          npm install -g @anthropic-ai/claude-code
+          # Pinned: this runs with the owner's token. Bump deliberately.
+          npm install -g @anthropic-ai/claude-code@2.1.346
 
       - if: env.HAS_TOKEN == 'true'
         name: Check out the data branch (create it if missing)
