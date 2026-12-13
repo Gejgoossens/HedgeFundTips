@@ -96,6 +96,7 @@ class PortfolioViewModelTest {
         backgroundScope.launch(UnconfinedTestDispatcher(testScheduler)) { vm.state.collect {} }
         positions.delete(2)
         assertEquals(listOf("AAA"), vm.state.value.stocks.map { it.ticker })
+        assertEquals(0, BigDecimal("30").compareTo(vm.state.value.totals?.value)) // AAA 20 + ETF1 10
     }
 
     @Test

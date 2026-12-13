@@ -52,7 +52,11 @@ fun portfolioState(
     }.sortedByDescending { it.second.value ?: BigDecimal.ZERO }
     return PortfolioUiState(
         hasPositions = positions.isNotEmpty(),
-        totals = market.portfolio?.totals?.takeIf { positions.isNotEmpty() },
+        // Only totals for exactly the holdings listed: right after an add or delete the old totals are hidden
+        // until the reload for the new set finishes, so the header never disagrees with the rows.
+        totals = market.portfolio?.takeIf { p ->
+            positions.isNotEmpty() && p.results.map { it.position.id }.toSet() == positions.map { it.id }.toSet()
+        }?.totals,
         pricesAt = market.pricesAt,
         pricesStale = market.error != null,
         filter = filter,
