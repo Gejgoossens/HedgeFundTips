@@ -19,7 +19,7 @@ object PositionsCsv {
     private val REQUIRED = listOf("ticker", "quantity", "average_price", "currency")
 
     fun parse(text: String): PositionsCsvResult {
-        val lines = text.removePrefix("﻿").lines().mapIndexed { i, line -> i + 1 to line.trim() }
+        val lines = text.removePrefix("\uFEFF").lines().mapIndexed { i, line -> i + 1 to line.trim() }
             .filter { it.second.isNotEmpty() }
         val header = lines.firstOrNull()?.second.orEmpty()
         val separator = if (';' in header) ';' else ','

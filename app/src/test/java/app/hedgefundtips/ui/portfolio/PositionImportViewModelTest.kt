@@ -63,6 +63,7 @@ class PositionImportViewModelTest {
         val held = positions.merged.single()
         assertEquals("Held Fund" to PositionType.ETF, held.name to held.type)
         assertEquals(BigDecimal("5"), held.quantity)
+        assertEquals(listOf(7L), positions.flow.value.map { it.id }) // overwritten, not doubled
     }
 
     @Test
