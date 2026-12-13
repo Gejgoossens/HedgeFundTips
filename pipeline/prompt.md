@@ -12,8 +12,12 @@ Rules:
   (`AAPL`, `BRK-B`), others with their exchange suffix (`ASML.AS`, `SAP.DE`, `NOVO-B.CO`), indices as on Yahoo
   (`^GSPC`). `sentiment` is `positive`, `neutral` or `negative` as he expressed it; `note_nl` is one line on what
   he said; `theme` (optional) is one word or short phrase such as `value`, `AI`, `dividend`.
-- `sectors`: sector signals he gives, with `sector` in English lower case (`semiconductors`, `energy`, `banks`),
-  `sentiment`, optional `horizon` (e.g. `2027`, `Q1`, `short term`) and `note_nl`.
+- `sectors`: sector signals he gives, with `sector` in English lower case, `sentiment`, optional `horizon`
+  (e.g. `2027`, `Q1`, `short term`) and `note_nl`. Use one of these names whenever it fits (the app matches
+  holdings on them): `technology`, `semiconductors`, `software`, `financials`, `banks`, `insurance`, `healthcare`,
+  `biotech`, `pharma`, `energy`, `oil & gas`, `uranium`, `industrials`, `defense`, `airlines`,
+  `consumer discretionary`, `autos`, `retail`, `consumer staples`, `materials`, `gold`, `real estate`, `utilities`,
+  `communication services`. Only use another name when none of these fits.
 - Use empty arrays when there are no tickers or sectors. Do not invent tickers that are not in the notes.
 
 Answer with only the JSON object, no explanation and no code fence, in exactly this shape:
