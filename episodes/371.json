@@ -1,0 +1,270 @@
+{
+  "episode": 371,
+  "date": "2026-11-27",
+  "url": "https://www.hedgefundtips.com/hedge-fund-tips-with-tom-hayes-videocast-episode-371/",
+  "title_nl": "Nvidia-reuzenstap, Fed-beslissing en kansen buiten AI",
+  "summary_nl": [
+    "Tom ziet de terugkeer van Jensen Huang als Nvidia-CEO als een technische bounce en niet als een verandering van de onderliggende zorgen rond halfgeleiders en geheugen.",
+    "Hij verwacht een jaareindrally die niet op AI gericht is en ziet betere instapmomenten in AI in 2027.",
+    "De Fed-beslissing van 9 december is volgens hem de belangrijkste variabele, met kans op een omgekeerde 2/10-rentecurve bij een renteverhoging.",
+    "Tom is positief over consumentenaandelen, defensieve sectoren, cyclische aandelen, small caps en internationale aandelen.",
+    "Hij noemde PayPal, Alibaba en Dentsply Sirona als belangrijkste posities en gaf aan vorige week bijgekocht te hebben tijdens de uitverkoop."
+  ],
+  "tickers": [
+    {
+      "ticker": "PYPL",
+      "sentiment": "positive",
+      "note_nl": "Grootste positie van Tom, met circa 15% vrije kasstroomrendement en terugkoop van 13-15% van de aandelen per jaar.",
+      "theme": "value"
+    },
+    {
+      "ticker": "BABA",
+      "sentiment": "positive",
+      "note_nl": "Volgens Tom de goedkoopste AI-speler wereldwijd en zijn enige AI-kostenpost; hij kocht vorige week bij.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "XRAY",
+      "sentiment": "positive",
+      "note_nl": "Tom kocht vorige week alle aandelen die hij kon krijgen; de waarde van Wellspect lijkt bijna de hele beurswaarde te dekken.",
+      "theme": "value"
+    },
+    {
+      "ticker": "VFC",
+      "sentiment": "positive",
+      "note_nl": "Verdubbeld vanaf de bodem; Tom denkt dat het in drie tot vijf jaar opnieuw kan verdubbelen onder CEO Bracken Darrell.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "DIS",
+      "sentiment": "positive",
+      "note_nl": "Doorbraak na vijf jaar consolidatie; Tom ziet ruimte richting $150.",
+      "theme": "growth"
+    },
+    {
+      "ticker": "BAX",
+      "sentiment": "positive",
+      "note_nl": "Turnaround onder CEO Andrew Hider tegen circa 12x winst; mogelijke verdubbeling in drie tot vijf jaar.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "ETSY",
+      "sentiment": "positive",
+      "note_nl": "Gekocht vanaf $52; Tom denkt dat het op middellange termijn boven $100 kan werken."
+    },
+    {
+      "ticker": "HRL",
+      "sentiment": "positive",
+      "note_nl": "Dividendaristocraat met ruim 60 jaar verhogingen en circa 5% rendement.",
+      "theme": "dividend"
+    },
+    {
+      "ticker": "DEO",
+      "sentiment": "neutral",
+      "note_nl": "Sterk gestegen vanaf de bodem; Tom zegt dat defensieve aandelen nu meer selectiviteit vragen."
+    },
+    {
+      "ticker": "EL",
+      "sentiment": "neutral",
+      "note_nl": "Herstellende Chinese consument keert terug naar make-up, parfum en huidverzorging; na de stijging is selectiviteit nodig."
+    },
+    {
+      "ticker": "QXO",
+      "sentiment": "positive",
+      "note_nl": "Een van Toms twee belangrijkste woningmarktaandelen; hij kocht vorige week bij.",
+      "theme": "housing"
+    },
+    {
+      "ticker": "SWK",
+      "sentiment": "positive",
+      "note_nl": "Een van Toms twee belangrijkste woningmarktaandelen.",
+      "theme": "housing"
+    },
+    {
+      "ticker": "CRK",
+      "sentiment": "positive",
+      "note_nl": "Vorige week bijgekocht; datacenters tot 2028 verhogen de vraag naar stroom en gas.",
+      "theme": "energy"
+    },
+    {
+      "ticker": "BA",
+      "sentiment": "positive",
+      "note_nl": "Orderboek van een half biljoen dollar in een duopolie; vorige week bijgekocht."
+    },
+    {
+      "ticker": "CCI",
+      "sentiment": "positive",
+      "note_nl": "Grootste zuivere Amerikaanse torenbedrijf; Tom wijst op een analistenrapport dat torenfondsen herstellen."
+    },
+    {
+      "ticker": "CPS",
+      "sentiment": "positive",
+      "note_nl": "Vorige week bijgekocht; het bedrijf beweegt volgens Tom richting normale omstandigheden."
+    },
+    {
+      "ticker": "CMG",
+      "sentiment": "neutral",
+      "note_nl": "Geen positie; Tom denkt dat kwalitatief betere restaurantaandelen gaan bewegen."
+    },
+    {
+      "ticker": "NKE",
+      "sentiment": "neutral",
+      "note_nl": "Geen positie; genoemd in de markt- en AMA-commentaren."
+    },
+    {
+      "ticker": "AFX.DE",
+      "sentiment": "neutral",
+      "note_nl": "Carl Zeiss Meditec: Tom denkt dat je geen schade oploopt, maar wil eerst margeherstel zien."
+    },
+    {
+      "ticker": "MU",
+      "sentiment": "negative",
+      "note_nl": "Tom noemt Micron het AI-aandeel om te mijden en zou de jaareindbounce niet najagen.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "AMAT",
+      "sentiment": "negative",
+      "note_nl": "Tom verwacht een bounce richting circa $450 en daarna een daling richting $250 in 2027.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "INTC",
+      "sentiment": "negative",
+      "note_nl": "Tom verwacht een bounce naar $60-70 en daarna mogelijk een daling naar de lage tot midden $40.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "MRVL",
+      "sentiment": "negative",
+      "note_nl": "Tom verwacht een bounce naar $150-170 en daarna een daling naar circa $100.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "GLW",
+      "sentiment": "negative",
+      "note_nl": "Tom ziet een mogelijke daling van circa $90 richting $50.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "WDC",
+      "sentiment": "negative",
+      "note_nl": "Tom noemt het een grondstoffenproducent die al circa 70% daalde en verder kan terugvallen.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "AMD",
+      "sentiment": "negative",
+      "note_nl": "Genoemd bij de halfgeleiders waarvan Tom een jaareindbounce en daarna daling in 2027 verwacht.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "AMKR",
+      "sentiment": "negative",
+      "note_nl": "Genoemd bij de halfgeleiders waarvan Tom een jaareindbounce en daarna daling in 2027 verwacht.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "ASML.AS",
+      "sentiment": "negative",
+      "note_nl": "Genoemd bij de halfgeleiders waarvan Tom een jaareindbounce en daarna daling in 2027 verwacht.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "LRCX",
+      "sentiment": "negative",
+      "note_nl": "Genoemd bij de halfgeleiders waarvan Tom een jaareindbounce en daarna daling in 2027 verwacht.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "STX",
+      "sentiment": "negative",
+      "note_nl": "Genoemd bij de halfgeleiders waarvan Tom een jaareindbounce en daarna daling in 2027 verwacht.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "SOXL",
+      "sentiment": "negative",
+      "note_nl": "Driemaal gehefelde halfgeleiders-ETF die circa 89% daalde.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "ORCL",
+      "sentiment": "negative",
+      "note_nl": "Credit default swaps van Oracle bereikten recordhoogtes; de koersdaling is groter dan in 2000.",
+      "theme": "credit"
+    },
+    {
+      "ticker": "BYD",
+      "sentiment": "negative",
+      "note_nl": "Tom past: negatieve vrije kasstroom voor een autofabrikant en zeer competitief."
+    },
+    {
+      "ticker": "NRG",
+      "sentiment": "negative",
+      "note_nl": "Tom past met nadruk vanwege $22 miljard schuld."
+    },
+    {
+      "ticker": "SYM",
+      "sentiment": "negative",
+      "note_nl": "Tom past: aantal aandelen verdrievoudigd in 18 maanden en management kende zichzelf veel aandelen toe."
+    },
+    {
+      "ticker": "SNN",
+      "sentiment": "neutral",
+      "note_nl": "Smith & Nephew is prima, maar na circa 50% stijging geen makkelijke verdubbeling meer."
+    },
+    {
+      "ticker": "GEHC",
+      "sentiment": "neutral",
+      "note_nl": "Tom is niet geïnteresseerd in GE HealthCare."
+    }
+  ],
+  "sectors": [
+    {
+      "sector": "semiconductors",
+      "sentiment": "negative",
+      "horizon": "2027",
+      "note_nl": "Tom verwacht een jaareindbounce en daarna een neerwaartse trend, met betere instapmomenten in 2027."
+    },
+    {
+      "sector": "technology",
+      "sentiment": "negative",
+      "horizon": "2027",
+      "note_nl": "Schattingen worden verlaagd en de AI-uitgavengroei piekt volgens Tom in Q4; hij verwacht betere kansen in AI in 2027."
+    },
+    {
+      "sector": "consumer staples",
+      "sentiment": "positive",
+      "horizon": "3-5 years",
+      "note_nl": "Staples en gezondheidszorg zijn het sterkst uitverkocht in 27 jaar; Tom noemt het een generatiekans."
+    },
+    {
+      "sector": "healthcare",
+      "sentiment": "positive",
+      "horizon": "3-5 years",
+      "note_nl": "Gezondheidszorg is relatief het sterkst uitverkocht in 27 jaar, een generatiekans volgens Tom."
+    },
+    {
+      "sector": "consumer discretionary",
+      "sentiment": "positive",
+      "note_nl": "Consumentenvertrouwen herstelt, benzineprijzen dalen en beheerders zijn zwaar ondergewogen."
+    },
+    {
+      "sector": "industrials",
+      "sentiment": "positive",
+      "horizon": "Q1",
+      "note_nl": "Tom verwacht dat cyclische aandelen en small caps vanaf december beter gaan presteren."
+    },
+    {
+      "sector": "real estate",
+      "sentiment": "positive",
+      "note_nl": "Tom noemt torenfondsen en woningmarktaandelen als kansen; de woningcyclus is 5,5 jaar na de piek."
+    },
+    {
+      "sector": "energy",
+      "sentiment": "positive",
+      "note_nl": "Datacenters tot 2028 verhogen de vraag naar stroom en gas, zoals bij Comstock."
+    }
+  ]
+}

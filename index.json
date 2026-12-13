@@ -1,0 +1,21 @@
+{
+  "updated": "2026-12-13T14:18:23Z",
+  "episodes": [
+    {
+      "episode": 371,
+      "date": "2026-11-27",
+      "sha": "31bf1bd564e8a01ee45efeb36637788e438433bf70acd2b9a21000296402686c"
+    },
+    {
+      "episode": 372,
+      "date": "2026-12-03",
+      "sha": "2b1ef39c5341b3f708ad37d716795f993c3f458d0e8c6d4689a2357b5d21c296"
+    },
+    {
+      "episode": 373,
+      "date": "2026-12-11",
+      "sha": "b8d1087e0216d92bdb9978d7a0fbb7d8a054cc0cc93ca6537372b1769adb38d9"
+    }
+  ],
+  "daily_from": 371
+}

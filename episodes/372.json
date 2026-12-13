@@ -1,0 +1,260 @@
+{
+  "episode": 372,
+  "date": "2026-12-03",
+  "url": "https://www.hedgefundtips.com/hedge-fund-tips-with-tom-hayes-videocast-episode-372/",
+  "title_nl": "Post-midterm playbook: rally naar jaareinde, geduld met AI-aandelen tot 2027",
+  "summary_nl": [
+    "Tom wijst erop dat het jaar na de midterms historisch het sterkste jaar in de vierjaarlijkse cyclus is, gemiddeld +14% sinds 1932.",
+    "Hij verwacht een brede rally tot het einde van het jaar, inclusief een stuiter in halfgeleiders en geheugenchips, maar zou die niet najagen.",
+    "Na de jaarwisseling is hij positief over cyclische aandelen, small caps, consumentenaandelen (discretionary), internationale aandelen en waarde boven groei.",
+    "De Fed-beslissing van 9 december is volgens hem het belangrijkste risico, met een smalle 2/10-rentecurve van 19 basispunten.",
+    "Hij noemde onder meer PayPal, VF Corp, GXO, Cooper Standard, QXO en Comstock Resources als ideeën die hij actief bespreekt of aanhoudt."
+  ],
+  "tickers": [
+    {
+      "ticker": "PYPL",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet herstel van winstgroei en marges en verwacht minstens een verdubbeling over drie jaar.",
+      "theme": "value"
+    },
+    {
+      "ticker": "VFC",
+      "sentiment": "positive",
+      "note_nl": "Tom koopt bij op elke terugval naar de $10-tientallen en ziet $40-45, gesteund door CEO Bracken Darrell.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "GXO",
+      "sentiment": "positive",
+      "note_nl": "Tom denkt dat het aandeel kan verdubbelen door groeiende marges en recordcontracten.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "CPS",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet veel opwaarts potentieel door kostenverlaging en herstel van autoverkopen.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "QXO",
+      "sentiment": "positive",
+      "note_nl": "Tom noemt het een grote positie en verwacht een viervoudiging tot vijfvoudiging over drie tot zes jaar.",
+      "theme": "housing"
+    },
+    {
+      "ticker": "CRK",
+      "sentiment": "positive",
+      "note_nl": "Tom noemt het zijn favoriete AI-belegging: goedkoopste gasproducent met reserves ver boven de beurskoers.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "EL",
+      "sentiment": "positive",
+      "note_nl": "Sterke kwartaalcijfers en verhoogde gids; Tom ziet het herstel in de middenfase.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "GOOS",
+      "sentiment": "positive",
+      "note_nl": "Tom koopt het aandeel, maar het is niet zijn grootste positie.",
+      "theme": "value"
+    },
+    {
+      "ticker": "SWK",
+      "sentiment": "positive",
+      "note_nl": "Bijna verdubbeld vanaf de bodem; Tom denkt dat er nog een stap omhoog komt.",
+      "theme": "housing"
+    },
+    {
+      "ticker": "BA",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet een duopolie met grote orderportefeuille en verwacht uitbetaling over twee tot drie jaar.",
+      "theme": "value"
+    },
+    {
+      "ticker": "DIS",
+      "sentiment": "positive",
+      "note_nl": "Tom denkt dat het aandeel populair wordt rond $150-160."
+    },
+    {
+      "ticker": "PFE",
+      "sentiment": "neutral",
+      "note_nl": "Tom verwacht dat het aandeel eerst rust en in 2027 weer oppakt.",
+      "theme": "dividend"
+    },
+    {
+      "ticker": "PZZA",
+      "sentiment": "positive",
+      "note_nl": "Nog in bezit en Tom koopt bescheiden bij."
+    },
+    {
+      "ticker": "XRAY",
+      "sentiment": "neutral",
+      "note_nl": "Nieuwe distributieovereenkomsten hebben zes tot negen maanden nodig om door te werken."
+    },
+    {
+      "ticker": "HRL",
+      "sentiment": "positive",
+      "note_nl": "Tom voorspelt geen winst op korte termijn, maar vindt het op lange termijn aantrekkelijk."
+    },
+    {
+      "ticker": "BABA",
+      "sentiment": "positive",
+      "note_nl": "Steun van de Chinese overheid en recordlage relatieve waardering zetten een tweede ronde van de vorige handel op.",
+      "theme": "China"
+    },
+    {
+      "ticker": "NKE",
+      "sentiment": "neutral",
+      "note_nl": "Tom vindt het oké voor de lange termijn."
+    },
+    {
+      "ticker": "TSCO",
+      "sentiment": "neutral",
+      "note_nl": "Tom verwacht dat het op lange termijn in orde komt."
+    },
+    {
+      "ticker": "ADNT",
+      "sentiment": "neutral",
+      "note_nl": "Cijfers zien er oké uit, maar het hangt af van wanneer de schuld afloopt."
+    },
+    {
+      "ticker": "NVDA",
+      "sentiment": "negative",
+      "note_nl": "Tom ziet een kortetermijn-opruiming: handelaren kunnen tot jaareinde kopen, beleggers wachten tot 2027.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "INTC",
+      "sentiment": "neutral",
+      "note_nl": "Tom ziet een stuiter naar het midden van de $60, mogelijk $80, en verwacht betere kansen in 2027.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "AXON",
+      "sentiment": "negative",
+      "note_nl": "Tom laat het liggen vanwege sterk gestegen aantal aandelen, dalende vrije kasstroom en AI-risico voor software."
+    },
+    {
+      "ticker": "MAT",
+      "sentiment": "negative",
+      "note_nl": "Tom noemt het hooguit een handelsvehikel."
+    },
+    {
+      "ticker": "KSS",
+      "sentiment": "neutral",
+      "note_nl": "Tom laat het liggen omdat het al is hersteld."
+    },
+    {
+      "ticker": "GT",
+      "sentiment": "negative",
+      "note_nl": "Tom ziet het als een zwak bedrijf voor de lange termijn."
+    },
+    {
+      "ticker": "BFAM",
+      "sentiment": "neutral",
+      "note_nl": "Tom houdt van de cijfers, maar niet van het bedrijf."
+    },
+    {
+      "ticker": "VTY.L",
+      "sentiment": "negative",
+      "note_nl": "Tom noemt het een gok door verdubbeld aantal aandelen, negatieve kasstroom en schuld."
+    },
+    {
+      "ticker": "RITM",
+      "sentiment": "neutral",
+      "note_nl": "Tom zou liever Apollo, Carlyle of Blackstone bezitten."
+    },
+    {
+      "ticker": "NLY",
+      "sentiment": "neutral",
+      "note_nl": "Tom laat het liggen."
+    },
+    {
+      "ticker": "SYK",
+      "sentiment": "neutral",
+      "note_nl": "Tom denkt dat het nooit goedkoop wordt en niet snel verdubbelt of verdrievoudigt."
+    },
+    {
+      "ticker": "LKQ",
+      "sentiment": "neutral",
+      "note_nl": "Waarschijnlijk oké, maar niet zonder risico door hoge schuld ten opzichte van vrije kasstroom."
+    },
+    {
+      "ticker": "DECK",
+      "sentiment": "neutral",
+      "note_nl": "Tom geeft de voorkeur aan VF Corp."
+    },
+    {
+      "ticker": "WHR",
+      "sentiment": "neutral",
+      "note_nl": "Tom koopt pas zodra de CEO is vervangen."
+    },
+    {
+      "ticker": "TLT",
+      "sentiment": "neutral",
+      "note_nl": "Tom ziet staatsobligaties rond steun een bodem vormen."
+    },
+    {
+      "ticker": "FXI",
+      "sentiment": "positive",
+      "note_nl": "Shortposities zitten op niveaus die eerder aan rally's voorafgingen."
+    },
+    {
+      "ticker": "^GSPC",
+      "sentiment": "positive",
+      "note_nl": "Tom verwacht een brede rally tot jaareinde, met steun rond 6.900.",
+      "theme": "rally"
+    }
+  ],
+  "sectors": [
+    {
+      "sector": "semiconductors",
+      "sentiment": "negative",
+      "horizon": "2027",
+      "note_nl": "Tom verwacht eerst een harde stuiter en daarna een terugval; betere instapmomenten komen in 2027."
+    },
+    {
+      "sector": "technology",
+      "sentiment": "neutral",
+      "horizon": "2027",
+      "note_nl": "Tom wil in 2027 weer techaandelen kopen wanneer niemand ze wil."
+    },
+    {
+      "sector": "consumer discretionary",
+      "sentiment": "positive",
+      "note_nl": "Tom favoriseert deze sector na het jaareinde en zet in op de Amerikaanse consument."
+    },
+    {
+      "sector": "industrials",
+      "sentiment": "positive",
+      "note_nl": "Cyclische aandelen deden het historisch sterk na de midterms en de meeste managers zijn sterk ondergewogen."
+    },
+    {
+      "sector": "autos",
+      "sentiment": "positive",
+      "note_nl": "Tom verwacht herstel van autoverkopen richting 16 miljoen per jaar."
+    },
+    {
+      "sector": "real estate",
+      "sentiment": "positive",
+      "horizon": "3-5 years",
+      "note_nl": "Woningbouw en huizenverkopen trekken aan en Tom ziet een tekort van ongeveer 4 miljoen huizen."
+    },
+    {
+      "sector": "energy",
+      "sentiment": "positive",
+      "note_nl": "Tom noemt gasproducent Comstock zijn favoriete AI-spel en LNG-export staat op recordniveau."
+    },
+    {
+      "sector": "biotech",
+      "sentiment": "negative",
+      "note_nl": "Tom laat biotechaandelen in het algemeen liggen."
+    },
+    {
+      "sector": "healthcare",
+      "sentiment": "neutral",
+      "note_nl": "Tom zegt dat GLP-1-aandelen rust nodig hebben en mogelijk verder kunnen dalen."
+    }
+  ]
+}

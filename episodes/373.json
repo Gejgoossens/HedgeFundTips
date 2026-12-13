@@ -1,0 +1,219 @@
+{
+  "episode": 373,
+  "date": "2026-12-11",
+  "url": "https://www.hedgefundtips.com/hedge-fund-tips-with-tom-hayes-videocast-episode-373/",
+  "title_nl": "Buffett-tribute, verwachte rally in halfgeleiders en kansen in out-of-favor aandelen",
+  "summary_nl": [
+    "Tom blikt terug op Warren Buffett, die op 1 december overleed, en past zijn lessen toe op de huidige markt.",
+    "Hij verwacht een tegenbeweging in halfgeleiders en geheugen tot het einde van het jaar, maar blijft er zelf buiten en wacht op betere instapmomenten in 2027.",
+    "De stemming op de markt is uitgeput, met recordaankopen van puts door particulieren en CTA's die het meest short zijn sinds april.",
+    "Tom blijft bij zijn thema's voor 3 tot 5 jaar: small caps boven large caps, internationaal boven de VS en value boven growth.",
+    "Hij gebruikte de zwakte om posities aan te vullen, met onder meer Cooper Standard, Comstock, Disney, Boeing, Diageo en PayPal."
+  ],
+  "tickers": [
+    {
+      "ticker": "CPS",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet geen solvabiliteitsrisico meer en verwacht dat vergoedingen van autofabrikanten weer op tijd komen.",
+      "theme": "value"
+    },
+    {
+      "ticker": "CRK",
+      "sentiment": "positive",
+      "note_nl": "Tom noemt Comstock zijn beste AI-idee voor 12 tot 18 maanden, als goedkoopste producent in de Haynesville.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "DIS",
+      "sentiment": "positive",
+      "note_nl": "Tom verwacht een terugval naar ongeveer $120 en daarna een stijging richting $150.",
+      "theme": "value"
+    },
+    {
+      "ticker": "XRAY",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet veel verborgen waarde in Wellspect, maar noemt de schuld van $2 miljard een risico.",
+      "theme": "value"
+    },
+    {
+      "ticker": "QXO",
+      "sentiment": "positive",
+      "note_nl": "Tom noemt QXO de meest gehefboelde manier om op de woningmarkt in te spelen.",
+      "theme": "housing"
+    },
+    {
+      "ticker": "BA",
+      "sentiment": "positive",
+      "note_nl": "Tom denkt dat Boeing in 3 tot 5 jaar kan verdubbelen dankzij het duopolie en de grote orderportefeuille.",
+      "theme": "value"
+    },
+    {
+      "ticker": "AAP",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet herstel onder de nieuwe CEO met een doel van 7% operationele marge.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "DEO",
+      "sentiment": "positive",
+      "note_nl": "Tom verwacht dat Diageo na sterke cijfers in 2027 weer oploopt.",
+      "theme": "value"
+    },
+    {
+      "ticker": "HRL",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet de uitverkoop na de guidance als overdreven en verwacht een verdubbeling over enkele jaren.",
+      "theme": "dividend"
+    },
+    {
+      "ticker": "PYPL",
+      "sentiment": "positive",
+      "note_nl": "Tom vindt de koersdaling bijna komisch en verwacht een herwaardering in 2027.",
+      "theme": "value"
+    },
+    {
+      "ticker": "BABA",
+      "sentiment": "positive",
+      "note_nl": "Tom wijst op de mogelijke beursgang van T-Head en verwacht een koers richting $200.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "VFC",
+      "sentiment": "positive",
+      "note_nl": "Tom denkt dat VF Corp onder de nieuwe CEO in 3 tot 5 jaar opnieuw kan verdubbelen.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "GXO",
+      "sentiment": "positive",
+      "note_nl": "Tom verwacht op termijn een koers boven $100 met de huidige CEO.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "EL",
+      "sentiment": "positive",
+      "note_nl": "Estée Lauder consolideert na een grote stijging en kan in 2027 hoger werken."
+    },
+    {
+      "ticker": "PFE",
+      "sentiment": "positive",
+      "note_nl": "Pfizer consolideert na een grote stijging en kan in 2027 hoger werken."
+    },
+    {
+      "ticker": "BAX",
+      "sentiment": "positive",
+      "note_nl": "Baxter consolideert na een verdubbeling en kan in 2027 hoger werken."
+    },
+    {
+      "ticker": "CCI",
+      "sentiment": "neutral",
+      "note_nl": "Crown Castle steeg van ongeveer $65 naar $93 en consolideert."
+    },
+    {
+      "ticker": "NOV",
+      "sentiment": "neutral",
+      "note_nl": "NOV verdubbelde vanaf de bodem en rust nu uit."
+    },
+    {
+      "ticker": "ETSY",
+      "sentiment": "neutral",
+      "note_nl": "Etsy bereikte ongeveer $100 en corrigeert nu."
+    },
+    {
+      "ticker": "SWK",
+      "sentiment": "neutral",
+      "note_nl": "Stanley Black & Decker maakte een grote stijging en kan uitrusten."
+    },
+    {
+      "ticker": "GOOS",
+      "sentiment": "positive",
+      "note_nl": "Tom verwacht dat Canada Goose de komende zes maanden hoger werkt met consumer discretionary.",
+      "theme": "consumer"
+    },
+    {
+      "ticker": "PZZA",
+      "sentiment": "positive",
+      "note_nl": "Tom noemt het een kopzorg, maar verwacht herstel; de positie is klein.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "KER.PA",
+      "sentiment": "neutral",
+      "note_nl": "Tom zegt dat Kering waarschijnlijk het bekijken waard is als consumer discretionary-idee."
+    },
+    {
+      "ticker": "NVO",
+      "sentiment": "neutral",
+      "note_nl": "Tom zei lang nee, maar vindt dat het nu misschien tijd is en vindt het op dit niveau wel aantrekkelijk."
+    },
+    {
+      "ticker": "NVDA",
+      "sentiment": "neutral",
+      "note_nl": "Tom verwacht een stijging tot het einde van het jaar, maar zegt dat beleggers beter tot 2027 kunnen wachten."
+    },
+    {
+      "ticker": "TLT",
+      "sentiment": "positive",
+      "note_nl": "Tom blijft koper van TLT, dat van de bodem is gestegen.",
+      "theme": "bonds"
+    },
+    {
+      "ticker": "SNDK",
+      "sentiment": "negative",
+      "note_nl": "SanDisk daalde in zes maanden ongeveer 80%; Tom noemt dit 'de krant van gisteren'."
+    },
+    {
+      "ticker": "MU",
+      "sentiment": "negative",
+      "note_nl": "Micron daalde in zes maanden ongeveer 80%; Tom noemt dit 'de krant van gisteren'."
+    },
+    {
+      "ticker": "CRWV",
+      "sentiment": "negative",
+      "note_nl": "CoreWeave daalde in zes maanden ongeveer 60%; Tom noemt dit 'de krant van gisteren'."
+    }
+  ],
+  "sectors": [
+    {
+      "sector": "semiconductors",
+      "sentiment": "negative",
+      "horizon": "2027",
+      "note_nl": "Tom verwacht een tegenbeweging tot het einde van het jaar en daarna weer een daling in 2027; hij heeft geen posities."
+    },
+    {
+      "sector": "technology",
+      "sentiment": "negative",
+      "horizon": "12 to 18 months",
+      "note_nl": "Tom denkt dat tech de komende 12 tot 18 maanden meer op 2022 dan op 2000 kan lijken."
+    },
+    {
+      "sector": "consumer discretionary",
+      "sentiment": "positive",
+      "horizon": "6 months",
+      "note_nl": "Tom noemt consumentenbestedingen sterk en verwacht dat de sector na de tussentijdse verkiezingen goed presteert."
+    },
+    {
+      "sector": "real estate",
+      "sentiment": "positive",
+      "horizon": "3 to 5 years",
+      "note_nl": "Bestaande woningverkopen zijn het laagst sinds 2010; Tom wil bij zulke extremen graag kopen."
+    },
+    {
+      "sector": "consumer staples",
+      "sentiment": "neutral",
+      "horizon": "2027",
+      "note_nl": "Defensieve aandelen kunnen afkoelen terwijl tech herstelt en in 2027 weer hoger werken."
+    },
+    {
+      "sector": "healthcare",
+      "sentiment": "neutral",
+      "horizon": "2027",
+      "note_nl": "Defensieve zorgaandelen kunnen rusten terwijl tech herstelt en in 2027 weer hoger werken."
+    },
+    {
+      "sector": "industrials",
+      "sentiment": "positive",
+      "note_nl": "Productie, vracht en spoorverkeer nemen toe, en oude-economieaandelen blijven volgens Tom stijgen."
+    }
+  ]
+}
