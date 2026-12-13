@@ -1,0 +1,47 @@
+"""Parse the FeedBurner RSS feed into episode items."""
+import re
+import xml.etree.ElementTree as ET
+from dataclasses import dataclass
+from email.utils import parsedate_to_datetime
+
+FEED_URL = "http://feeds.feedburner.com/HedgeFundTips"
+_EPISODE = re.compile(r"episode\D{0,3}(\d+)", re.IGNORECASE)
+
+
+@dataclass(frozen=True)
+class FeedItem:
+    episode: int
+    date: str  # YYYY-MM-DD
+    url: str
+    title: str
+    description: str
+
+
+def episode_number(*texts):
+    """First 'Episode <n>' found in the given texts (title, then link), or None."""
+    for text in texts:
+        match = _EPISODE.search(text or "")
+        if match:
+            return int(match.group(1))
+    return None
+
+
+def parse_feed(xml_text):
+    """Items with an episode number, newest first as in the feed. Items without a number are ignored."""
+    root = ET.fromstring(xml_text)
+    items = []
+    seen = set()
+    for item in root.iter("item"):
+        title = (item.findtext("title") or "").strip()
+        link = (item.findtext("link") or "").strip()
+        number = episode_number(title, link)
+        if number is None or number in seen:
+            continue
+        seen.add(number)
+        pub = item.findtext("pubDate")
+        date = parsedate_to_datetime(pub).date().isoformat() if pub else ""
+        description = item.findtext("{http://purl.org/rss/1.0/modules/content/}encoded") or item.findtext(
+            "description"
+        ) or ""
+        items.append(FeedItem(number, date, link, title, description))
+    return items

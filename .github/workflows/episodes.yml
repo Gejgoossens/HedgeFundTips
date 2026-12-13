@@ -1,0 +1,85 @@
+name: Episodes
+
+# Daily: turn new Hedge Fund Tips episodes into Dutch episode JSON on the `data` branch (ADR 0002, 0003).
+# Never touches main. Uses the owner's Claude subscription via CLAUDE_CODE_OAUTH_TOKEN.
+
+on:
+  schedule:
+    - cron: "30 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: episodes
+  cancel-in-progress: false
+
+jobs:
+  episodes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      HAS_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN != '' }}
+    steps:
+      - if: env.HAS_TOKEN != 'true'
+        run: echo "CLAUDE_CODE_OAUTH_TOKEN is not set; skipping the episode pipeline."
+
+      - if: env.HAS_TOKEN == 'true'
+        uses: actions/checkout@v4
+
+      - if: env.HAS_TOKEN == 'true'
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - if: env.HAS_TOKEN == 'true'
+        name: Install tools
+        run: |
+          pip install -r pipeline/requirements.txt
+          npm install -g @anthropic-ai/claude-code
+
+      - if: env.HAS_TOKEN == 'true'
+        name: Check out the data branch (create it if missing)
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin data; then
+            git fetch origin data
+            git worktree add data FETCH_HEAD
+            git -C data checkout -B data
+          else
+            git worktree add --detach data
+            git -C data checkout --orphan data
+            git -C data rm -rfq .
+          fi
+
+      - if: env.HAS_TOKEN == 'true'
+        name: Summarise new episodes
+        id: run
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          PYTHONPATH: pipeline
+        run: |
+          set +e
+          python -m hft.run data
+          echo "code=$?" >> "$GITHUB_OUTPUT"
+
+      - if: env.HAS_TOKEN == 'true'
+        name: Commit valid episodes to the data branch
+        run: |
+          cd data
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Nothing new to publish."
+            exit 0
+          fi
+          numbers=$(git diff --cached --name-only -- episodes | sed -E 's#episodes/([0-9]+)\.json#\1#' | sort -n | paste -sd, -)
+          git commit -q -m "data: episode ${numbers:-index}"
+          git push origin data
+
+      - if: env.HAS_TOKEN == 'true' && steps.run.outputs.code != '0'
+        name: Fail when an episode failed
+        run: |
+          echo "One or more episodes failed; see 'Summarise new episodes'. Valid ones were published."
+          exit 1

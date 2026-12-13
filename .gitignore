@@ -12,3 +12,6 @@ build/
 !app/debug.keystore
 keystore.properties
 .claude/settings.local.json
+
+# Python
+__pycache__/

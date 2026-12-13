@@ -1,0 +1,80 @@
+"""The data branch layout: index.json and episodes/<n>.json, with schema validation."""
+import hashlib
+import json
+from datetime import datetime, timezone
+from pathlib import Path
+
+from jsonschema import Draft202012Validator
+
+PIPELINE_DIR = Path(__file__).resolve().parent.parent
+EPISODE_VALIDATOR = Draft202012Validator(json.loads((PIPELINE_DIR / "episode.schema.json").read_text()))
+INDEX_VALIDATOR = Draft202012Validator(json.loads((PIPELINE_DIR / "index.schema.json").read_text()))
+
+
+def episode_errors(data, number=None):
+    """Schema problems of one episode, as readable strings. Empty means valid."""
+    errors = [f"{'/'.join(map(str, e.path)) or '(root)'}: {e.message}" for e in EPISODE_VALIDATOR.iter_errors(data)]
+    if number is not None and isinstance(data, dict) and data.get("episode") != number:
+        errors.append(f"episode: expected {number}, got {data.get('episode')!r}")
+    return errors
+
+
+def episode_bytes(data):
+    """The exact bytes published for an episode; the index sha is computed from these."""
+    return (json.dumps(data, ensure_ascii=False, indent=2) + "\n").encode("utf-8")
+
+
+def sha256(content):
+    return hashlib.sha256(content).hexdigest()
+
+
+class DataDir:
+    def __init__(self, root):
+        self.root = Path(root)
+
+    @property
+    def index_path(self):
+        return self.root / "index.json"
+
+    def episode_path(self, number):
+        return self.root / "episodes" / f"{number}.json"
+
+    def load_index(self):
+        if not self.index_path.exists():
+            return {"updated": "1970-01-01T00:00:00Z", "episodes": []}
+        return json.loads(self.index_path.read_text(encoding="utf-8"))
+
+    def known_numbers(self, index=None):
+        index = index or self.load_index()
+        return {e["episode"] for e in index["episodes"]} | set(index.get("skipped", []))
+
+    def publish(self, index, data, date):
+        """Writes one valid episode file and its index entry (in memory; call save_index after)."""
+        content = episode_bytes(data)
+        path = self.episode_path(data["episode"])
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_bytes(content)
+        entries = [e for e in index["episodes"] if e["episode"] != data["episode"]]
+        entries.append({"episode": data["episode"], "date": date, "sha": sha256(content)})
+        index["episodes"] = sorted(entries, key=lambda e: e["episode"])
+
+    def save_index(self, index, now=None):
+        now = now or datetime.now(timezone.utc)
+        index["updated"] = now.strftime("%Y-%m-%dT%H:%M:%SZ")
+        self.index_path.write_text(json.dumps(index, indent=2) + "\n", encoding="utf-8")
+
+    def validate_all(self):
+        """Problems in index.json and every episode file, as readable strings."""
+        problems = []
+        index = self.load_index()
+        problems += [f"index.json: {e.message}" for e in INDEX_VALIDATOR.iter_errors(index)]
+        for entry in index.get("episodes", []):
+            path = self.episode_path(entry["episode"])
+            if not path.exists():
+                problems.append(f"{path.name}: listed in index.json but missing")
+                continue
+            content = path.read_bytes()
+            problems += [f"{path.name}: {p}" for p in episode_errors(json.loads(content), entry["episode"])]
+            if sha256(content) != entry["sha"]:
+                problems.append(f"{path.name}: sha does not match index.json")
+        return problems

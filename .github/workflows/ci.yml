@@ -10,6 +10,19 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  pipeline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Pipeline tests
+        run: |
+          pip install -r pipeline/requirements.txt
+          cd pipeline && python -m unittest discover -s tests -t . -v
+
   build:
     runs-on: ubuntu-latest
     timeout-minutes: 30

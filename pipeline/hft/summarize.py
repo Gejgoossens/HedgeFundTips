@@ -1,0 +1,52 @@
+"""Ask Claude (Claude Code CLI on the owner's subscription) to turn show notes into episode JSON."""
+import json
+import subprocess
+
+from .store import PIPELINE_DIR
+
+
+class SummaryError(Exception):
+    pass
+
+
+def build_prompt(item, notes):
+    rules = (PIPELINE_DIR / "prompt.md").read_text(encoding="utf-8")
+    return (
+        f"{rules}\n\n---\n\nepisode: {item.episode}\ndate: {item.date}\nurl: {item.url}\n"
+        f"title: {item.title}\n\nShow notes:\n\n{notes}\n"
+    )
+
+
+def parse_reply(text):
+    """The JSON object in Claude's reply, tolerating a code fence or text around it."""
+    start, end = text.find("{"), text.rfind("}")
+    if start < 0 or end < start:
+        raise SummaryError("no JSON object in Claude's reply")
+    try:
+        return json.loads(text[start : end + 1])
+    except json.JSONDecodeError as e:
+        raise SummaryError(f"invalid JSON from Claude: {e}") from e
+
+
+def claude_cli(prompt, timeout=600):
+    """Runs `claude -p` with the prompt on stdin. Needs CLAUDE_CODE_OAUTH_TOKEN in the environment."""
+    result = subprocess.run(
+        ["claude", "-p", "--output-format", "text", "--max-turns", "1"],
+        input=prompt,
+        capture_output=True,
+        text=True,
+        timeout=timeout,
+        check=False,
+    )
+    if result.returncode != 0:
+        raise SummaryError(f"claude exited with {result.returncode}: {result.stderr.strip()[:500]}")
+    return result.stdout
+
+
+def summarize(item, notes, run=claude_cli):
+    """Episode dict for [item]. Number, date and url always come from the feed, not from the model."""
+    data = parse_reply(run(build_prompt(item, notes)))
+    if not isinstance(data, dict):
+        raise SummaryError("Claude's reply is not a JSON object")
+    data["episode"], data["date"], data["url"] = item.episode, item.date, item.url
+    return data

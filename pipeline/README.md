@@ -1,0 +1,20 @@
+# Episode pipeline
+
+Turns new *Hedge Fund Tips* episodes into Dutch episode JSON on the `data` branch (ADR 0002, ADR 0003).
+It knows nothing about the owner's portfolio (ADR 0004).
+
+- `episode.schema.json`, `index.schema.json`: the published format (`docs/spec.md`, Episode JSON).
+- `prompt.md`: the fixed instructions Claude gets for every episode.
+- `hft/`: Python (stdlib + `jsonschema`).
+  - `feed.py` reads the FeedBurner RSS; the episode number comes from the title or the link (`…-episode-<n>/`).
+  - `notes.py` pulls the show notes text out of the episode page (falls back to the feed text).
+  - `summarize.py` runs `claude -p` with the prompt; episode number, date and URL always come from the feed.
+  - `store.py` writes `episodes/<n>.json` and `index.json` (`sha` = SHA-256 of the file bytes) and validates.
+  - `run.py` ties it together: `python -m hft.run <data-dir>`, or `--validate <data-dir>`.
+- `.github/workflows/episodes.yml` runs it daily and on demand, then commits to `data` as `data: episode <n>`.
+
+Behaviour: episodes already in `index.json` are never redone, so re-runs change nothing. An episode whose reply is not
+valid JSON or fails the schema is not published and makes the run fail; valid episodes from the same run are still
+committed. Without the `CLAUDE_CODE_OAUTH_TOKEN` secret the workflow logs that and succeeds.
+
+Tests (run in CI): `cd pipeline && python -m unittest discover -s tests -t .`

@@ -1,0 +1,14 @@
+{
+  "episode": 102,
+  "date": "2026-12-11",
+  "url": "https://example.com/demo-videocast-episode-102/",
+  "title_nl": "Voorbeeldaflevering",
+  "summary_nl": ["Punt een.", "Punt twee.", "Punt drie."],
+  "tickers": [
+    {"ticker": "DEMO", "sentiment": "positive", "note_nl": "Blijft positief.", "theme": "value"},
+    {"ticker": "TEST.AS", "sentiment": "negative", "note_nl": "Voorzichtig."}
+  ],
+  "sectors": [
+    {"sector": "semiconductors", "sentiment": "negative", "horizon": "2027", "note_nl": "Trager jaar verwacht."}
+  ]
+}
