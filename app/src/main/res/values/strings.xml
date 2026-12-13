@@ -40,7 +40,6 @@
   <string name="episode_summary">Summary</string>
   <string name="episode_new_ideas">New ideas</string>
   <string name="episode_not_found">This episode is not available.</string>
-  <string name="back">Back</string>
   <string name="position_add_title">Add position</string>
   <string name="position_edit_title">Edit position</string>
   <string name="position_search_label">Ticker or name</string>
@@ -93,4 +92,5 @@
   <string name="stock_sector_signal">Sector: %1$s</string>
   <string name="stock_news">News</string>
   <string name="stock_news_none">No recent news.</string>
+  <string name="back_arrow">← Back</string>
 </resources>

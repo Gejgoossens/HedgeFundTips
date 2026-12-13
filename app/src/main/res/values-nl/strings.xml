@@ -39,7 +39,6 @@
   <string name="episode_summary">Samenvatting</string>
   <string name="episode_new_ideas">Nieuwe ideeën</string>
   <string name="episode_not_found">Deze aflevering is niet beschikbaar.</string>
-  <string name="back">Terug</string>
   <string name="position_add_title">Positie toevoegen</string>
   <string name="position_edit_title">Positie bewerken</string>
   <string name="position_search_label">Ticker of naam</string>
@@ -92,4 +91,5 @@
   <string name="stock_sector_signal">Sector: %1$s</string>
   <string name="stock_news">Nieuws</string>
   <string name="stock_news_none">Geen recent nieuws.</string>
+  <string name="back_arrow">← Terug</string>
 </resources>

@@ -110,7 +110,7 @@ fun StockScreen(state: StockUiState, actions: StockActions, modifier: Modifier =
 private fun TopActions(state: StockUiState, actions: StockActions, onAskDelete: () -> Unit) {
     Row(verticalAlignment = Alignment.CenterVertically) {
         TextButton(onClick = actions.onBack, modifier = Modifier.defaultMinSize(minHeight = 48.dp).weight(1f)) {
-            Text("← " + stringResource(R.string.back), color = HftColors.Ink, modifier = Modifier.fillMaxWidth())
+            Text(stringResource(R.string.back_arrow), color = HftColors.Ink, modifier = Modifier.fillMaxWidth())
         }
         if (state.position != null) {
             TextButton(onClick = actions.onEdit, modifier = Modifier.defaultMinSize(minHeight = 48.dp)) {
@@ -214,7 +214,7 @@ private fun LazyListScope.tomSaid(state: StockUiState, onOpenEpisode: (Int) -> U
             Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
                 Text(
                     stringResource(R.string.episode_number, note.episodeNumber) + " · " +
-                        stringResource(R.string.stock_sector_signal, note.sector),
+                        stringResource(R.string.stock_sector_signal, note.sector.replaceFirstChar { it.uppercase() }),
                     style = MaterialTheme.typography.labelMedium,
                     color = HftColors.InkSoft,
                 )

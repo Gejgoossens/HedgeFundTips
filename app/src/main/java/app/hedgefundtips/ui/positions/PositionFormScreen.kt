@@ -67,7 +67,7 @@ fun PositionFormScreen(
     ) {
         item {
             TextButton(onClick = onBack, modifier = Modifier.defaultMinSize(minHeight = 48.dp)) {
-                Text("← " + stringResource(R.string.back), color = HftColors.Ink)
+                Text(stringResource(R.string.back_arrow), color = HftColors.Ink)
             }
         }
         item {

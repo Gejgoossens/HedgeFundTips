@@ -67,14 +67,19 @@ private val COMPACT_STEPS = listOf(
 
 /** A large amount shortened for key stats: "USD 123,5B". */
 fun formatCompact(value: BigDecimal, currency: String?): String {
-    val (step, suffix) = COMPACT_STEPS.firstOrNull { value.abs() >= it.first } ?: (BigDecimal.ONE to "")
+    // Pick the step on the rounded value, so 999.96M shows as "1B" and never as "1.000M".
+    val (step, suffix) = COMPACT_STEPS.firstOrNull { (step, _) ->
+        value.abs().divide(step).setScale(1, RoundingMode.HALF_UP) >= BigDecimal.ONE
+    } ?: (BigDecimal.ONE to "")
     val format = DecimalFormat("#,##0.#", DUTCH_SYMBOLS)
     val prefix = currency?.let { if (it == "EUR") "€ " else "$it " }.orEmpty()
-    return prefix + format.format(value.divide(step).setScale(1, RoundingMode.HALF_UP)) + suffix
+    val sign = if (value.signum() < 0) MINUS.toString() else ""
+    return prefix + sign + format.format(value.abs().divide(step).setScale(1, RoundingMode.HALF_UP)) + suffix
 }
 
 /** A plain decimal in Dutch formatting, e.g. a P/E of "24,5" or a quantity of "12,5". */
 fun formatDecimal(value: BigDecimal, maxDecimals: Int = 2): String {
-    val format = DecimalFormat("#,##0." + "#".repeat(maxDecimals), DUTCH_SYMBOLS)
+    val pattern = if (maxDecimals > 0) "#,##0." + "#".repeat(maxDecimals) else "#,##0"
+    val format = DecimalFormat(pattern, DUTCH_SYMBOLS)
     return format.format(value.setScale(maxDecimals, RoundingMode.HALF_UP))
 }
