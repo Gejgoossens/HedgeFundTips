@@ -24,7 +24,7 @@ Out of scope: broker API connections, buy/sell signals, per-transaction history 
 - A GitHub Actions workflow runs daily. For each episode not yet in `index.json` it runs Claude (subscription, `CLAUDE_CODE_OAUTH_TOKEN`) with the prompt in `pipeline/` and writes `episodes/<n>.json`.
 - Every file is validated against `pipeline/episode.schema.json` before commit; an invalid file fails the run and is not published.
 - Output goes to the `data` branch (ADR 0003): `index.json` and `episodes/<n>.json`. The app reads them from raw.githubusercontent.com without a token.
-- Backfill: about two years back (from about #270 to now). The feed only holds recent items, so the backfill fetches episode pages by number (`…-videocast-episode-<n>/`), skips numbers that don't exist, and does about 10 per run until done. It can be extended further back later.
+- Backfill: about two years back (from about #270 to now). The feed only holds recent items, so the backfill (`backfill.yml`, every 6 hours) finds episode pages by number (`…-videocast-episode-<n>/`, the real URL looked up through the site's search, never guessed), newest first below `daily_from`, about 10 per run until done. Numbers whose page was not found, or that failed, 3 runs in a row go into `skipped`. It can be extended further back later by lowering the start number (`BACKFILL_START`). Details: `pipeline/README.md`.
 - The pipeline covers every ticker mentioned. It knows nothing about the owner's portfolio.
 
 ### Episode JSON

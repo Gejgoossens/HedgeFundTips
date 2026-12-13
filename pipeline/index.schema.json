@@ -26,6 +26,12 @@
       "type": "integer",
       "minimum": 1
     },
+    "backfill_attempts": {
+      "description": "Backfill (#3): failed runs per episode number (keys are numbers). At 3 the number is skipped. Not used by the app.",
+      "type": "object",
+      "additionalProperties": { "type": "integer", "minimum": 1 },
+      "propertyNames": { "pattern": "^[0-9]+$" }
+    },
     "skipped": {
       "description": "Episode numbers that will never get a summary: no page (backfill, #3) or a page without show notes. Not used by the app.",
       "type": "array",

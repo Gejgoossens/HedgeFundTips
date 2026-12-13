@@ -57,13 +57,14 @@ def pending_items(items, index, limit):
     return [i for i in new if i.episode >= index["daily_from"]][-limit:]
 
 
-def process(items, data_dir, get=http_get, run=claude_cli, log=print, limit=MAX_PER_RUN):
-    """Publishes every item not yet in the index. Returns (published numbers, {number: reason})."""
+def process(items, data_dir, get=http_get, run=claude_cli, log=print, limit=MAX_PER_RUN, select=pending_items):
+    """Publishes the items `select` picks (default: new feed episodes, see pending_items).
+    Returns (published numbers, {number: reason}). The backfill passes its own, already chosen items."""
     store = DataDir(data_dir)
     index = store.load_index()
     published, failed = [], {}
     had_floor = "daily_from" in index
-    pending = pending_items(items, index, limit)
+    pending = select(items, index, limit)
     if "daily_from" in index and not had_floor:
         store.save_index(index)  # keeps daily_from even if every episode of the first run fails
     for item in pending:
