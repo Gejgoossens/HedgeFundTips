@@ -1,0 +1,103 @@
+name: Backfill
+
+# Older episodes (#3): fetches episode pages by number, about 10 per run, newest first, down to the start number.
+# Runs on a schedule until the range is done, then each run stops after a quick check without starting Claude.
+# Shares the `episodes` concurrency group with the daily workflow, so the two never push to `data` at once.
+# Start number: the `start` input, else the repository variable BACKFILL_START, else 270. Lower it to go further back.
+
+on:
+  schedule:
+    - cron: "15 */6 * * *"
+  workflow_dispatch:
+    inputs:
+      start:
+        description: "Lowest episode number to fetch"
+        required: false
+      limit:
+        description: "Episodes per run"
+        required: false
+        default: "10"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: episodes
+  cancel-in-progress: false
+
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      HAS_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN != '' }}
+      START: ${{ inputs.start || vars.BACKFILL_START || '270' }}
+      LIMIT: ${{ inputs.limit || '10' }}
+      PYTHONPATH: pipeline
+    steps:
+      - if: env.HAS_TOKEN != 'true'
+        run: echo "CLAUDE_CODE_OAUTH_TOKEN is not set; skipping the backfill."
+
+      - if: env.HAS_TOKEN == 'true'
+        uses: actions/checkout@v4
+
+      - if: env.HAS_TOKEN == 'true'
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - if: env.HAS_TOKEN == 'true'
+        name: Check out the data branch
+        id: data
+        run: |
+          pip install -r pipeline/requirements.txt
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git ls-remote --exit-code --heads origin data; then
+            echo "No data branch yet: the daily Episodes workflow creates it first."
+            echo "pending=0" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git fetch origin data
+          git worktree add data FETCH_HEAD
+          git -C data checkout -B data
+          pending=$(python -m hft.backfill --pending --start "$START" data)
+          echo "Numbers left in the range: $pending"
+          echo "pending=$pending" >> "$GITHUB_OUTPUT"
+
+      - if: env.HAS_TOKEN == 'true' && steps.data.outputs.pending != '0'
+        name: Install Claude Code
+        # Pinned: this runs with the owner's token. Bump deliberately, together with episodes.yml.
+        run: npm install -g @anthropic-ai/claude-code@2.1.346
+
+      - if: env.HAS_TOKEN == 'true' && steps.data.outputs.pending != '0'
+        name: Summarise the next batch
+        id: run
+        timeout-minutes: 30
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+        run: |
+          set +e
+          python -m hft.backfill --start "$START" --limit "$LIMIT" data
+          echo "code=$?" >> "$GITHUB_OUTPUT"
+
+      # Same fail-closed commit as the daily workflow: tidy what a kill left behind, validate, then commit.
+      - if: always() && env.HAS_TOKEN == 'true' && steps.data.outputs.pending != '0'
+        name: Commit valid episodes to the data branch
+        run: |
+          python -m hft.run --tidy data
+          cd data
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Nothing new to publish."
+            exit 0
+          fi
+          numbers=$(git diff --cached --name-only -- episodes | sed -E 's#episodes/([0-9]+)\.json#\1#' | sort -n | paste -sd, -)
+          git commit -q -m "data: backfill episode ${numbers:-index}"
+          git push origin data
+
+      - if: env.HAS_TOKEN == 'true' && steps.run.outputs.code != '' && steps.run.outputs.code != '0'
+        name: Report failed episodes
+        run: |
+          echo "Some episodes failed; see 'Summarise the next batch'. They are retried next run and skipped after 3 tries."
+          exit 1
