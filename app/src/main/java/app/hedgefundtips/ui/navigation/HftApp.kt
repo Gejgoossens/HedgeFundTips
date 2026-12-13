@@ -1,5 +1,7 @@
 package app.hedgefundtips.ui.navigation
 
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -35,6 +37,7 @@ import app.hedgefundtips.ui.episodes.EpisodesScreen
 import app.hedgefundtips.ui.episodes.EpisodesViewModel
 import app.hedgefundtips.ui.portfolio.PortfolioScreen
 import app.hedgefundtips.ui.portfolio.PortfolioViewModel
+import app.hedgefundtips.ui.portfolio.PositionImportViewModel
 import app.hedgefundtips.ui.positions.PositionFormActions
 import app.hedgefundtips.ui.positions.PositionFormScreen
 import app.hedgefundtips.ui.positions.PositionFormViewModel
@@ -47,6 +50,9 @@ import app.hedgefundtips.ui.theme.HftBrushes
 import app.hedgefundtips.ui.today.TodayScreen
 import app.hedgefundtips.ui.today.TodayViewModel
 import kotlin.reflect.KClass
+
+/** Any file: phones label downloaded .csv files inconsistently, and the parser rejects anything that isn't one. */
+private val CSV_TYPES = arrayOf("*/*")
 
 private data class TopLevel(val route: Any, val routeClass: KClass<*>, val label: Int)
 
@@ -86,12 +92,20 @@ fun HftApp(navController: NavHostController = rememberNavController()) {
             composable<PortfolioRoute> {
                 val viewModel: PortfolioViewModel = hiltViewModel()
                 val state by viewModel.state.collectAsState()
+                val importer: PositionImportViewModel = hiltViewModel()
+                val importOutcome by importer.state.collectAsState()
+                // The system file picker: no permission needed, the app only gets the one file the owner picks.
+                val picker = rememberLauncherForActivityResult(ActivityResultContracts.OpenDocument()) { uri ->
+                    uri?.let { importer.import(it.toString()) }
+                }
                 PortfolioScreen(
                     state = state,
                     onRefresh = viewModel::refresh,
                     onSelectFilter = viewModel::selectFilter,
                     onOpenStock = { navController.navigate(StockRoute(it)) },
                     onAddPosition = { navController.navigate(AddRoute) },
+                    importOutcome = importOutcome,
+                    onImport = { picker.launch(CSV_TYPES) },
                 )
             }
             composable<EpisodesRoute> {

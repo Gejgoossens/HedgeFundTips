@@ -91,4 +91,8 @@
   <string name="stock_news">Nieuws</string>
   <string name="stock_news_none">Geen recent nieuws.</string>
   <string name="back_arrow">← Terug</string>
+  <string name="import_file">Bestand importeren</string>
+  <string name="import_done">Posities geïmporteerd: %1$d.</string>
+  <string name="import_skipped">Overgeslagen regels: %1$s.</string>
+  <string name="import_unreadable">Dit bestand kon niet gelezen worden. Het heeft de kolommen ticker, quantity, average_price en currency nodig.</string>
 </resources>

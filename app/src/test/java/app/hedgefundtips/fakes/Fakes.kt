@@ -39,7 +39,12 @@ class TestPositions(list: List<Position> = emptyList()) : PositionRepository {
 
     override suspend fun replaceAll(positions: List<Position>) = error("unused")
 
-    override suspend fun merge(positions: List<Position>) = error("unused")
+    val merged = mutableListOf<Position>()
+
+    override suspend fun merge(positions: List<Position>) {
+        merged += positions
+        flow.value = flow.value + positions
+    }
 }
 
 class TestEpisodes(list: List<Episode> = emptyList()) : EpisodeRepository {
