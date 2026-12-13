@@ -1,13 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
   <string name="placeholder_title">Binnenkort</string>
-  <string name="placeholder_body">Nieuwe Hedge Fund Tips-afleveringen, samengevat in het Nederlands, met wat Tom zei over jouw posities.</string>
   <string name="not_investment_advice">Samenvattingen van openbare shownotes, voor persoonlijk gebruik. Geen beleggingsadvies.</string>
   <string name="tab_today">Vandaag</string>
   <string name="tab_portfolio">Portefeuille</string>
   <string name="tab_episodes">Afleveringen</string>
   <string name="screen_episode">Aflevering</string>
-  <string name="screen_stock">Aandeel</string>
   <string name="add_position">Toevoegen</string>
   <string name="sentiment_positive">Positief</string>
   <string name="sentiment_neutral">Neutraal</string>
@@ -75,4 +73,23 @@
   <string name="settings_headwind_title">Tegenwind-meldingen</string>
   <string name="settings_headwind_body">Een aparte melding als een nieuwe aflevering negatief is over iets dat je bezit, of over de sector ervan.</string>
   <string name="filter_all">Alles</string>
+  <string name="stock_chart_cd">Koers van %1$s door de tijd</string>
+  <string name="stock_position">Jouw positie</string>
+  <string name="stock_quantity">Aantal</string>
+  <string name="stock_average_price">Gemiddelde prijs</string>
+  <string name="stock_value">Waarde</string>
+  <string name="stock_key_stats">Kerncijfers</string>
+  <string name="stat_market_cap">Marktwaarde</string>
+  <string name="stat_pe">K/W</string>
+  <string name="stat_dividend">Dividendrendement</string>
+  <string name="stat_range_52w">52-weeks bereik</string>
+  <string name="stat_next_earnings">Volgende cijfers</string>
+  <string name="stat_sector">Sector</string>
+  <string name="stat_industry">Branche</string>
+  <string name="stock_tom_said">Wat Tom zei</string>
+  <string name="stock_tom_said_none">Tom heeft dit aandeel nog niet genoemd.</string>
+  <string name="stock_view_changed">Was %1$s</string>
+  <string name="stock_sector_signal">Sector: %1$s</string>
+  <string name="stock_news">Nieuws</string>
+  <string name="stock_news_none">Geen recent nieuws.</string>
 </resources>
