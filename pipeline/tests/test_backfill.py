@@ -133,16 +133,32 @@ class BackfillTest(unittest.TestCase):
 
         return get
 
-    def test_missing_numbers_are_skipped_for_good_and_the_rest_processed(self):
-        published, failed, skipped = backfill(
-            self.tmp.name, start=270, limit=10, get=self.site(missing={271}), process_items=self.fake_process(), log=lambda _: None
-        )
-        self.assertEqual([[272, 270]], self.processed)
-        self.assertEqual([271], skipped)
-        self.assertEqual([271], self.store.load_index()["skipped"])
-        self.assertEqual([], next_numbers(self.store.load_index(), 270, 10))
-        self.assertEqual({}, failed)
-        self.assertEqual([272, 270], published)
+    def test_a_missing_number_is_retried_and_skipped_only_after_max_attempts(self):
+        for run in range(MAX_ATTEMPTS):
+            published, failed, skipped = backfill(
+                self.tmp.name, start=270, limit=10, get=self.site(missing={271}), process_items=self.fake_process(), log=lambda _: None
+            )
+            self.assertEqual({271: "no episode page found"}, failed)
+            self.assertEqual([271] if run == MAX_ATTEMPTS - 1 else [], skipped)
+        self.assertEqual([272, 270], self.processed[0])
+        idx = self.store.load_index()
+        self.assertEqual([271], idx["skipped"])
+        self.assertNotIn("backfill_attempts", idx)
+        self.assertEqual([], next_numbers(idx, 270, 10))
+
+    def test_a_number_process_skipped_itself_leaves_no_attempts_behind(self):
+        def process_that_skips(items, data_dir, get, select):
+            store = DataDir(data_dir)
+            idx = store.load_index()
+            idx["skipped"] = sorted(set(idx.get("skipped", [])) | {272})
+            store.save_index(idx)
+            return [], {272: "no show notes"}
+
+        _, _, skipped = backfill(self.tmp.name, start=272, limit=10, get=self.site(), process_items=process_that_skips, log=lambda _: None)
+        idx = self.store.load_index()
+        self.assertEqual([272], idx["skipped"])
+        self.assertNotIn("backfill_attempts", idx)
+        self.assertEqual([], skipped)
 
     def test_a_number_that_keeps_failing_is_skipped_after_max_attempts(self):
         for run in range(MAX_ATTEMPTS):

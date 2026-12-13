@@ -44,7 +44,8 @@ class Found:
 
 
 class NotFound(Exception):
-    """The site answered and has no page for this episode number: record it as skipped."""
+    """The site answered and has no page for this episode number. Counted like a failure, so a search
+    that missed the page once never skips it for good: only MAX_ATTEMPTS misses in a row do."""
 
 
 def _is_episode_link(link, number):
@@ -53,7 +54,7 @@ def _is_episode_link(link, number):
 
 def _from_rest(number, get):
     """WordPress REST search. None when it answered with posts, none of them this episode."""
-    query = urllib.parse.urlencode({"search": f"episode {number}", "per_page": 20, "_fields": "link,date,title"})
+    query = urllib.parse.urlencode({"search": f"episode {number}", "per_page": 50, "_fields": "link,date,title"})
     posts = json.loads(get(f"{SITE}/wp-json/wp/v2/posts?{query}"))
     if not isinstance(posts, list) or not posts:
         # An empty or odd answer proves nothing (a search for "episode N" always finds neighbouring episodes):
@@ -106,28 +107,25 @@ def backfill(data_dir, start=DEFAULT_START, limit=DEFAULT_LIMIT, get=http_get, p
     """Resolves the next numbers and runs them through the daily pipeline. Returns (published, failed, skipped)."""
     store = DataDir(data_dir)
     index = store.load_index()
-    items, failed, skipped = [], {}, []
+    items, failed = [], {}
     for number in next_numbers(index, start, limit):
         try:
             found = find_episode(number, get)
         except NotFound:
-            skipped.append(number)
-            log(f"episode {number}: no page, skipped for good")
+            failed[number] = "no episode page found"
+            log(f"episode {number}: no page found; skipped after {MAX_ATTEMPTS} misses in a row")
             continue
         except (ValueError, *FETCH_ERRORS) as e:
             failed[number] = str(e)
             log(f"episode {number}: lookup failed ({e}); retried next run")
             continue
         items.append(FeedItem(number, found.date, found.url, found.title, ""))
-    if skipped:
-        index["skipped"] = sorted(set(index.get("skipped", [])) | set(skipped))
-        store.save_index(index)
     published, process_failed = process_items(items, data_dir, get=get, select=lambda new, _index, _limit: new)
     failed.update(process_failed)
     given_up = count_attempts(store, published, failed)
     for number in given_up:
         log(f"episode {number}: failed {MAX_ATTEMPTS} runs in a row, skipped for good")
-    return published, failed, skipped + given_up
+    return published, failed, given_up
 
 
 def count_attempts(store, published, failed):
@@ -136,6 +134,9 @@ def count_attempts(store, published, failed):
     attempts = {int(k): v for k, v in index.get("backfill_attempts", {}).items()}
     for number in published:
         attempts.pop(number, None)
+    for number in index.get("skipped", []):  # process() may skip a number itself (no show notes)
+        attempts.pop(number, None)
+    failed = [n for n in failed if n not in index.get("skipped", [])]
     given_up = []
     for number in failed:
         attempts[number] = attempts.get(number, 0) + 1

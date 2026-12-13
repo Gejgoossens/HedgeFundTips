@@ -40,7 +40,7 @@ whose link ends in `-episode-<n>/`, with its date and title. If that endpoint fa
 site's search page (`/?s=episode <n>`) and then the episode page for its date (`article:published_time` or
 `<time datetime>`). The episode then goes through the same steps as a daily one (notes, Claude, schema, `index.json`).
 
-- No page: when the REST search answered with posts (neighbouring episodes) and neither lookup finds this one, the number goes into `skipped`. An empty or odd REST answer never counts as an answer. After the first live run, check the `skipped` list in `index.json` once.
+- No page: when the REST search answered with posts (neighbouring episodes) and neither lookup finds this one, that counts as a miss. Only after 3 misses in a row (counted in `backfill_attempts`, like failures) does the number go into `skipped`, so one search that ranked the page out of view never skips it. An empty or odd REST answer never counts as an answer. After the first live run, check the `skipped` list in `index.json` once.
 - Anything else that fails (network, no date, an invalid summary) is retried on the next run. After 3 failed runs in
   a row (counted in `backfill_attempts`) the number is skipped too, so one bad episode never blocks the rest.
 
