@@ -70,6 +70,7 @@ Out of scope: broker API connections, buy/sell signals, per-transaction history 
 - `MarketDataSource` interface; first implementation: Yahoo Finance unofficial endpoints (ADR 0005). Provides: search, quotes (price, previous close, currency), chart series per range, key stats, news, FX rates, and later ETF top holdings and earnings dates.
 - Only tickers are sent, never quantities or values.
 - Cached in Room. Refreshed when the app opens (if older than a few minutes) and by the background job. Shows the cached value with its time when offline.
+- Default cache ages: quotes and the 1D chart 5 minutes, other chart ranges 6 hours, FX rates 1 hour. Quotes come from Yahoo's v8 chart endpoint (no cookie or crumb needed); FX from pairs such as `USDEUR=X`. A failed refresh never crashes: the screen gets the cached value, its time and the error.
 
 ## Insights (phase 1)
 

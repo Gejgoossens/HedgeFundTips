@@ -37,4 +37,24 @@ object Migrations {
             )
         }
     }
+
+    /** Version 3 adds the market data cache (#7). */
+    val MIGRATION_2_3 = object : Migration(2, 3) {
+        override fun migrate(db: SupportSQLiteDatabase) {
+            db.execSQL(
+                "CREATE TABLE IF NOT EXISTS `quote_cache` (`symbol` TEXT NOT NULL, `price` TEXT NOT NULL, " +
+                    "`previousClose` TEXT, `currency` TEXT NOT NULL, `quoteTime` INTEGER NOT NULL, " +
+                    "`fetchedAt` INTEGER NOT NULL, PRIMARY KEY(`symbol`))",
+            )
+            db.execSQL(
+                "CREATE TABLE IF NOT EXISTS `chart_cache` (`symbol` TEXT NOT NULL, `chartRange` TEXT NOT NULL, " +
+                    "`currency` TEXT NOT NULL, `pointsJson` TEXT NOT NULL, `fetchedAt` INTEGER NOT NULL, " +
+                    "PRIMARY KEY(`symbol`, `chartRange`))",
+            )
+            db.execSQL(
+                "CREATE TABLE IF NOT EXISTS `fx_cache` (`currency` TEXT NOT NULL, `eurPerUnit` TEXT NOT NULL, " +
+                    "`fetchedAt` INTEGER NOT NULL, PRIMARY KEY(`currency`))",
+            )
+        }
+    }
 }
