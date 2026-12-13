@@ -33,10 +33,12 @@ class EpisodeSyncRunner @Inject constructor(
         // Store the mark before showing anything: an episode notifies at most once, even if showing fails.
         decision.lastNotified?.let { state.setLastNotifiedEpisode(it) }
         val headwindsOn = settings.observeHeadwindAlerts().first()
+        // All normal notices first: the headwind lookup can touch the network, so it must never hold them back.
+        decision.notices.forEach(notifier::showNewEpisode)
+        if (!headwindsOn) return result is SyncResult.Success
         for (notice in decision.notices) {
-            notifier.showNewEpisode(notice)
             val episode = stored.firstOrNull { it.number == notice.number }
-            if (headwindsOn && episode != null) {
+            if (episode != null) {
                 val headwinds = insights.headwinds(episode, held)
                 if (headwinds.isNotEmpty()) {
                     notifier.showHeadwind(
