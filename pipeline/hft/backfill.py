@@ -52,10 +52,15 @@ def _is_episode_link(link, number):
 
 
 def _from_rest(number, get):
-    """WordPress REST search. None when it answered but had no matching post."""
+    """WordPress REST search. None when it answered with posts, none of them this episode."""
     query = urllib.parse.urlencode({"search": f"episode {number}", "per_page": 20, "_fields": "link,date,title"})
     posts = json.loads(get(f"{SITE}/wp-json/wp/v2/posts?{query}"))
-    for post in posts if isinstance(posts, list) else []:
+    if not isinstance(posts, list) or not posts:
+        # An empty or odd answer proves nothing (a search for "episode N" always finds neighbouring episodes):
+        # treat it like an unavailable endpoint, so it never leads to a permanent skip.
+        raise ValueError(f"REST search gave {len(posts) if isinstance(posts, list) else 'no list'} results")
+    print(f"  REST search for {number}: {len(posts)} results")
+    for post in posts:
         link = post.get("link", "")
         date = post.get("date", "")
         if _is_episode_link(link, number) and _DATE.match(date):

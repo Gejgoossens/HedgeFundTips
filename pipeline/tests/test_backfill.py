@@ -67,10 +67,19 @@ class FindEpisodeTest(unittest.TestCase):
         self.assertEqual("2025-02-27", found.date)
 
     def test_no_page_anywhere_is_not_found(self):
+        neighbours = rest_answer((f"{SITE}/x-videocast-episode-298/", "2025-02-20T10:00:00", "Episode 298"))
+
         def get(url):
-            return "[]" if "wp-json" in url else "<html>no results</html>"
+            return neighbours if "wp-json" in url else "<html>no results</html>"
 
         with self.assertRaises(NotFound):
+            find_episode(299, get)
+
+    def test_an_empty_rest_answer_never_leads_to_a_skip(self):
+        def get(url):
+            return "[]" if "wp-json" in url else "<html>bot check</html>"
+
+        with self.assertRaises(ValueError):
             find_episode(299, get)
 
     def test_a_network_error_is_not_a_missing_episode(self):
@@ -118,7 +127,8 @@ class BackfillTest(unittest.TestCase):
         def get(url):
             number = int(url.split("episode+")[1].split("&")[0]) if "episode+" in url else None
             if number in missing:
-                return "[]" if "wp-json" in url else "<html></html>"
+                other = number + 1000
+                return rest_answer((f"{SITE}/x-videocast-episode-{other}/", "2025-01-01T00:00:00", "Other")) if "wp-json" in url else "<html></html>"
             return rest_answer((f"{SITE}/t-videocast-episode-{number}/", "2025-01-01T00:00:00", f"Episode {number}"))
 
         return get

@@ -65,12 +65,12 @@ jobs:
           echo "Numbers left in the range: $pending"
           echo "pending=$pending" >> "$GITHUB_OUTPUT"
 
-      - if: env.HAS_TOKEN == 'true' && steps.data.outputs.pending != '0'
+      - if: env.HAS_TOKEN == 'true' && steps.data.outputs.pending != '' && steps.data.outputs.pending != '0'
         name: Install Claude Code
         # Pinned: this runs with the owner's token. Bump deliberately, together with episodes.yml.
         run: npm install -g @anthropic-ai/claude-code@2.1.346
 
-      - if: env.HAS_TOKEN == 'true' && steps.data.outputs.pending != '0'
+      - if: env.HAS_TOKEN == 'true' && steps.data.outputs.pending != '' && steps.data.outputs.pending != '0'
         name: Summarise the next batch
         id: run
         timeout-minutes: 30
@@ -82,7 +82,7 @@ jobs:
           echo "code=$?" >> "$GITHUB_OUTPUT"
 
       # Same fail-closed commit as the daily workflow: tidy what a kill left behind, validate, then commit.
-      - if: always() && env.HAS_TOKEN == 'true' && steps.data.outputs.pending != '0'
+      - if: always() && env.HAS_TOKEN == 'true' && steps.data.outputs.pending != '' && steps.data.outputs.pending != '0'
         name: Commit valid episodes to the data branch
         run: |
           python -m hft.run --tidy data
