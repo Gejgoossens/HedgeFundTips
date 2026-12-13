@@ -37,6 +37,8 @@ object HftColors {
     /** Gains and losses. Never the only signal: always with a + or − sign. */
     val Up = Color(0xFF15803D)
     val Down = Color(0xFFDC2626)
+    val UpSoft = Color(0xFFD7F5E1)
+    val DownSoft = Color(0xFFFFDAD6)
 
     /** Background gradient stops, top to bottom. */
     val SkyTop = Color(0xFFDCE5FF)
