@@ -1,14 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
   <string name="app_name" translatable="false">Hedge Fund Tips</string>
-  <string name="placeholder_title">Coming soon</string>
-  <string name="placeholder_body">New Hedge Fund Tips episodes, summarised in Dutch, with what Tom said about your holdings.</string>
   <string name="not_investment_advice">Summaries of public show notes, for personal use. Not investment advice.</string>
   <string name="tab_today">Today</string>
   <string name="tab_portfolio">Portfolio</string>
   <string name="tab_episodes">Episodes</string>
   <string name="screen_episode">Episode</string>
-  <string name="screen_stock">Stock</string>
   <string name="add_position">Add</string>
   <string name="sentiment_positive">Positive</string>
   <string name="sentiment_neutral">Neutral</string>
@@ -42,7 +39,6 @@
   <string name="episode_summary">Summary</string>
   <string name="episode_new_ideas">New ideas</string>
   <string name="episode_not_found">This episode is not available.</string>
-  <string name="back">Back</string>
   <string name="position_add_title">Add position</string>
   <string name="position_edit_title">Edit position</string>
   <string name="position_search_label">Ticker or name</string>
@@ -76,4 +72,24 @@
   <string name="settings_headwind_title">Headwind alerts</string>
   <string name="settings_headwind_body">A separate notification when a new episode is negative on something you hold, or on its sector.</string>
   <string name="filter_all">All</string>
+  <string name="stock_chart_cd">%1$s price over time</string>
+  <string name="stock_position">Your position</string>
+  <string name="stock_quantity">Quantity</string>
+  <string name="stock_average_price">Average price</string>
+  <string name="stock_value">Value</string>
+  <string name="stock_key_stats">Key stats</string>
+  <string name="stat_market_cap">Market cap</string>
+  <string name="stat_pe">P/E</string>
+  <string name="stat_dividend">Dividend yield</string>
+  <string name="stat_range_52w">52-week range</string>
+  <string name="stat_next_earnings">Next earnings</string>
+  <string name="stat_sector">Sector</string>
+  <string name="stat_industry">Industry</string>
+  <string name="stock_tom_said">What Tom said</string>
+  <string name="stock_tom_said_none">Tom has not mentioned this one yet.</string>
+  <string name="stock_view_changed">Was %1$s</string>
+  <string name="stock_sector_signal">Sector: %1$s</string>
+  <string name="stock_news">News</string>
+  <string name="stock_news_none">No recent news.</string>
+  <string name="back_arrow">← Back</string>
 </resources>

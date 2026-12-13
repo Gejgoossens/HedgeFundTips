@@ -5,7 +5,6 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
-import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.runtime.Composable
@@ -25,17 +24,15 @@ import androidx.navigation.compose.composable
 import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navDeepLink
-import androidx.navigation.toRoute
 import app.hedgefundtips.R
 import app.hedgefundtips.ui.components.AddButton
-import app.hedgefundtips.ui.components.GradientButton
 import app.hedgefundtips.ui.components.PillNavigationBar
 import app.hedgefundtips.ui.components.PillTab
+import app.hedgefundtips.ui.components.openWebLink
 import app.hedgefundtips.ui.episodes.EpisodeScreen
 import app.hedgefundtips.ui.episodes.EpisodeViewModel
 import app.hedgefundtips.ui.episodes.EpisodesScreen
 import app.hedgefundtips.ui.episodes.EpisodesViewModel
-import app.hedgefundtips.ui.placeholder.PlaceholderScreen
 import app.hedgefundtips.ui.portfolio.PortfolioScreen
 import app.hedgefundtips.ui.portfolio.PortfolioViewModel
 import app.hedgefundtips.ui.positions.PositionFormActions
@@ -43,6 +40,9 @@ import app.hedgefundtips.ui.positions.PositionFormScreen
 import app.hedgefundtips.ui.positions.PositionFormViewModel
 import app.hedgefundtips.ui.settings.SettingsScreen
 import app.hedgefundtips.ui.settings.SettingsViewModel
+import app.hedgefundtips.ui.stock.StockActions
+import app.hedgefundtips.ui.stock.StockScreen
+import app.hedgefundtips.ui.stock.StockViewModel
 import app.hedgefundtips.ui.theme.HftBrushes
 import app.hedgefundtips.ui.today.TodayScreen
 import app.hedgefundtips.ui.today.TodayViewModel
@@ -108,19 +108,24 @@ fun HftApp(navController: NavHostController = rememberNavController()) {
                 EpisodeScreen(
                     state = state,
                     onBack = { if (!navController.popBackStack()) navController.navigate(TodayRoute) },
-                    onOpenLink = { uriHandler.openUri(it) },
+                    onOpenLink = { uriHandler.openWebLink(it) },
                 )
             }
             composable<StockRoute> {
-                val route = it.toRoute<StockRoute>()
-                // Stock detail is #12; until then this screen only leads to editing the position.
-                PlaceholderScreen(stringResource(R.string.screen_stock), detail = route.ticker) {
-                    GradientButton(
-                        stringResource(R.string.position_edit_title),
-                        onClick = { navController.navigate(EditPositionRoute(route.ticker)) },
-                        Modifier.fillMaxWidth(),
-                    )
-                }
+                val viewModel: StockViewModel = hiltViewModel()
+                val state by viewModel.state.collectAsState()
+                val uriHandler = LocalUriHandler.current
+                StockScreen(
+                    state = state,
+                    actions = StockActions(
+                        onBack = { navController.popBackStack() },
+                        onSelectRange = viewModel::selectRange,
+                        onEdit = { navController.navigate(EditPositionRoute(viewModel.ticker)) },
+                        onDelete = { viewModel.delete { navController.popBackStack() } },
+                        onOpenEpisode = { navController.navigate(EpisodeRoute(it)) },
+                        onOpenLink = { uriHandler.openWebLink(it) },
+                    ),
+                )
             }
             composable<AddRoute> { PositionForm(navController) }
             composable<EditPositionRoute> { PositionForm(navController) }

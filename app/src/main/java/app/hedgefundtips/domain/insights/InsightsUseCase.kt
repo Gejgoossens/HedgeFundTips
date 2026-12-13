@@ -39,6 +39,10 @@ class InsightsUseCase @Inject constructor(
         return StockInsights(Insights.mentionsOf(position.ticker, history), touches)
     }
 
+    /** For a ticker that is not held: every episode that mentions it, no sector signals (those need a holding). */
+    suspend fun forTicker(ticker: String): StockInsights =
+        StockInsights(Insights.mentionsOf(ticker, episodes.observeEpisodes().first()), emptyList())
+
     /** Headwinds for a new episode; sectors are only looked up when the episode is negative on a sector. */
     suspend fun headwinds(episode: Episode, positions: List<Position>): List<Headwind> {
         val sectors = if (Headwinds.hasNegativeSector(episode)) holdingSectors(positions) else emptyList()
