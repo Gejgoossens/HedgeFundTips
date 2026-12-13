@@ -1,13 +1,20 @@
 package app.hedgefundtips
 
+import android.Manifest
 import android.content.Intent
+import android.content.pm.PackageManager
 import android.graphics.Color
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.SystemBarStyle
+import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
+import androidx.compose.runtime.LaunchedEffect
+import androidx.core.content.ContextCompat
 import androidx.core.util.Consumer
 import androidx.navigation.compose.rememberNavController
 import app.hedgefundtips.ui.navigation.HftApp
@@ -30,9 +37,25 @@ class MainActivity : ComponentActivity() {
                 addOnNewIntentListener(listener)
                 onDispose { removeOnNewIntentListener(listener) }
             }
+            AskForNotifications()
             HedgeFundTipsTheme {
                 HftApp(navController)
             }
+        }
+    }
+
+    /**
+     * Asks for the notification permission when it isn't granted. Android itself stops showing the dialog after
+     * the owner declines twice, so asking on each launch is harmless; the app works without it.
+     */
+    @Composable
+    private fun AskForNotifications() {
+        val launcher = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) {}
+        LaunchedEffect(Unit) {
+            val permission = Manifest.permission.POST_NOTIFICATIONS
+            val granted =
+                ContextCompat.checkSelfPermission(this@MainActivity, permission) == PackageManager.PERMISSION_GRANTED
+            if (!granted) launcher.launch(permission)
         }
     }
 

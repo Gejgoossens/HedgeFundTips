@@ -1,9 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
-<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+  xmlns:tools="http://schemas.android.com/tools">
 
-  <!-- Network only for this repo's episode files (data/episodes) and Yahoo Finance (data/market); see CLAUDE.md.
-       POST_NOTIFICATIONS arrives with the issue that needs it. -->
+  <!-- Network only for this repo's episode files (data/episodes) and Yahoo Finance (data/market); see CLAUDE.md. -->
   <uses-permission android:name="android.permission.INTERNET" />
+  <!-- New-episode notifications (#5). Asked on launch; the app works without it. -->
+  <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
 
   <application
     android:name=".HedgeFundTipsApp"
@@ -23,6 +25,18 @@
         <category android:name="android.intent.category.LAUNCHER" />
       </intent-filter>
     </activity>
+
+    <!-- WorkManager is initialised on demand with Hilt's worker factory (HedgeFundTipsApp). -->
+    <provider
+      android:name="androidx.startup.InitializationProvider"
+      android:authorities="${applicationId}.androidx-startup"
+      android:exported="false"
+      tools:node="merge">
+      <meta-data
+        android:name="androidx.work.WorkManagerInitializer"
+        android:value="androidx.startup"
+        tools:node="remove" />
+    </provider>
   </application>
 
 </manifest>
