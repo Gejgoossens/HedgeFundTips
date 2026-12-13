@@ -1,0 +1,72 @@
+name: Claude agent
+
+# Two ways to hand work to Claude:
+#  1. Add the `agent:ready` label to an issue -> Claude implements it and opens a PR.
+#  2. Mention @claude in an issue or PR comment -> Claude answers or makes the change.
+
+on:
+  issues:
+    types: [labeled]
+  issue_comment:
+    types: [created]
+  pull_request_review_comment:
+    types: [created]
+  pull_request_review:
+    types: [submitted]
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+  id-token: write
+  actions: read
+
+jobs:
+  implement-ticket:
+    if: github.event_name == 'issues' && github.event.label.name == 'agent:ready'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+      - uses: anthropics/claude-code-action@v1
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          prompt: |
+            Implement issue #${{ github.event.issue.number }} in ${{ github.repository }}.
+            Follow CLAUDE.md exactly: read docs/spec.md and the relevant ADRs first,
+            create branch <type>/${{ github.event.issue.number }}-<slug>, write tests,
+            run ./gradlew ktlintCheck detekt lint testDebugUnitTest assembleDebug,
+            and open a PR using the PR template with "Closes #${{ github.event.issue.number }}".
+            If the issue is unclear or too big, comment with questions or a proposed split,
+            add the needs:human label, and stop.
+          claude_args: |
+            --max-turns 80
+            --allowedTools "Bash(./gradlew:*),Bash(git:*),Bash(gh:*),Edit,Write,Read,Glob,Grep"
+
+  respond-to-mention:
+    if: |
+      (github.event_name == 'issue_comment' && contains(github.event.comment.body, '@claude')) ||
+      (github.event_name == 'pull_request_review_comment' && contains(github.event.comment.body, '@claude')) ||
+      (github.event_name == 'pull_request_review' && contains(github.event.review.body, '@claude'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+      - uses: anthropics/claude-code-action@v1
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          claude_args: |
+            --max-turns 60
+            --allowedTools "Bash(./gradlew:*),Bash(git:*),Bash(gh:*),Edit,Write,Read,Glob,Grep"

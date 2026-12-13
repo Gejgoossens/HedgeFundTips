@@ -1,0 +1,49 @@
+name: Preview release
+
+# Publishes a test APK as a GitHub pre-release, so Obtainium on the phone can install updates.
+# Every merge to main publishes one automatically. To test open PRs first, push them to the
+# `preview` branch: git push origin <branch>:preview --force
+
+on:
+  push:
+    branches: [main, preview]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: preview-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+      - uses: gradle/actions/setup-gradle@v4
+
+      - name: Build debug APK
+        env:
+          VERSION_CODE: ${{ github.run_number }}
+          VERSION_NAME: 0.1.${{ github.run_number }}-preview
+        run: ./gradlew assembleDebug
+
+      - name: Publish pre-release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: preview-${{ github.run_number }}
+        run: |
+          cp app/build/outputs/apk/debug/*.apk "hedgefundtips-0.1.${{ github.run_number }}-preview.apk"
+          gh release create "$TAG" "hedgefundtips-0.1.${{ github.run_number }}-preview.apk" \
+            --prerelease --target "$GITHUB_SHA" \
+            --title "Preview 0.1.${{ github.run_number }}" \
+            --notes "Test build of $(git log -1 --pretty=%s). Install with Obtainium (include pre-releases)."
+          # Keep only the five newest previews.
+          gh release list --limit 100 --json tagName --jq '.[].tagName' | grep '^preview-' | sort -t- -k2 -nr | tail -n +6 |
+            xargs -r -I{} gh release delete {} --yes --cleanup-tag
