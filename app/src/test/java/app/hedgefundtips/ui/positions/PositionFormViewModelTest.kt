@@ -227,6 +227,8 @@ class PositionFormViewModelTest {
         )
         assertEquals(FormMode.Edit, vm.state.value.mode)
         assertEquals("3", vm.state.value.quantity)
+        vm.clearSelection()
+        assertEquals("DEMO", vm.state.value.selected?.symbol)
 
         vm.onQuantityChange("4,5")
         vm.save()

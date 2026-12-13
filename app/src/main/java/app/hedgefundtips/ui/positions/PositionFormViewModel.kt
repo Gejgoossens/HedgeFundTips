@@ -75,7 +75,10 @@ class PositionFormViewModel @Inject constructor(
         }
     }
 
-    fun clearSelection() = mutableState.update { it.copy(selected = null, currency = "") }
+    /** Only while adding: an existing position keeps its instrument (the stock screen it came from points at it). */
+    fun clearSelection() = mutableState.update {
+        if (it.mode == FormMode.Add) it.copy(selected = null, currency = "") else it
+    }
 
     fun onQuantityChange(text: String) = mutableState.update { it.copy(quantity = text) }
 
@@ -109,17 +112,18 @@ class PositionFormViewModel @Inject constructor(
             // positions has a unique (ticker, exchange): adding one that is already held would fail.
             val held = positions.observePositions().first()
                 .any { it.ticker == position.ticker && it.exchange == position.exchange && it.id != position.id }
-            if (held) {
-                mutableState.update { it.copy(errors = setOf(PositionInputError.ALREADY_HELD)) }
-            } else {
-                try {
+            try {
+                if (held) {
+                    mutableState.update { it.copy(errors = setOf(PositionInputError.ALREADY_HELD)) }
+                } else {
                     if (editing == null) positions.add(position) else positions.update(position)
                     mutableState.update { it.copy(errors = emptySet(), done = true) }
-                } catch (ignored: SQLException) {
-                    mutableState.update { it.copy(errors = setOf(PositionInputError.ALREADY_HELD)) }
                 }
+            } catch (ignored: SQLException) {
+                mutableState.update { it.copy(errors = setOf(PositionInputError.ALREADY_HELD)) }
+            } finally {
+                saving = false
             }
-            saving = false
         }
     }
 
