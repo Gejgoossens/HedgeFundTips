@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Demo feed</title>
+    <link>https://example.com/</link>
+    <item>
+      <title>Demo VideoCast - Episode 102 - December 11, 2026</title>
+      <link>https://example.com/demo-videocast-episode-102/</link>
+      <pubDate>Thu, 11 Dec 2026 13:00:00 +0000</pubDate>
+      <description>Short text for 102.</description>
+    </item>
+    <item>
+      <title>A post without a number</title>
+      <link>https://example.com/announcement/</link>
+      <pubDate>Wed, 10 Dec 2026 13:00:00 +0000</pubDate>
+      <description>Not an episode.</description>
+    </item>
+    <item>
+      <title>Demo VideoCast</title>
+      <link>https://example.com/some-title-videocast-episode-101/</link>
+      <pubDate>Thu, 04 Dec 2026 13:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[<p>Full notes for 101 from the feed.</p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

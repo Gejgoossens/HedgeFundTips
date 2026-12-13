@@ -20,7 +20,7 @@ Out of scope: broker API connections, buy/sell signals, per-transaction history 
 
 ## Episode data (cloud)
 
-- Source: the FeedBurner RSS feed `http://feeds.feedburner.com/HedgeFundTips` and each episode's show notes on hedgefundtips.com. No video, no transcripts.
+- Source: the FeedBurner RSS feed `https://feeds.feedburner.com/HedgeFundTips` and each episode's show notes on hedgefundtips.com. No video, no transcripts.
 - A GitHub Actions workflow runs daily. For each episode not yet in `index.json` it runs Claude (subscription, `CLAUDE_CODE_OAUTH_TOKEN`) with the prompt in `pipeline/` and writes `episodes/<n>.json`.
 - Every file is validated against `pipeline/episode.schema.json` before commit; an invalid file fails the run and is not published.
 - Output goes to the `data` branch (ADR 0003): `index.json` and `episodes/<n>.json`. The app reads them from raw.githubusercontent.com without a token.
@@ -47,7 +47,8 @@ Out of scope: broker API connections, buy/sell signals, per-transaction history 
 
 - `sentiment`: `positive` | `neutral` | `negative`. `summary_nl`: 3–5 strings. `theme`, `horizon` optional.
 - Tickers are Yahoo-style symbols where possible (US tickers plain, others with exchange suffix, e.g. `ASML.AS`).
-- `index.json`: `{ "updated": "<ISO time>", "episodes": [ { "episode": 373, "date": "2026-12-11", "sha": "<content hash>" } ] }`. Exact shape fixed by the pipeline issue and its schema.
+- `index.json`: `{ "updated": "<ISO time>", "episodes": [ { "episode": 373, "date": "2026-12-11", "sha": "<SHA-256 of the file bytes>" } ], "skipped": [ ... ] }`. `skipped` (optional) lists numbers that will never get a summary: no episode page (backfill) or a page without show notes. They are not retried. `daily_from` (optional) is the lowest number the daily run handles, set by its first run; older ones are for the backfill. The app ignores both. Schemas: `pipeline/episode.schema.json`, `pipeline/index.schema.json`.
+- Episode number, date and URL in a published file always come from the feed, never from the model.
 
 ## Episodes in the app
 

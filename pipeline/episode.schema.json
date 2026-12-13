@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Gejgoossens/HedgeFundTips/pipeline/episode.schema.json",
+  "title": "Hedge Fund Tips episode",
+  "description": "One episode as published on the data branch (docs/spec.md, Episode JSON).",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["episode", "date", "url", "title_nl", "summary_nl", "tickers", "sectors"],
+  "properties": {
+    "episode": { "type": "integer", "minimum": 1 },
+    "date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+    "url": { "type": "string", "pattern": "^https?://" },
+    "title_nl": { "type": "string", "minLength": 1, "maxLength": 120 },
+    "summary_nl": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 5,
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "tickers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["ticker", "sentiment", "note_nl"],
+        "properties": {
+          "ticker": { "type": "string", "pattern": "^[A-Z0-9^][A-Z0-9.\\-=^]*$" },
+          "sentiment": { "$ref": "#/$defs/sentiment" },
+          "note_nl": { "type": "string", "minLength": 1 },
+          "theme": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+    "sectors": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["sector", "sentiment", "note_nl"],
+        "properties": {
+          "sector": { "type": "string", "minLength": 1 },
+          "sentiment": { "$ref": "#/$defs/sentiment" },
+          "horizon": { "type": "string", "minLength": 1 },
+          "note_nl": { "type": "string", "minLength": 1 }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "sentiment": { "enum": ["positive", "neutral", "negative"] }
+  }
+}
