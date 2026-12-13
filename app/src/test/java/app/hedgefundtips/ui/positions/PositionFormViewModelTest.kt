@@ -119,6 +119,11 @@ class PositionFormViewModelTest {
         advanceTimeBy(500)
         assertEquals(listOf("demo"), market.searches)
         assertEquals(listOf(demo, demoEtf), vm.state.value.results)
+
+        vm.select(demo)
+        vm.clearSelection()
+        assertEquals(listOf(demo, demoEtf), vm.state.value.results)
+        assertEquals(listOf("demo"), market.searches)
     }
 
     @Test

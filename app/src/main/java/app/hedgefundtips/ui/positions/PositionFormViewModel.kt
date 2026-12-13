@@ -60,7 +60,8 @@ class PositionFormViewModel @Inject constructor(
     }
 
     fun select(instrument: Instrument) {
-        mutableState.update { it.copy(selected = instrument, results = emptyList(), errors = emptySet()) }
+        // Results stay in state (hidden while an instrument is selected), so "Change" shows them again.
+        mutableState.update { it.copy(selected = instrument, errors = emptySet()) }
         viewModelScope.launch {
             // The quote tells the trading currency; the owner can still change it. A late answer for an
             // instrument that is no longer selected must not fill the form.
