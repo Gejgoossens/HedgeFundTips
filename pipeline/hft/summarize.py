@@ -5,7 +5,9 @@ import subprocess
 from .store import PIPELINE_DIR
 
 
-NO_TOOLS = "Bash,Edit,Write,MultiEdit,NotebookEdit,Read,Glob,Grep,WebFetch,WebSearch,Task,TodoWrite"
+# No tools at all (an allowlist, not a denylist): no built-in tools, no MCP servers, no skills or slash commands.
+# Checked against the pinned CLI 2.1.346 (`claude --help`).
+NO_TOOLS_ARGS = ["--tools", "", "--strict-mcp-config", "--disable-slash-commands"]
 OPTIONAL_FIELDS = ("theme", "horizon")
 
 
@@ -37,7 +39,7 @@ def claude_cli(prompt, timeout=600):
     try:
         result = subprocess.run(
             # No tools: the prompt contains untrusted web text, and the job only needs a text answer.
-            ["claude", "-p", "--output-format", "text", "--max-turns", "1", "--disallowedTools", NO_TOOLS],
+            ["claude", "-p", "--output-format", "text", "--max-turns", "1", *NO_TOOLS_ARGS],
             input=prompt,
             capture_output=True,
             text=True,
