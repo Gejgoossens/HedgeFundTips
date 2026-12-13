@@ -21,8 +21,13 @@
         }
       }
     },
+    "daily_from": {
+      "description": "Lowest episode number the daily run handles, set by the first run. Older ones are for the backfill (#3). Not used by the app.",
+      "type": "integer",
+      "minimum": 1
+    },
     "skipped": {
-      "description": "Episode numbers that were looked for but have no page (backfill, #3). Not used by the app.",
+      "description": "Episode numbers that will never get a summary: no page (backfill, #3) or a page without show notes. Not used by the app.",
       "type": "array",
       "items": { "type": "integer", "minimum": 1 }
     }

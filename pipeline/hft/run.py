@@ -42,22 +42,30 @@ def notes_for(item, get):
     return (notes if len(notes) > 200 else extract_text(item.description) or notes), page_read
 
 
-def pending_items(items, known, limit):
-    """New episodes to do this run, newest `limit` of them. Nothing older than the oldest episode already known:
-    those belong to the backfill (#3). With an empty index, only the newest FIRST_RUN."""
+def pending_items(items, index, limit):
+    """New episodes to do this run, newest `limit` of them, never below index["daily_from"]: older ones belong
+    to the backfill (#3). The first run (no daily_from yet) takes only the newest FIRST_RUN and sets daily_from
+    to the oldest of those, so any of them that fail are retried on later runs."""
+    known = {e["episode"] for e in index["episodes"]} | set(index.get("skipped", []))
     new = sorted((i for i in items if i.episode not in known), key=lambda i: i.episode)
-    if not known:
-        return new[-min(limit, FIRST_RUN):]
-    return [i for i in new if i.episode > min(known)][-limit:]
+    if "daily_from" not in index:
+        new = new[-min(limit, FIRST_RUN):]
+        if new:
+            index["daily_from"] = new[0].episode
+        return new
+    return [i for i in new if i.episode >= index["daily_from"]][-limit:]
 
 
 def process(items, data_dir, get=http_get, run=claude_cli, log=print, limit=MAX_PER_RUN):
     """Publishes every item not yet in the index. Returns (published numbers, {number: reason})."""
     store = DataDir(data_dir)
     index = store.load_index()
-    known = store.known_numbers(index)
     published, failed = [], {}
-    for item in pending_items(items, known, limit):
+    had_floor = "daily_from" in index
+    pending = pending_items(items, index, limit)
+    if "daily_from" in index and not had_floor:
+        store.save_index(index)  # keeps daily_from even if every episode of the first run fails
+    for item in pending:
         log(f"episode {item.episode}: {item.title}")
         try:
             notes, page_read = notes_for(item, get)

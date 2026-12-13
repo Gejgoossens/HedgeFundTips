@@ -45,10 +45,6 @@ class DataDir:
             return {"updated": "1970-01-01T00:00:00Z", "episodes": []}
         return json.loads(self.index_path.read_text(encoding="utf-8"))
 
-    def known_numbers(self, index=None):
-        index = index or self.load_index()
-        return {e["episode"] for e in index["episodes"]} | set(index.get("skipped", []))
-
     def publish(self, index, data, date):
         """Writes one valid episode file and its index entry (in memory; call save_index after)."""
         content = episode_bytes(data)

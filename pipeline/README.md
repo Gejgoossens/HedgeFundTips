@@ -13,8 +13,8 @@ It knows nothing about the owner's portfolio (ADR 0004).
   - `run.py` ties it together: `python -m hft.run <data-dir>`, or `--validate <data-dir>`.
 - `.github/workflows/episodes.yml` runs it daily and on demand, then commits to `data` as `data: episode <n>`.
 
-Behaviour: at most 10 new episodes per run (newest first), and never one older than the oldest episode already in
-`index.json` (those are for the backfill, #3). The very first run, with an empty index, does only the newest 3. Show
+Behaviour: at most 10 new episodes per run (newest first), and never one below `daily_from` in `index.json` (older ones are
+for the backfill, #3). The very first run does only the newest 3 and sets `daily_from` to the oldest of those. Show
 notes come only from the post content on the page (the `entry-content` block, else the first `<article>`), or the
 feed text; an episode with no usable notes is not sent to Claude. If its page was read and simply has no notes, the
 number goes into `skipped` so it isn't retried every day; if the page could not be fetched, it is retried on the next

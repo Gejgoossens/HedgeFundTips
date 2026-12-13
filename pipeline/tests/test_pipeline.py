@@ -222,6 +222,21 @@ class ProcessTest(unittest.TestCase):
         published, _ = process(items, self.data, get=self.get, run=self.claude_ok, log=lambda _: None)
         self.assertEqual([100], published)
 
+    def test_first_run_failures_below_a_published_episode_are_retried(self):
+        items = [FeedItem(n, "2026-12-01", f"https://example.com/e-{n}/", f"Episode {n}", "") for n in range(90, 100)]
+
+        def claude_flaky(prompt):
+            if "episode: 99" not in prompt:
+                raise subprocess.TimeoutExpired("claude", 600)
+            return self.claude_ok(prompt)
+
+        published, failed = process(items, self.data, get=self.get, run=claude_flaky, log=lambda _: None)
+        self.assertEqual(([99], [97, 98]), (published, sorted(failed)))
+        self.assertEqual(97, DataDir(self.data).load_index()["daily_from"])
+        published, _ = process(items, self.data, get=self.get, run=self.claude_ok, log=lambda _: None)
+        self.assertEqual([97, 98], published)
+        self.assertEqual([], DataDir(self.data).validate_all())
+
     def test_tidy_removes_what_a_killed_run_left_behind(self):
         process(self.items, self.data, get=self.get, run=self.claude_ok, log=lambda _: None)
         store = DataDir(self.data)
