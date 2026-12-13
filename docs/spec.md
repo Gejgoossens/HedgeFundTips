@@ -20,7 +20,7 @@ Out of scope: broker API connections, buy/sell signals, per-transaction history 
 
 ## Episode data (cloud)
 
-- Source: the FeedBurner RSS feed `http://feeds.feedburner.com/HedgeFundTips` and each episode's show notes on hedgefundtips.com. No video, no transcripts.
+- Source: the FeedBurner RSS feed `https://feeds.feedburner.com/HedgeFundTips` and each episode's show notes on hedgefundtips.com. No video, no transcripts.
 - A GitHub Actions workflow runs daily. For each episode not yet in `index.json` it runs Claude (subscription, `CLAUDE_CODE_OAUTH_TOKEN`) with the prompt in `pipeline/` and writes `episodes/<n>.json`.
 - Every file is validated against `pipeline/episode.schema.json` before commit; an invalid file fails the run and is not published.
 - Output goes to the `data` branch (ADR 0003): `index.json` and `episodes/<n>.json`. The app reads them from raw.githubusercontent.com without a token.

@@ -19,8 +19,13 @@ def build_prompt(item, notes):
     rules = (PIPELINE_DIR / "prompt.md").read_text(encoding="utf-8")
     return (
         f"{rules}\n\n---\n\nepisode: {item.episode}\ndate: {item.date}\nurl: {item.url}\n"
-        f"title: {item.title}\n\nShow notes:\n\n{notes}\n"
+        f"title: {item.title}\n\n<show_notes>\n{fence_safe(notes)}\n</show_notes>\n"
     )
+
+
+def fence_safe(text):
+    """Notes are web text: keep them from closing the <show_notes> fence early."""
+    return text.replace("<show_notes>", "(show_notes)").replace("</show_notes>", "(/show_notes)")
 
 
 def parse_reply(text):

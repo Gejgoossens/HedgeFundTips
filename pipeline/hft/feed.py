@@ -4,7 +4,7 @@ import xml.etree.ElementTree as ET
 from dataclasses import dataclass
 from email.utils import parsedate_to_datetime
 
-FEED_URL = "http://feeds.feedburner.com/HedgeFundTips"
+FEED_URL = "https://feeds.feedburner.com/HedgeFundTips"
 _EPISODE = re.compile(r"episode\D{0,3}(\d+)", re.IGNORECASE)
 
 
