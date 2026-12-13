@@ -143,4 +143,17 @@ class RoomEpisodeRepositoryTest {
         serve("/episodes/102.json", fixture("102.json"))
         assertEquals(SyncResult.Success(listOf(102), emptyList()), repository.sync())
     }
+
+    @Test
+    fun duplicateIndexEntriesAreFetchedOnce() = runTest {
+        serveDefault()
+        serve(
+            "/index.json",
+            fixture(
+                "index.json",
+            ).replace("\"episodes\": [", "\"episodes\": [ { \"episode\": 101, \"sha\": \"aaa111\" },"),
+        )
+        assertEquals(SyncResult.Success(listOf(101, 102), emptyList()), repository.sync())
+        assertEquals(3, server.requestCount)
+    }
 }
