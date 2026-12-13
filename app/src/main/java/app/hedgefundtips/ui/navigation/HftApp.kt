@@ -5,6 +5,7 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.runtime.Composable
@@ -27,6 +28,7 @@ import androidx.navigation.navDeepLink
 import androidx.navigation.toRoute
 import app.hedgefundtips.R
 import app.hedgefundtips.ui.components.AddButton
+import app.hedgefundtips.ui.components.GradientButton
 import app.hedgefundtips.ui.components.PillNavigationBar
 import app.hedgefundtips.ui.components.PillTab
 import app.hedgefundtips.ui.episodes.EpisodeScreen
@@ -34,6 +36,9 @@ import app.hedgefundtips.ui.episodes.EpisodeViewModel
 import app.hedgefundtips.ui.episodes.EpisodesScreen
 import app.hedgefundtips.ui.episodes.EpisodesViewModel
 import app.hedgefundtips.ui.placeholder.PlaceholderScreen
+import app.hedgefundtips.ui.positions.PositionFormActions
+import app.hedgefundtips.ui.positions.PositionFormScreen
+import app.hedgefundtips.ui.positions.PositionFormViewModel
 import app.hedgefundtips.ui.theme.HftBrushes
 import app.hedgefundtips.ui.today.TodayScreen
 import app.hedgefundtips.ui.today.TodayViewModel
@@ -88,9 +93,17 @@ fun HftApp(navController: NavHostController = rememberNavController()) {
             }
             composable<StockRoute> {
                 val route = it.toRoute<StockRoute>()
-                PlaceholderScreen(stringResource(R.string.screen_stock), detail = route.ticker)
+                // Stock detail is #12; until then this screen only leads to editing the position.
+                PlaceholderScreen(stringResource(R.string.screen_stock), detail = route.ticker) {
+                    GradientButton(
+                        stringResource(R.string.position_edit_title),
+                        onClick = { navController.navigate(EditPositionRoute(route.ticker)) },
+                        Modifier.fillMaxWidth(),
+                    )
+                }
             }
-            composable<AddRoute> { PlaceholderScreen(stringResource(R.string.add_position)) }
+            composable<AddRoute> { PositionForm(navController) }
+            composable<EditPositionRoute> { PositionForm(navController) }
         }
         if (showNavigation) {
             Row(
@@ -114,6 +127,33 @@ fun HftApp(navController: NavHostController = rememberNavController()) {
             }
         }
     }
+}
+
+@Composable
+private fun PositionForm(navController: NavHostController) {
+    val viewModel: PositionFormViewModel = hiltViewModel()
+    val state by viewModel.state.collectAsState()
+    PositionFormScreen(
+        state = state,
+        actions = PositionFormActions(
+            onQueryChange = viewModel::onQueryChange,
+            onSelect = viewModel::select,
+            onClearSelection = viewModel::clearSelection,
+            onQuantityChange = viewModel::onQuantityChange,
+            onPriceChange = viewModel::onPriceChange,
+            onCurrencyChange = viewModel::onCurrencyChange,
+            onSave = viewModel::save,
+            onDelete = viewModel::delete,
+        ),
+        onBack = { navController.popBackStack() },
+        onDone = {
+            navController.popBackStack()
+            // After editing or deleting from the stock screen, go back past it too: it may show a deleted position.
+            if (navController.currentBackStackEntry?.destination?.hasRoute(StockRoute::class) == true) {
+                navController.popBackStack()
+            }
+        },
+    )
 }
 
 private fun NavHostController.navigateToTab(route: Any) {

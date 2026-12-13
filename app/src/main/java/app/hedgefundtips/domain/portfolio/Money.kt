@@ -4,6 +4,9 @@ import java.math.BigDecimal
 import java.math.MathContext
 import java.math.RoundingMode
 
+/** Yahoo's codes for prices in pence; [Money.normalized] turns them into pounds. Case matters: "GBP" is pounds. */
+val PENCE_CODES = setOf("GBp", "GBX")
+
 /** An exact amount in a currency. Pence codes (GBp, GBX) are converted to pounds by [normalized]. */
 data class Money(val amount: BigDecimal, val currency: String) {
     /** Pence become pounds (divide by 100), so "GBp" 250 is "GBP" 2.50. Other currencies are unchanged. */
@@ -14,7 +17,6 @@ data class Money(val amount: BigDecimal, val currency: String) {
     }
 
     private companion object {
-        val PENCE_CODES = setOf("GBp", "GBX")
         val HUNDRED = BigDecimal(100)
     }
 }
