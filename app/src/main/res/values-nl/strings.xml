@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="placeholder_title">Binnenkort</string>
+  <string name="placeholder_body">Nieuwe Hedge Fund Tips-afleveringen, samengevat in het Nederlands, met wat Tom zei over jouw posities.</string>
+  <string name="not_investment_advice">Samenvattingen van openbare shownotes, voor persoonlijk gebruik. Geen beleggingsadvies.</string>
+  <string name="tab_today">Vandaag</string>
+  <string name="tab_portfolio">Portefeuille</string>
+  <string name="tab_episodes">Afleveringen</string>
+  <string name="screen_episode">Aflevering</string>
+  <string name="screen_stock">Aandeel</string>
+  <string name="add_position">Toevoegen</string>
+  <string name="sentiment_positive">Positief</string>
+  <string name="sentiment_neutral">Neutraal</string>
+  <string name="sentiment_negative">Negatief</string>
+</resources>
