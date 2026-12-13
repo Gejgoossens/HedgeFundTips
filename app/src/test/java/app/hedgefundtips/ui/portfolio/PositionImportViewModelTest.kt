@@ -2,6 +2,7 @@ package app.hedgefundtips.ui.portfolio
 
 import app.hedgefundtips.TestData.position
 import app.hedgefundtips.data.system.TextFileReader
+import app.hedgefundtips.domain.portfolio.PositionType
 import app.hedgefundtips.fakes.TestPositions
 import java.math.BigDecimal
 import kotlinx.coroutines.Dispatchers
@@ -25,9 +26,13 @@ class PositionImportViewModelTest {
     private val files = mapOf(
         "good" to "ticker;quantity;average_price;currency\nAAA;2;10;EUR\nBBB;x;1;EUR\nCCC;1;5,5;USD",
         "wrong" to "symbol;amount\nAAA;1",
+        "minimal" to "ticker;quantity;average_price;currency\nHELD;5;2;EUR",
         "again" to "ticker;exchange;quantity;average_price;currency\nHELD;;3;1;EUR\nNEW;X;1;1;EUR\nNEW;X;2;1;EUR",
     )
-    private val positions = TestPositions(listOf(position(7, "HELD", qty = "1").copy(exchange = "NMS")))
+    private val positions =
+        TestPositions(
+            listOf(position(7, "HELD", PositionType.ETF, qty = "1").copy(exchange = "NMS", name = "Held Fund")),
+        )
     private val vm = PositionImportViewModel(FakeReader(files), positions)
 
     @Before
@@ -50,6 +55,14 @@ class PositionImportViewModelTest {
         assertEquals(ImportOutcome.Imported(2, emptyList()), vm.state.value)
         assertEquals(listOf("HELD" to "NMS", "NEW" to "X"), positions.merged.map { it.ticker to it.exchange })
         assertEquals(BigDecimal("2"), positions.merged[1].quantity)
+    }
+
+    @Test
+    fun aMinimalFileKeepsTheHeldNameAndType() = runTest {
+        vm.import("minimal")
+        val held = positions.merged.single()
+        assertEquals("Held Fund" to PositionType.ETF, held.name to held.type)
+        assertEquals(BigDecimal("5"), held.quantity)
     }
 
     @Test

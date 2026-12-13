@@ -36,11 +36,16 @@ class PositionImportViewModel @Inject constructor(
             outcome.value = if (parsed == null || !parsed.headerOk) {
                 ImportOutcome.Unreadable
             } else {
-                // One position per ticker: a later row wins, and an existing holding keeps its exchange, so a
-                // hand-added position is overwritten instead of doubled.
+                // One position per ticker: a later row wins. A held ticker keeps its exchange (so it is overwritten,
+                // not doubled) and its name and type when the file leaves them out.
                 val held = positions.observePositions().first().associateBy { it.ticker }
-                val incoming = parsed.positions.associateBy { it.ticker }.values.map { position ->
-                    held[position.ticker]?.let { position.copy(exchange = it.exchange) } ?: position
+                val incoming = parsed.rows.associateBy { it.position.ticker }.values.map { row ->
+                    val old = held[row.position.ticker] ?: return@map row.position
+                    row.position.copy(
+                        exchange = old.exchange,
+                        name = if (row.nameGiven) row.position.name else old.name,
+                        type = if (row.typeGiven) row.position.type else old.type,
+                    )
                 }
                 positions.merge(incoming)
                 ImportOutcome.Imported(incoming.size, parsed.skippedLines)

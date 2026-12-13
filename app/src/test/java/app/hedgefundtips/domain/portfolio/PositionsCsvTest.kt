@@ -73,6 +73,23 @@ class PositionsCsvTest {
     }
 
     @Test
+    fun noQuotingExtraCellsAreSkippedAndCommaFilesNeedDecimalPoints() {
+        val result = PositionsCsv.parse(
+            "ticker,name,quantity,average_price,currency\nAAA,\"Demo, Inc\",1,1,EUR\nBBB,B,1,1,5,EUR",
+        )
+        assertEquals(listOf(2, 3), result.skippedLines)
+        val semicolons = PositionsCsv.parse("ticker;quantity;average_price;currency\nCCC;1;1,5;EUR")
+        assertEquals(BigDecimal("1.5"), semicolons.positions.single().averageBuyPrice)
+    }
+
+    @Test
+    fun aMissingNameOrTypeIsMarkedAsNotGiven() {
+        val row = PositionsCsv.parse("ticker;name;type;quantity;average_price;currency\nAAA;;;1;1;EUR").rows.single()
+        assertFalse(row.nameGiven)
+        assertFalse(row.typeGiven)
+    }
+
+    @Test
     fun anUnknownTypeIsSkipped() {
         val result = PositionsCsv.parse("ticker;type;quantity;average_price;currency\nAAA;BOND;1;1;EUR")
         assertEquals(listOf(2), result.skippedLines)
