@@ -204,7 +204,7 @@ class PositionFormViewModelTest {
 
     @Test
     fun addingAnInstrumentThatIsAlreadyHeldShowsAnErrorInsteadOfSaving() = runTest {
-        val existing = position(1, "DEMO").copy(exchange = "NMS")
+        val existing = position(1, "DEMO").copy(exchange = "NYQ") // same ticker, other exchange string
         val positions = FakePositions(listOf(existing))
         val vm = addVm(positions)
         vm.select(demo)

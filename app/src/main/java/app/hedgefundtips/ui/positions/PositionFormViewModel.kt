@@ -110,9 +110,9 @@ class PositionFormViewModel @Inject constructor(
         )
         saving = true
         viewModelScope.launch {
-            // positions has a unique (ticker, exchange): adding one that is already held would fail.
-            val held = positions.observePositions().first()
-                .any { it.ticker == position.ticker && it.exchange == position.exchange && it.id != position.id }
+            // One position per ticker (the Yahoo symbol already names the listing). The stock screen and edit look
+            // positions up by ticker, and the database's unique (ticker, exchange) would refuse most duplicates anyway.
+            val held = positions.observePositions().first().any { it.ticker == position.ticker && it.id != position.id }
             try {
                 if (held) {
                     mutableState.update { it.copy(errors = setOf(PositionInputError.ALREADY_HELD)) }
