@@ -9,11 +9,13 @@ import sys
 import urllib.request
 
 from .feed import FEED_URL, parse_feed
-from .notes import extract_notes
+from .notes import extract_notes, extract_text
 from .store import DataDir, episode_errors
 from .summarize import SummaryError, claude_cli, summarize
 
 MIN_NOTES_CHARS = 20
+# Keeps one run well inside the job timeout; older pending episodes follow on the next runs (or the backfill, #3).
+MAX_PER_RUN = 10
 USER_AGENT = "HedgeFundTips-pipeline (+https://github.com/Gejgoossens/HedgeFundTips)"
 
 
@@ -30,16 +32,17 @@ def notes_for(item, get):
     except OSError as e:
         print(f"  page for episode {item.episode} not readable ({e}); using the feed text")
         notes = ""
-    return notes if len(notes) > 200 else extract_notes(item.description) or notes
+    return notes if len(notes) > 200 else extract_text(item.description) or notes
 
 
-def process(items, data_dir, get=http_get, run=claude_cli, log=print):
+def process(items, data_dir, get=http_get, run=claude_cli, log=print, limit=MAX_PER_RUN):
     """Publishes every item not yet in the index. Returns (published numbers, {number: reason})."""
     store = DataDir(data_dir)
     index = store.load_index()
     known = store.known_numbers(index)
     published, failed = [], {}
-    for item in sorted((i for i in items if i.episode not in known), key=lambda i: i.episode):
+    pending = sorted((i for i in items if i.episode not in known), key=lambda i: i.episode)[-limit:]
+    for item in pending:
         log(f"episode {item.episode}: {item.title}")
         try:
             notes = notes_for(item, get)

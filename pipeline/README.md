@@ -13,7 +13,9 @@ It knows nothing about the owner's portfolio (ADR 0004).
   - `run.py` ties it together: `python -m hft.run <data-dir>`, or `--validate <data-dir>`.
 - `.github/workflows/episodes.yml` runs it daily and on demand, then commits to `data` as `data: episode <n>`.
 
-Behaviour: episodes already in `index.json` are never redone, so re-runs change nothing. An episode whose reply is not
+Behaviour: at most 10 new episodes per run (newest first). Show notes come only from the post content on the page, or the
+feed text; an episode with no usable notes is not sent to Claude. A failed episode is retried on the next daily run (most
+failures are temporary); it fails that run so it is noticed. Episodes already in `index.json` are never redone, so re-runs change nothing. An episode whose reply is not
 valid JSON or fails the schema is not published and makes the run fail; valid episodes from the same run are still
 committed. Without the `CLAUDE_CODE_OAUTH_TOKEN` secret the workflow logs that and succeeds.
 

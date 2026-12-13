@@ -52,9 +52,15 @@ def _clean(text):
 
 
 def extract_notes(html):
-    """Text of the post content if it can be found, otherwise of the whole page, capped at MAX_CHARS."""
+    """Text of the post content only (article / entry-content), capped at MAX_CHARS. Empty when not found:
+    the rest of a page (sidebars, teasers of other episodes) must never be summarised as Tom's words."""
     parser = _TextExtractor()
     parser.feed(html)
-    content = _clean("".join(parser.content_parts))
-    text = content if len(content) > 200 else _clean("".join(parser.body_parts))
-    return text[:MAX_CHARS]
+    return _clean("".join(parser.content_parts))[:MAX_CHARS]
+
+
+def extract_text(html):
+    """All visible text of an HTML fragment, e.g. a feed item's description."""
+    parser = _TextExtractor()
+    parser.feed(html)
+    return _clean("".join(parser.body_parts))[:MAX_CHARS]

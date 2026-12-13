@@ -162,6 +162,13 @@ class ProcessTest(unittest.TestCase):
         self.assertEqual(([], [102]), (published, list(failed)))
         self.assertEqual([], self.prompts)
 
+    def test_page_without_post_content_gives_no_notes(self):
+        self.assertEqual("", extract_notes("<html><body><aside>Other episode teaser</aside></body></html>"))
+
+    def test_at_most_limit_newest_pending_per_run(self):
+        published, _ = process(self.items, self.data, get=self.get, run=self.claude_ok, log=lambda _: None, limit=1)
+        self.assertEqual([102], published)
+
     def test_unreadable_page_falls_back_to_feed_text(self):
         def broken_get(url):
             raise OSError("404")

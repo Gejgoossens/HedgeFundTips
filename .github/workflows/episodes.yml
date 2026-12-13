@@ -58,6 +58,7 @@ jobs:
       - if: env.HAS_TOKEN == 'true'
         name: Summarise new episodes
         id: run
+        timeout-minutes: 30
         env:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           PYTHONPATH: pipeline
@@ -66,7 +67,8 @@ jobs:
           python -m hft.run data
           echo "code=$?" >> "$GITHUB_OUTPUT"
 
-      - if: env.HAS_TOKEN == 'true'
+      # Runs even if the summarise step timed out: index.json is saved after every episode, so what is there is valid.
+      - if: always() && env.HAS_TOKEN == 'true'
         name: Commit valid episodes to the data branch
         run: |
           cd data
