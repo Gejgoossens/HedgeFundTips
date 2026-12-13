@@ -8,11 +8,14 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
+import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.navigation.NavDestination.Companion.hasRoute
 import androidx.navigation.NavGraph.Companion.findStartDestination
 import androidx.navigation.NavHostController
@@ -20,13 +23,20 @@ import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
+import androidx.navigation.navDeepLink
 import androidx.navigation.toRoute
 import app.hedgefundtips.R
 import app.hedgefundtips.ui.components.AddButton
 import app.hedgefundtips.ui.components.PillNavigationBar
 import app.hedgefundtips.ui.components.PillTab
+import app.hedgefundtips.ui.episodes.EpisodeScreen
+import app.hedgefundtips.ui.episodes.EpisodeViewModel
+import app.hedgefundtips.ui.episodes.EpisodesScreen
+import app.hedgefundtips.ui.episodes.EpisodesViewModel
 import app.hedgefundtips.ui.placeholder.PlaceholderScreen
 import app.hedgefundtips.ui.theme.HftBrushes
+import app.hedgefundtips.ui.today.TodayScreen
+import app.hedgefundtips.ui.today.TodayViewModel
 import kotlin.reflect.KClass
 
 private data class TopLevel(val route: Any, val routeClass: KClass<*>, val label: Int)
@@ -47,12 +57,34 @@ fun HftApp(navController: NavHostController = rememberNavController()) {
 
     Box(Modifier.fillMaxSize().background(HftBrushes.Background)) {
         NavHost(navController, startDestination = TodayRoute) {
-            composable<TodayRoute> { PlaceholderScreen(stringResource(R.string.tab_today)) }
+            composable<TodayRoute> {
+                val viewModel: TodayViewModel = hiltViewModel()
+                val state by viewModel.state.collectAsState()
+                TodayScreen(
+                    state = state,
+                    onSelectRange = viewModel::selectRange,
+                    onOpenEpisode = { navController.navigate(EpisodeRoute(it)) },
+                    onAddPosition = { navController.navigate(AddRoute) },
+                    onOpenStock = { navController.navigate(StockRoute(it)) },
+                )
+            }
             composable<PortfolioRoute> { PlaceholderScreen(stringResource(R.string.tab_portfolio)) }
-            composable<EpisodesRoute> { PlaceholderScreen(stringResource(R.string.tab_episodes)) }
-            composable<EpisodeRoute> {
-                val route = it.toRoute<EpisodeRoute>()
-                PlaceholderScreen(stringResource(R.string.screen_episode), detail = "#${route.number}")
+            composable<EpisodesRoute> {
+                val viewModel: EpisodesViewModel = hiltViewModel()
+                val rows by viewModel.rows.collectAsState()
+                EpisodesScreen(rows, onOpenEpisode = { navController.navigate(EpisodeRoute(it)) })
+            }
+            composable<EpisodeRoute>(
+                deepLinks = listOf(navDeepLink<EpisodeRoute>(basePath = EPISODE_DEEP_LINK_BASE)),
+            ) {
+                val viewModel: EpisodeViewModel = hiltViewModel()
+                val state by viewModel.state.collectAsState()
+                val uriHandler = LocalUriHandler.current
+                EpisodeScreen(
+                    state = state,
+                    onBack = { if (!navController.popBackStack()) navController.navigate(TodayRoute) },
+                    onOpenLink = { uriHandler.openUri(it) },
+                )
             }
             composable<StockRoute> {
                 val route = it.toRoute<StockRoute>()

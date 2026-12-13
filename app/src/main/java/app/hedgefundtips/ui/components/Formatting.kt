@@ -2,6 +2,9 @@ package app.hedgefundtips.ui.components
 
 import java.math.BigDecimal
 import java.math.RoundingMode
+import java.text.DecimalFormat
+import java.text.DecimalFormatSymbols
+import java.util.Locale
 
 private const val MINUS = '−'
 
@@ -25,3 +28,24 @@ fun directionOf(value: BigDecimal, decimals: Int = 2): Direction =
         -1 -> Direction.Down
         else -> Direction.Flat
     }
+
+private val DUTCH_SYMBOLS = DecimalFormatSymbols(Locale.forLanguageTag("nl-NL"))
+
+/** Euro amount in Dutch formatting, as in the spec: "€ 48.210,40". */
+fun formatEur(value: BigDecimal): String {
+    val format = DecimalFormat("#,##0.00", DUTCH_SYMBOLS)
+    val rounded = value.setScale(2, RoundingMode.HALF_UP)
+    val sign = if (rounded.signum() < 0) MINUS.toString() else ""
+    return "€ $sign" + format.format(rounded.abs())
+}
+
+/** Signed euro change: "+€ 12,30", "−€ 4,00". */
+fun formatEurSigned(value: BigDecimal): String {
+    val rounded = value.setScale(2, RoundingMode.HALF_UP)
+    val sign = when (rounded.signum()) {
+        1 -> "+"
+        -1 -> MINUS.toString()
+        else -> ""
+    }
+    return sign + formatEur(rounded.abs())
+}
