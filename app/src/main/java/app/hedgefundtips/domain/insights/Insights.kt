@@ -65,16 +65,18 @@ object Insights {
             touched.takeIf { it.isNotEmpty() }?.let { SectorTouch(signal, it) }
         }
 
-    /** Every episode that mentioned [ticker], newest first, each with its view change. */
+    /** Every episode that mentioned [ticker], newest first, each with its view change. One pass over the history. */
     fun mentionsOf(ticker: String, history: List<Episode>): List<MentionInEpisode> {
         val key = SymbolMatcher.key(ticker)
-        return history.sortedByDescending { it.number }.mapNotNull { episode ->
-            val mention = firstMentions(episode).firstOrNull { SymbolMatcher.key(it.ticker) == key }
-            mention?.let {
-                val change = viewChanges(episode, history).first { c -> SymbolMatcher.key(c.ticker) == key }
-                MentionInEpisode(episode.number, episode.date, it, change)
+        var previous: PreviousMention? = null
+        val oldestFirst = history.sortedBy { it.number }.mapNotNull { episode ->
+            firstMentions(episode).firstOrNull { SymbolMatcher.key(it.ticker) == key }?.let { mention ->
+                val change = ViewChange(mention.ticker, mention.sentiment, previous)
+                previous = PreviousMention(episode.number, episode.date, mention.sentiment)
+                MentionInEpisode(episode.number, episode.date, mention, change)
             }
         }
+        return oldestFirst.reversed()
     }
 
     private fun firstMentions(episode: Episode): List<TickerMention> =

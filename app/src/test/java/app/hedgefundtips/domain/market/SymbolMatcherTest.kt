@@ -38,4 +38,13 @@ class SymbolMatcherTest {
     fun barePeriodIsKept() {
         assertEquals(".AS", SymbolMatcher.key(".AS"))
     }
+
+    @Test
+    fun singleLetterExchangesAreDroppedButPreferredSharesAreKept() {
+        // Pinned on purpose: London is common for the owner; a class-L share is not.
+        assertTrue(SymbolMatcher.matches("SHEL.L", "SHEL"))
+        assertTrue(SymbolMatcher.matches("SAP.F", "SAP"))
+        assertEquals("XYZ.PR", SymbolMatcher.key("XYZ-PR"))
+        assertFalse(SymbolMatcher.matches("XYZ.PR", "XYZ"))
+    }
 }
