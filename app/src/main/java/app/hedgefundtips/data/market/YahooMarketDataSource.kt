@@ -76,13 +76,13 @@ class YahooMarketDataSource @Inject constructor(
 
     private suspend fun quote(symbol: String): MarketQuote {
         val meta = chartResult(symbol, "1d", "1d").meta
-        val price = meta.regularMarketPrice ?: throw MarketDataException("No price for $symbol")
+        val price = meta.regularMarketPrice.orFail("price", symbol)
         return MarketQuote(
             symbol = symbol,
             price = price,
             previousClose = meta.previousClose ?: meta.chartPreviousClose,
-            currency = meta.currency ?: throw MarketDataException("No currency for $symbol"),
-            time = Instant.ofEpochSecond(meta.regularMarketTime ?: 0),
+            currency = meta.currency.orFail("currency", symbol),
+            time = Instant.ofEpochSecond(meta.regularMarketTime.orFail("time", symbol)),
         )
     }
 
@@ -100,7 +100,12 @@ class YahooMarketDataSource @Inject constructor(
         val request = Request.Builder().url(url).header("User-Agent", USER_AGENT).build()
         try {
             client.newCall(request).execute().use { response ->
-                if (response.code == HTTP_TOO_MANY_REQUESTS) throw MarketDataException(RATE_LIMITED)
+                if (response.code == HTTP_TOO_MANY_REQUESTS) {
+                    throw MarketDataException(
+                        "Rate limited by Yahoo",
+                        rateLimited = true,
+                    )
+                }
                 if (!response.isSuccessful) throw MarketDataException("HTTP ${response.code} from Yahoo")
                 YahooJson.decodeFromString(strategy, response.body?.string().orEmpty())
             }
@@ -118,7 +123,6 @@ class YahooMarketDataSource @Inject constructor(
         const val YAHOO_BASE_URL_NAME = "yahooBaseUrl"
         private const val USER_AGENT = "Mozilla/5.0 (Linux; Android 15) HedgeFundTips"
         private const val HTTP_TOO_MANY_REQUESTS = 429
-        internal const val RATE_LIMITED = "Rate limited by Yahoo"
     }
 }
 
@@ -140,4 +144,5 @@ private fun SearchQuoteDto.toInstrument(): Instrument? {
     return Instrument(symbol, longname ?: shortname ?: symbol, exchDisp ?: exchange.orEmpty(), type)
 }
 
-private val MarketDataException.rateLimited get() = message == YahooMarketDataSource.RATE_LIMITED
+private fun <T : Any> T?.orFail(what: String, symbol: String): T =
+    this ?: throw MarketDataException("No $what for $symbol")

@@ -82,14 +82,16 @@ class CachedMarketRepository @Inject constructor(
             .toMap().toMutableMap()
         val stale = wanted.filter { forceRefresh || isStale(cached[it]?.second, policy.fxMaxAge, now) }
         val failed = mutableListOf<String>()
-        val fresh = stale.mapNotNull { currency ->
+        val fresh = mutableListOf<Pair<String, BigDecimal>>()
+        for (currency in stale) {
             try {
-                currency to source.fxRate(currency, EUR).rate
-            } catch (ignored: MarketDataException) {
+                fresh += currency to source.fxRate(currency, EUR).rate
+            } catch (e: MarketDataException) {
                 failed += currency
-                null
+                if (e.rateLimited) break // keep cached rates for the rest
             }
         }
+        failed += stale.drop(fresh.size + failed.size)
         if (fresh.isNotEmpty()) {
             dao.upsertFx(fresh.map { (c, rate) -> FxCacheEntity(c, rate.toPlainString(), now.toEpochMilli()) })
         }

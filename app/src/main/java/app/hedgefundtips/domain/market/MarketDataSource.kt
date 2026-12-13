@@ -18,7 +18,12 @@ interface MarketDataSource {
     suspend fun fxRate(from: String, to: String): FxQuote
 }
 
-class MarketDataException(message: String, cause: Throwable? = null) : Exception(message, cause)
+/** [rateLimited]: the source asked us to slow down; callers should stop asking for now. */
+class MarketDataException(
+    message: String,
+    cause: Throwable? = null,
+    val rateLimited: Boolean = false,
+) : Exception(message, cause)
 
 enum class InstrumentType { STOCK, ETF, OTHER }
 
