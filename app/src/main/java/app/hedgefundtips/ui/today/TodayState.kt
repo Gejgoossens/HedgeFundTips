@@ -8,6 +8,7 @@ import app.hedgefundtips.domain.portfolio.Position
 import app.hedgefundtips.domain.portfolio.PositionResult
 import app.hedgefundtips.domain.portfolio.PositionType
 import app.hedgefundtips.ui.components.ChartRange
+import app.hedgefundtips.ui.components.HoldingRow
 import java.math.BigDecimal
 import java.time.Instant
 import java.time.LocalDate
@@ -21,17 +22,6 @@ data class LatestEpisodeCard(
     val date: LocalDate,
     val title: String,
     val mentionedTickers: List<String>,
-)
-
-/** One holding on Today. Amounts in EUR; null when there is no price. */
-data class HoldingRow(
-    val id: Long,
-    val ticker: String,
-    val name: String,
-    val value: BigDecimal?,
-    val dayChange: BigDecimal?,
-    val returnPercent: BigDecimal?,
-    val mentionedByTom: Boolean,
 )
 
 data class TodayUiState(

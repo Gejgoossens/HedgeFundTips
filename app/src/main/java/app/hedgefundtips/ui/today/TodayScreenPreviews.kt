@@ -3,6 +3,7 @@ package app.hedgefundtips.ui.today
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.tooling.preview.Preview
 import app.hedgefundtips.domain.portfolio.PortfolioTotals
+import app.hedgefundtips.ui.components.HoldingRow
 import app.hedgefundtips.ui.theme.HedgeFundTipsTheme
 import java.math.BigDecimal
 import java.time.LocalDate

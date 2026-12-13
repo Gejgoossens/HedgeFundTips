@@ -74,4 +74,5 @@
   <string name="settings">Instellingen</string>
   <string name="settings_headwind_title">Tegenwind-meldingen</string>
   <string name="settings_headwind_body">Een aparte melding als een nieuwe aflevering negatief is over iets dat je bezit, of over de sector ervan.</string>
+  <string name="filter_all">Alles</string>
 </resources>
