@@ -153,6 +153,15 @@ class ProcessTest(unittest.TestCase):
         self.assertNotIn("theme", stored["tickers"][0])
         self.assertNotIn("horizon", stored["sectors"][0])
 
+    def test_episode_without_show_notes_is_not_sent_to_claude(self):
+        def broken_get(url):
+            raise OSError("404")
+
+        items = [i for i in self.items if i.episode == 102]  # feed text "Short text for 102." is too short
+        published, failed = process(items, self.data, get=broken_get, run=self.claude_ok, log=lambda _: None)
+        self.assertEqual(([], [102]), (published, list(failed)))
+        self.assertEqual([], self.prompts)
+
     def test_unreadable_page_falls_back_to_feed_text(self):
         def broken_get(url):
             raise OSError("404")

@@ -13,6 +13,7 @@ from .notes import extract_notes
 from .store import DataDir, episode_errors
 from .summarize import SummaryError, claude_cli, summarize
 
+MIN_NOTES_CHARS = 20
 USER_AGENT = "HedgeFundTips-pipeline (+https://github.com/Gejgoossens/HedgeFundTips)"
 
 
@@ -41,7 +42,11 @@ def process(items, data_dir, get=http_get, run=claude_cli, log=print):
     for item in sorted((i for i in items if i.episode not in known), key=lambda i: i.episode):
         log(f"episode {item.episode}: {item.title}")
         try:
-            data = summarize(item, notes_for(item, get), run=run)
+            notes = notes_for(item, get)
+            if len(notes) < MIN_NOTES_CHARS:
+                # Nothing to summarise: never let the model fill the gap under Tom's name.
+                raise SummaryError(f"no usable show notes ({len(notes)} characters)")
+            data = summarize(item, notes, run=run)
         except (SummaryError, OSError, ValueError, subprocess.SubprocessError) as e:
             failed[item.episode] = str(e)
             log(f"  failed: {e}")
