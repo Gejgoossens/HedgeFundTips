@@ -14,7 +14,23 @@ When Tom Hayes publishes a new videocast episode on hedgefundtips.com, get a pus
 6. Per position: current price, day change, price chart (1D / 1W / 1M / 1Y / Max), key stats (market cap, P/E, dividend, 52-week range, next earnings) and recent news.
 7. Add positions by hand (search by ticker or name) or import them from a file (broker export, PDF or screenshot).
 
-Only notify when there is a new episode. No weekly "nothing new" message.
+Only notify when there is a new episode. No weekly "nothing new" message (price and earnings alerts below are separate, opt-in notifications).
+
+### Extra features (chosen 2026-12-13)
+
+Around Tom:
+- **Track record**: for every ticker he mentions, the price on the episode date versus now, and a hit rate over time.
+- **Watchlist**: follow his new ideas with one tap, separate from the portfolio, showing performance since the mention.
+- **Headwind alert**: a distinct notification when he is negative on something I hold (or on its sector).
+- **Ask Claude**: ask questions about an episode or what it means for my positions. Explanation only, never buy/sell advice. Uses the Claude API from the app, as PhoNoMo does (`data/claude/`).
+
+Around the portfolio and app:
+- **ETF look-through**: what is inside each ETF, overlap with my single stocks, and breakdown by sector, country and currency.
+- **Earnings and dividend calendar**: notification the day before a holding reports.
+- **Price alert**: notification when a position moves more than a chosen % in a day.
+- **Home screen widget** (Glance, as in PhoNoMo) with portfolio value and latest episode, plus a **hide amounts** toggle.
+
+Out of scope: broker API connections, buy/sell signals, per-transaction history (quantity + average price is enough for now).
 
 ## Decisions
 
@@ -27,11 +43,15 @@ Only notify when there is a new episode. No weekly "nothing new" message.
 | Data | Workflow commits `data/episodes/<n>.json` and `data/index.json` to this public repo | App fetches raw files without a token |
 | Privacy | Holdings live **only on the phone** (editable in the app). Cloud data covers every ticker mentioned; the app filters | Portfolio never leaves the device, repo can stay public |
 | Notifications | WorkManager polls `index.json` (about twice a day) and shows a local notification | No push server or Firebase |
-| History | First run backfills the last ~8 episodes | "View changed" works from day one |
+| History | One-time backfill of about two years of episodes (~100, from about #270 to now). The RSS feed only holds recent items, so the backfill fetches episode pages by number (`...-videocast-episode-<n>/`), skips missing numbers, and runs in batches of ~10 per workflow run until done. Can be extended further back later | Track record and "view changed" need a long history; batching keeps each run small and restartable |
 | Market data | Yahoo Finance (unofficial endpoints) for quotes, charts, key stats and news, called from the app behind a `MarketDataSource` interface | Free, no account, covers Euronext stocks and European ETFs. Unofficial, so it may break: the interface keeps a second source (e.g. Finnhub) a small swap |
 | Market data privacy | Only tickers are sent to Yahoo, never quantities or values. Prices cached in Room; refreshed on open and by the background job | Same privacy line as the holdings |
 | Portfolio | Positions (ticker, exchange, type stock/ETF, quantity, average price, currency) stored in Room on the phone. Values shown in EUR, converted with Yahoo FX rates | One currency for totals |
 | Import | CSV import with column mapping (broker TBD: Saxo or Bux), plus manual entry. PDF/screenshot import via the Claude API is a later, optional step | CSV is reliable and offline; image parsing needs the network and a key |
+| Track record | Uses the episode date from the episode JSON and the price history from `MarketDataSource`; computed on the phone | No extra cloud work |
+| ETF look-through | Start with Yahoo's top holdings and sector/country weights per ETF. Full holdings lists (issuer CSVs, e.g. iShares/Vanguard) only if top holdings turn out too thin | Yahoo gives top ~10 holdings only; full lists differ per issuer |
+| Ask Claude | Claude API called from the phone with a key stored on the device (same approach as PhoNoMo, ADR 0006). The prompt gets the episode JSON and, only when I ask, my positions. System prompt forbids buy/sell advice | Portfolio still leaves the phone only on an explicit question |
+| Alerts | Earnings, price and headwind alerts each have an on/off switch and run in the existing WorkManager job | One background job, no server |
 
 ## Episode JSON (draft)
 
@@ -53,18 +73,28 @@ Only notify when there is a new episode. No weekly "nothing new" message.
 
 ## Build order (each becomes one or more issues)
 
+**Phase 1: core (first version on the phone)**
 1. Repo scaffold copied from PhoNoMo: Gradle setup, CLAUDE.md, `.claude/agents`, issue templates, CI, preview and release workflows.
-2. Data pipeline: Actions workflow + prompt + JSON schema validation + backfill.
+2. Data pipeline: Actions workflow + prompt + JSON schema validation + two-year backfill in batches.
 3. App data layer: fetch index, store episodes in Room, WorkManager job, notification.
 4. Portfolio: positions in Room, manual add/edit, CSV import.
 5. Market data: `MarketDataSource` + Yahoo implementation (quotes, chart, stats, news, FX), caching.
 6. Screens from the mockups: Today, Stock detail, Portfolio, Add/Import, Episodes.
-7. "View changed" and sector-signal logic (domain, unit tested).
+7. "View changed", sector signals and headwind alert (domain, unit tested).
+
+**Phase 2: Tom insights**
+8. Track record and watchlist.
+9. Ask Claude.
+
+**Phase 3: portfolio depth and comfort**
+10. ETF look-through.
+11. Earnings/dividend calendar and price alerts.
+12. Widget and hide amounts.
 
 ## Design
 
 Mockups (private canvas): https://claude.ai/artifact/SvcwqQ1vHJb48wcYHxK6Uw
-Version 2 (current): clean with some colour. Warm off-white ground, white cards, Inter. Navy hero card for the portfolio value, indigo accent for Tom's views and episodes, teal for ETFs, green/orange for up/down. Bottom navigation: Today, Portfolio, Episodes. Not final yet.
+Version 3 (current direction, under review): playful but clean. Orange header block, white cards with a 2px black border and a hard offset shadow, coloured tiles (orange, purple, teal), soft blue-to-peach background, dark card with orange outline and a blue-to-orange gradient button for the new episode, chart line in a blue-to-orange gradient, Poppins. Floating pill navigation (Today, Portfolio, Episodes) plus an orange add button. Version 2 (calmer, Inter, navy and indigo) is kept on the canvas for comparison.
 
 ## One-time setup
 
