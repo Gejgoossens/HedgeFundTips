@@ -171,6 +171,26 @@ class PositionFormViewModelTest {
     }
 
     @Test
+    fun addingAnInstrumentThatIsAlreadyHeldShowsAnErrorInsteadOfSaving() = runTest {
+        val existing = position(1, "DEMO").copy(exchange = "NMS")
+        val positions = FakePositions(listOf(existing))
+        val vm = addVm(positions)
+        vm.select(demo)
+        vm.onQuantityChange("1")
+        vm.onPriceChange("2")
+        vm.save()
+        assertEquals(setOf(PositionInputError.ALREADY_HELD), vm.state.value.errors)
+        assertFalse(vm.state.value.done)
+        assertEquals(listOf(existing), positions.flow.value)
+
+        vm.clearSelection()
+        vm.select(demoEtf)
+        vm.save()
+        assertTrue(vm.state.value.done)
+        assertEquals(2, positions.flow.value.size)
+    }
+
+    @Test
     fun editLoadsUpdatesAndDeletes() = runTest {
         val positions = FakePositions(listOf(position(7, "DEMO", qty = "3")))
         val vm = PositionFormViewModel(

@@ -62,4 +62,5 @@
   <string name="position_error_quantity">Vul een aantal boven 0 in, bijvoorbeeld 12,5.</string>
   <string name="position_error_price">Vul een prijs van 0 of meer in, bijvoorbeeld 48,20.</string>
   <string name="position_error_currency">Gebruik een code van drie letters, zoals EUR of USD.</string>
+  <string name="position_error_already_held">Deze staat al in je portefeuille. Bewerk hem via het aandelenscherm.</string>
 </resources>

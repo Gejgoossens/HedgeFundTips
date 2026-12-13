@@ -1,5 +1,6 @@
 package app.hedgefundtips.ui.positions
 
+import android.database.SQLException
 import androidx.lifecycle.SavedStateHandle
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
@@ -108,8 +109,20 @@ class PositionFormViewModel @Inject constructor(
         )
         saving = true
         viewModelScope.launch {
-            if (editing == null) positions.add(position) else positions.update(position)
-            mutableState.update { it.copy(errors = emptySet(), done = true) }
+            // positions has a unique (ticker, exchange): adding one that is already held would fail.
+            val held = positions.observePositions().first()
+                .any { it.ticker == position.ticker && it.exchange == position.exchange && it.id != position.id }
+            if (held) {
+                mutableState.update { it.copy(errors = setOf(PositionInputError.ALREADY_HELD)) }
+            } else {
+                try {
+                    if (editing == null) positions.add(position) else positions.update(position)
+                    mutableState.update { it.copy(errors = emptySet(), done = true) }
+                } catch (ignored: SQLException) {
+                    mutableState.update { it.copy(errors = setOf(PositionInputError.ALREADY_HELD)) }
+                }
+            }
+            saving = false
         }
     }
 
