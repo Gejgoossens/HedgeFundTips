@@ -7,11 +7,10 @@ import app.hedgefundtips.domain.episodes.EpisodeRepository
 import app.hedgefundtips.domain.market.ChartRange as MarketRange
 import app.hedgefundtips.domain.market.MarketRepository
 import app.hedgefundtips.domain.portfolio.PortfolioHistory
-import app.hedgefundtips.domain.portfolio.PortfolioMaths
 import app.hedgefundtips.domain.portfolio.Position
 import app.hedgefundtips.domain.portfolio.PricePoint
-import app.hedgefundtips.domain.portfolio.Quote
 import app.hedgefundtips.ui.components.ChartRange
+import app.hedgefundtips.ui.portfolio.loadPortfolio
 import dagger.hilt.android.lifecycle.HiltViewModel
 import java.time.Clock
 import java.time.LocalDateTime
@@ -66,22 +65,14 @@ class TodayViewModel @Inject constructor(
             snapshot.value = MarketSnapshot()
             return
         }
-        // Only tickers go out (ADR 0004).
-        val quotes = market.quotes(positions.map { it.ticker })
-        val currencies = positions.map { it.currency }.toSet() + quotes.value.values.map { it.currency }
-        val fx = market.eurRates(currencies)
-        val portfolio = PortfolioMaths.portfolio(
-            positions,
-            quotes.value.mapValues { (_, q) -> Quote(q.price, q.previousClose, q.currency) },
-            fx.value,
-        )
-        snapshot.value = MarketSnapshot(portfolio, quotes.fetchedAt, quotes.error ?: fx.error)
+        val loaded = loadPortfolio(market, positions)
+        snapshot.value = loaded.snapshot
         val series = positions.map { it.ticker }.distinct().mapNotNull { ticker ->
             market.chart(ticker, range.toMarket()).value?.let { s ->
                 ticker to (s.currency to s.points.map { PricePoint(it.time, it.close) })
             }
         }.toMap()
-        val history = PortfolioHistory.values(positions, series, fx.value)
+        val history = PortfolioHistory.values(positions, series, loaded.fx)
         snapshot.value = snapshot.value.copy(chart = history.map { it.second })
     }
 

@@ -94,7 +94,7 @@ Floating pill navigation with three tabs (Today, Portfolio, Episodes) plus an or
 - **Today**: orange header block with greeting, total value, today's change and total return; three coloured tiles (mentioned by Tom, stocks, ETFs); portfolio value chart with range chips; the dark "new episode" card with title, short line and a gradient "Read summary" button; list of holdings (badge when Tom mentioned it).
 - **Episode**: title, date, link to the show notes, summary points, holdings mentioned (sentiment + note), view changes, sector signals, new ideas, and the "not investment advice" line.
 - **Episodes**: list of episodes, newest first.
-- **Portfolio**: holdings with value, day change and return; totals.
+- **Portfolio**: totals in EUR (value, day change, return) with the prices' "as of" time, then holdings split into Stocks and ETFs (filter chips All / Stocks / ETFs), largest value first, each with ticker, name, value, day change and return. Pull down to refresh prices now, whatever the cache age; offline it keeps the cached prices and says some could not be refreshed. Nothing is hidden yet (hide-amounts is phase 3).
 - **Stock detail**: price, day change, chart with ranges, key stats, what Tom said over time, news.
 - **Add / Import**: search and manual entry; Saxo import with mapping and preview.
 
