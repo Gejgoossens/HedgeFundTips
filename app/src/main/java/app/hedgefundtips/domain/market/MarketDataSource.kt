@@ -65,6 +65,8 @@ data class FxQuote(val from: String, val to: String, val rate: BigDecimal, val t
 /**
  * [dividendYield] is a fraction (0.0123 = 1.23 %). [currency] is the currency of [marketCap], [low52] and [high52].
  * [sector] and [industry] are the source's own names; see [Sectors] for the names the pipeline uses.
+ * [nextEarnings] is the earliest earnings date the source lists; right after a report it can be in the past,
+ * so screens compare it with the clock and hide a past date.
  */
 data class KeyStats(
     val symbol: String,
