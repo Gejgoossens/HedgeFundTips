@@ -12,6 +12,12 @@ data object PortfolioRoute
 @Serializable
 data object EpisodesRoute
 
+/**
+ * Deep link into an episode, e.g. from the new-episode notification (#5):
+ * an intent to MainActivity with data `hedgefundtips://episode/<number>`.
+ */
+const val EPISODE_DEEP_LINK_BASE = "hedgefundtips://episode"
+
 @Serializable
 data class EpisodeRoute(val number: Int)
 
