@@ -13,6 +13,7 @@ data class PositionInputResult(val amounts: PositionAmounts?, val errors: Set<Po
 
 private val PLAIN_NUMBER = Regex("""\d+(\.\d+)?""")
 private val CURRENCY_CODE = Regex("[A-Za-z]{3}")
+private val DUTCH_COMMA = Regex("""\d+,\d+|\d{1,3}(\.\d{3})+,\d+""")
 private val AMBIGUOUS_DOT = Regex("""[1-9]\d{0,2}(\.\d{3})+""") // a leading 0 is never a thousands group
 
 /**
@@ -22,11 +23,11 @@ private val AMBIGUOUS_DOT = Regex("""[1-9]\d{0,2}(\.\d{3})+""") // a leading 0 i
  */
 fun parseAmount(text: String): BigDecimal? {
     val compact = text.filterNot { it.isWhitespace() || it == '\u00A0' }
-    // Refuse what can't be read safely rather than guess: English formatting ("1,234.56"), or a lone dot followed
-    // by exactly three digits ("1.000"), which a Dutch owner may mean as a thousand.
-    val englishFormat = ',' in compact && compact.lastIndexOf('.') > compact.indexOf(',')
+    // Refuse what can't be read safely rather than guess: a comma form whose dots are not real thousands groups
+    // ("1.5,3", "1,234.56"), or a lone dot followed by exactly three digits ("1.000"), which may mean a thousand.
+    val badComma = ',' in compact && !DUTCH_COMMA.matches(compact)
     val thousandsDot = ',' !in compact && AMBIGUOUS_DOT.matches(compact)
-    if (englishFormat || thousandsDot) return null
+    if (badComma || thousandsDot) return null
     val plain = if (',' in compact) compact.replace(".", "").replace(',', '.') else compact
     return if (PLAIN_NUMBER.matches(plain)) BigDecimal(plain) else null
 }

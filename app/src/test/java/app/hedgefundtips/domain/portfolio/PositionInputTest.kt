@@ -15,12 +15,17 @@ class PositionInputTest {
         assertEquals(BigDecimal("1.25"), parseAmount("1.25"))
         assertEquals(BigDecimal("1.2345"), parseAmount("1.2345"))
         assertEquals(BigDecimal("0.125"), parseAmount("0.125"))
-        assertEquals(BigDecimal("1000"), parseAmount("1.000,00"))
+        assertEquals(BigDecimal("1000.00"), parseAmount("1.000,00"))
+        assertEquals(BigDecimal("1234567.8"), parseAmount("1.234.567,8"))
     }
 
     @Test
     fun rejectsNegativesExponentsAndText() {
-        listOf("", "-1", "1e5", "abc", "1,2,3", ",5", "1,234.56", "1.000", "12.500.000").forEach {
+        val refused = listOf(
+            "", "-1", "1e5", "abc", "1,2,3", ",5",
+            "1,234.56", "1.000", "12.500.000", "1.5,3", "1.2.3,4", "1234.567,8",
+        )
+        refused.forEach {
             assertNull(it, parseAmount(it))
         }
     }
