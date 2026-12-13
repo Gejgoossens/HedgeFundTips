@@ -62,17 +62,14 @@ class PositionFormViewModel @Inject constructor(
     fun select(instrument: Instrument) {
         mutableState.update { it.copy(selected = instrument, results = emptyList(), errors = emptySet()) }
         viewModelScope.launch {
-            // The quote tells the trading currency; the owner can still change it.
+            // The quote tells the trading currency; the owner can still change it. A late answer for an
+            // instrument that is no longer selected must not fill the form.
             val currency = market.quotes(listOf(instrument.symbol)).value[instrument.symbol]?.currency
-            if (currency != null) {
-                mutableState.update {
-                    if (it.currency.isBlank()) {
-                        it.copy(
-                            currency = currency,
-                        )
-                    } else {
-                        it
-                    }
+            mutableState.update {
+                if (currency != null && it.selected == instrument && it.currency.isBlank()) {
+                    it.copy(currency = currency)
+                } else {
+                    it
                 }
             }
         }

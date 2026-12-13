@@ -17,6 +17,7 @@ import app.hedgefundtips.domain.portfolio.PositionType
 import java.io.IOException
 import java.math.BigDecimal
 import java.time.Instant
+import kotlinx.coroutines.CompletableDeferred
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.flow.Flow
@@ -57,7 +58,11 @@ private class FakePositions(list: List<Position> = emptyList()) : PositionReposi
     override suspend fun merge(positions: List<Position>) = error("unused")
 }
 
-private class FakeMarket(private val searchResult: Result<List<Instrument>>) : MarketRepository {
+private class FakeMarket(
+    private val searchResult: Result<List<Instrument>>,
+    private val currencies: Map<String, String> = emptyMap(),
+    private val gates: Map<String, CompletableDeferred<Unit>> = emptyMap(),
+) : MarketRepository {
     val searches = mutableListOf<String>()
     val quoted = mutableListOf<List<String>>()
 
@@ -68,7 +73,10 @@ private class FakeMarket(private val searchResult: Result<List<Instrument>>) : M
 
     override suspend fun quotes(symbols: List<String>, forceRefresh: Boolean): Cached<Map<String, MarketQuote>> {
         quoted += symbols
-        val quotes = symbols.associateWith { MarketQuote(it, BigDecimal("10"), null, "USD", Instant.EPOCH) }
+        symbols.forEach { gates[it]?.await() }
+        val quotes = symbols.associateWith {
+            MarketQuote(it, BigDecimal("10"), null, currencies[it] ?: "USD", Instant.EPOCH)
+        }
         return Cached(quotes, Instant.EPOCH)
     }
 
@@ -130,6 +138,25 @@ class PositionFormViewModelTest {
         assertEquals(demo, vm.state.value.selected)
         assertEquals("USD", vm.state.value.currency)
         assertEquals(listOf(listOf("DEMO")), market.quoted)
+    }
+
+    @Test
+    fun aLateQuoteForAnInstrumentNoLongerSelectedIsIgnored() = runTest {
+        val slowA = CompletableDeferred<Unit>()
+        val market = FakeMarket(
+            Result.success(emptyList()),
+            currencies = mapOf("DEMO" to "GBp", "DEMF.AS" to "EUR"),
+            gates = mapOf("DEMO" to slowA),
+        )
+        val vm = addVm(market = market)
+        vm.select(demo)
+        vm.clearSelection()
+        vm.select(demoEtf)
+        assertEquals("EUR", vm.state.value.currency)
+
+        slowA.complete(Unit)
+        assertEquals("EUR", vm.state.value.currency)
+        assertEquals(demoEtf, vm.state.value.selected)
     }
 
     @Test
