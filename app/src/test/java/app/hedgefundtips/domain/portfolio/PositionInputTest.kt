@@ -12,11 +12,16 @@ class PositionInputTest {
         assertEquals(BigDecimal("12.5"), parseAmount(" 12.5 "))
         assertEquals(BigDecimal("1234.56"), parseAmount("1.234,56"))
         assertEquals(BigDecimal("7"), parseAmount("7"))
+        assertEquals(BigDecimal("1.25"), parseAmount("1.25"))
+        assertEquals(BigDecimal("1.2345"), parseAmount("1.2345"))
+        assertEquals(BigDecimal("1000"), parseAmount("1.000,00"))
     }
 
     @Test
     fun rejectsNegativesExponentsAndText() {
-        listOf("", "-1", "1e5", "abc", "1,2,3", ",5", "1,234.56").forEach { assertNull(it, parseAmount(it)) }
+        listOf("", "-1", "1e5", "abc", "1,2,3", ",5", "1,234.56", "1.000", "12.500.000").forEach {
+            assertNull(it, parseAmount(it))
+        }
     }
 
     @Test

@@ -163,11 +163,12 @@ private fun LazyListScope.formItems(
             )
             OutlinedTextField(
                 value = state.currency,
+                // No forced capitals: "GBp" (pence) must stay typeable; parseCurrency upper-cases the rest.
                 onValueChange = actions.onCurrencyChange,
                 label = { Text(stringResource(R.string.position_currency)) },
                 singleLine = true,
                 isError = PositionInputError.CURRENCY in state.errors,
-                keyboardOptions = KeyboardOptions(capitalization = KeyboardCapitalization.Characters),
+                keyboardOptions = KeyboardOptions(capitalization = KeyboardCapitalization.None),
                 modifier = Modifier.weight(1f),
             )
         }

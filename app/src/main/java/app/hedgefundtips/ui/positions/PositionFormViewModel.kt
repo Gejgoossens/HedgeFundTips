@@ -133,8 +133,14 @@ class PositionFormViewModel @Inject constructor(
         if (saving) return
         saving = true
         viewModelScope.launch {
-            positions.delete(position.id)
-            mutableState.update { it.copy(done = true) }
+            try {
+                positions.delete(position.id)
+                mutableState.update { it.copy(done = true) }
+            } catch (ignored: SQLException) {
+                // Nothing useful to tell the owner beyond "still there": the form stays open and can be retried.
+            } finally {
+                saving = false
+            }
         }
     }
 
