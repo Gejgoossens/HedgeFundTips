@@ -13,7 +13,7 @@ import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.launch
 
-/** The outcome of the last import, shown under the Portfolio header until the next one. Nothing about the file leaves the phone. */
+/** The outcome of the last import, shown under the Portfolio header until the next one. Nothing leaves the phone. */
 sealed interface ImportOutcome {
     data class Imported(val count: Int, val skippedLines: List<Int>) : ImportOutcome
 
