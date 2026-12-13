@@ -5,6 +5,7 @@ import androidx.lifecycle.viewModelScope
 import app.hedgefundtips.data.portfolio.PositionRepository
 import app.hedgefundtips.domain.episodes.EpisodeRepository
 import app.hedgefundtips.domain.market.MarketRepository
+import app.hedgefundtips.domain.portfolio.Position
 import app.hedgefundtips.ui.today.MarketSnapshot
 import dagger.hilt.android.lifecycle.HiltViewModel
 import javax.inject.Inject
@@ -32,6 +33,9 @@ class PortfolioViewModel @Inject constructor(
     private val refreshing = MutableStateFlow(false)
     private var pullJob: Job? = null
 
+    /** Each load gets a number; only the newest load may write, so an older (cached) result never wins. */
+    private var lastLoad = 0
+
     val state: StateFlow<PortfolioUiState> = combine(
         positions,
         episodes.observeEpisodes().map { it.firstOrNull() },
@@ -43,7 +47,7 @@ class PortfolioViewModel @Inject constructor(
 
     init {
         viewModelScope.launch {
-            positions.distinctUntilChanged().collectLatest { snapshot.value = loadPortfolio(market, it).snapshot }
+            positions.distinctUntilChanged().collectLatest { load(it, forceRefresh = false) }
         }
     }
 
@@ -57,11 +61,17 @@ class PortfolioViewModel @Inject constructor(
         pullJob = viewModelScope.launch {
             refreshing.value = true
             try {
-                snapshot.value = loadPortfolio(market, positions.first(), forceRefresh = true).snapshot
+                load(positions.first(), forceRefresh = true)
             } finally {
                 refreshing.value = false
             }
         }
+    }
+
+    private suspend fun load(list: List<Position>, forceRefresh: Boolean) {
+        val number = ++lastLoad
+        val loaded = loadPortfolio(market, list, forceRefresh).snapshot
+        if (number == lastLoad) snapshot.value = loaded
     }
 
     private companion object {
