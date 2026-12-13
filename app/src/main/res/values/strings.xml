@@ -58,7 +58,7 @@
   <string name="position_delete_yes">Delete</string>
   <string name="cancel">Cancel</string>
   <string name="position_not_found">This position no longer exists.</string>
-  <string name="position_local_only">Your positions stay on this phone. Only the search text goes to Yahoo Finance.</string>
+  <string name="position_local_only">Your positions stay on this phone. Only the search text and tickers go to Yahoo Finance.</string>
   <string name="position_error_instrument">Pick a stock or ETF first.</string>
   <string name="position_error_quantity">Enter a quantity above 0, for example 12,5.</string>
   <string name="position_error_price">Enter a price of 0 or more, for example 48,20.</string>

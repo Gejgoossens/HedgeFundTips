@@ -57,7 +57,7 @@
   <string name="position_delete_yes">Verwijderen</string>
   <string name="cancel">Annuleren</string>
   <string name="position_not_found">Deze positie bestaat niet meer.</string>
-  <string name="position_local_only">Je posities blijven op deze telefoon. Alleen de zoektekst gaat naar Yahoo Finance.</string>
+  <string name="position_local_only">Je posities blijven op deze telefoon. Alleen de zoektekst en tickers gaan naar Yahoo Finance.</string>
   <string name="position_error_instrument">Kies eerst een aandeel of ETF.</string>
   <string name="position_error_quantity">Vul een aantal boven 0 in, bijvoorbeeld 12,5.</string>
   <string name="position_error_price">Vul een prijs van 0 of meer in, bijvoorbeeld 48,20.</string>
