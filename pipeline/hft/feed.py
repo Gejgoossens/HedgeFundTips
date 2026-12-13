@@ -26,6 +26,14 @@ def episode_number(*texts):
     return None
 
 
+def pub_date(text):
+    """YYYY-MM-DD of an RSS pubDate, or None when missing or unreadable."""
+    try:
+        return parsedate_to_datetime(text.strip()).date().isoformat() if text else None
+    except (TypeError, ValueError):
+        return None
+
+
 def parse_feed(xml_text):
     """Items with an episode number, newest first as in the feed. Items without a number are ignored."""
     root = ET.fromstring(xml_text)
@@ -38,8 +46,11 @@ def parse_feed(xml_text):
         if number is None or number in seen:
             continue
         seen.add(number)
-        pub = item.findtext("pubDate")
-        date = parsedate_to_datetime(pub).date().isoformat() if pub else ""
+        date = pub_date(item.findtext("pubDate"))
+        if date is None:
+            # Without a date the episode can never pass the schema; skip it rather than fail it every day.
+            print(f"feed: episode {number} has no usable pubDate, ignored")
+            continue
         description = item.findtext("{http://purl.org/rss/1.0/modules/content/}encoded") or item.findtext(
             "description"
         ) or ""

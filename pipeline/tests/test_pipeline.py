@@ -34,6 +34,12 @@ class FeedTest(unittest.TestCase):
         items = parse_feed(fixture("feed.xml"))
         self.assertIn("Full notes for 101", items[1].description)
 
+    def test_items_without_a_usable_date_are_ignored(self):
+        xml = ("<rss><channel><item><title>Episode #5</title><pubDate>not a date</pubDate></item>"
+               "<item><title>Episode #6</title></item>"
+               "<item><title>Episode #7</title><pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate></item></channel></rss>")
+        self.assertEqual([(7, "2026-12-11")], [(i.episode, i.date) for i in parse_feed(xml)])
+
     def test_episode_number_variants(self):
         self.assertEqual(373, episode_number("VideoCast - Episode #373"))
         self.assertEqual(373, episode_number("", "https://x/abc-videocast-episode-373/"))
