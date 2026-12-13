@@ -1,6 +1,7 @@
 package app.hedgefundtips.ui.positions
 
 import android.database.SQLException
+import android.database.sqlite.SQLiteConstraintException
 import androidx.lifecycle.SavedStateHandle
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
@@ -110,18 +111,21 @@ class PositionFormViewModel @Inject constructor(
         )
         saving = true
         viewModelScope.launch {
-            // One position per ticker (the Yahoo symbol already names the listing). The stock screen and edit look
-            // positions up by ticker, and the database's unique (ticker, exchange) would refuse most duplicates anyway.
-            val held = positions.observePositions().first().any { it.ticker == position.ticker && it.id != position.id }
             try {
+                // One position per ticker (the Yahoo symbol already names the listing). The stock screen and edit
+                // look positions up by ticker, and the database's unique (ticker, exchange) refuses most duplicates.
+                val held = positions.observePositions().first()
+                    .any { it.ticker == position.ticker && it.id != position.id }
                 if (held) {
                     mutableState.update { it.copy(errors = setOf(PositionInputError.ALREADY_HELD)) }
                 } else {
                     if (editing == null) positions.add(position) else positions.update(position)
                     mutableState.update { it.copy(errors = emptySet(), done = true) }
                 }
-            } catch (ignored: SQLException) {
+            } catch (ignored: SQLiteConstraintException) {
                 mutableState.update { it.copy(errors = setOf(PositionInputError.ALREADY_HELD)) }
+            } catch (ignored: SQLException) {
+                mutableState.update { it.copy(errors = setOf(PositionInputError.STORAGE)) }
             } finally {
                 saving = false
             }
@@ -137,7 +141,7 @@ class PositionFormViewModel @Inject constructor(
                 positions.delete(position.id)
                 mutableState.update { it.copy(done = true) }
             } catch (ignored: SQLException) {
-                // Nothing useful to tell the owner beyond "still there": the form stays open and can be retried.
+                mutableState.update { it.copy(errors = setOf(PositionInputError.STORAGE)) }
             } finally {
                 saving = false
             }

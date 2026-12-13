@@ -3,7 +3,7 @@ package app.hedgefundtips.domain.portfolio
 import java.math.BigDecimal
 
 /** Which field of the add/edit position form is wrong. */
-enum class PositionInputError { INSTRUMENT, ALREADY_HELD, QUANTITY, PRICE, CURRENCY }
+enum class PositionInputError { INSTRUMENT, ALREADY_HELD, QUANTITY, PRICE, CURRENCY, STORAGE }
 
 /** Valid form input, ready to become a [Position]. */
 data class PositionAmounts(val quantity: BigDecimal, val averageBuyPrice: BigDecimal, val currency: String)

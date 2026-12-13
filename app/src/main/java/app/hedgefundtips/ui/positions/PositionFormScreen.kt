@@ -173,6 +173,9 @@ private fun LazyListScope.formItems(
             )
         }
     }
+    if (PositionInputError.STORAGE in state.errors) {
+        item { Text(stringResource(R.string.position_error_storage), color = MaterialTheme.colorScheme.error) }
+    }
     if (PositionInputError.ALREADY_HELD in state.errors) {
         item { Text(stringResource(R.string.position_error_already_held), color = MaterialTheme.colorScheme.error) }
     }

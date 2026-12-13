@@ -64,4 +64,5 @@
   <string name="position_error_price">Enter a price of 0 or more, for example 48,20.</string>
   <string name="position_error_currency">Use a three-letter code such as EUR or USD.</string>
   <string name="position_error_already_held">This one is already in your portfolio. Edit it from its stock screen.</string>
+  <string name="position_error_storage">Could not save on this phone. Please try again.</string>
 </resources>
