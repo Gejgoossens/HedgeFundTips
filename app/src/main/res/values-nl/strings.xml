@@ -64,4 +64,7 @@
   <string name="position_error_currency">Gebruik een code van drie letters, zoals EUR of USD.</string>
   <string name="position_error_already_held">Deze staat al in je portefeuille. Bewerk hem via het aandelenscherm.</string>
   <string name="position_error_storage">Opslaan op deze telefoon is mislukt. Probeer het opnieuw.</string>
+  <string name="channel_new_episodes">Nieuwe afleveringen</string>
+  <string name="notification_new_episode_text">Nieuwe aflevering van Hedge Fund Tips. Tik om de samenvatting te lezen.</string>
+  <string name="notification_tom_mentioned">Tom noemde %1$s</string>
 </resources>
