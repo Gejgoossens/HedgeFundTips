@@ -24,4 +24,16 @@ interface MarketCacheDao {
 
     @Insert(onConflict = OnConflictStrategy.REPLACE)
     suspend fun upsertFx(rates: List<FxCacheEntity>)
+
+    @Query("SELECT * FROM key_stats_cache WHERE symbol = :symbol")
+    suspend fun keyStats(symbol: String): KeyStatsCacheEntity?
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    suspend fun upsertKeyStats(stats: KeyStatsCacheEntity)
+
+    @Query("SELECT * FROM news_cache WHERE symbol = :symbol")
+    suspend fun news(symbol: String): NewsCacheEntity?
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    suspend fun upsertNews(news: NewsCacheEntity)
 }

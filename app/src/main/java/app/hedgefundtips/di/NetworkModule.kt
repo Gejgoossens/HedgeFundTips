@@ -3,7 +3,9 @@ package app.hedgefundtips.di
 import app.hedgefundtips.data.episodes.EPISODES_BASE_URL
 import app.hedgefundtips.data.episodes.EpisodeRemote
 import app.hedgefundtips.data.market.YAHOO_BASE_URL
+import app.hedgefundtips.data.market.YAHOO_COOKIE_URL
 import app.hedgefundtips.data.market.YahooMarketDataSource
+import app.hedgefundtips.data.market.YahooSession
 import dagger.Module
 import dagger.Provides
 import dagger.hilt.InstallIn
@@ -35,4 +37,8 @@ object NetworkModule {
     @Provides
     @Named(YahooMarketDataSource.YAHOO_BASE_URL_NAME)
     fun provideYahooBaseUrl(): HttpUrl = YAHOO_BASE_URL.toHttpUrl()
+
+    @Provides
+    @Named(YahooSession.YAHOO_COOKIE_URL_NAME)
+    fun provideYahooCookieUrl(): HttpUrl = YAHOO_COOKIE_URL.toHttpUrl()
 }

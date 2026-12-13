@@ -11,6 +11,7 @@ import okhttp3.mockwebserver.MockResponse
 import okhttp3.mockwebserver.MockWebServer
 import org.junit.After
 import org.junit.Assert.assertEquals
+import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.Before
 import org.junit.Test
@@ -25,7 +26,9 @@ class YahooMarketDataSourceTest {
     @Before
     fun setUp() {
         server.start()
-        source = YahooMarketDataSource(OkHttpClient(), server.url("/"))
+        val client = OkHttpClient()
+        val session = YahooSession(client, server.url("/fc/"), server.url("/"))
+        source = YahooMarketDataSource(client, server.url("/"), session)
     }
 
     @After
@@ -34,6 +37,14 @@ class YahooMarketDataSourceTest {
     private fun respond(body: String, code: Int = 200) = server.enqueue(
         MockResponse().setResponseCode(code).setBody(body),
     )
+
+    /** What fc.yahoo.com and getcrumb answer: a cookie on a 404, then the crumb. */
+    private fun respondSession(crumb: String = "demoCrumb", cookie: String = "A3=demo") {
+        server.enqueue(
+            MockResponse().setResponseCode(404).addHeader("Set-Cookie", "$cookie; Domain=.yahoo.com; Secure"),
+        )
+        respond(crumb)
+    }
 
     @Test
     fun searchMapsTypesAndSkipsEntriesWithoutSymbol() = runTest {
@@ -112,5 +123,99 @@ class YahooMarketDataSourceTest {
         respond(yahoo("chart-quote.json"))
         assertEquals(listOf("DEMO.AS"), source.quotes(listOf("DEMO.AS", "B", "C")).map { it.symbol })
         assertEquals(2, server.requestCount)
+    }
+
+    @Test
+    fun keyStatsForAStockUseTheCookieAndCrumb() = runTest {
+        respondSession()
+        respond(yahoo("summary-stock.json"))
+        val stats = source.keyStats("DEMO")
+        assertEquals(0, BigDecimal("123456789012").compareTo(stats.marketCap))
+        assertEquals(BigDecimal("24.51"), stats.peRatio)
+        assertEquals(BigDecimal("0.0123"), stats.dividendYield)
+        assertEquals(BigDecimal("81.5"), stats.low52)
+        assertEquals(BigDecimal("142.25"), stats.high52)
+        assertEquals(Instant.ofEpochSecond(1770076800), stats.nextEarnings)
+        assertEquals("Technology", stats.sector)
+        assertEquals("Semiconductors", stats.industry)
+        assertEquals("USD", stats.currency)
+        assertEquals("/fc/", server.takeRequest().requestUrl?.encodedPath)
+        val crumbRequest = server.takeRequest()
+        assertEquals("/v1/test/getcrumb", crumbRequest.requestUrl?.encodedPath)
+        assertEquals("A3=demo", crumbRequest.getHeader("Cookie"))
+        val summary = server.takeRequest()
+        assertEquals("/v10/finance/quoteSummary/DEMO", summary.requestUrl?.encodedPath)
+        assertEquals("demoCrumb", summary.requestUrl?.queryParameter("crumb"))
+        assertEquals("A3=demo", summary.getHeader("Cookie"))
+    }
+
+    @Test
+    fun keyStatsForAnEtfLeaveMissingFieldsEmpty() = runTest {
+        respondSession()
+        respond(yahoo("summary-etf.json"))
+        val stats = source.keyStats("DEMW.DE")
+        assertNull(stats.marketCap)
+        assertNull(stats.peRatio)
+        assertNull(stats.sector)
+        assertNull(stats.industry)
+        assertNull(stats.nextEarnings)
+        assertEquals(BigDecimal("0.0185"), stats.dividendYield)
+        assertEquals("EUR", stats.currency)
+    }
+
+    @Test
+    fun keyStatsForAEuropeanTicker() = runTest {
+        respondSession()
+        respond(yahoo("summary-eu.json"))
+        val stats = source.keyStats("DEMO.AS")
+        assertEquals(0, BigDecimal("250000000000").compareTo(stats.marketCap))
+        assertEquals(0, BigDecimal("780").compareTo(stats.high52))
+        assertEquals("Semiconductor Equipment & Materials", stats.industry)
+        assertNull(stats.nextEarnings)
+    }
+
+    @Test
+    fun sessionIsReusedAndRenewedOnceWhenRefused() = runTest {
+        respondSession()
+        respond(yahoo("summary-stock.json"))
+        source.keyStats("DEMO")
+        respond("{\"finance\":{\"error\":{\"code\":\"Unauthorized\"}}}", code = 401)
+        respondSession(crumb = "newCrumb", cookie = "A3=new")
+        respond(yahoo("summary-eu.json"))
+        assertEquals("Semiconductor Equipment & Materials", source.keyStats("DEMO.AS").industry)
+        repeat(3) { server.takeRequest() }
+        assertEquals("demoCrumb", server.takeRequest().requestUrl?.queryParameter("crumb"))
+        repeat(2) { server.takeRequest() }
+        val retry = server.takeRequest()
+        assertEquals("newCrumb", retry.requestUrl?.queryParameter("crumb"))
+        assertEquals("A3=new", retry.getHeader("Cookie"))
+    }
+
+    @Test(expected = MarketDataException::class)
+    fun keyStatsForAnUnknownSymbolFail() = runTest {
+        respondSession()
+        respond(yahoo("summary-not-found.json"), code = 404)
+        source.keyStats("GONE")
+    }
+
+    @Test(expected = MarketDataException::class)
+    fun noCrumbIsAMarketDataError() = runTest {
+        respondSession(crumb = "<html>consent</html>")
+        source.keyStats("DEMO")
+    }
+
+    @Test
+    fun newsKeepsHttpsStoriesNewestFirst() = runTest {
+        respond(yahoo("news.json"))
+        val news = source.news("DEMO")
+        assertEquals(listOf("Newer story about Demo", "Demo Holding beats estimates"), news.map { it.title })
+        assertEquals("Example Times", news[0].publisher)
+        assertEquals(Instant.ofEpochSecond(1765450000), news[0].time)
+        assertEquals("https://finance.example.com/news/a2", news[0].link)
+        val request = server.takeRequest()
+        assertEquals("/v1/finance/search", request.requestUrl?.encodedPath)
+        assertEquals("DEMO", request.requestUrl?.queryParameter("q"))
+        assertEquals("0", request.requestUrl?.queryParameter("quotesCount"))
+        assertNull(request.getHeader("Cookie"))
     }
 }

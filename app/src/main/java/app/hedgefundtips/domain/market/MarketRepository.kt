@@ -16,6 +16,12 @@ interface MarketRepository {
     /** EUR per unit for each currency (pence normalised to GBP), ready for portfolio maths. */
     suspend fun eurRates(currencies: Set<String>, forceRefresh: Boolean = false): Cached<FxRates>
 
+    /** Null value when there is neither a cache nor a successful fetch. */
+    suspend fun keyStats(symbol: String): Cached<KeyStats?>
+
+    /** Empty when there is neither a cache nor a successful fetch. */
+    suspend fun news(symbol: String): Cached<List<NewsItem>>
+
     /** Search is never cached. */
     suspend fun search(query: String): Result<List<Instrument>>
 }

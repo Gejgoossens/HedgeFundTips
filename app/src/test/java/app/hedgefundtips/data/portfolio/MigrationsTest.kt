@@ -60,4 +60,9 @@ class MigrationsTest {
     fun migration2To3CreatesTheMarketCacheTables() {
         assertEquals(expectedStatements(2, 3).sorted(), recordedStatements(Migrations.MIGRATION_2_3).sorted())
     }
+
+    @Test
+    fun migration3To4CreatesTheKeyStatsAndNewsCache() {
+        assertEquals(expectedStatements(3, 4).sorted(), recordedStatements(Migrations.MIGRATION_3_4).sorted())
+    }
 }

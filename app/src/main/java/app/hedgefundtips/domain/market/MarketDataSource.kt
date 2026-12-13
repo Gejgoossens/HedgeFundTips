@@ -16,6 +16,12 @@ interface MarketDataSource {
 
     /** How many units of [to] one unit of [from] buys. */
     suspend fun fxRate(from: String, to: String): FxQuote
+
+    /** Fields the source doesn't have for this symbol (an ETF has no P/E or sector) are null. */
+    suspend fun keyStats(symbol: String): KeyStats
+
+    /** Recent news about [symbol], newest first. */
+    suspend fun news(symbol: String): List<NewsItem>
 }
 
 /** [rateLimited]: the source asked us to slow down; callers should stop asking for now. */
@@ -55,3 +61,23 @@ data class ChartSeries(
 )
 
 data class FxQuote(val from: String, val to: String, val rate: BigDecimal, val time: Instant)
+
+/**
+ * [dividendYield] is a fraction (0.0123 = 1.23 %). [currency] is the currency of [marketCap], [low52] and [high52].
+ * [sector] and [industry] are the source's own names; see [Sectors] for the names the pipeline uses.
+ */
+data class KeyStats(
+    val symbol: String,
+    val currency: String? = null,
+    val marketCap: BigDecimal? = null,
+    val peRatio: BigDecimal? = null,
+    val dividendYield: BigDecimal? = null,
+    val low52: BigDecimal? = null,
+    val high52: BigDecimal? = null,
+    val nextEarnings: Instant? = null,
+    val sector: String? = null,
+    val industry: String? = null,
+)
+
+/** [link] opens in the browser; the app never fetches the article itself. */
+data class NewsItem(val title: String, val publisher: String, val time: Instant, val link: String)

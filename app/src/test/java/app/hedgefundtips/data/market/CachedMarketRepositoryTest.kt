@@ -5,9 +5,11 @@ import app.hedgefundtips.domain.market.ChartRange
 import app.hedgefundtips.domain.market.ChartSeries
 import app.hedgefundtips.domain.market.FxQuote
 import app.hedgefundtips.domain.market.Instrument
+import app.hedgefundtips.domain.market.KeyStats
 import app.hedgefundtips.domain.market.MarketDataException
 import app.hedgefundtips.domain.market.MarketDataSource
 import app.hedgefundtips.domain.market.MarketQuote
+import app.hedgefundtips.domain.market.NewsItem
 import app.hedgefundtips.domain.portfolio.Money
 import java.math.BigDecimal
 import java.time.Clock
@@ -67,12 +69,24 @@ private class FakeSource : MarketDataSource {
         if (from in failingSymbols) throw MarketDataException("no rate", rateLimited = from == "RLM")
         return FxQuote(from, to, BigDecimal("0.5"), Instant.EPOCH)
     }
+
+    override suspend fun keyStats(symbol: String): KeyStats {
+        check("stats:$symbol")
+        return KeyStats(symbol, currency = "USD", peRatio = price, sector = "Technology")
+    }
+
+    override suspend fun news(symbol: String): List<NewsItem> {
+        check("news:$symbol")
+        return listOf(NewsItem("Demo news $price", "Demo Wire", Instant.ofEpochSecond(1), "https://example.com/n"))
+    }
 }
 
 private class FakeCacheDao : MarketCacheDao {
     val quotes = mutableMapOf<String, QuoteCacheEntity>()
     val charts = mutableMapOf<Pair<String, String>, ChartCacheEntity>()
     val fx = mutableMapOf<String, FxCacheEntity>()
+    val stats = mutableMapOf<String, KeyStatsCacheEntity>()
+    val news = mutableMapOf<String, NewsCacheEntity>()
 
     override suspend fun quotes(symbols: List<String>) = symbols.mapNotNull { quotes[it] }
 
@@ -87,6 +101,18 @@ private class FakeCacheDao : MarketCacheDao {
     override suspend fun fx(currencies: List<String>) = currencies.mapNotNull { fx[it] }
 
     override suspend fun upsertFx(rates: List<FxCacheEntity>) = rates.forEach { fx[it.currency] = it }
+
+    override suspend fun keyStats(symbol: String) = stats[symbol]
+
+    override suspend fun upsertKeyStats(stats: KeyStatsCacheEntity) {
+        this.stats[stats.symbol] = stats
+    }
+
+    override suspend fun news(symbol: String) = news[symbol]
+
+    override suspend fun upsertNews(news: NewsCacheEntity) {
+        this.news[news.symbol] = news
+    }
 }
 
 class CachedMarketRepositoryTest {
@@ -236,5 +262,52 @@ class CachedMarketRepositoryTest {
         val result = repository.eurRates(linkedSetOf("RLM", "USD"))
         assertEquals(listOf("fx:RLMEUR"), source.calls)
         assertEquals("No fresh FX rate for RLM, USD", result.error)
+    }
+
+    @Test
+    fun keyStatsLastADayAndSurviveTheCacheRoundTrip() = runTest {
+        repository.keyStats("AAA")
+        clock.now = start.plus(Duration.ofHours(23))
+        val cached = repository.keyStats("AAA")
+        assertEquals(listOf("stats:AAA"), source.calls)
+        assertEquals(BigDecimal("10"), cached.value?.peRatio)
+        assertEquals("Technology", cached.value?.sector)
+        assertNull(cached.value?.dividendYield)
+        source.failing = true
+        clock.now = start.plus(Duration.ofHours(25))
+        val offline = repository.keyStats("AAA")
+        assertEquals(BigDecimal("10"), offline.value?.peRatio)
+        assertEquals(start, offline.fetchedAt)
+        assertEquals("offline", offline.error)
+    }
+
+    @Test
+    fun newsLastsAnHour() = runTest {
+        repository.news("AAA")
+        clock.now = start.plus(Duration.ofMinutes(50))
+        repository.news("AAA")
+        clock.now = start.plus(Duration.ofMinutes(70))
+        source.price = BigDecimal("11")
+        val fresh = repository.news("AAA")
+        assertEquals(listOf("news:AAA", "news:AAA"), source.calls)
+        assertEquals(listOf("Demo news 11"), fresh.value.map { it.title })
+        assertEquals("https://example.com/n", fresh.value.single().link)
+    }
+
+    @Test
+    fun newsOfflineWithoutCacheIsEmpty() = runTest {
+        source.failing = true
+        val result = repository.news("AAA")
+        assertEquals(emptyList<NewsItem>(), result.value)
+        assertNull(result.fetchedAt)
+        assertEquals("offline", result.error)
+    }
+
+    @Test
+    fun corruptKeyStatsRowIsAMiss() = runTest {
+        dao.stats["AAA"] = KeyStatsCacheEntity("AAA", "{\"peRatio\":\"not a number\"}", start.toEpochMilli())
+        val result = repository.keyStats("AAA")
+        assertEquals(listOf("stats:AAA"), source.calls)
+        assertEquals(BigDecimal("10"), result.value?.peRatio)
     }
 }

@@ -1,0 +1,6 @@
+{"explains":[],"count":3,"quotes":[],"news":[
+ {"uuid":"a1","title":"Demo Holding beats estimates","publisher":"Demo Wire","link":"https://finance.example.com/news/a1","providerPublishTime":1765400000,"type":"STORY"},
+ {"uuid":"a2","title":"Newer story about Demo","publisher":"Example Times","link":"https://finance.example.com/news/a2","providerPublishTime":1765450000,"type":"STORY"},
+ {"uuid":"a3","title":"Plain http link is dropped","publisher":"Old Site","link":"http://insecure.example.com/a3","providerPublishTime":1765460000},
+ {"uuid":"a4","title":"","publisher":"No title","link":"https://finance.example.com/news/a4","providerPublishTime":1765460000}
+],"nav":[]}

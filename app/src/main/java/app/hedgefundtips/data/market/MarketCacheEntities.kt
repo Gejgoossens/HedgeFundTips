@@ -31,3 +31,19 @@ data class FxCacheEntity(
     val eurPerUnit: String,
     val fetchedAt: Long,
 )
+
+/** Key stats as JSON (see [KeyStatsCacheDto]); about a day old at most. */
+@Entity(tableName = "key_stats_cache")
+data class KeyStatsCacheEntity(
+    @PrimaryKey val symbol: String,
+    val statsJson: String,
+    val fetchedAt: Long,
+)
+
+/** Recent news as a JSON list (see [NewsCacheDto]); about an hour old at most. */
+@Entity(tableName = "news_cache")
+data class NewsCacheEntity(
+    @PrimaryKey val symbol: String,
+    val newsJson: String,
+    val fetchedAt: Long,
+)

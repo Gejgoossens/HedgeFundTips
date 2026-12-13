@@ -57,4 +57,18 @@ object Migrations {
             )
         }
     }
+
+    /** Version 4 adds the key stats and news cache (#8). */
+    val MIGRATION_3_4 = object : Migration(3, 4) {
+        override fun migrate(db: SupportSQLiteDatabase) {
+            db.execSQL(
+                "CREATE TABLE IF NOT EXISTS `key_stats_cache` (`symbol` TEXT NOT NULL, `statsJson` TEXT NOT NULL, " +
+                    "`fetchedAt` INTEGER NOT NULL, PRIMARY KEY(`symbol`))",
+            )
+            db.execSQL(
+                "CREATE TABLE IF NOT EXISTS `news_cache` (`symbol` TEXT NOT NULL, `newsJson` TEXT NOT NULL, " +
+                    "`fetchedAt` INTEGER NOT NULL, PRIMARY KEY(`symbol`))",
+            )
+        }
+    }
 }
