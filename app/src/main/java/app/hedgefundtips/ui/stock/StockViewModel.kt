@@ -47,7 +47,9 @@ class StockViewModel @Inject constructor(
 
     init {
         // Reload only when the holding itself or its currency changes, not on every quantity edit.
-        viewModelScope.launch { position.distinctUntilChangedBy { it?.id to it?.currency }.collectLatest { load(it) } }
+        viewModelScope.launch {
+            position.distinctUntilChangedBy { it?.id to it?.currency }.collectLatest { if (!deleting) load(it) }
+        }
         viewModelScope.launch {
             range.collectLatest { r -> data.update { it.copy(chart = market.chart(ticker, r.toMarket()).value) } }
         }
@@ -60,9 +62,13 @@ class StockViewModel @Inject constructor(
     /** The held position's id, set by [load]; null when the ticker is not (or no longer) held. */
     private var positionId: Long? = null
 
+    /** Set by [delete]: the position going away must not trigger a reload just before the screen closes. */
+    private var deleting = false
+
     /** Deletes the position, then [onDone] (leave the screen). */
     fun delete(onDone: () -> Unit) {
         val id = positionId ?: return
+        deleting = true
         viewModelScope.launch {
             positions.delete(id)
             onDone()

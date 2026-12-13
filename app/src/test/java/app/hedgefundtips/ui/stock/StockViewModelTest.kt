@@ -114,9 +114,11 @@ class StockViewModelTest {
         val vm = vm()
         backgroundScope.launch(UnconfinedTestDispatcher(testScheduler)) { vm.state.collect {} }
         var left = false
+        val quotesBefore = market.quoteCalls.size
         vm.delete { left = true }
         assertEquals(listOf(7L), positions.deleted)
         assertTrue(left)
+        assertEquals("no reload while leaving", quotesBefore, market.quoteCalls.size)
         assertNull(vm.state.value.position)
     }
 
