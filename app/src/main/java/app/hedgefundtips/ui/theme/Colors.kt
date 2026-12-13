@@ -7,7 +7,7 @@ import androidx.compose.ui.graphics.Color
 /**
  * Design v3 tokens (docs/plan.md, Design; mockups on the design canvas). Playful but clean: an orange header block,
  * white cards with a 2px black border and a hard offset shadow, coloured tiles, a soft blue-to-peach background.
- * A starting point: the screens issue refines these against the canvas.
+ * Design v3 is confirmed (2026-12-13); the screens issue refines these against the canvas.
  */
 object HftColors {
     val Ink = Color(0xFF111111)

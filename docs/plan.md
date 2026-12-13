@@ -1,6 +1,6 @@
 # Plan
 
-Status: agreed in the first planning session (2026-12-13). Design still being revised.
+Status: agreed in the first planning session (2026-12-13). Design v3 confirmed by the owner (2026-12-13).
 
 ## Goal
 
@@ -94,7 +94,7 @@ Out of scope: broker API connections, buy/sell signals, per-transaction history 
 ## Design
 
 Mockups (private canvas): https://claude.ai/artifact/SvcwqQ1vHJb48wcYHxK6Uw
-Version 3 (current direction, under review): playful but clean. Orange header block, white cards with a 2px black border and a hard offset shadow, coloured tiles (orange, purple, teal), soft blue-to-peach background, dark card with orange outline and a blue-to-orange gradient button for the new episode, chart line in a blue-to-orange gradient, Poppins. Floating pill navigation (Today, Portfolio, Episodes) plus an orange add button. Version 2 (calmer, Inter, navy and indigo) is kept on the canvas for comparison.
+Version 3 (confirmed by the owner, 2026-12-13): playful but clean. Orange header block, white cards with a 2px black border and a hard offset shadow, coloured tiles (orange, purple, teal), soft blue-to-peach background, dark card with orange outline and a blue-to-orange gradient button for the new episode, chart line in a blue-to-orange gradient, Poppins. Floating pill navigation (Today, Portfolio, Episodes) plus an orange add button. Version 2 (calmer, Inter, navy and indigo) is kept on the canvas for comparison.
 
 ## How work happens (same factory as PhoNoMo)
 

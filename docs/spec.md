@@ -87,7 +87,7 @@ Floating pill navigation with three tabs (Today, Portfolio, Episodes) plus an or
 - **Stock detail**: price, day change, chart with ranges, key stats, what Tom said over time, news.
 - **Add / Import**: search and manual entry; Saxo import with mapping and preview.
 
-Design v3: playful but clean. Orange header block (#F07A1A), white cards with a 2px black border and a hard offset shadow (3×4), coloured tiles (orange, purple, teal gradients), soft blue-to-peach background, a dark card with an orange outline and a blue-to-orange gradient button for the new episode, chart line in a blue-to-orange gradient, Poppins. Gains green, losses red, always with a sign. Mockups: https://claude.ai/artifact/SvcwqQ1vHJb48wcYHxK6Uw (private canvas). Tokens: `app/src/main/java/app/hedgefundtips/ui/theme/`.
+Design v3 (confirmed by the owner, 2026-12-13): playful but clean. Orange header block (#F07A1A), white cards with a 2px black border and a hard offset shadow (3×4), coloured tiles (orange, purple, teal gradients), soft blue-to-peach background, a dark card with an orange outline and a blue-to-orange gradient button for the new episode, chart line in a blue-to-orange gradient, Poppins. Gains green, losses red, always with a sign. Mockups: https://claude.ai/artifact/SvcwqQ1vHJb48wcYHxK6Uw (private canvas). Tokens: `app/src/main/java/app/hedgefundtips/ui/theme/`.
 
 ## Later phases
 
