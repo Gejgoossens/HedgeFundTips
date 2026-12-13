@@ -67,4 +67,11 @@
   <string name="channel_new_episodes">Nieuwe afleveringen</string>
   <string name="notification_new_episode_text">Nieuwe aflevering van Hedge Fund Tips. Tik om de samenvatting te lezen.</string>
   <string name="notification_tom_mentioned">Tom noemde %1$s</string>
+  <string name="channel_headwinds">Tegenwind-meldingen</string>
+  <string name="notification_headwind_title">Tegenwind: %1$s</string>
+  <string name="notification_headwind_ticker">Tom was negatief over %1$s</string>
+  <string name="notification_headwind_sector">Tom was negatief over %1$s (%2$s)</string>
+  <string name="settings">Instellingen</string>
+  <string name="settings_headwind_title">Tegenwind-meldingen</string>
+  <string name="settings_headwind_body">Een aparte melding als een nieuwe aflevering negatief is over iets dat je bezit, of over de sector ervan.</string>
 </resources>

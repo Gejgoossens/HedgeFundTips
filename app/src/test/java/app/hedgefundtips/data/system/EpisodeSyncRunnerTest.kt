@@ -9,7 +9,20 @@ import app.hedgefundtips.domain.episodes.EpisodeRepository
 import app.hedgefundtips.domain.episodes.NotificationState
 import app.hedgefundtips.domain.episodes.Sentiment
 import app.hedgefundtips.domain.episodes.SyncResult
+import app.hedgefundtips.domain.insights.Headwind
+import app.hedgefundtips.domain.insights.HeadwindNotice
+import app.hedgefundtips.domain.insights.InsightsUseCase
+import app.hedgefundtips.domain.market.Cached
+import app.hedgefundtips.domain.market.ChartRange
+import app.hedgefundtips.domain.market.ChartSeries
+import app.hedgefundtips.domain.market.Instrument
+import app.hedgefundtips.domain.market.KeyStats
+import app.hedgefundtips.domain.market.MarketQuote
+import app.hedgefundtips.domain.market.MarketRepository
+import app.hedgefundtips.domain.market.NewsItem
+import app.hedgefundtips.domain.portfolio.FxRates
 import app.hedgefundtips.domain.portfolio.Position
+import app.hedgefundtips.domain.settings.AlertSettings
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.flowOf
@@ -54,17 +67,66 @@ private class FakeState(var last: Int? = null) : NotificationState {
 
 private class RecordingNotifier : EpisodeNotifier {
     val shown = mutableListOf<EpisodeNotice>()
+    val headwinds = mutableListOf<HeadwindNotice>()
 
     override fun showNewEpisode(notice: EpisodeNotice) {
         shown += notice
     }
+
+    override fun showHeadwind(notice: HeadwindNotice) {
+        headwinds += notice
+    }
+}
+
+private class FakeAlertSettings(var headwinds: Boolean = true) : AlertSettings {
+    override fun observeHeadwindAlerts(): Flow<Boolean> = flowOf(headwinds)
+
+    override suspend fun setHeadwindAlerts(enabled: Boolean) {
+        headwinds = enabled
+    }
+}
+
+/** Only CHIP has a sector (semiconductors); the TestData episodes are negative on semiconductors. */
+private class SectorOnlyMarket : MarketRepository {
+    override suspend fun keyStats(symbol: String): Cached<KeyStats?> = Cached(
+        if (symbol == "CHIP") KeyStats(symbol, sector = "Technology", industry = "Semiconductors") else null,
+        null,
+    )
+
+    override suspend fun quotes(symbols: List<String>, forceRefresh: Boolean): Cached<Map<String, MarketQuote>> =
+        error("unused")
+
+    override suspend fun chart(symbol: String, range: ChartRange): Cached<ChartSeries?> = error("unused")
+
+    override suspend fun eurRates(currencies: Set<String>, forceRefresh: Boolean): Cached<FxRates> = error("unused")
+
+    override suspend fun news(symbol: String): Cached<List<NewsItem>> = error("unused")
+
+    override suspend fun search(query: String): Result<List<Instrument>> = error("unused")
 }
 
 class EpisodeSyncRunnerTest {
     private val episodes = FakeEpisodes()
     private val state = FakeState()
     private val notifier = RecordingNotifier()
-    private val runner = EpisodeSyncRunner(episodes, FakePositions(listOf(position(1, "AAA"))), state, notifier)
+    private val settings = FakeAlertSettings()
+    private val positions = FakePositions(listOf(position(1, "AAA"), position(2, "CHIP")))
+    private val runner = EpisodeSyncRunner(
+        episodes,
+        positions,
+        state,
+        notifier,
+        InsightsUseCase(episodes, SectorOnlyMarket()),
+        settings,
+    )
+
+    /** One handled episode (101), then a new one. */
+    private suspend fun newEpisode(episode: Episode) {
+        episodes.stored.value = listOf(episode(101))
+        runner.run()
+        episodes.stored.value = listOf(episode, episode(101))
+        runner.run()
+    }
 
     @Test
     fun firstSyncAfterInstallDoesNotNotify() = runTest {
@@ -106,5 +168,31 @@ class EpisodeSyncRunnerTest {
         episodes.onSync = { SyncResult.Failure("offline") }
         assertFalse(runner.run())
         assertEquals(listOf(102), notifier.shown.map { it.number })
+    }
+
+    @Test
+    fun negativeOnAHoldingOrItsSectorGivesOneHeadwindAlert() = runTest {
+        newEpisode(episode(102, "AAA" to Sentiment.NEGATIVE, "OTHER" to Sentiment.NEGATIVE))
+        runner.run()
+        assertEquals(
+            listOf(HeadwindNotice(102, "Aflevering 102", listOf(Headwind("AAA"), Headwind("CHIP", "semiconductors")))),
+            notifier.headwinds,
+        )
+        assertEquals(listOf(102), notifier.shown.map { it.number }) // the normal notification too
+    }
+
+    @Test
+    fun switchOffMeansNoHeadwindAlert() = runTest {
+        settings.headwinds = false
+        newEpisode(episode(102, "AAA" to Sentiment.NEGATIVE))
+        assertEquals(emptyList<HeadwindNotice>(), notifier.headwinds)
+        assertEquals(listOf(102), notifier.shown.map { it.number })
+    }
+
+    @Test
+    fun backfilledEpisodesGiveNoHeadwindAlert() = runTest {
+        episodes.stored.value = listOf(episode(101, "AAA" to Sentiment.NEGATIVE))
+        runner.run()
+        assertEquals(emptyList<HeadwindNotice>(), notifier.headwinds)
     }
 }

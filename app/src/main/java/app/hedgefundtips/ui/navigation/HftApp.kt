@@ -39,6 +39,8 @@ import app.hedgefundtips.ui.placeholder.PlaceholderScreen
 import app.hedgefundtips.ui.positions.PositionFormActions
 import app.hedgefundtips.ui.positions.PositionFormScreen
 import app.hedgefundtips.ui.positions.PositionFormViewModel
+import app.hedgefundtips.ui.settings.SettingsScreen
+import app.hedgefundtips.ui.settings.SettingsViewModel
 import app.hedgefundtips.ui.theme.HftBrushes
 import app.hedgefundtips.ui.today.TodayScreen
 import app.hedgefundtips.ui.today.TodayViewModel
@@ -71,7 +73,13 @@ fun HftApp(navController: NavHostController = rememberNavController()) {
                     onOpenEpisode = { navController.navigate(EpisodeRoute(it)) },
                     onAddPosition = { navController.navigate(AddRoute) },
                     onOpenStock = { navController.navigate(StockRoute(it)) },
+                    onOpenSettings = { navController.navigate(SettingsRoute) },
                 )
+            }
+            composable<SettingsRoute> {
+                val viewModel: SettingsViewModel = hiltViewModel()
+                val state by viewModel.state.collectAsState()
+                SettingsScreen(state, viewModel::setHeadwindAlerts, onBack = { navController.popBackStack() })
             }
             composable<PortfolioRoute> { PlaceholderScreen(stringResource(R.string.tab_portfolio)) }
             composable<EpisodesRoute> {

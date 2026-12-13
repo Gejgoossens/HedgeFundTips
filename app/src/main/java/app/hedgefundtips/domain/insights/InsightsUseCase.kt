@@ -39,6 +39,12 @@ class InsightsUseCase @Inject constructor(
         return StockInsights(Insights.mentionsOf(position.ticker, history), touches)
     }
 
+    /** Headwinds for a new episode; sectors are only looked up when the episode is negative on a sector. */
+    suspend fun headwinds(episode: Episode, positions: List<Position>): List<Headwind> {
+        val sectors = if (Headwinds.hasNegativeSector(episode)) holdingSectors(positions) else emptyList()
+        return Headwinds.find(episode, positions, sectors)
+    }
+
     private suspend fun holdingSectors(positions: List<Position>): List<HoldingSector> =
         positions.filter { it.type == PositionType.STOCK }
             .distinctBy { SymbolMatcher.key(it.ticker) }

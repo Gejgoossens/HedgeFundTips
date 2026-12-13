@@ -10,6 +10,7 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.asPaddingValues
+import androidx.compose.foundation.layout.defaultMinSize
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
@@ -19,6 +20,7 @@ import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -61,6 +63,7 @@ fun TodayScreen(
     onAddPosition: () -> Unit,
     onOpenStock: (String) -> Unit,
     modifier: Modifier = Modifier,
+    onOpenSettings: () -> Unit = {},
 ) {
     val insets = WindowInsets.safeDrawing.asPaddingValues()
     LazyColumn(
@@ -73,7 +76,7 @@ fun TodayScreen(
         ),
         verticalArrangement = Arrangement.spacedBy(16.dp),
     ) {
-        item { TodayHeader(state) }
+        item { TodayHeader(state, onOpenSettings) }
         if (state.hasPositions) {
             item { Tiles(state) }
             item { PortfolioChart(state, onSelectRange) }
@@ -107,14 +110,24 @@ fun TodayScreen(
 }
 
 @Composable
-private fun TodayHeader(state: TodayUiState) {
+private fun TodayHeader(state: TodayUiState, onOpenSettings: () -> Unit) {
     HeaderBlock {
         val greeting = when (state.greeting) {
             Greeting.Morning -> R.string.greeting_morning
             Greeting.Afternoon -> R.string.greeting_afternoon
             Greeting.Evening -> R.string.greeting_evening
         }
-        Text(stringResource(greeting), style = MaterialTheme.typography.headlineSmall, color = HftColors.Ink)
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Text(
+                stringResource(greeting),
+                style = MaterialTheme.typography.headlineSmall,
+                color = HftColors.Ink,
+                modifier = Modifier.weight(1f),
+            )
+            TextButton(onClick = onOpenSettings, modifier = Modifier.defaultMinSize(minHeight = 48.dp)) {
+                Text(stringResource(R.string.settings), color = HftColors.Ink)
+            }
+        }
         if (state.date != LocalDate.MIN) {
             Text(state.date.format(dateFormat), style = MaterialTheme.typography.bodyMedium, color = HftColors.Ink)
         }

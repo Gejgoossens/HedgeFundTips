@@ -6,9 +6,11 @@ import androidx.datastore.preferences.core.PreferenceDataStoreFactory
 import androidx.datastore.preferences.core.Preferences
 import androidx.datastore.preferences.preferencesDataStoreFile
 import app.hedgefundtips.data.system.AndroidEpisodeNotifier
+import app.hedgefundtips.data.system.DataStoreAlertSettings
 import app.hedgefundtips.data.system.DataStoreNotificationState
 import app.hedgefundtips.data.system.EpisodeNotifier
 import app.hedgefundtips.domain.episodes.NotificationState
+import app.hedgefundtips.domain.settings.AlertSettings
 import dagger.Binds
 import dagger.Module
 import dagger.Provides
@@ -35,4 +37,7 @@ abstract class SystemModule {
 
     @Binds
     abstract fun bindNotificationState(impl: DataStoreNotificationState): NotificationState
+
+    @Binds
+    abstract fun bindAlertSettings(impl: DataStoreAlertSettings): AlertSettings
 }
