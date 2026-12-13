@@ -12,20 +12,26 @@ MAX_CHARS = 20000
 class _TextExtractor(HTMLParser):
     def __init__(self):
         super().__init__(convert_charrefs=True)
-        self.stack = []  # (tag, is_content, is_skip)
+        self.stack = []  # (tag, is_content, is_skip, is_first_article)
         self.content_parts = []
+        self.article_parts = []
         self.body_parts = []
+        self.articles_seen = 0
 
     def _in(self, index):
         return any(entry[index] for entry in self.stack)
 
     def handle_starttag(self, tag, attrs):
         classes = dict(attrs).get("class") or ""
-        is_content = tag == "article" or any(c in classes for c in _CONTENT_CLASSES)
+        is_content = any(c in classes.split() for c in _CONTENT_CLASSES)
+        # Only the first <article> is the post: later ones are usually teasers of other episodes.
+        is_first_article = tag == "article" and self.articles_seen == 0
+        if tag == "article":
+            self.articles_seen += 1
         if tag in _BLOCK:
             self._add("\n")
         if tag not in _VOID:
-            self.stack.append((tag, is_content, tag in _SKIP))
+            self.stack.append((tag, is_content, tag in _SKIP, is_first_article))
 
     def handle_endtag(self, tag):
         for i in range(len(self.stack) - 1, -1, -1):
@@ -44,6 +50,8 @@ class _TextExtractor(HTMLParser):
         self.body_parts.append(text)
         if self._in(1):
             self.content_parts.append(text)
+        if self._in(3):
+            self.article_parts.append(text)
 
 
 def _clean(text):
@@ -52,11 +60,13 @@ def _clean(text):
 
 
 def extract_notes(html):
-    """Text of the post content only (article / entry-content), capped at MAX_CHARS. Empty when not found:
-    the rest of a page (sidebars, teasers of other episodes) must never be summarised as Tom's words."""
+    """Text of the post content only, capped at MAX_CHARS: the entry-content block, or else the first <article>.
+    Empty when neither is found: the rest of a page (sidebars, teasers of other episodes) must never be
+    summarised as Tom's words."""
     parser = _TextExtractor()
     parser.feed(html)
-    return _clean("".join(parser.content_parts))[:MAX_CHARS]
+    content = _clean("".join(parser.content_parts)) or _clean("".join(parser.article_parts))
+    return content[:MAX_CHARS]
 
 
 def extract_text(html):

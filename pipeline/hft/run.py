@@ -2,8 +2,10 @@
 
 Usage: python -m hft.run <data-dir>       (process new episodes from the feed)
        python -m hft.run --validate <dir>  (only validate what is there)
+       python -m hft.run --tidy <dir>      (delete files a killed run left behind, then validate)
 Exit code 1 when any episode failed; valid episodes from the same run are still written.
 """
+import http.client
 import subprocess
 import sys
 import urllib.request
@@ -14,8 +16,11 @@ from .store import DataDir, episode_errors
 from .summarize import SummaryError, claude_cli, summarize
 
 MIN_NOTES_CHARS = 20
-# Keeps one run well inside the job timeout; older pending episodes follow on the next runs (or the backfill, #3).
+# Keeps one run well inside the job timeout.
 MAX_PER_RUN = 10
+# The very first run (empty index) only does the newest few; older episodes are the backfill's job (#3).
+FIRST_RUN = 3
+FETCH_ERRORS = (OSError, http.client.HTTPException)
 USER_AGENT = "HedgeFundTips-pipeline (+https://github.com/Gejgoossens/HedgeFundTips)"
 
 
@@ -26,13 +31,24 @@ def http_get(url, timeout=60):
 
 
 def notes_for(item, get):
-    """Show notes from the episode page; the feed's own description if the page can't be read."""
+    """(show notes, page_read): notes from the episode page, or the feed's own description if the page
+    can't be read or has little text. page_read is False when fetching the page failed (maybe temporarily)."""
+    page_read = True
     try:
         notes = extract_notes(get(item.url)) if item.url else ""
-    except OSError as e:
+    except FETCH_ERRORS as e:
         print(f"  page for episode {item.episode} not readable ({e}); using the feed text")
-        notes = ""
-    return notes if len(notes) > 200 else extract_text(item.description) or notes
+        notes, page_read = "", False
+    return (notes if len(notes) > 200 else extract_text(item.description) or notes), page_read
+
+
+def pending_items(items, known, limit):
+    """New episodes to do this run, newest `limit` of them. Nothing older than the oldest episode already known:
+    those belong to the backfill (#3). With an empty index, only the newest FIRST_RUN."""
+    new = sorted((i for i in items if i.episode not in known), key=lambda i: i.episode)
+    if not known:
+        return new[-min(limit, FIRST_RUN):]
+    return [i for i in new if i.episode > min(known)][-limit:]
 
 
 def process(items, data_dir, get=http_get, run=claude_cli, log=print, limit=MAX_PER_RUN):
@@ -41,16 +57,19 @@ def process(items, data_dir, get=http_get, run=claude_cli, log=print, limit=MAX_
     index = store.load_index()
     known = store.known_numbers(index)
     published, failed = [], {}
-    pending = sorted((i for i in items if i.episode not in known), key=lambda i: i.episode)[-limit:]
-    for item in pending:
+    for item in pending_items(items, known, limit):
         log(f"episode {item.episode}: {item.title}")
         try:
-            notes = notes_for(item, get)
+            notes, page_read = notes_for(item, get)
             if len(notes) < MIN_NOTES_CHARS:
                 # Nothing to summarise: never let the model fill the gap under Tom's name.
+                if page_read:
+                    # The page was there and has no notes: that won't change, so stop retrying it every day.
+                    index["skipped"] = sorted(set(index.get("skipped", [])) | {item.episode})
+                    store.save_index(index)
                 raise SummaryError(f"no usable show notes ({len(notes)} characters)")
             data = summarize(item, notes, run=run)
-        except (SummaryError, OSError, ValueError, subprocess.SubprocessError) as e:
+        except (SummaryError, ValueError, subprocess.SubprocessError, *FETCH_ERRORS) as e:
             failed[item.episode] = str(e)
             log(f"  failed: {e}")
             continue
@@ -68,8 +87,12 @@ def process(items, data_dir, get=http_get, run=claude_cli, log=print, limit=MAX_
 
 
 def main(argv):
-    if len(argv) == 2 and argv[0] == "--validate":
-        problems = DataDir(argv[1]).validate_all()
+    if len(argv) == 2 and argv[0] in ("--validate", "--tidy"):
+        store = DataDir(argv[1])
+        if argv[0] == "--tidy":
+            for name in store.tidy():
+                print(f"removed stray {name}")
+        problems = store.validate_all()
         for p in problems:
             print(p)
         return 1 if problems else 0

@@ -4,7 +4,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from hft.feed import episode_number, parse_feed
+from hft.feed import FeedItem, episode_number, parse_feed
 from hft.notes import extract_notes
 from hft.run import process
 from hft.store import DataDir, episode_errors
@@ -165,6 +165,13 @@ class ProcessTest(unittest.TestCase):
     def test_page_without_post_content_gives_no_notes(self):
         self.assertEqual("", extract_notes("<html><body><aside>Other episode teaser</aside></body></html>"))
 
+    def test_only_the_post_article_counts_not_teasers(self):
+        html = ("<body><article><h1>Episode 102</h1><p>Tom on DEMO.</p></article>"
+                "<aside><article><p>Teaser of episode 99</p></article></aside></body>")
+        self.assertEqual("Episode 102\nTom on DEMO.", extract_notes(html))
+        with_content = "<div class='entry-content'><p>Notes.</p></div><article><p>Teaser</p></article>"
+        self.assertEqual("Notes.", extract_notes(with_content))
+
     def test_at_most_limit_newest_pending_per_run(self):
         published, _ = process(self.items, self.data, get=self.get, run=self.claude_ok, log=lambda _: None, limit=1)
         self.assertEqual([102], published)
@@ -186,6 +193,43 @@ class ProcessTest(unittest.TestCase):
 
         process(self.items[1:], self.data, get=broken_get, run=self.claude_ok, log=lambda _: None)
         self.assertIn("Full notes for 101 from the feed.", self.prompts[0])
+
+    def test_page_without_notes_is_skipped_for_good(self):
+        items = [i for i in self.items if i.episode == 102]  # feed text is too short as well
+        _, failed = process(items, self.data, get=lambda url: "<html><body></body></html>", run=self.claude_ok,
+                            log=lambda _: None)
+        self.assertEqual([102], list(failed))
+        self.assertEqual([102], DataDir(self.data).load_index()["skipped"])
+        self.assertEqual([], DataDir(self.data).validate_all())
+        self.assertEqual(([], {}), process(items, self.data, get=self.get, run=self.claude_ok, log=lambda _: None))
+        self.assertEqual([], self.prompts)
+
+    def test_unreadable_page_is_retried_next_run(self):
+        def broken_get(url):
+            raise OSError("503")
+
+        items = [i for i in self.items if i.episode == 102]
+        process(items, self.data, get=broken_get, run=self.claude_ok, log=lambda _: None)
+        self.assertNotIn("skipped", DataDir(self.data).load_index())
+        published, _ = process(items, self.data, get=self.get, run=self.claude_ok, log=lambda _: None)
+        self.assertEqual([102], published)
+
+    def test_first_run_does_only_the_newest_and_never_older_than_known(self):
+        items = [FeedItem(n, "2026-12-01", f"https://example.com/e-{n}/", f"Episode {n}", "") for n in range(90, 100)]
+        published, _ = process(items, self.data, get=self.get, run=self.claude_ok, log=lambda _: None)
+        self.assertEqual([97, 98, 99], published)
+        items.append(FeedItem(100, "2026-12-02", "https://example.com/e-100/", "Episode 100", ""))
+        published, _ = process(items, self.data, get=self.get, run=self.claude_ok, log=lambda _: None)
+        self.assertEqual([100], published)
+
+    def test_tidy_removes_what_a_killed_run_left_behind(self):
+        process(self.items, self.data, get=self.get, run=self.claude_ok, log=lambda _: None)
+        store = DataDir(self.data)
+        store.episode_path(103).write_bytes(store.episode_path(102).read_bytes())  # file written, index not yet
+        (self.data / "index.json.tmp").write_text("{")
+        self.assertEqual(2, len(store.validate_all()))
+        self.assertEqual(["index.json.tmp", "103.json"], store.tidy())
+        self.assertEqual([], store.validate_all())
 
     def test_validate_all_catches_tampered_file(self):
         process(self.items, self.data, get=self.get, run=self.claude_ok, log=lambda _: None)

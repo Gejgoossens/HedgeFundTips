@@ -67,10 +67,15 @@ jobs:
           python -m hft.run data
           echo "code=$?" >> "$GITHUB_OUTPUT"
 
-      # Runs even if the summarise step timed out: index.json is saved after every episode, so what is there is valid.
+      # Runs even if the summarise step timed out. A kill can leave an episode file without its index entry
+      # (index.json itself is written atomically): --tidy removes such files, then validates. Nothing is committed
+      # unless everything on disk is valid.
       - if: always() && env.HAS_TOKEN == 'true'
         name: Commit valid episodes to the data branch
+        env:
+          PYTHONPATH: pipeline
         run: |
+          python -m hft.run --tidy data
           cd data
           git add -A
           if git diff --cached --quiet; then

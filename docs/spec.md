@@ -47,7 +47,7 @@ Out of scope: broker API connections, buy/sell signals, per-transaction history 
 
 - `sentiment`: `positive` | `neutral` | `negative`. `summary_nl`: 3–5 strings. `theme`, `horizon` optional.
 - Tickers are Yahoo-style symbols where possible (US tickers plain, others with exchange suffix, e.g. `ASML.AS`).
-- `index.json`: `{ "updated": "<ISO time>", "episodes": [ { "episode": 373, "date": "2026-12-11", "sha": "<SHA-256 of the file bytes>" } ], "skipped": [ ... ] }`. `skipped` (optional) lists numbers with no episode page, for the backfill. Schemas: `pipeline/episode.schema.json`, `pipeline/index.schema.json`.
+- `index.json`: `{ "updated": "<ISO time>", "episodes": [ { "episode": 373, "date": "2026-12-11", "sha": "<SHA-256 of the file bytes>" } ], "skipped": [ ... ] }`. `skipped` (optional) lists numbers that will never get a summary: no episode page (backfill) or a page without show notes. They are not retried. Schemas: `pipeline/episode.schema.json`, `pipeline/index.schema.json`.
 - Episode number, date and URL in a published file always come from the feed, never from the model.
 
 ## Episodes in the app

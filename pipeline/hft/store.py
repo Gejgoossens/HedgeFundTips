@@ -1,6 +1,7 @@
 """The data branch layout: index.json and episodes/<n>.json, with schema validation."""
 import hashlib
 import json
+import os
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -61,13 +62,36 @@ class DataDir:
     def save_index(self, index, now=None):
         now = now or datetime.now(timezone.utc)
         index["updated"] = now.strftime("%Y-%m-%dT%H:%M:%SZ")
-        self.index_path.write_text(json.dumps(index, indent=2) + "\n", encoding="utf-8")
+        # Write a temp file and rename it, so a kill mid-write never leaves a truncated index.json behind.
+        tmp = self.index_path.with_name("index.json.tmp")
+        tmp.write_text(json.dumps(index, indent=2) + "\n", encoding="utf-8")
+        os.replace(tmp, self.index_path)
+
+    def _stray_files(self, index):
+        """Temp files and episode files without an index entry (left behind when a run is killed mid-episode)."""
+        listed = {self.episode_path(entry["episode"]) for entry in index["episodes"]}
+        episodes = sorted((self.root / "episodes").glob("*.json"))
+        return sorted(self.root.glob("*.tmp")) + [p for p in episodes if p not in listed]
+
+    def tidy(self):
+        """Deletes stray files, so only what index.json lists gets committed. Returns their names."""
+        index = self.load_index()
+        stray = self._stray_files(index)
+        for path in stray:
+            path.unlink()
+        return [p.name for p in stray]
 
     def validate_all(self):
         """Problems in index.json and every episode file, as readable strings."""
         problems = []
-        index = self.load_index()
+        try:
+            index = self.load_index()
+        except ValueError as e:
+            return [f"index.json: not valid JSON ({e})"]
         problems += [f"index.json: {e.message}" for e in INDEX_VALIDATOR.iter_errors(index)]
+        if problems:
+            return problems
+        problems += [f"{p.name}: not listed in index.json" for p in self._stray_files(index)]
         for entry in index.get("episodes", []):
             path = self.episode_path(entry["episode"])
             if not path.exists():
