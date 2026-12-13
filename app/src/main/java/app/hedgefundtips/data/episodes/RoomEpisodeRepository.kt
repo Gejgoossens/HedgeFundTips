@@ -1,5 +1,6 @@
 package app.hedgefundtips.data.episodes
 
+import android.database.SQLException
 import app.hedgefundtips.domain.episodes.Episode
 import app.hedgefundtips.domain.episodes.EpisodeRepository
 import app.hedgefundtips.domain.episodes.SyncResult
@@ -28,6 +29,7 @@ class RoomEpisodeRepository @Inject constructor(
         val updated = mutableListOf<Int>()
         val failed = mutableListOf<Int>()
         index.episodes
+            .distinctBy { it.episode }
             .filter { stored[it.episode] != it.sha }
             .sortedBy { it.episode }
             .forEach { entry ->
@@ -38,13 +40,20 @@ class RoomEpisodeRepository @Inject constructor(
                 } catch (ignored: DateTimeParseException) {
                     null
                 }
-                if (rows == null || rows.episode.number != entry.episode) {
-                    failed += entry.episode
-                } else {
-                    dao.upsert(rows.episode, rows.tickers, rows.sectors)
+                if (rows != null && rows.episode.number == entry.episode && store(rows)) {
                     if (entry.episode in stored) updated += entry.episode else newEpisodes += entry.episode
+                } else {
+                    failed += entry.episode
                 }
             }
         return SyncResult.Success(newEpisodes, updated, failed)
+    }
+
+    /** False when the database refuses the write; the episode is retried on the next sync. */
+    private suspend fun store(rows: EpisodeRows): Boolean = try {
+        dao.upsert(rows.episode, rows.tickers, rows.sectors)
+        true
+    } catch (ignored: SQLException) {
+        false
     }
 }

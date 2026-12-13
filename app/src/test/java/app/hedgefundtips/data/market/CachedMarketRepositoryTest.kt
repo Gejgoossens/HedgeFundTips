@@ -64,7 +64,7 @@ private class FakeSource : MarketDataSource {
 
     override suspend fun fxRate(from: String, to: String): FxQuote {
         check("fx:$from$to")
-        if (from in failingSymbols) throw MarketDataException("no rate")
+        if (from in failingSymbols) throw MarketDataException("no rate", rateLimited = from == "RLM")
         return FxQuote(from, to, BigDecimal("0.5"), Instant.EPOCH)
     }
 }
@@ -228,5 +228,13 @@ class CachedMarketRepositoryTest {
         assertNull(result.value.toEur(Money(BigDecimal("10"), "CHF")))
         assertEquals(BigDecimal("5.0"), result.value.toEur(Money(BigDecimal("10"), "USD")))
         assertEquals("No fresh FX rate for CHF", result.error)
+    }
+
+    @Test
+    fun fxStopsAfterARateLimitAndReportsTheRest() = runTest {
+        source.failingSymbols += "RLM"
+        val result = repository.eurRates(linkedSetOf("RLM", "USD"))
+        assertEquals(listOf("fx:RLMEUR"), source.calls)
+        assertEquals("No fresh FX rate for RLM, USD", result.error)
     }
 }
