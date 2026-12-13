@@ -181,7 +181,7 @@ private fun PositionBlock(position: PositionPart) {
 
 private fun LazyListScope.tomSaid(state: StockUiState, onOpenEpisode: (Int) -> Unit) {
     item { Text(stringResource(R.string.stock_tom_said), style = MaterialTheme.typography.titleLarge) }
-    if (state.tomSaid.isEmpty() && state.sectorNotes.isEmpty()) {
+    if (state.tomLoaded && state.tomSaid.isEmpty() && state.sectorNotes.isEmpty()) {
         item { Text(stringResource(R.string.stock_tom_said_none), style = MaterialTheme.typography.bodyMedium) }
     }
     // Keys carry the index too, so a repeated row can never crash the list.

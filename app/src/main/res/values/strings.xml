@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
   <string name="app_name" translatable="false">Hedge Fund Tips</string>
-  <string name="placeholder_title">Coming soon</string>
   <string name="not_investment_advice">Summaries of public show notes, for personal use. Not investment advice.</string>
   <string name="tab_today">Today</string>
   <string name="tab_portfolio">Portfolio</string>

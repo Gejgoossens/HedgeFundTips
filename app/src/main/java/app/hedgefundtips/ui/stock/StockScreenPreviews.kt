@@ -12,6 +12,7 @@ import java.time.LocalDate
 
 // Made-up data only.
 private val previewStock = StockUiState(
+    tomLoaded = true,
     ticker = "DEMO",
     loading = false,
     name = "Demo Holding",

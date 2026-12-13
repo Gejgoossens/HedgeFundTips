@@ -123,6 +123,16 @@ class StockViewModelTest {
     }
 
     @Test
+    fun aTickerThatIsNotHeldStillShowsWhatTomSaid() = runTest {
+        positions.flow.value = emptyList()
+        val vm = vm()
+        backgroundScope.launch(UnconfinedTestDispatcher(testScheduler)) { vm.state.collect {} }
+        assertNull(vm.state.value.position)
+        assertTrue(vm.state.value.tomLoaded)
+        assertEquals(listOf(102, 101), vm.state.value.tomSaid.map { it.episodeNumber })
+    }
+
+    @Test
     fun aTickerThatIsNotHeldHasNoPositionAndCannotBeDeleted() = runTest {
         val vm = vm("ZZZ")
         backgroundScope.launch(UnconfinedTestDispatcher(testScheduler)) { vm.state.collect {} }

@@ -70,7 +70,14 @@ class StockViewModel @Inject constructor(
         val id = positionId ?: return
         deleting = true
         viewModelScope.launch {
-            positions.delete(id)
+            var deleted = false
+            try {
+                positions.delete(id)
+                deleted = true
+            } finally {
+                // A failed delete keeps the screen open: let reloads run again.
+                if (!deleted) deleting = false
+            }
             onDone()
         }
     }
@@ -85,7 +92,7 @@ class StockViewModel @Inject constructor(
         loaded.value = true
         val stats = market.keyStats(ticker).value
         data.update { it.copy(stats = stats) }
-        val stockInsights = p?.let { insights.forStock(it) }
+        val stockInsights = if (p != null) insights.forStock(p) else insights.forTicker(ticker)
         data.update { it.copy(insights = stockInsights) }
         val news = market.news(ticker).value
         data.update { it.copy(news = news) }

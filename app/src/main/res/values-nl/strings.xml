@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-  <string name="placeholder_title">Binnenkort</string>
   <string name="not_investment_advice">Samenvattingen van openbare shownotes, voor persoonlijk gebruik. Geen beleggingsadvies.</string>
   <string name="tab_today">Vandaag</string>
   <string name="tab_portfolio">Portefeuille</string>

@@ -97,6 +97,14 @@ class InsightsUseCaseTest {
     }
 
     @Test
+    fun aTickerThatIsNotHeldStillGetsItsMentions() = runTest {
+        val insights = useCase.forTicker("CHIP")
+        assertEquals(listOf(2, 1), insights.mentions.map { it.episodeNumber })
+        assertEquals(emptyList<EpisodeSectorTouch>(), insights.sectorSignals)
+        assertEquals(emptyList<String>(), market.asked)
+    }
+
+    @Test
     fun unknownSectorTouchesNothing() = runTest {
         val insights = useCase.forStock(position("OTHER"))
         assertEquals(emptyList<EpisodeSectorTouch>(), insights.sectorSignals)
