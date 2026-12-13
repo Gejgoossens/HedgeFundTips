@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
-  <!-- No permissions yet. INTERNET (episodes + Yahoo Finance) and POST_NOTIFICATIONS arrive with the issues
-       that need them; see CLAUDE.md and docs/adr/. -->
+  <!-- Network only for this repo's episode files (data/episodes) and Yahoo Finance (data/market); see CLAUDE.md.
+       POST_NOTIFICATIONS arrives with the issue that needs it. -->
+  <uses-permission android:name="android.permission.INTERNET" />
 
   <application
     android:name=".HedgeFundTipsApp"

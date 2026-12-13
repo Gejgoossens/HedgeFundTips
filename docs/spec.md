@@ -54,6 +54,7 @@ Out of scope: broker API connections, buy/sell signals, per-transaction history 
 - One WorkManager job runs about twice a day (network required). It fetches `index.json`, downloads new or changed episode files and stores them in Room.
 - A new episode (one not seen before) shows one local notification: the episode title plus a line about holdings he mentioned, if any. Tapping it opens the episode. No notification when nothing is new. The first sync after install (backfill) does not notify.
 - Episodes are kept offline; the app works without network on what it has.
+- Sync is tolerant: unknown JSON fields are ignored, an unknown sentiment is stored as "unknown", and an episode file that can't be fetched or read is skipped and retried on the next sync. If `index.json` can't be fetched, nothing stored changes.
 
 ## Portfolio
 

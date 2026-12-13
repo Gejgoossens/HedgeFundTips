@@ -1,0 +1,14 @@
+{
+  "episode": 101,
+  "date": "2026-12-04",
+  "url": "https://example.com/demo-episode-101/",
+  "title_nl": "Voorbeeldaflevering over chips",
+  "summary_nl": ["Punt een.", "Punt twee.", "Punt drie."],
+  "tickers": [
+    { "ticker": "DEMO", "sentiment": "positive", "note_nl": "Blijft positief.", "theme": "value" },
+    { "ticker": "test.as", "sentiment": "negative", "note_nl": "Voorzichtig." }
+  ],
+  "sectors": [
+    { "sector": "semiconductors", "sentiment": "neutral", "horizon": "2027", "note_nl": "Afwachten." }
+  ]
+}
