@@ -37,6 +37,4 @@ object Migrations {
             )
         }
     }
-
-    val ALL = arrayOf(MIGRATION_1_2)
 }

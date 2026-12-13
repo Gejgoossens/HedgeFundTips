@@ -25,7 +25,7 @@ object DatabaseModule {
     @Singleton
     fun provideDatabase(@ApplicationContext context: Context): AppDatabase =
         Room.databaseBuilder(context, AppDatabase::class.java, "hedgefundtips.db")
-            .addMigrations(*Migrations.ALL)
+            .addMigrations(Migrations.MIGRATION_1_2)
             .build()
 
     @Provides
