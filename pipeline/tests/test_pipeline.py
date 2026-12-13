@@ -169,6 +169,17 @@ class ProcessTest(unittest.TestCase):
         published, _ = process(self.items, self.data, get=self.get, run=self.claude_ok, log=lambda _: None, limit=1)
         self.assertEqual([102], published)
 
+    def test_wrong_types_fail_that_episode_only(self):
+        def claude_odd(prompt):
+            if "episode: 101" in prompt:
+                data = valid_episode(101)
+                data["tickers"], data["sectors"] = "none", {}
+                return json.dumps(data)
+            return self.claude_ok(prompt)
+
+        published, failed = process(self.items, self.data, get=self.get, run=claude_odd, log=lambda _: None)
+        self.assertEqual(([102], [101]), (published, list(failed)))
+
     def test_unreadable_page_falls_back_to_feed_text(self):
         def broken_get(url):
             raise OSError("404")

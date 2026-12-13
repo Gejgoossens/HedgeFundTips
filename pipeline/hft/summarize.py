@@ -58,7 +58,8 @@ def summarize(item, notes, run=claude_cli):
         raise SummaryError("Claude's reply is not a JSON object")
     data["episode"], data["date"], data["url"] = item.episode, item.date, item.url
     # An empty optional field means "none": drop it rather than fail the schema.
-    for entry in (data.get("tickers") or []) + (data.get("sectors") or []):
+    lists = [data.get(key) for key in ("tickers", "sectors")]
+    for entry in [e for items in lists if isinstance(items, list) for e in items]:
         if isinstance(entry, dict):
             for field in OPTIONAL_FIELDS:
                 if entry.get(field) in ("", None):
