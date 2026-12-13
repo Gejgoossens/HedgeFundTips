@@ -81,8 +81,9 @@ Out of scope: broker API connections, buy/sell signals, per-transaction history 
 
 ## Insights (phase 1)
 
-- **View changed**: for each ticker in a new episode, compare its sentiment with the most recent earlier episode that mentioned it. A different sentiment is a view change ("was positive, now negative"). Shown on the episode and the stock.
-- **Sector signals**: a sector entry touches a holding when the holding's sector (from market data) matches; shown on the episode and the stock.
+- **View changed**: for each ticker in a new episode, compare its sentiment with the most recent earlier episode that mentioned it. A different sentiment is a view change ("was positive, now negative"). A first-ever mention is "new", not a change; an unknown sentiment is never a change. When an episode names a ticker twice, its first mention counts. Shown on the episode and the stock.
+- **Sector signals**: a sector entry touches a holding when the holding's sector or industry (from key stats, mapped by `Sectors`) matches; shown on the episode and the stock (the stock looks at the last 10 episodes). ETFs have no sector and are never touched.
+- **Ticker matching** (`SymbolMatcher`, used everywhere episodes meet positions): case, share-class spelling (`BRK.B` = `BRK-B`) and Yahoo exchange suffixes don't matter, so Tom's `ASML` matches a holding `ASML.AS`. The rare cost: two different companies with the same root on different exchanges (`AI` and `AI.PA`) also match.
 - **Headwind alert**: when a new episode is negative on a holding, or on a holding's sector, show a separate notification (own channel, on by default, switch in settings).
 - All three are pure domain logic in `domain/`, unit tested.
 

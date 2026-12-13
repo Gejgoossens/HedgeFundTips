@@ -1,5 +1,6 @@
 package app.hedgefundtips.domain.episodes
 
+import app.hedgefundtips.domain.market.SymbolMatcher
 import app.hedgefundtips.domain.portfolio.Position
 
 /** A ticker Tom mentioned that the owner holds. */
@@ -7,10 +8,10 @@ data class HoldingMention(val position: Position, val mention: TickerMention)
 
 /**
  * Splits an episode's tickers into the owner's holdings and new ideas (not held).
- * Matching is by symbol, case-insensitive, treating `BRK.B` and `BRK-B` as the same; #14 refines this.
+ * Matching is by [SymbolMatcher]: case, share-class spelling and exchange suffix don't matter.
  */
 object HoldingMentions {
-    fun key(symbol: String): String = symbol.trim().uppercase().replace('-', '.')
+    fun key(symbol: String): String = SymbolMatcher.key(symbol)
 
     fun mentioned(episode: Episode, positions: List<Position>): List<HoldingMention> {
         val byKey = positions.associateBy { key(it.ticker) }
