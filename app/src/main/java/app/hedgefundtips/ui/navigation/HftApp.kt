@@ -28,6 +28,7 @@ import app.hedgefundtips.R
 import app.hedgefundtips.ui.components.AddButton
 import app.hedgefundtips.ui.components.PillNavigationBar
 import app.hedgefundtips.ui.components.PillTab
+import app.hedgefundtips.ui.components.openWebLink
 import app.hedgefundtips.ui.episodes.EpisodeScreen
 import app.hedgefundtips.ui.episodes.EpisodeViewModel
 import app.hedgefundtips.ui.episodes.EpisodesScreen
@@ -107,7 +108,7 @@ fun HftApp(navController: NavHostController = rememberNavController()) {
                 EpisodeScreen(
                     state = state,
                     onBack = { if (!navController.popBackStack()) navController.navigate(TodayRoute) },
-                    onOpenLink = { uriHandler.openUri(it) },
+                    onOpenLink = { uriHandler.openWebLink(it) },
                 )
             }
             composable<StockRoute> {
@@ -122,7 +123,7 @@ fun HftApp(navController: NavHostController = rememberNavController()) {
                         onEdit = { navController.navigate(EditPositionRoute(viewModel.ticker)) },
                         onDelete = { viewModel.delete { navController.popBackStack() } },
                         onOpenEpisode = { navController.navigate(EpisodeRoute(it)) },
-                        onOpenLink = { uriHandler.openUri(it) },
+                        onOpenLink = { uriHandler.openWebLink(it) },
                     ),
                 )
             }

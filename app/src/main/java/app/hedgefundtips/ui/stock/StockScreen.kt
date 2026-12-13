@@ -13,7 +13,7 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.safeDrawing
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.LazyListScope
-import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.lazy.itemsIndexed
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
@@ -44,6 +44,7 @@ import app.hedgefundtips.ui.components.formatMoney
 import app.hedgefundtips.ui.theme.HftColors
 import java.time.format.DateTimeFormatter
 import java.time.format.FormatStyle
+import java.util.Locale
 
 private const val QUANTITY_DECIMALS = 4
 
@@ -183,7 +184,8 @@ private fun LazyListScope.tomSaid(state: StockUiState, onOpenEpisode: (Int) -> U
     if (state.tomSaid.isEmpty() && state.sectorNotes.isEmpty()) {
         item { Text(stringResource(R.string.stock_tom_said_none), style = MaterialTheme.typography.bodyMedium) }
     }
-    items(state.tomSaid, key = { "tom-${it.episodeNumber}" }) { said ->
+    // Keys carry the index too, so a repeated row can never crash the list.
+    itemsIndexed(state.tomSaid, key = { i, said -> "tom-$i-${said.episodeNumber}" }) { _, said ->
         OutlinedBlock(Modifier.fillMaxWidth().clickable(role = Role.Button) { onOpenEpisode(said.episodeNumber) }) {
             Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
                 Text(
@@ -199,7 +201,10 @@ private fun LazyListScope.tomSaid(state: StockUiState, onOpenEpisode: (Int) -> U
                     SentimentChip(said.sentiment)
                     said.wasSentiment?.let {
                         Text(
-                            stringResource(R.string.stock_view_changed, stringResource(sentimentLabel(it))),
+                            stringResource(
+                                R.string.stock_view_changed,
+                                stringResource(sentimentLabel(it)).lowercase(Locale.getDefault()),
+                            ),
                             style = MaterialTheme.typography.labelMedium,
                             color = HftColors.Ink,
                         )
@@ -209,7 +214,7 @@ private fun LazyListScope.tomSaid(state: StockUiState, onOpenEpisode: (Int) -> U
             }
         }
     }
-    items(state.sectorNotes, key = { "sector-${it.episodeNumber}-${it.sector.lowercase()}" }) { note ->
+    itemsIndexed(state.sectorNotes, key = { i, note -> "sector-$i-${note.episodeNumber}" }) { _, note ->
         OutlinedBlock(Modifier.fillMaxWidth().clickable(role = Role.Button) { onOpenEpisode(note.episodeNumber) }) {
             Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
                 Text(
@@ -230,7 +235,7 @@ private fun LazyListScope.news(state: StockUiState, onOpenLink: (String) -> Unit
     if (state.news.isEmpty()) {
         item { Text(stringResource(R.string.stock_news_none), style = MaterialTheme.typography.bodyMedium) }
     }
-    items(state.news, key = { "news-${it.link}" }) { item ->
+    itemsIndexed(state.news, key = { i, news -> "news-$i-${news.link}" }) { _, item ->
         OutlinedBlock(Modifier.fillMaxWidth().clickable(role = Role.Button) { onOpenLink(item.link) }) {
             Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
                 Text(item.title, style = MaterialTheme.typography.titleMedium)

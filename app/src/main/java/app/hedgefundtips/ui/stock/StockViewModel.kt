@@ -17,7 +17,7 @@ import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.collectLatest
 import kotlinx.coroutines.flow.combine
-import kotlinx.coroutines.flow.distinctUntilChanged
+import kotlinx.coroutines.flow.distinctUntilChangedBy
 import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.flow.update
@@ -46,7 +46,8 @@ class StockViewModel @Inject constructor(
     }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(STOP_TIMEOUT_MS), StockUiState(ticker))
 
     init {
-        viewModelScope.launch { position.distinctUntilChanged().collectLatest { load(it) } }
+        // Reload only when the holding itself or its currency changes, not on every quantity edit.
+        viewModelScope.launch { position.distinctUntilChangedBy { it?.id to it?.currency }.collectLatest { load(it) } }
         viewModelScope.launch {
             range.collectLatest { r -> data.update { it.copy(chart = market.chart(ticker, r.toMarket()).value) } }
         }
