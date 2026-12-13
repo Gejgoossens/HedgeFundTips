@@ -41,12 +41,19 @@ class AndroidEpisodeNotifier @Inject constructor(
         } else {
             context.getString(R.string.notification_tom_mentioned, notice.heldTickers.joinToString(", "))
         }
+        // The lock screen shows only the title: held tickers stay behind the unlock.
+        val lockScreenVersion = NotificationCompat.Builder(context, CHANNEL_NEW_EPISODES)
+            .setSmallIcon(R.drawable.ic_notification)
+            .setContentTitle(notice.title)
+            .build()
         val notification = NotificationCompat.Builder(context, CHANNEL_NEW_EPISODES)
-            .setSmallIcon(R.drawable.ic_launcher)
+            .setSmallIcon(R.drawable.ic_notification)
             .setContentTitle(notice.title)
             .setContentText(text)
             .setContentIntent(openEpisode(context, notice.number))
             .setAutoCancel(true)
+            .setVisibility(NotificationCompat.VISIBILITY_PRIVATE)
+            .setPublicVersion(lockScreenVersion)
             .build()
         manager.notify(NOTIFICATION_ID_BASE + notice.number, notification)
     }

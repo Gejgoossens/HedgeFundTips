@@ -51,8 +51,10 @@ Out of scope: broker API connections, buy/sell signals, per-transaction history 
 
 ## Episodes in the app
 
-- One WorkManager job runs about twice a day (network required). It fetches `index.json`, downloads new or changed episode files and stores them in Room.
-- A new episode (one not seen before) shows one local notification: the episode title plus a line about holdings he mentioned, if any. Tapping it opens the episode. No notification when nothing is new. The first sync after install (backfill) does not notify. One WorkManager job (about every 12 hours, needs a network) syncs and notifies. It remembers the highest episode number it has handled, so each episode notifies at most once and older episodes that arrive later (pipeline backfill) never notify; at most 3 notifications per run (the newest). The notification permission is asked on launch; without it the app works and simply shows no notifications.
+- One WorkManager job runs about every 12 hours (network required). It fetches `index.json`, downloads new or changed episode files and stores them in Room, then decides what to notify.
+- A new episode shows one local notification: the episode title plus "Tom mentioned ..." for holdings he named, if any. Tapping it opens the episode. The lock screen shows only the title. No notification when nothing is new.
+- The job remembers the highest episode number it has handled. The first sync after install (backfill) only sets that mark and notifies nothing; each later episode notifies at most once, and older episodes that arrive later (pipeline backfill) never notify. At most 3 notifications per run (the newest).
+- The notification permission is asked on launch; without it the app works and shows no notifications. Episodes that arrive while the permission is off are not notified later when it is turned on (the mark still moves), so turning it on never brings a burst of old notifications.
 - Episodes are kept offline; the app works without network on what it has.
 - Opening Today also runs an episode sync (no notification), so new episodes show up even before the background job exists.
 - The episode screen opens from an explicit intent to `MainActivity` with data `hedgefundtips://episode/<number>`; the new-episode notification (#5) builds that intent. There is deliberately no manifest intent filter, so other apps and web pages can't open it.
