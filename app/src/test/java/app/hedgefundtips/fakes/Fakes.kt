@@ -47,7 +47,11 @@ class TestPositions(list: List<Position> = emptyList()) : PositionRepository {
         var list = flow.value
         positions.forEach { incoming ->
             val existing = list.firstOrNull { it.ticker == incoming.ticker && it.exchange == incoming.exchange }
-            list = if (existing == null) list + incoming else list.map { if (it == existing) incoming.copy(id = it.id) else it }
+            list = if (existing == null) {
+                list + incoming
+            } else {
+                list.map { if (it == existing) incoming.copy(id = it.id) else it }
+            }
         }
         flow.value = list
     }
