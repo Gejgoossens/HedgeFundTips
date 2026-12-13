@@ -36,7 +36,7 @@ class EpisodeSyncRunner @Inject constructor(
         for (notice in decision.notices) {
             notifier.showNewEpisode(notice)
             val episode = stored.firstOrNull { it.number == notice.number }
-            if (headwindsOn && episode != null && held.isNotEmpty()) {
+            if (headwindsOn && episode != null) {
                 val headwinds = insights.headwinds(episode, held)
                 if (headwinds.isNotEmpty()) {
                     notifier.showHeadwind(
