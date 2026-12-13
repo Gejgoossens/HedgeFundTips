@@ -78,7 +78,7 @@ fun StockScreen(state: StockUiState, actions: StockActions, modifier: Modifier =
         item { PriceHeader(state) }
         item { ChartBlock(state, actions.onSelectRange) }
         state.position?.let { item { PositionBlock(it) } }
-        state.stats?.let { item { KeyStatsBlock(it) } }
+        state.stats?.takeIf { it.hasAnyShown() }?.let { item { KeyStatsBlock(it, state.earningsDate) } }
         tomSaid(state, actions.onOpenEpisode)
         news(state, actions.onOpenLink)
         item {
@@ -209,7 +209,7 @@ private fun LazyListScope.tomSaid(state: StockUiState, onOpenEpisode: (Int) -> U
             }
         }
     }
-    items(state.sectorNotes, key = { "sector-${it.episodeNumber}-${it.sector}" }) { note ->
+    items(state.sectorNotes, key = { "sector-${it.episodeNumber}-${it.sector.lowercase()}" }) { note ->
         OutlinedBlock(Modifier.fillMaxWidth().clickable(role = Role.Button) { onOpenEpisode(note.episodeNumber) }) {
             Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
                 Text(

@@ -57,6 +57,8 @@ data class StockUiState(
     val range: ChartRange = ChartRange.Month,
     val chart: List<Float> = emptyList(),
     val stats: KeyStats? = null,
+    /** [KeyStats.nextEarnings] as a date in the phone's zone; null when unknown or already past. */
+    val earningsDate: LocalDate? = null,
     val tomSaid: List<TomSaid> = emptyList(),
     val sectorNotes: List<SectorNote> = emptyList(),
     val news: List<NewsItem> = emptyList(),
@@ -127,6 +129,7 @@ fun stockState(ticker: String, position: Position?, data: StockData, range: Char
         range = range,
         chart = data.chart?.points.orEmpty().map { it.close.toFloat() },
         stats = stats,
+        earningsDate = stats?.nextEarnings?.atZone(clock.zone)?.toLocalDate(),
         tomSaid = data.insights?.let(::tomSaid).orEmpty(),
         sectorNotes = data.insights?.sectorSignals.orEmpty().map {
             SectorNote(
@@ -136,6 +139,6 @@ fun stockState(ticker: String, position: Position?, data: StockData, range: Char
                 it.touch.signal.noteNl,
             )
         },
-        news = data.news,
+        news = data.news.distinctBy { it.link },
     )
 }

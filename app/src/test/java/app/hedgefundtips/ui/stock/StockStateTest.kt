@@ -1,6 +1,7 @@
 package app.hedgefundtips.ui.stock
 
 import app.hedgefundtips.domain.market.KeyStats
+import app.hedgefundtips.domain.market.NewsItem
 import app.hedgefundtips.ui.components.ChartRange
 import java.time.Clock
 import java.time.Instant
@@ -38,5 +39,29 @@ class StockStateTest {
         assertNull(state.price)
         assertEquals(false, state.stale)
         assertEquals(false, state.loading)
+    }
+
+    @Test
+    fun repeatedNewsLinksAreShownOnce() {
+        val story = NewsItem("Demo", "Wire", Instant.EPOCH, "https://example.com/a")
+        val data =
+            StockData(
+                news = listOf(story, story.copy(publisher = "Other wire"), story.copy(link = "https://example.com/b")),
+            )
+        val state = stockState("AAA", null, data, ChartRange.Month, clock)
+        assertEquals(listOf("https://example.com/a", "https://example.com/b"), state.news.map { it.link })
+    }
+
+    @Test
+    fun earningsDateIsInThePhonesZone() {
+        val stats = KeyStats("AAA", nextEarnings = Instant.parse("2026-12-10T23:30:00Z"))
+        val state = stockState("AAA", null, StockData(stats = stats), ChartRange.Month, clock)
+        assertEquals(java.time.LocalDate.of(2026, 12, 11), state.earningsDate)
+    }
+
+    @Test
+    fun keyStatsWithNothingToShowAreLeftOut() {
+        assertEquals(false, KeyStats("AAA", currency = "EUR").hasAnyShown())
+        assertEquals(true, KeyStats("AAA", peRatio = java.math.BigDecimal.TEN).hasAnyShown())
     }
 }
