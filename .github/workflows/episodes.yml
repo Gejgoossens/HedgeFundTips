@@ -68,8 +68,8 @@ jobs:
           echo "code=$?" >> "$GITHUB_OUTPUT"
 
       # Runs even if the summarise step timed out. A kill can leave an episode file without its index entry
-      # (index.json itself is written atomically): --tidy removes such files, then validates. Nothing is committed
-      # unless everything on disk is valid.
+      # (index.json itself is written atomically): --tidy removes such files and drops broken entries, so the valid
+      # episodes are still committed. If validation still fails after that, nothing is committed (fail closed).
       - if: always() && env.HAS_TOKEN == 'true'
         name: Commit valid episodes to the data branch
         env:

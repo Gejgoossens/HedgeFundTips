@@ -70,12 +70,38 @@ class DataDir:
         return sorted(self.root.glob("*.tmp")) + [p for p in episodes if p not in listed]
 
     def tidy(self):
-        """Deletes stray files, so only what index.json lists gets committed. Returns their names."""
+        """Gets the directory into a committable state after a killed run: deletes stray files, and drops index
+        entries whose file is missing or broken (they are redone on a later run). Returns what it removed."""
         index = self.load_index()
-        stray = self._stray_files(index)
-        for path in stray:
+        removed = self._stray_files(index)
+        for path in removed:
             path.unlink()
-        return [p.name for p in stray]
+        keep = []
+        for entry in index["episodes"]:
+            path = self.episode_path(entry["episode"])
+            if self._entry_problems(entry):
+                removed.append(path)
+                path.unlink(missing_ok=True)
+            else:
+                keep.append(entry)
+        if len(keep) != len(index["episodes"]):
+            index["episodes"] = keep
+            self.save_index(index)
+        return [p.name for p in removed]
+
+    def _entry_problems(self, entry):
+        path = self.episode_path(entry["episode"])
+        if not path.exists():
+            return [f"{path.name}: listed in index.json but missing"]
+        content = path.read_bytes()
+        try:
+            data = json.loads(content)
+        except ValueError:
+            return [f"{path.name}: not valid JSON"]
+        problems = [f"{path.name}: {p}" for p in episode_errors(data, entry["episode"])]
+        if sha256(content) != entry["sha"]:
+            problems.append(f"{path.name}: sha does not match index.json")
+        return problems
 
     def validate_all(self):
         """Problems in index.json and every episode file, as readable strings."""
@@ -88,13 +114,6 @@ class DataDir:
         if problems:
             return problems
         problems += [f"{p.name}: not listed in index.json" for p in self._stray_files(index)]
-        for entry in index.get("episodes", []):
-            path = self.episode_path(entry["episode"])
-            if not path.exists():
-                problems.append(f"{path.name}: listed in index.json but missing")
-                continue
-            content = path.read_bytes()
-            problems += [f"{path.name}: {p}" for p in episode_errors(json.loads(content), entry["episode"])]
-            if sha256(content) != entry["sha"]:
-                problems.append(f"{path.name}: sha does not match index.json")
+        for entry in index["episodes"]:
+            problems += self._entry_problems(entry)
         return problems

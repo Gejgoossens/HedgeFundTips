@@ -246,6 +246,14 @@ class ProcessTest(unittest.TestCase):
         self.assertEqual(["index.json.tmp", "103.json"], store.tidy())
         self.assertEqual([], store.validate_all())
 
+    def test_tidy_drops_a_broken_entry_but_keeps_the_valid_ones(self):
+        process(self.items, self.data, get=self.get, run=self.claude_ok, log=lambda _: None)
+        store = DataDir(self.data)
+        store.episode_path(101).write_text("{trunc")
+        self.assertEqual(["101.json"], store.tidy())
+        self.assertEqual([], store.validate_all())
+        self.assertEqual([102], [e["episode"] for e in store.load_index()["episodes"]])
+
     def test_validate_all_catches_tampered_file(self):
         process(self.items, self.data, get=self.get, run=self.claude_ok, log=lambda _: None)
         path = DataDir(self.data).episode_path(101)
