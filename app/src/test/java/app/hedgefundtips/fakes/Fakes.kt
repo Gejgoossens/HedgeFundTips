@@ -39,7 +39,22 @@ class TestPositions(list: List<Position> = emptyList()) : PositionRepository {
 
     override suspend fun replaceAll(positions: List<Position>) = error("unused")
 
-    override suspend fun merge(positions: List<Position>) = error("unused")
+    val merged = mutableListOf<Position>()
+
+    override suspend fun merge(positions: List<Position>) {
+        merged += positions
+        // Like PositionDao.merge: same ticker and exchange overwrite (keeping the id), others are added.
+        var list = flow.value
+        positions.forEach { incoming ->
+            val existing = list.firstOrNull { it.ticker == incoming.ticker && it.exchange == incoming.exchange }
+            list = if (existing == null) {
+                list + incoming
+            } else {
+                list.map { if (it == existing) incoming.copy(id = it.id) else it }
+            }
+        }
+        flow.value = list
+    }
 }
 
 class TestEpisodes(list: List<Episode> = emptyList()) : EpisodeRepository {

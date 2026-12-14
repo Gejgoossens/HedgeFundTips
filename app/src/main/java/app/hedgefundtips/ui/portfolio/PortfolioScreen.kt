@@ -4,6 +4,7 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.WindowInsets
@@ -50,6 +51,8 @@ fun PortfolioScreen(
     onOpenStock: (String) -> Unit,
     onAddPosition: () -> Unit,
     modifier: Modifier = Modifier,
+    importOutcome: ImportOutcome? = null,
+    onImport: () -> Unit = {},
 ) {
     val insets = WindowInsets.safeDrawing.asPaddingValues()
     PullToRefreshBox(isRefreshing = state.refreshing, onRefresh = onRefresh, modifier = modifier.fillMaxSize()) {
@@ -64,6 +67,7 @@ fun PortfolioScreen(
             verticalArrangement = Arrangement.spacedBy(16.dp),
         ) {
             item { PortfolioHeader(state) }
+            item { ImportRow(importOutcome, onImport) }
             if (!state.hasPositions) {
                 item { EmptyCard(stringResource(R.string.empty_positions)) }
                 item {
@@ -115,6 +119,33 @@ private fun PortfolioHeader(state: PortfolioUiState) {
             PortfolioTotalsRow(totals)
             PricesLine(state.pricesAt, state.pricesStale, totals.noPriceCount)
         }
+    }
+}
+
+@Composable
+private fun ImportRow(outcome: ImportOutcome?, onImport: () -> Unit) {
+    Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
+        Text(
+            stringResource(R.string.import_file),
+            style = MaterialTheme.typography.titleMedium,
+            color = HftColors.BlueInk,
+            modifier = Modifier
+                .defaultMinSize(minHeight = 48.dp)
+                .clickable(role = Role.Button, onClick = onImport)
+                .padding(vertical = 12.dp),
+        )
+        val message = when (outcome) {
+            null -> null
+            ImportOutcome.Unreadable -> stringResource(R.string.import_unreadable)
+            is ImportOutcome.Imported -> buildString {
+                append(stringResource(R.string.import_done, outcome.count))
+                if (outcome.skippedLines.isNotEmpty()) {
+                    append(' ')
+                    append(stringResource(R.string.import_skipped, outcome.skippedLines.joinToString(", ")))
+                }
+            }
+        }
+        message?.let { Text(it, style = MaterialTheme.typography.bodyMedium, color = HftColors.Ink) }
     }
 }
 

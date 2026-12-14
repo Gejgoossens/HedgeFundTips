@@ -92,4 +92,8 @@
   <string name="stock_news">News</string>
   <string name="stock_news_none">No recent news.</string>
   <string name="back_arrow">← Back</string>
+  <string name="import_file">Import file</string>
+  <string name="import_done">Positions imported: %1$d.</string>
+  <string name="import_skipped">Skipped lines: %1$s.</string>
+  <string name="import_unreadable">This file could not be read. It needs the columns ticker, quantity, average_price and currency.</string>
 </resources>
