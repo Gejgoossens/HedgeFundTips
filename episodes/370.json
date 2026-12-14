@@ -1,0 +1,234 @@
+{
+  "episode": 370,
+  "date": "2026-11-22",
+  "url": "https://www.hedgefundtips.com/hedge-fund-tips-with-tom-hayes-podcast-episode-370/",
+  "title_nl": "Nvidia zonder leider, Anthropic-IPO en rotatie naar consumentenaandelen",
+  "summary_nl": [
+    "Tom verwacht een technische opleving in de overbelaste AI-aandelen tot jaarultimo en blijft aan de zijlijn bij Nvidia en de Anthropic-IPO.",
+    "Hij ziet voor halfgeleiders en geheugen nog 30–40% neerwaarts potentieel op indexniveau.",
+    "De rotatie van tech naar consumentenaandelen versnelt: basisconsumptiegoederen deden het in 30 dagen 33% beter dan tech.",
+    "Tom zet op de zwakte nieuw geld aan het werk, onder meer in Dentsply Sirona, Alibaba, QXO, Comstock en Cooper Standard.",
+    "Hij wil elke week de 2s10s-rentecurve volgen en let op de beslissing van de Fed in december."
+  ],
+  "tickers": [
+    {
+      "ticker": "NVDA",
+      "sentiment": "negative",
+      "note_nl": "Tom heeft geen positie, blijft aan de zijlijn tot er duidelijkheid is over de leiding en ziet een bounce als kans om te verkopen.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "XRAY",
+      "sentiment": "positive",
+      "note_nl": "Grote positie en klassieke turnaround; Tom koopt bij op zwakte en ziet 12 tot 24 maanden geduld.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "BABA",
+      "sentiment": "positive",
+      "note_nl": "Tom noemt de cijfers geweldig en kocht deze week fors bij, ook via long-dated call spreads.",
+      "theme": "AI cloud"
+    },
+    {
+      "ticker": "AAP",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet het margeherstel doorzetten en verwacht dat het aandeel naar $100 en hoger gaat.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "SWK",
+      "sentiment": "positive",
+      "note_nl": "Sterke kwartaalcijfers en hogere verwachtingen; een adempauze zou Tom niet verbazen, maar hij ziet nog rugwind van de woningmarkt.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "CPS",
+      "sentiment": "positive",
+      "note_nl": "Tom koopt en ziet piekwinst van $12–$14 per aandeel, wat bij 10x bijna een vervijfvoudiging zou zijn.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "QXO",
+      "sentiment": "positive",
+      "note_nl": "Tom noemt het een cadeautje en kocht de hele dag bij; het bedrijf wint marktaandeel in een zwakke woningmarkt."
+    },
+    {
+      "ticker": "CRK",
+      "sentiment": "positive",
+      "note_nl": "Tom zet voor het eerst in jaren nieuw geld in, onder meer vanwege reserves, LNG-export en stroomvraag van datacenters.",
+      "theme": "energy"
+    },
+    {
+      "ticker": "DIS",
+      "sentiment": "positive",
+      "note_nl": "Tom maakt zich geen zorgen over één kwartaal en ziet zwakte als koopkans; streaming genereert nu positieve free cash flow."
+    },
+    {
+      "ticker": "PYPL",
+      "sentiment": "positive",
+      "note_nl": "Zijwaarts rond $60, maar Tom verwacht dat het over tijd veel hoger komt.",
+      "theme": "value"
+    },
+    {
+      "ticker": "VFC",
+      "sentiment": "positive",
+      "note_nl": "Is verdubbeld vanaf de bodem; het margedoel van 10% vraagt alleen dat Vans stabiliseert."
+    },
+    {
+      "ticker": "GXO",
+      "sentiment": "positive",
+      "note_nl": "Tom vindt het met circa $55 nog te goedkoop en noemt het zijn humanoïde-robotspel.",
+      "theme": "robotics"
+    },
+    {
+      "ticker": "ETSY",
+      "sentiment": "neutral",
+      "note_nl": "Bijna verdrievoudigd en consolideert; Tom wil eerst $120+ zien voordat hij opnieuw beoordeelt."
+    },
+    {
+      "ticker": "EL",
+      "sentiment": "neutral",
+      "note_nl": "Consolideert na een verdubbeling."
+    },
+    {
+      "ticker": "CCI",
+      "sentiment": "neutral",
+      "note_nl": "Consolideert rond $80 na een beweging van $65 naar $90."
+    },
+    {
+      "ticker": "BAX",
+      "sentiment": "neutral",
+      "note_nl": "Verdubbeld vanaf de bodem en consolideert."
+    },
+    {
+      "ticker": "DEO",
+      "sentiment": "neutral",
+      "note_nl": "Houdt zich goed; TD Cowen heeft een koersdoel van $120."
+    },
+    {
+      "ticker": "HRL",
+      "sentiment": "neutral",
+      "note_nl": "Houdt zich goed, met 65 jaar dividendgroei."
+    },
+    {
+      "ticker": "PFE",
+      "sentiment": "neutral",
+      "note_nl": "Consolideert de winsten."
+    },
+    {
+      "ticker": "NOV",
+      "sentiment": "neutral",
+      "note_nl": "Consolideert na een verdubbeling."
+    },
+    {
+      "ticker": "PZZA",
+      "sentiment": "positive",
+      "note_nl": "Heeft een bodem gevormd; Tom koopt een paar aandelen bij."
+    },
+    {
+      "ticker": "GOOS",
+      "sentiment": "neutral",
+      "note_nl": "Gaat het belangrijke feestdagenseizoen in."
+    },
+    {
+      "ticker": "BA",
+      "sentiment": "positive",
+      "note_nl": "Tom koopt Boeing via long-dated spreads, niet via het aandeel."
+    },
+    {
+      "ticker": "FOXF",
+      "sentiment": "neutral",
+      "note_nl": "Interessant bodemspel in consumentenaandelen, maar Tom wil eerst een kentering zien."
+    },
+    {
+      "ticker": "MBUU",
+      "sentiment": "neutral",
+      "note_nl": "Wordt interessanter onder $15."
+    },
+    {
+      "ticker": "HUGO",
+      "sentiment": "neutral",
+      "note_nl": "Verdient volgens Tom nadere overweging."
+    },
+    {
+      "ticker": "ROL",
+      "sentiment": "neutral",
+      "note_nl": "Ziet er bij lagere koersen prima uit."
+    },
+    {
+      "ticker": "INTC",
+      "sentiment": "neutral",
+      "note_nl": "Kan onmisbaar worden als enig alternatief voor TSMC, maar Tom wil eerst dat het volledig is uitgezuiverd."
+    },
+    {
+      "ticker": "CRWV",
+      "sentiment": "negative",
+      "note_nl": "Tom verwacht dat een aantal neoclouds, waaronder CoreWeave, wordt weggevaagd.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "NBIS",
+      "sentiment": "negative",
+      "note_nl": "Tom verwacht dat een aantal neoclouds, waaronder Nebius, wordt weggevaagd.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "BSX",
+      "sentiment": "negative",
+      "note_nl": "Tom past; Baxter heeft volgens hem een betere verwachte waarde."
+    },
+    {
+      "ticker": "BLDP",
+      "sentiment": "negative",
+      "note_nl": "Tom past met klem op Bloom Energy."
+    },
+    {
+      "ticker": "GNRC",
+      "sentiment": "negative",
+      "note_nl": "Tom heeft winst genomen en past nu."
+    },
+    {
+      "ticker": "APTV",
+      "sentiment": "neutral",
+      "note_nl": "Tom heeft geen voorsprong en geeft de voorkeur aan Cooper Standard."
+    }
+  ],
+  "sectors": [
+    {
+      "sector": "semiconductors",
+      "sentiment": "negative",
+      "horizon": "2027",
+      "note_nl": "Nog 30–40% neerwaarts potentieel op indexniveau; geheugen is een grondstoffenbedrijf dat sterk corrigeert."
+    },
+    {
+      "sector": "technology",
+      "sentiment": "negative",
+      "note_nl": "Grootste verlaging van tech-posities door beheerders sinds 2006; 55% van de techaandelen staat 30%+ onder de top."
+    },
+    {
+      "sector": "consumer staples",
+      "sentiment": "positive",
+      "note_nl": "Deden het 33% beter dan tech in 30 dagen; Tom ziet de sector slechts pauzeren."
+    },
+    {
+      "sector": "healthcare",
+      "sentiment": "positive",
+      "note_nl": "Na de piek van 2000 steeg de sector circa 25%; volgens Tom pauzeert de sector slechts."
+    },
+    {
+      "sector": "retail",
+      "sentiment": "positive",
+      "note_nl": "Detailhandelsverkopen in oktober +6,8% op jaarbasis; de consument is sterker dan velen denken."
+    },
+    {
+      "sector": "energy",
+      "sentiment": "positive",
+      "note_nl": "Tom noemt energie een beter AI-spel dan gecommoditiseerde chips."
+    },
+    {
+      "sector": "real estate",
+      "sentiment": "neutral",
+      "note_nl": "Cap rates in Texas op het hoogste niveau sinds 2010; Tom noemt zichzelf een toerist in vastgoed."
+    }
+  ]
+}

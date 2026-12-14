@@ -1,0 +1,256 @@
+{
+  "episode": 367,
+  "date": "2026-10-30",
+  "url": "https://www.hedgefundtips.com/hedge-fund-tips-with-tom-hayes-videocast-episode-367/",
+  "title_nl": "Rotatie naar waarde en small caps; Tom mijdt halfgeleiders en wacht op de Anthropic-IPO",
+  "summary_nl": [
+    "Tom ziet een rotatie van tech naar consumentenstaples, gezondheidszorg, small caps en internationale markten, ondersteund door een ISM boven 50 en groeiend treinvolume.",
+    "Hij blijft positief over AI als thema, maar vindt de betaalde prijs doorslaggevend en mijdt de bounce in halfgeleiders en geheugen.",
+    "Hij verwacht recordaanbod van aandelen door Meta, SpaceX en Anthropic, en een gemiddelde daling van rond de 60% in het eerste jaar na grote beursgangen.",
+    "Hij blijft de 10-jaars Amerikaanse staatslening kopen en verwacht dat de rente op termijn lager uitkomt.",
+    "PayPal, Etsy en VF Corp kwamen met sterke cijfers; PayPal is zijn grootste positie."
+  ],
+  "tickers": [
+    {
+      "ticker": "PYPL",
+      "sentiment": "positive",
+      "note_nl": "Grootste positie van Tom, met sterke Q3-cijfers, verhoogde verwachting en hoog vrije kasstroomrendement.",
+      "theme": "value"
+    },
+    {
+      "ticker": "ETSY",
+      "sentiment": "positive",
+      "note_nl": "Sterke Q3 en verhoogde verwachting; Tom denkt dat het herstel nog een lange weg te gaan heeft.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "VFC",
+      "sentiment": "positive",
+      "note_nl": "CEO ziet versnelling; Tom verwacht effect van Vans in het kerstkwartaal.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "CRK",
+      "sentiment": "positive",
+      "note_nl": "Reserves ruim boven de koers; Tom ziet op termijn $50+ en een indirecte manier om AI-stroomvraag te spelen.",
+      "theme": "energy"
+    },
+    {
+      "ticker": "BABA",
+      "sentiment": "positive",
+      "note_nl": "Tom blijft kopen; cloudgroei versnelt naar 45% en hij ziet alles onder $110 als aantrekkelijk.",
+      "theme": "China"
+    },
+    {
+      "ticker": "PZZA",
+      "sentiment": "positive",
+      "note_nl": "Volgens Tom geprijsd alsof het doodgaat, maar het gaat niet dood; verwacht herstel naar ongeveer $36 met geduld.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "CPS",
+      "sentiment": "positive",
+      "note_nl": "Bevestigde GM- en Ford-verwachtingen en een oud wagenpark ondersteunen de vraag.",
+      "theme": "autos"
+    },
+    {
+      "ticker": "XRAY",
+      "sentiment": "positive",
+      "note_nl": "Tom kocht veel aandelen tijdens de zwakte; verwacht $40 met medische hulpmiddelen in opmars.",
+      "theme": "healthcare"
+    },
+    {
+      "ticker": "BAX",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet de terugval als kans en vindt de voorzichtige guidance van de nieuwe CFO prima.",
+      "theme": "healthcare"
+    },
+    {
+      "ticker": "PFE",
+      "sentiment": "positive",
+      "note_nl": "Genoemd als een plek waar de omslag in gezondheidszorg zichtbaar wordt.",
+      "theme": "healthcare"
+    },
+    {
+      "ticker": "QXO",
+      "sentiment": "positive",
+      "note_nl": "Tom verwacht dat de markt het veel meer waardeert op $50 en ziet het als een kwestie van tijd."
+    },
+    {
+      "ticker": "EL",
+      "sentiment": "positive",
+      "note_nl": "Al verdubbeld vanaf de bodem, maar Tom ziet nog een lange weg te gaan na de make-over.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "GXO",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet GXO als AI-profiteur, met robots en een nieuwe hub in Maleisië.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "CCI",
+      "sentiment": "positive",
+      "note_nl": "Tom verwacht dat Crown Castle deel wordt van het SpaceX-netwerk via nieuwe zendmasten."
+    },
+    {
+      "ticker": "BA",
+      "sentiment": "neutral",
+      "note_nl": "Herstel boekt voortgang, maar de commerciële tak haperde; duopolie met grote orderportefeuille."
+    },
+    {
+      "ticker": "DIS",
+      "sentiment": "positive",
+      "note_nl": "Tom verkiest Disney boven Netflix vanwege groeiende streaming met stijgende marges."
+    },
+    {
+      "ticker": "AAP",
+      "sentiment": "positive",
+      "note_nl": "Een gemiddelde voertuigleeftijd van 12,8 jaar betekent meer reparaties.",
+      "theme": "autos"
+    },
+    {
+      "ticker": "HRL",
+      "sentiment": "positive",
+      "note_nl": "Dalende varkensprijzen zouden Hormel moeten helpen."
+    },
+    {
+      "ticker": "KWEB",
+      "sentiment": "positive",
+      "note_nl": "Tom vindt KWEB op dit moment aantrekkelijk.",
+      "theme": "China"
+    },
+    {
+      "ticker": "HUN",
+      "sentiment": "neutral",
+      "note_nl": "Ziet er interessant uit na de fusie, maar Tom wil eerst de pro-formacijfers bekijken."
+    },
+    {
+      "ticker": "MELI",
+      "sentiment": "neutral",
+      "note_nl": "Goed bedrijf voor een goede prijs; verwacht rendement boven de S&P maar lager dan zijn doel."
+    },
+    {
+      "ticker": "MU",
+      "sentiment": "negative",
+      "note_nl": "Tom noemt Micron een grondstofbedrijf dat prijzen volgt; insider-verkopen en grote buyback na een 10x-stijging vindt hij slechte kapitaalallocatie.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "INTC",
+      "sentiment": "negative",
+      "note_nl": "Tom verkocht op $96-97; het aandeel viel naar ongeveer $70 en hij verwacht waarschijnlijk veel lager.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "GOOGL",
+      "sentiment": "negative",
+      "note_nl": "Tweede kwartaal op rij negatieve vrije kasstroom; volgens Tom nog geen moment om te kopen.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "META",
+      "sentiment": "negative",
+      "note_nl": "Eerste negatieve vrije kasstroom in meer dan 10 jaar en grote kapitaalophaling.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "AMZN",
+      "sentiment": "negative",
+      "note_nl": "Daalde na beurstijd door hogere uitgaven; negatieve vrije kasstroom is volgens Tom ongunstig.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "NFLX",
+      "sentiment": "negative",
+      "note_nl": "Voorlopig een pass: laag vrije kasstroomrendement en zwakke content; interessanter in de $40's.",
+      "theme": "software-like"
+    },
+    {
+      "ticker": "HOOD",
+      "sentiment": "negative",
+      "note_nl": "Geen interesse: brokerage is cyclisch en een race naar de bodem.",
+      "theme": "brokerage"
+    },
+    {
+      "ticker": "CROX",
+      "sentiment": "negative",
+      "note_nl": "Omzet vlak; Tom zou het nog steeds niet kopen."
+    },
+    {
+      "ticker": "AVTR",
+      "sentiment": "negative",
+      "note_nl": "Drie keer van de bodem af zonder zicht op een herstel."
+    },
+    {
+      "ticker": "VNA",
+      "sentiment": "negative",
+      "note_nl": "Te veel schuld nu de Europese rentes stijgen."
+    },
+    {
+      "ticker": "GPK",
+      "sentiment": "negative",
+      "note_nl": "$5 miljard schuld tegenover $200 miljoen vrije kasstroom."
+    },
+    {
+      "ticker": "BB",
+      "sentiment": "negative",
+      "note_nl": "Tom heeft er geen interesse in."
+    },
+    {
+      "ticker": "PRX.AS",
+      "sentiment": "negative",
+      "note_nl": "Tom zegt: koop liever Tencent rechtstreeks."
+    }
+  ],
+  "sectors": [
+    {
+      "sector": "healthcare",
+      "sentiment": "positive",
+      "horizon": "short term",
+      "note_nl": "Beste S&P-sector sinds eind april; Tom verkiest gezondheidszorg boven tech."
+    },
+    {
+      "sector": "technology",
+      "sentiment": "negative",
+      "horizon": "short term",
+      "note_nl": "Geld stroomt weg uit tech terwijl hyperscalers negatieve vrije kasstroom laten zien."
+    },
+    {
+      "sector": "semiconductors",
+      "sentiment": "negative",
+      "horizon": "short term",
+      "note_nl": "Tom mijdt de bounce in halfgeleiders en geheugen; de handel is druk bezet en de techniek zwak."
+    },
+    {
+      "sector": "consumer staples",
+      "sentiment": "positive",
+      "horizon": "short term",
+      "note_nl": "Staples leidden in oktober met +8,48% tijdens de rotatie."
+    },
+    {
+      "sector": "software",
+      "sentiment": "negative",
+      "horizon": "2028",
+      "note_nl": "Tom verwacht dat leningen die als gedekt door software gelden, weinig onderpand blijken te hebben; schuldenmuur in 2028-29."
+    },
+    {
+      "sector": "energy",
+      "sentiment": "positive",
+      "horizon": "3 to 5 years",
+      "note_nl": "Tom blijft langetermijnkansen in energie zien, ongeacht korte olieschommelingen."
+    },
+    {
+      "sector": "industrials",
+      "sentiment": "positive",
+      "horizon": "short term",
+      "note_nl": "ISM boven 50 en groeiend treinvolume ondersteunen de goedereneconomie."
+    },
+    {
+      "sector": "autos",
+      "sentiment": "positive",
+      "horizon": "short term",
+      "note_nl": "GM en Ford bevestigden verwachtingen en een oud wagenpark ondersteunt vraag naar reparatie en vervanging."
+    }
+  ]
+}

@@ -1,0 +1,300 @@
+{
+  "episode": 366,
+  "date": "2026-10-23",
+  "url": "https://www.hedgefundtips.com/hedge-fund-tips-with-tom-hayes-videocast-episode-366/",
+  "title_nl": "Rotatie weg van AI-kostenposten, kansen in defensieve aandelen en turnarounds",
+  "summary_nl": [
+    "Halfgeleiders stuiterden na acht verliesdagen, maar Tom is geen agressieve koper vanwege zorgen over krediet en vraag rond AI.",
+    "Hij verwacht een rotatie waarbij de overige 493 S&P-bedrijven sneller winst laten groeien dan de Magnificent 7, voor het eerst sinds 2022.",
+    "Tom kocht nieuw bij Cooper Standard, kocht door in Alibaba onder $110 en noemt Dentsply Sirona nu een grote positie.",
+    "Hij pitchte Baxter, Pfizer, VF Corp en Diageo als turnarounds en defensieve aandelen met lage waarderingen.",
+    "Tom let op een mogelijke renteverhoging in december en op de midterms, met een Democratische meerderheid als gridlock-scenario."
+  ],
+  "tickers": [
+    {
+      "ticker": "CCI",
+      "sentiment": "positive",
+      "note_nl": "Torenbedrijf dat stijgt nadat SpaceX $8 miljard betaalde voor spectrum; Tom ziet dit als bevestiging dat masten nodig blijven.",
+      "theme": "dividend"
+    },
+    {
+      "ticker": "CRK",
+      "sentiment": "positive",
+      "note_nl": "Aardgasproducent met AI als extra kans; ook zonder AI-vraag ziet Tom het aandeel als goedkoop.",
+      "theme": "natural gas"
+    },
+    {
+      "ticker": "BABA",
+      "sentiment": "positive",
+      "note_nl": "Manier om AI-blootstelling te krijgen met beschermde neerwaartse kant; er is bijgekocht onder $110.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "XRAY",
+      "sentiment": "positive",
+      "note_nl": "Probleem met bankvoorwaarden is opgelost en de positie is groot geworden.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "CPS",
+      "sentiment": "positive",
+      "note_nl": "Nieuw geld erin voor het eerst sinds 2022; hybride auto's geven extra opwaarts potentieel.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "PYPL",
+      "sentiment": "positive",
+      "note_nl": "Grootste positie; turnaround gaat door en het bedrijf koopt veel eigen aandelen in.",
+      "theme": "value"
+    },
+    {
+      "ticker": "BAX",
+      "sentiment": "positive",
+      "note_nl": "Medtech-turnaround met nieuwe CEO, waardering van 11x winst en ruimte voor herwaardering.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "PFE",
+      "sentiment": "positive",
+      "note_nl": "Angst voor patentafloop is volgens Tom overdreven; lage waardering en 6% dividend.",
+      "theme": "value"
+    },
+    {
+      "ticker": "VFC",
+      "sentiment": "positive",
+      "note_nl": "Turnaround onder CEO Bracken Darrell, met Vans dat terugkeert naar groei.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "DEO",
+      "sentiment": "positive",
+      "note_nl": "Defensieve aanvulling die ook werkt bij een recessie; sterke merken en veel vrije kasstroom.",
+      "theme": "defensive"
+    },
+    {
+      "ticker": "HRL",
+      "sentiment": "positive",
+      "note_nl": "Bestaande positie; staat ook op Goldmans lijst van miskende aandelen.",
+      "theme": "staples"
+    },
+    {
+      "ticker": "GIS",
+      "sentiment": "positive",
+      "note_nl": "Tom vindt het aantrekkelijk, maar geeft de voorkeur aan een mandje staples met hoog dividend.",
+      "theme": "staples"
+    },
+    {
+      "ticker": "FMC",
+      "sentiment": "neutral",
+      "note_nl": "Kan failliet gaan door schulden, maar kan veel opleveren als het overleeft; behandel als optie met kleine positie.",
+      "theme": "speculative"
+    },
+    {
+      "ticker": "RMS.PA",
+      "sentiment": "neutral",
+      "note_nl": "Kwalitatief sterk bedrijf maar duur; in principe prima om te bezitten."
+    },
+    {
+      "ticker": "INTC",
+      "sentiment": "neutral",
+      "note_nl": "Meest interessante in de chipgroep, maar niet op huidig niveau; liever rond de $60.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "CRWV",
+      "sentiment": "negative",
+      "note_nl": "Hoge kredietrisico-opslag en HSBC noemt de winstschattingen veel te optimistisch.",
+      "theme": "AI credit"
+    },
+    {
+      "ticker": "ORCL",
+      "sentiment": "negative",
+      "note_nl": "Verhoogde kredietrisico-opslag wordt gezien als waarschuwingssignaal voor AI-financiering.",
+      "theme": "AI credit"
+    },
+    {
+      "ticker": "AMD",
+      "sentiment": "negative",
+      "note_nl": "Genoemd als voorbeeld van parabolische beweging met ongunstige risico-rendementsverhouding.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "ASML.AS",
+      "sentiment": "negative",
+      "note_nl": "Genoemd als voorbeeld van parabolische beweging met ongunstige risico-rendementsverhouding.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "TSM",
+      "sentiment": "negative",
+      "note_nl": "Genoemd als voorbeeld van parabolische beweging met ongunstige risico-rendementsverhouding.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "MU",
+      "sentiment": "negative",
+      "note_nl": "Genoemd als voorbeeld van parabolische beweging met ongunstige risico-rendementsverhouding.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "SNDK",
+      "sentiment": "negative",
+      "note_nl": "Genoemd als voorbeeld van parabolische beweging met ongunstige risico-rendementsverhouding.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "STX",
+      "sentiment": "negative",
+      "note_nl": "Genoemd als voorbeeld van parabolische beweging met ongunstige risico-rendementsverhouding.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "WDC",
+      "sentiment": "negative",
+      "note_nl": "Genoemd als voorbeeld van parabolische beweging met ongunstige risico-rendementsverhouding.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "AMKR",
+      "sentiment": "negative",
+      "note_nl": "Genoemd als voorbeeld van parabolische beweging met ongunstige risico-rendementsverhouding.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "GLW",
+      "sentiment": "negative",
+      "note_nl": "Genoemd als voorbeeld van parabolische beweging met ongunstige risico-rendementsverhouding.",
+      "theme": "AI hardware"
+    },
+    {
+      "ticker": "CIEN",
+      "sentiment": "negative",
+      "note_nl": "Genoemd als voorbeeld van parabolische beweging; de dotcom-terugval duurde 27 jaar om te herstellen.",
+      "theme": "AI hardware"
+    },
+    {
+      "ticker": "CSCO",
+      "sentiment": "negative",
+      "note_nl": "Genoemd als voorbeeld van parabolische beweging met ongunstige risico-rendementsverhouding.",
+      "theme": "AI hardware"
+    },
+    {
+      "ticker": "BE",
+      "sentiment": "negative",
+      "note_nl": "Genoemd als voorbeeld van parabolische beweging met ongunstige risico-rendementsverhouding.",
+      "theme": "AI hardware"
+    },
+    {
+      "ticker": "CAT",
+      "sentiment": "negative",
+      "note_nl": "Genoemd als voorbeeld van parabolische beweging met ongunstige risico-rendementsverhouding.",
+      "theme": "AI hardware"
+    },
+    {
+      "ticker": "TTMI",
+      "sentiment": "negative",
+      "note_nl": "Genoemd als voorbeeld van parabolische beweging met ongunstige risico-rendementsverhouding.",
+      "theme": "AI hardware"
+    },
+    {
+      "ticker": "SMTC",
+      "sentiment": "negative",
+      "note_nl": "Genoemd als voorbeeld van parabolische beweging met ongunstige risico-rendementsverhouding.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "ASX",
+      "sentiment": "negative",
+      "note_nl": "Genoemd als voorbeeld van parabolische beweging met ongunstige risico-rendementsverhouding.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "SFM",
+      "sentiment": "negative",
+      "note_nl": "Tom koopt geen supermarkten en laat dit aandeel liggen."
+    },
+    {
+      "ticker": "SPGI",
+      "sentiment": "negative",
+      "note_nl": "Tom laat dit aandeel liggen."
+    },
+    {
+      "ticker": "CMCSA",
+      "sentiment": "negative",
+      "note_nl": "Ondanks 6% rendement zegt Tom 'nee, bedankt'."
+    },
+    {
+      "ticker": "ALB",
+      "sentiment": "neutral",
+      "note_nl": "Tom heeft er al veel aan verdiend en koopt niet opnieuw op dit niveau; kijkt misschien later weer."
+    },
+    {
+      "ticker": "LMB",
+      "sentiment": "negative",
+      "note_nl": "Kapot aandeel met stijgend aantal aandelen en dalende kasstroom; risico op blijvend kapitaalverlies."
+    },
+    {
+      "ticker": "AYI",
+      "sentiment": "neutral",
+      "note_nl": "Goed bedrijf voor een redelijke prijs, maar geen kandidaat voor een verdubbeling of verdrievoudiging."
+    },
+    {
+      "ticker": "HSY",
+      "sentiment": "positive",
+      "note_nl": "Op Goldmans lijst van miskende aandelen, wat Tom ziet als steun voor de staples-rotatie.",
+      "theme": "staples"
+    },
+    {
+      "ticker": "CL",
+      "sentiment": "positive",
+      "note_nl": "Op Goldmans lijst van miskende aandelen, wat Tom ziet als steun voor de staples-rotatie.",
+      "theme": "staples"
+    }
+  ],
+  "sectors": [
+    {
+      "sector": "semiconductors",
+      "sentiment": "negative",
+      "horizon": "short term",
+      "note_nl": "Bounce na acht verliesdagen is volgens Tom een normale reflex; hij koopt niet agressief mee vanwege krediet- en vraagzorgen."
+    },
+    {
+      "sector": "consumer staples",
+      "sentiment": "positive",
+      "horizon": "12 months",
+      "note_nl": "Staples deden het veel beter dan tech; Tom verwacht dat de rotatie doorzet."
+    },
+    {
+      "sector": "healthcare",
+      "sentiment": "positive",
+      "note_nl": "Gewicht in de S&P is terug op niveaus van 2000; Tom ziet dit als contrair kanspunt."
+    },
+    {
+      "sector": "consumer discretionary",
+      "sentiment": "neutral",
+      "note_nl": "Recorduitstroom dit jaar; Tom ziet dit als contrair signaal."
+    },
+    {
+      "sector": "industrials",
+      "sentiment": "positive",
+      "horizon": "12 months",
+      "note_nl": "Tom verwacht dat de handel in AI-profiteurs, waaronder industrie, blijft werken."
+    },
+    {
+      "sector": "energy",
+      "sentiment": "positive",
+      "horizon": "12 months",
+      "note_nl": "Aardgas hoort bij de AI-profiteurs die Tom de komende 12 maanden verwacht te zien werken."
+    },
+    {
+      "sector": "technology",
+      "sentiment": "negative",
+      "note_nl": "De AI-kostenposten, de bedrijven met hoge capex en financiering, kunnen volgens Tom een pauze nemen."
+    },
+    {
+      "sector": "real estate",
+      "sentiment": "positive",
+      "note_nl": "Crown Castle en torenbedrijven blijven volgens Tom essentieel voor draadloze netwerken."
+    }
+  ]
+}

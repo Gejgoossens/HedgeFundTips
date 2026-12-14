@@ -1,0 +1,222 @@
+{
+  "episode": 368,
+  "date": "2026-11-05",
+  "url": "https://www.hedgefundtips.com/hedge-fund-tips-with-tom-hayes-videocast-episode-368/",
+  "title_nl": "Rotatie naar de 493, AI-kostenposten onder druk en nieuwe aankopen in waarde-aandelen",
+  "summary_nl": [
+    "Tom ziet de winstgroei verschuiven van de Mag 7 naar de overige 493 aandelen van de S&P 500, met value en defensieve sectoren als winnaars in oktober.",
+    "Hij verwacht dat een Democratisch Huis voor stilstand zorgt, wat goed is voor obligaties, en denkt dat de 10-jaarsrente verder kan dalen.",
+    "Hij is voorzichtig over de AI-trade omdat de vrije kasstroom van hyperscalers negatief is en kapitaal ophalen moeilijker wordt, en een tussentijdse daling van de AI-indexnamen is volgens hem mogelijk.",
+    "Tom blijft aandelen bijkopen zoals Dentsply Sirona, GXO, Alibaba en QXO, maar zegt dat hij selectiever moet worden nu veel posities flink zijn gestegen.",
+    "Hij noemt energie na de forse stijging risicovol en verwacht dat de bull market doorloopt tot in de vroege tot midden jaren 2030."
+  ],
+  "tickers": [
+    {
+      "ticker": "VFC",
+      "sentiment": "positive",
+      "note_nl": "Tom noemt VF Corp een turnaround onder CEO Bracken Darrell en ziet op termijn een koers van $40-$50.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "PYPL",
+      "sentiment": "positive",
+      "note_nl": "Zijn grootste positie; hij verwacht een herwaardering bij een koers-winstverhouding van 9,4 tegen een gemiddelde van 17.",
+      "theme": "value"
+    },
+    {
+      "ticker": "XRAY",
+      "sentiment": "positive",
+      "note_nl": "Tom blijft kopen vóór de cijfers volgende week en noemt de doorkijk van Henry Schein per saldo positief.",
+      "theme": "healthcare"
+    },
+    {
+      "ticker": "BAX",
+      "sentiment": "positive",
+      "note_nl": "Hij geeft Baxter de voorkeur boven Integra na sterke cijfers en een verhoogde jaarverwachting.",
+      "theme": "healthcare"
+    },
+    {
+      "ticker": "EL",
+      "sentiment": "positive",
+      "note_nl": "Tom houdt van het rapport en ziet nog ruimte voor winst nu het bedrijf het herstel voorbij is.",
+      "theme": "consumer"
+    },
+    {
+      "ticker": "CRK",
+      "sentiment": "positive",
+      "note_nl": "Aardgas voor de AI-uitbouw; een koude dag deze winter kan de koers sterk omhoog brengen.",
+      "theme": "natural gas"
+    },
+    {
+      "ticker": "CPS",
+      "sentiment": "positive",
+      "note_nl": "Tom koopt bij en verwacht dat een sterke autoverkoop goed is voor Cooper Standard."
+    },
+    {
+      "ticker": "CCI",
+      "sentiment": "positive",
+      "note_nl": "Zijn 'tolpoort'-keuze voor de telecomplannen van SpaceX; hij verwacht dat de koers op termijn hoger gaat."
+    },
+    {
+      "ticker": "PZZA",
+      "sentiment": "neutral",
+      "note_nl": "Tom kocht een paar aandelen en noemt het voorlopig een puinhoop door de schuldenpositie, maar wedt niet tegen CEO Todd Penegor."
+    },
+    {
+      "ticker": "QXO",
+      "sentiment": "positive",
+      "note_nl": "Tom kocht 'een ton' tijdens de recente daling en ziet dalende rentes als steun voor huizengerelateerde namen.",
+      "theme": "housing"
+    },
+    {
+      "ticker": "BABA",
+      "sentiment": "positive",
+      "note_nl": "Tom blijft kopen en wijst op Apple Intelligence in China en de grote instroom in Chinese aandelen."
+    },
+    {
+      "ticker": "GXO",
+      "sentiment": "positive",
+      "note_nl": "Tom blijft koper en zegt dat het aandeel sterk stijgt."
+    },
+    {
+      "ticker": "PFE",
+      "sentiment": "positive",
+      "note_nl": "Tom wijst op goede cijfers en een verhoogde jaarverwachting en wil het de komende weken behandelen."
+    },
+    {
+      "ticker": "BA",
+      "sentiment": "positive",
+      "note_nl": "Tom noemt Boeing koopwaardig, maar in de portefeuille anders vormgegeven dan de andere namen."
+    },
+    {
+      "ticker": "DIS",
+      "sentiment": "positive",
+      "note_nl": "Hij vindt het plan van de nieuwe CEO met ontslagen en 20% kostenbesparing goed."
+    },
+    {
+      "ticker": "ETSY",
+      "sentiment": "positive",
+      "note_nl": "Etsy is bijna verdubbeld en groeit door agentic AI."
+    },
+    {
+      "ticker": "SWK",
+      "sentiment": "positive",
+      "note_nl": "Tom zegt dat Stanley Black & Decker 'cooking' is."
+    },
+    {
+      "ticker": "AAP",
+      "sentiment": "positive",
+      "note_nl": "Advance Auto Parts begint te bewegen."
+    },
+    {
+      "ticker": "CMG",
+      "sentiment": "neutral",
+      "note_nl": "Als hij onbevooroordeeld moet zijn: hogere kwaliteit dan Papa John's, met waarschijnlijk minder opwaarts potentieel."
+    },
+    {
+      "ticker": "IART",
+      "sentiment": "neutral",
+      "note_nl": "Probeert de bocht om te gaan en is meer onderzoek waard, maar Tom vindt de balans niet geweldig."
+    },
+    {
+      "ticker": "INTC",
+      "sentiment": "negative",
+      "note_nl": "Tom zegt 'absoluut niet' op de vraag of hij Intel zou kopen na $60.",
+      "theme": "semis"
+    },
+    {
+      "ticker": "MU",
+      "sentiment": "negative",
+      "note_nl": "Hij is niet geïnteresseerd in Micron; de portefeuille zit daar 'niet in dezelfde hemisfeer'.",
+      "theme": "semis"
+    },
+    {
+      "ticker": "AAPL",
+      "sentiment": "negative",
+      "note_nl": "Tom noemt Apple op ~10x omzet het hoogst gewaardeerd ooit en waarschuwt voor kopen op die waardering.",
+      "theme": "valuation"
+    },
+    {
+      "ticker": "XOM",
+      "sentiment": "negative",
+      "note_nl": "Tom noemt Exxon 'extended' en ziet die trade als voorbij.",
+      "theme": "energy"
+    },
+    {
+      "ticker": "RDDT",
+      "sentiment": "negative",
+      "note_nl": "Door het stijgende aantal aandelen is het voorlopig 'kapot'; hij kijkt er over ongeveer drie maanden weer naar.",
+      "theme": "pass"
+    },
+    {
+      "ticker": "CHTR",
+      "sentiment": "negative",
+      "note_nl": "Tom zegt nee tegen Charter.",
+      "theme": "pass"
+    },
+    {
+      "ticker": "VSCO",
+      "sentiment": "negative",
+      "note_nl": "Over Victoria's Secret zegt Tom dat je te laat bent.",
+      "theme": "pass"
+    },
+    {
+      "ticker": "TLT",
+      "sentiment": "positive",
+      "note_nl": "Tom verwacht dat de rente verder daalt; TLT steeg in vier weken sterk.",
+      "theme": "bonds"
+    }
+  ],
+  "sectors": [
+    {
+      "sector": "semiconductors",
+      "sentiment": "negative",
+      "horizon": "short term",
+      "note_nl": "Tom noemt de bounce een 'dead-cat bounce' in de drukste trade en zou sterkte gebruiken om af te bouwen; het thema blijft volgens hem 5 tot 6 jaar meetellen."
+    },
+    {
+      "sector": "technology",
+      "sentiment": "negative",
+      "horizon": "short term",
+      "note_nl": "Hij verwacht een tussentijdse daling in de AI-gedreven indexnamen, terwijl de overige 493 aandelen blijven verdienen."
+    },
+    {
+      "sector": "healthcare",
+      "sentiment": "positive",
+      "note_nl": "Gezondheidszorg deed het meer dan 22 punten beter dan de index, de sterkste periode sinds 2001, en medische hulpmiddelen werken volgens Tom."
+    },
+    {
+      "sector": "consumer staples",
+      "sentiment": "positive",
+      "note_nl": "Staples stegen in oktober 10,9% en leidden de markt."
+    },
+    {
+      "sector": "consumer discretionary",
+      "sentiment": "positive",
+      "horizon": "6 to 12 months",
+      "note_nl": "Tom verwacht dat discretionaire consumptie het de komende 6 tot 12 maanden goed doet."
+    },
+    {
+      "sector": "energy",
+      "sentiment": "negative",
+      "horizon": "short term",
+      "note_nl": "Na een stijging van 40-60% noemt Tom kopen 'nikkels oprapen voor een stoomwals'."
+    },
+    {
+      "sector": "oil & gas",
+      "sentiment": "positive",
+      "note_nl": "Hij geeft de voorkeur aan aardgas voor de stroomvraag van AI boven olie."
+    },
+    {
+      "sector": "gold",
+      "sentiment": "negative",
+      "note_nl": "Over zilver zegt Tom dat de trade 'klaar' is na een daling van ongeveer 60%."
+    },
+    {
+      "sector": "real estate",
+      "sentiment": "positive",
+      "horizon": "short term",
+      "note_nl": "Dalende 10-jaarsrentes helpen volgens Tom huizengerelateerde namen en small caps."
+    }
+  ]
+}

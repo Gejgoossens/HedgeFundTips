@@ -1,0 +1,246 @@
+{
+  "episode": 361,
+  "date": "2026-09-19",
+  "url": "https://www.hedgefundtips.com/hedge-fund-tips-with-tom-hayes-videocast-episode-361/",
+  "title_nl": "Fed-renteverhoging, vlakkere rentecurve en kansen in impopulaire turnaround-aandelen",
+  "summary_nl": [
+    "Tom noemt de renteverhoging van de Fed een fout, omdat hogere rente geen extra olie oplevert en de kerninflatie met 2,4% laag is.",
+    "De 2s10s-spread is gekrompen tot 27 basispunten; Tom ziet dit als een nieuwe variabele en nog niet als signaal om defensief te worden.",
+    "Tom is positief over langlopende obligaties via TLT en over impopulaire turnarounds die zijn gedaald door schuldangst.",
+    "Hij zou nu geen halfgeleiders kopen en verwacht dat de pijn daar nog maar net begint, omdat de kosten van de AI-uitbouw bij de bouwers liggen.",
+    "Hij is positief over defensieve sectoren zoals consumptiegoederen, gezondheidszorg, nutsbedrijven en telecom, die volgens hem uit de gratie zijn."
+  ],
+  "tickers": [
+    {
+      "ticker": "TLT",
+      "sentiment": "positive",
+      "note_nl": "Tom is positief over het lange eind van de rente: 10-jaarsrente van 4,95% via TLT.",
+      "theme": "obligaties"
+    },
+    {
+      "ticker": "XRAY",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet de downgrade van Dentsply Sirona als een kans; hij vindt het aandeel laag gewaardeerd met herstellende cashflow.",
+      "theme": "value"
+    },
+    {
+      "ticker": "CRK",
+      "sentiment": "positive",
+      "note_nl": "Tom is positief over Comstock Resources vanwege lage kosten, grote gasreserves en de SOCAR-samenwerking.",
+      "theme": "energy"
+    },
+    {
+      "ticker": "PZZA",
+      "sentiment": "positive",
+      "note_nl": "Tom is positief over Papa John's door het herstel in Europa, nieuw management en de herstelde distributieafspraken.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "CPS",
+      "sentiment": "positive",
+      "note_nl": "Tom is positief over Cooper Standard: het aandeel daalde door schuldzorgen, terwijl de herfinanciering klaar is en de autoverkopen herstellen.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "QXO",
+      "sentiment": "positive",
+      "note_nl": "Tom wil niet wedden tegen Brad Jacobs en kocht de hele dag aandelen QXO.",
+      "theme": "acquisitions"
+    },
+    {
+      "ticker": "BABA",
+      "sentiment": "positive",
+      "note_nl": "Tom noemt Alibaba het goedkoopste AI-aandeel ter wereld en een kans op herstel in China.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "NOV",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet herstel zoals in 2003-2004, met hogere orders, betere marges en terugkoop van aandelen.",
+      "theme": "energy"
+    },
+    {
+      "ticker": "PYPL",
+      "sentiment": "positive",
+      "note_nl": "Tom wijst op recordcashflow, flinke aandeleninkoop en aantrekkende marges bij PayPal.",
+      "theme": "value"
+    },
+    {
+      "ticker": "DEO",
+      "sentiment": "positive",
+      "note_nl": "Tom noemt Diageo's vrije kasstroom en groei in bijna alle regio's, met een oplossing voor de tequilatekorten in de VS.",
+      "theme": "consumer"
+    },
+    {
+      "ticker": "EL",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet Estée Lauder consolideren zoals in 2010, met sterke groei in China.",
+      "theme": "China"
+    },
+    {
+      "ticker": "GOOS",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet de aankoop van aandelen door de CEO als signaal over de intrinsieke waarde van Canada Goose.",
+      "theme": "China"
+    },
+    {
+      "ticker": "VFC",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet dat het solvabiliteitsrisico bij VF Corp is verdwenen onder Bracken Darrell en koopt bij de lage koersen.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "DIS",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet Disney als defensief aandeel in een periode waarin defensieve aandelen uit de gratie zijn.",
+      "theme": "defensive"
+    },
+    {
+      "ticker": "ETSY",
+      "sentiment": "positive",
+      "note_nl": "Tom verwacht dat Etsy na de terugval weer richting $100 beweegt, met groeiende cashflow, omzet en gebruikers."
+    },
+    {
+      "ticker": "GXO",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet dat GXO Logistics volgens plan presteert en verwacht dat het aandeel hoger kan zodra verkopers weg zijn.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "SWK",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet Stanley Black & Decker consolideren na een verdubbeling; niemand wil het verhaal, wat hij juist aantrekkelijk vindt.",
+      "theme": "value"
+    },
+    {
+      "ticker": "PFE",
+      "sentiment": "positive",
+      "note_nl": "Tom noemt Pfizer laag gewaardeerd, met 9 keer winst en 6% dividendrendement.",
+      "theme": "dividend"
+    },
+    {
+      "ticker": "BAX",
+      "sentiment": "positive",
+      "note_nl": "Tom noemt de terugval van Baxter na de verdubbeling normaal en ziet een herstel over meerdere jaren.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "BA",
+      "sentiment": "neutral",
+      "note_nl": "Boeing is al een jaar vlak, met nieuwe orders van Korean Air en mogelijk Turkish Airlines als steun."
+    },
+    {
+      "ticker": "CCI",
+      "sentiment": "neutral",
+      "note_nl": "Crown Castle heeft last van renteruis; Tom verwacht dat de 10-jaarsrente gekocht wordt, wat het aandeel helpt.",
+      "theme": "rates"
+    },
+    {
+      "ticker": "HRL",
+      "sentiment": "neutral",
+      "note_nl": "Hormel consolideert na een matig kwartaal; Tom verwacht dat het bedrijf het gewoon redt."
+    },
+    {
+      "ticker": "AAP",
+      "sentiment": "neutral",
+      "note_nl": "Tom ziet de koersbewegingen van Advance Auto Parts op weekbasis als een bodemvormingsproces."
+    },
+    {
+      "ticker": "LEN",
+      "sentiment": "neutral",
+      "note_nl": "Lennar komt dicht bij interessant, maar Tom doet nog niets.",
+      "theme": "housing"
+    },
+    {
+      "ticker": "PFSI",
+      "sentiment": "neutral",
+      "note_nl": "Tom noemt PennyMac te ondoorzichtig en te vroeg.",
+      "theme": "housing"
+    },
+    {
+      "ticker": "WD",
+      "sentiment": "neutral",
+      "note_nl": "Tom plaatst Walker & Dunlop voorlopig in dezelfde categorie als PennyMac: te vroeg.",
+      "theme": "housing"
+    },
+    {
+      "ticker": "SMH",
+      "sentiment": "negative",
+      "note_nl": "Tom zou nu geen halfgeleiders kopen en denkt dat de pijn net begonnen is.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "MU",
+      "sentiment": "negative",
+      "note_nl": "Tom verwacht dat Koreaanse, Japanse en Chinese producenten de geheugenmarkt gaan overspoelen, wat de bullcase van Micron ondermijnt.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "KNSL",
+      "sentiment": "negative",
+      "note_nl": "Tom vindt dat het goede nieuws bij Kinsale Capital al in de koers zit en laat het liggen.",
+      "theme": "pass"
+    },
+    {
+      "ticker": "BROS",
+      "sentiment": "neutral",
+      "note_nl": "Tom is niet klaar om het aandeel Dutch Bros tegen deze waardering te kopen, al zou hij een lease wel doen.",
+      "theme": "valuation"
+    },
+    {
+      "ticker": "HHH",
+      "sentiment": "neutral",
+      "note_nl": "Met Ackman betrokken wil Tom er niet bij betrokken zijn; hij laat Howard Hughes liggen.",
+      "theme": "pass"
+    },
+    {
+      "ticker": "MPW",
+      "sentiment": "negative",
+      "note_nl": "Tom laat Medical Properties Trust liggen omdat er bij medische vastgoedfondsen altijd iets misgaat dat niet in de cijfers zit.",
+      "theme": "pass"
+    }
+  ],
+  "sectors": [
+    {
+      "sector": "semiconductors",
+      "sentiment": "negative",
+      "horizon": "short term",
+      "note_nl": "Tom zou geen halfgeleiders kopen; het is de drukste trade en hij verwacht nog meer pijn."
+    },
+    {
+      "sector": "technology",
+      "sentiment": "negative",
+      "note_nl": "De opbrengsten van de AI-uitbouw komen volgens Tom bij de gebruikers terecht, niet bij de bouwers; hij ziet liever aanvullende spelers."
+    },
+    {
+      "sector": "consumer staples",
+      "sentiment": "positive",
+      "note_nl": "Fondsbeheerders zijn sterk ondergewogen in consumptiegoederen, de grootste ondergewogen positie sinds 2004; Tom is overgewogen."
+    },
+    {
+      "sector": "healthcare",
+      "sentiment": "positive",
+      "note_nl": "Tom is overgewogen in gezondheidszorg als defensieve sector."
+    },
+    {
+      "sector": "utilities",
+      "sentiment": "positive",
+      "note_nl": "Tom is overgewogen in nutsbedrijven als defensieve sector."
+    },
+    {
+      "sector": "communication services",
+      "sentiment": "positive",
+      "note_nl": "Tom is overgewogen in telecom als defensieve sector."
+    },
+    {
+      "sector": "banks",
+      "sentiment": "negative",
+      "note_nl": "Tom steunt de contrarian trade long consumptiegoederen en short banken."
+    },
+    {
+      "sector": "energy",
+      "sentiment": "positive",
+      "note_nl": "Tom is positief over energiebedrijven die hij heeft genoemd, zoals Comstock Resources en National Oilwell Varco."
+    }
+  ]
+}

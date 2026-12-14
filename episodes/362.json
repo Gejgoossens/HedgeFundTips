@@ -1,0 +1,241 @@
+{
+  "episode": 362,
+  "date": "2026-09-26",
+  "url": "https://www.hedgefundtips.com/hedge-fund-tips-with-tom-hayes-videocast-episode-362/",
+  "title_nl": "Tom Hayes: smalle markt, weinig breedte en kansen in vergeten aandelen",
+  "summary_nl": [
+    "Tom wijst op de zwakke marktbreedte: 52% van de S&P 500-aandelen staat onder het 200-daagse gemiddelde terwijl de index vlak bij het record staat, zoals ook in maart 2000.",
+    "Hij blijft kopers van de 10-jaars Amerikaanse staatsobligatie en vindt dat de Fed met renteverhogingen reageert op een door olie gedreven aanbodschok.",
+    "Consumer staples en gezondheidszorg zijn volgens hem het minst geliefd in 27 jaar.",
+    "GXO en QXO kregen de meeste aandacht: GXO had het sterkste commerciële kwartaal in drie jaar en QXO richt zich na de TopBuild-overname op integratie.",
+    "Hij blijft voorzichtig over AI-hardware en halfgeleiders en wijst op nepdoorbraken op de weekgrafieken en stijgende financieringskosten bij AI-bedrijven."
+  ],
+  "tickers": [
+    {
+      "ticker": "QXO",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet na de TopBuild-overname een fase van verwerken en groeien, met een nieuwe COO voor de integratie.",
+      "theme": "rollup"
+    },
+    {
+      "ticker": "GXO",
+      "sentiment": "positive",
+      "note_nl": "Sterkste commerciële kwartaal in drie jaar; Tom verwacht veel van de investor day op 16 november.",
+      "theme": "restocking"
+    },
+    {
+      "ticker": "PYPL",
+      "sentiment": "positive",
+      "note_nl": "Tom vindt dat Meta PayPal zou kunnen overnemen en ziet de waardering als laag.",
+      "theme": "value"
+    },
+    {
+      "ticker": "EL",
+      "sentiment": "positive",
+      "note_nl": "Herstel onder nieuwe CEO; Tom verwacht nog eens ongeveer 50 punten stijging in de komende jaren.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "HRL",
+      "sentiment": "positive",
+      "note_nl": "Volgens Tom het beste eiwit- en GLP-1-aandeel in food, met 65 jaar dividendgroei en lage waardering.",
+      "theme": "dividend"
+    },
+    {
+      "ticker": "CRK",
+      "sentiment": "positive",
+      "note_nl": "Tom noemt Comstock een gehevelde manier om te profiteren van stijgende gasprijzen.",
+      "theme": "natural gas"
+    },
+    {
+      "ticker": "CPS",
+      "sentiment": "positive",
+      "note_nl": "Profiteert van meer content per voertuig in hybrides en heeft de schuld langlopend gemaakt.",
+      "theme": "hybrids"
+    },
+    {
+      "ticker": "NOV",
+      "sentiment": "positive",
+      "note_nl": "Stijgend aantal olieboorinstallaties is gunstig; Tom geeft de voorkeur aan NOV boven Transocean."
+    },
+    {
+      "ticker": "DEO",
+      "sentiment": "neutral",
+      "note_nl": "Nieuwe CEO van WPP gehaald; geen nieuwe cijfers deze week."
+    },
+    {
+      "ticker": "PFE",
+      "sentiment": "positive",
+      "note_nl": "Genoemd als doorbraak in de technische analyse van de week."
+    },
+    {
+      "ticker": "AAP",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet het als mix van defensief en cyclisch aandeel en houdt het in de portefeuille."
+    },
+    {
+      "ticker": "PZZA",
+      "sentiment": "positive",
+      "note_nl": "Tom vraagt om geduld met de turnaround: 'it'll work'."
+    },
+    {
+      "ticker": "WING",
+      "sentiment": "positive",
+      "note_nl": "Tom heeft geen bezwaar en zou restaurantblootstelling opbouwen."
+    },
+    {
+      "ticker": "PNR",
+      "sentiment": "positive",
+      "note_nl": "Tom vindt het nog steeds een goed aandeel."
+    },
+    {
+      "ticker": "CPRT",
+      "sentiment": "positive",
+      "note_nl": "Tom vindt het interessant en zou er meer onderzoek naar doen."
+    },
+    {
+      "ticker": "ESLOY",
+      "sentiment": "positive",
+      "note_nl": "Tom vindt het interessant, maar het kan eerst nog lager voordat het een bodem vormt."
+    },
+    {
+      "ticker": "CLX",
+      "sentiment": "neutral",
+      "note_nl": "Tom wil eerst een nieuwe CEO zien als volgende katalysator."
+    },
+    {
+      "ticker": "POOL",
+      "sentiment": "positive",
+      "note_nl": "Tom vindt het goed dat het dividend is verlaagd om geld vrij te maken voor de turnaround."
+    },
+    {
+      "ticker": "PEP",
+      "sentiment": "neutral",
+      "note_nl": "Tom zou het overwegen in de lage tot midden $120."
+    },
+    {
+      "ticker": "MU",
+      "sentiment": "neutral",
+      "note_nl": "Tom is niet long en niet short en is voorzichtig met betalen voor mogelijk piekwinsten in geheugen.",
+      "theme": "memory"
+    },
+    {
+      "ticker": "AMAT",
+      "sentiment": "negative",
+      "note_nl": "Weekgrafiek toont een nepdoorbraak, zoals in de cyclus van 2000.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "AMD",
+      "sentiment": "negative",
+      "note_nl": "Weekgrafiek toont een nepdoorbraak, zoals in de cyclus van 2000.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "ASML",
+      "sentiment": "negative",
+      "note_nl": "Weekgrafiek toont een nepdoorbraak, zoals in de cyclus van 2000.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "INTC",
+      "sentiment": "negative",
+      "note_nl": "Weekgrafiek toont een nepdoorbraak, zoals in de cyclus van 2000.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "LRCX",
+      "sentiment": "negative",
+      "note_nl": "Weekgrafiek toont een nepdoorbraak, zoals in de cyclus van 2000.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "TSM",
+      "sentiment": "negative",
+      "note_nl": "Weekgrafiek toont een nepdoorbraak, zoals in de cyclus van 2000.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "WD",
+      "sentiment": "negative",
+      "note_nl": "Tom laat dit aandeel liggen."
+    },
+    {
+      "ticker": "FIS",
+      "sentiment": "negative",
+      "note_nl": "Tom heeft liever PayPal dan FIS."
+    },
+    {
+      "ticker": "NWL",
+      "sentiment": "negative",
+      "note_nl": "Tom laat dit aandeel liggen."
+    },
+    {
+      "ticker": "AVAV",
+      "sentiment": "negative",
+      "note_nl": "Te speculatief en voortdurende verwatering."
+    },
+    {
+      "ticker": "NFLX",
+      "sentiment": "negative",
+      "note_nl": "Tom geeft de voorkeur aan Disney."
+    },
+    {
+      "ticker": "CCL",
+      "sentiment": "negative",
+      "note_nl": "Verwatering en schuld blijven een zorg."
+    },
+    {
+      "ticker": "PTON",
+      "sentiment": "negative",
+      "note_nl": "Geen duidelijke katalysator voor nieuwe klantgroei."
+    },
+    {
+      "ticker": "WY",
+      "sentiment": "negative",
+      "note_nl": "Tom mijdt pure grondstoffenspelers zoals hout."
+    }
+  ],
+  "sectors": [
+    {
+      "sector": "consumer staples",
+      "sentiment": "positive",
+      "note_nl": "Minst geliefd in 27 jaar; Tom vergelijkt dit met de situatie rond de top van 2000."
+    },
+    {
+      "sector": "healthcare",
+      "sentiment": "positive",
+      "note_nl": "Minst geliefd in 27 jaar volgens Tom."
+    },
+    {
+      "sector": "semiconductors",
+      "sentiment": "negative",
+      "note_nl": "Weekgrafieken tonen nepdoorbraken, vergelijkbaar met de cyclus van 2000; Tom ziet het als correctie halverwege de cyclus."
+    },
+    {
+      "sector": "technology",
+      "sentiment": "negative",
+      "note_nl": "Tom heeft geen interesse om tech of halfgeleiders bij te kopen."
+    },
+    {
+      "sector": "financials",
+      "sentiment": "negative",
+      "note_nl": "Hogere rente en een vlakkere rentecurve drukken de rentemarges van banken."
+    },
+    {
+      "sector": "industrials",
+      "sentiment": "positive",
+      "note_nl": "ISM-productie groeit acht maanden op rij en bedrijfsvoorraden zijn laag, wat wijst op een herstockcyclus."
+    },
+    {
+      "sector": "energy",
+      "sentiment": "positive",
+      "note_nl": "Stijgende olieboorinstallaties en hogere gasprijzen ondersteunen de vraag naar diensten en producenten."
+    },
+    {
+      "sector": "autos",
+      "sentiment": "positive",
+      "note_nl": "Verschuiving naar hybrides is gunstig voor leveranciers."
+    }
+  ]
+}

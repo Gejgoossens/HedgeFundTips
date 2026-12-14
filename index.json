@@ -1,6 +1,56 @@
 {
-  "updated": "2026-12-13T14:18:23Z",
+  "updated": "2026-12-14T07:50:46Z",
   "episodes": [
+    {
+      "episode": 361,
+      "date": "2026-09-19",
+      "sha": "05c66db8ccb18575c4f6072260c03584b4406a825fdb80af0cd1efdaf0f64ddc"
+    },
+    {
+      "episode": 362,
+      "date": "2026-09-26",
+      "sha": "74ce39dcbeee74e7f7b5889c67a600be8d27f48ac3053a7aba4036e0422eb507"
+    },
+    {
+      "episode": 363,
+      "date": "2026-10-02",
+      "sha": "e5be03f29e10e46acafa9a5602ab0c3e777ee391291d5c7eef6fa6abea67174d"
+    },
+    {
+      "episode": 364,
+      "date": "2026-10-09",
+      "sha": "67dc08561a8cbfdba64efd286665a3147e8819f4881ad2ad6076fe9b5157d98a"
+    },
+    {
+      "episode": 365,
+      "date": "2026-10-18",
+      "sha": "084f305b526667d668ec6efeebb0f2cba0ba2139584aaccac3b9aeaa162357ac"
+    },
+    {
+      "episode": 366,
+      "date": "2026-10-23",
+      "sha": "38d26edfe2772977e3765cda68a0b6d033bbb676ed3efffbce6512a40c8d9223"
+    },
+    {
+      "episode": 367,
+      "date": "2026-10-30",
+      "sha": "abbf64522394560e924c8c5fa111cc27368493f3675e65aab72b93c57c118ea8"
+    },
+    {
+      "episode": 368,
+      "date": "2026-11-05",
+      "sha": "c0d121767ac6ef5b910b2028a0009e352016a488cb20ec6bb1002ff779b28ed6"
+    },
+    {
+      "episode": 369,
+      "date": "2026-11-14",
+      "sha": "79a834efeb4c85441cc01168f02a63f77506f67c0b872f7681610e148be32a47"
+    },
+    {
+      "episode": 370,
+      "date": "2026-11-22",
+      "sha": "704ca7deaa7ae29c04db8432bdb7b9f2db16c9ea2bec4ad6a2b15d9cbd29318c"
+    },
     {
       "episode": 371,
       "date": "2026-11-27",

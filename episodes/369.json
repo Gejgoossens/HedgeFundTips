@@ -1,0 +1,200 @@
+{
+  "episode": 369,
+  "date": "2026-11-14",
+  "url": "https://www.hedgefundtips.com/hedge-fund-tips-with-tom-hayes-videocast-episode-369/",
+  "title_nl": "Rotatie onder de oppervlakte: Main Street op, AI-handel onder druk",
+  "summary_nl": [
+    "Tom ziet een rotatie van groei en AI-aandelen naar waarde, defensieve sectoren en gewone bedrijven, met brede winstgroei van circa 30%.",
+    "Hij blijft aan de zijlijn bij halfgeleiders, geheugen en Nvidia na het vertrek van Jensen Huang, en verwacht eerst een bounce en daarna meer pijn.",
+    "Hij let op de Fed-beslissing van 9 december en op het verschil tussen 2-jaars en 10-jaars rente, omdat nog een renteverhoging de curve waarschijnlijk omkeert.",
+    "Hij koopt bij zwakte onder meer Dentsply Sirona, Comstock, QXO en Alibaba, en verkocht alle Stanley Black & Decker-opties.",
+    "Hij verwacht dat de indices rustig blijven en dat het meeste geld onderin de markt wordt verdiend, binnen een seculiere bull market tot begin jaren 2030."
+  ],
+  "tickers": [
+    {
+      "ticker": "CPS",
+      "sentiment": "positive",
+      "note_nl": "Tom noemt de kwartaalmiss een kwestie van timing en koopt voor het eerst sinds lange tijd bij.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "PYPL",
+      "sentiment": "positive",
+      "note_nl": "Zijn grootste positie, waardering van circa 9x winst, hij ziet circa $120 en wil bijkopen bij een daling naar het midden van de $50.",
+      "theme": "value"
+    },
+    {
+      "ticker": "XRAY",
+      "sentiment": "positive",
+      "note_nl": "Tom koopt dagelijks bij en ziet de tegenwind grotendeels als tijdelijk.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "VFC",
+      "sentiment": "positive",
+      "note_nl": "De turnaround werkt, maar Tom wacht na de forse stijging op een terugval naar de hoge $10.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "GXO",
+      "sentiment": "positive",
+      "note_nl": "Grootste pure-play in contractlogistiek en een zuivere speler op de herstocking-cyclus.",
+      "theme": "logistiek"
+    },
+    {
+      "ticker": "QXO",
+      "sentiment": "positive",
+      "note_nl": "Gehefeld en door velen afgeschreven, maar Tom koopt elke week bij en rekent op steun van huizenmarkt en lagere rente.",
+      "theme": "housing"
+    },
+    {
+      "ticker": "ETSY",
+      "sentiment": "positive",
+      "note_nl": "Bijna verdubbeld sinds zijn instap, nog 69% onder de piek, hij verwacht een stijging door $100.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "CCI",
+      "sentiment": "positive",
+      "note_nl": "Zuivere torenbedrijf met circa 5% dividendrendement; Starlink is klant en geen bedreiging.",
+      "theme": "dividend"
+    },
+    {
+      "ticker": "BABA",
+      "sentiment": "positive",
+      "note_nl": "Zijn visie is ongewijzigd; hij kocht aandelen en opties en noemt prijzen onder $100 een koopje.",
+      "theme": "China"
+    },
+    {
+      "ticker": "CRK",
+      "sentiment": "positive",
+      "note_nl": "Laagste-kosten gasproducent bij datacenters; Tom koopt dagelijks bij.",
+      "theme": "AI-gas"
+    },
+    {
+      "ticker": "SWK",
+      "sentiment": "positive",
+      "note_nl": "Bijna verdrievoudigd vanaf de bodem; Tom verkocht alle opties maar hield alle aandelen.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "EL",
+      "sentiment": "positive",
+      "note_nl": "Bijna verdrievoudigd en aan het consolideren; China-omzet groeit en de turnaround is volgens Tom geslaagd.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "AAP",
+      "sentiment": "positive",
+      "note_nl": "Gestegen van $27 naar circa $45 onder de nieuwe CEO; Tom ziet nog veel ruimte omhoog."
+    },
+    {
+      "ticker": "BA",
+      "sentiment": "positive",
+      "note_nl": "Lijkt een korte-termijnbodem te hebben; Tom zit erin via langlopende spreads, niet via aandelen."
+    },
+    {
+      "ticker": "PFE",
+      "sentiment": "positive",
+      "note_nl": "Breekt omhoog uit; Tom drukt dit uit via aandelenvervanging en vindt de Blackstone-deal goed."
+    },
+    {
+      "ticker": "BAX",
+      "sentiment": "positive",
+      "note_nl": "Verdubbeld vanaf de bodem en consolideert; nog een verdubbeling is mogelijk."
+    },
+    {
+      "ticker": "DIS",
+      "sentiment": "positive",
+      "note_nl": "Breekt uit zijn bandbreedte op de streamingplannen van de nieuwe CEO en de IP-bibliotheek."
+    },
+    {
+      "ticker": "DEO",
+      "sentiment": "positive",
+      "note_nl": "Van de bodem gestegen dankzij kant-en-klare drankjes en de overhaul door de nieuwe CEO."
+    },
+    {
+      "ticker": "PZZA",
+      "sentiment": "neutral",
+      "note_nl": "Lijkt een bodem te vormen samen met restaurantaandelen, ondanks zwakke omzet in Noord-Amerika."
+    },
+    {
+      "ticker": "GOOS",
+      "sentiment": "positive",
+      "note_nl": "Komt terug van de bodem; Tom koopt meer."
+    },
+    {
+      "ticker": "NOV",
+      "sentiment": "neutral",
+      "note_nl": "Rust uit na een verdubbeling."
+    },
+    {
+      "ticker": "NVDA",
+      "sentiment": "negative",
+      "note_nl": "Tom blijft aan de zijlijn na het vertrek van Huang en vindt kopen op $160 of $180 bij een bounce 'no bueno'; interessant pas rond $80-$100.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "INTC",
+      "sentiment": "neutral",
+      "note_nl": "Kan ergens een bodem hebben rond $53, maar volgens Tom is het nu niet het moment.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "MU",
+      "sentiment": "negative",
+      "note_nl": "Tom raakt geheugenaandelen op een horizon van 6 tot 12 maanden niet aan.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "AVGO",
+      "sentiment": "neutral",
+      "note_nl": "Dat de vraag welke chipaandelen te kopen wordt gesteld, betekent volgens Tom dat het nog geen tijd is.",
+      "theme": "AI"
+    }
+  ],
+  "sectors": [
+    {
+      "sector": "semiconductors",
+      "sentiment": "negative",
+      "horizon": "next 12 months",
+      "note_nl": "Tom mijdt halfgeleiders en geheugen sinds juni; hij verwacht eerst een bounce en daarna lagere koersen."
+    },
+    {
+      "sector": "technology",
+      "sentiment": "negative",
+      "note_nl": "De AI-handel vertraagt en defensieve sectoren draaien ten opzichte van tech na 27 jaar onderprestatie."
+    },
+    {
+      "sector": "energy",
+      "sentiment": "negative",
+      "note_nl": "Tom mijdt energie als groep, met uitzondering van aardgas als enige aantrekkelijke energietrade."
+    },
+    {
+      "sector": "oil & gas",
+      "sentiment": "negative",
+      "note_nl": "Hij verwacht een rotatie weg uit geïntegreerde olie en gas naar diensten en aardgas."
+    },
+    {
+      "sector": "software",
+      "sentiment": "negative",
+      "note_nl": "Tom zegt in software voorlopig te passen."
+    },
+    {
+      "sector": "consumer staples",
+      "sentiment": "positive",
+      "note_nl": "Staples stegen in oktober 10,9% en defensieve sectoren zijn aan het draaien."
+    },
+    {
+      "sector": "healthcare",
+      "sentiment": "positive",
+      "note_nl": "Defensieve sectoren zoals zorg doen het volgens Tom relatief beter ten opzichte van tech."
+    },
+    {
+      "sector": "consumer discretionary",
+      "sentiment": "positive",
+      "horizon": "6 months",
+      "note_nl": "Tom verwacht dat discretionaire bestedingen ongeveer zes maanden sterk zullen zijn."
+    }
+  ]
+}

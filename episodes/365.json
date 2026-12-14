@@ -1,0 +1,313 @@
+{
+  "episode": 365,
+  "date": "2026-10-18",
+  "url": "https://www.hedgefundtips.com/hedge-fund-tips-with-tom-hayes-videocast-episode-365/",
+  "title_nl": "Rotatie weg uit AI-halfgeleiders naar defensieve aandelen, small caps en Alibaba",
+  "summary_nl": [
+    "Halfgeleiders daalden acht handelsdagen op rij, de langste reeks sinds 2010, terwijl defensieve aandelen, obligaties en small caps meer vraag kregen.",
+    "Tom verwacht dat de verborgen bearmarkt onder de index omslaat in een meerdere maanden durende stijging van de ongeveer 490 aandelen buiten de AI-leiders.",
+    "Hij is positief over AI als productiviteitsverbetering, maar niet over bedrijven die de AI-uitbouw met schulden financieren.",
+    "Het portefeuillefonds kocht deze week veel Comstock Resources, Dentsply Sirona en Alibaba, en deed een eerste nieuwe aankoop in Cooper Standard sinds de lage tientallen.",
+    "Tom publiceerde volledige updates over Boeing en Stanley Black & Decker en ziet de bouwtoeleverancier QXO als manier om een herstel van de woningmarkt te spelen."
+  ],
+  "tickers": [
+    {
+      "ticker": "PYPL",
+      "sentiment": "positive",
+      "note_nl": "Staat weer op $57 zonder overname en voert de turnaround zelf uit, met meer geld dan schuld.",
+      "theme": "value"
+    },
+    {
+      "ticker": "CRK",
+      "sentiment": "positive",
+      "note_nl": "Goedkoopste aardgasproducent van de VS; Tom noemt het een gasaandeel met een AI-calloptie en ziet 3 tot 5 jaar een koers van $40 tot $60.",
+      "theme": "natural gas"
+    },
+    {
+      "ticker": "BABA",
+      "sentiment": "positive",
+      "note_nl": "Volgens Tom het goedkoopste AI-aandeel ter wereld door belangen in Chinese AI-startups en CXMT; er is veel gekocht onder $110.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "QXO",
+      "sentiment": "positive",
+      "note_nl": "Brad Jacobs' bouwtoeleveranciersplatform; Tom vindt de angst voor verwatering overdreven en ziet een manier om het woningherstel te spelen.",
+      "theme": "housing"
+    },
+    {
+      "ticker": "XRAY",
+      "sentiment": "positive",
+      "note_nl": "Er is de afgelopen weken veel gekocht; schuld daalt en er is geen grote aflossing tot juni 2030.",
+      "theme": "healthcare"
+    },
+    {
+      "ticker": "CCI",
+      "sentiment": "positive",
+      "note_nl": "Beste pure cell-towerbedrijf, profiteert van samenwerking met SpaceX en Starlink; rendement 5,3%.",
+      "theme": "dividend"
+    },
+    {
+      "ticker": "BA",
+      "sentiment": "positive",
+      "note_nl": "Sterke kwartaalcijfers, recordorderboek van $715 miljard en gewonnen defensiecontracten; aandeel ligt 19% onder de zomertop.",
+      "theme": "defense"
+    },
+    {
+      "ticker": "SWK",
+      "sentiment": "positive",
+      "note_nl": "Cijfers boven verwachting, hogere winstverwachting voor het hele jaar en snelle schuldafbouw; dividend verhoogd naar $0,84.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "DEO",
+      "sentiment": "positive",
+      "note_nl": "Defensieve turnaround, nu rond $95; Tom mikt op boven $100.",
+      "theme": "defensive"
+    },
+    {
+      "ticker": "DIS",
+      "sentiment": "positive",
+      "note_nl": "Gestegen van $91 naar $111 door streamingplannen en uitverkochte parken.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "EL",
+      "sentiment": "positive",
+      "note_nl": "Defensieve turnaround, nu rond $107; Tom verwacht snel nieuwe 52-wekenhoogtes.",
+      "theme": "defensive"
+    },
+    {
+      "ticker": "GOOS",
+      "sentiment": "positive",
+      "note_nl": "Viel naar $7 door schuld- en tariefangst terwijl cashflow steeg; herstelt nu fors.",
+      "theme": "value"
+    },
+    {
+      "ticker": "CPS",
+      "sentiment": "positive",
+      "note_nl": "Eerste nieuwe aankoop sinds de lage tientallen; de schuld is geherfinancierd tot 2031 en de visie is ongewijzigd.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "HRL",
+      "sentiment": "positive",
+      "note_nl": "Herstelt mee met defensieve aandelen, nu rond $20; Tom verwacht binnen enkele maanden nieuwe 52-wekenhoogtes.",
+      "theme": "defensive"
+    },
+    {
+      "ticker": "NOV",
+      "sentiment": "neutral",
+      "note_nl": "Op de kijklijst; bij een oplossing in Iran kan het aandeel naar $15 zakken, waar Tom zou bijkopen."
+    },
+    {
+      "ticker": "PFE",
+      "sentiment": "positive",
+      "note_nl": "Op de kijklijst; breekt uit boven $30 met een dividendrendement van 6%."
+    },
+    {
+      "ticker": "VFC",
+      "sentiment": "positive",
+      "note_nl": "Op de kijklijst; herstel van Vans, Tom mikt op termijn op $30 of meer."
+    },
+    {
+      "ticker": "ETSY",
+      "sentiment": "positive",
+      "note_nl": "Op de kijklijst; breekt uit naar nieuwe hoogtes na terugval naar $66."
+    },
+    {
+      "ticker": "AAP",
+      "sentiment": "positive",
+      "note_nl": "Op de kijklijst; gestegen van $37 naar $43 in een week door de turnaround."
+    },
+    {
+      "ticker": "BAX",
+      "sentiment": "positive",
+      "note_nl": "Genoemd als defensief aandeel waarvan de medtech-winst dit kwartaal een bodem zou vormen.",
+      "theme": "healthcare"
+    },
+    {
+      "ticker": "MU",
+      "sentiment": "negative",
+      "note_nl": "Daalde dubbelcijferig in de week; Tom is nu geen koper van geheugen- en halfgeleideraandelen."
+    },
+    {
+      "ticker": "AMD",
+      "sentiment": "negative",
+      "note_nl": "Daalde dubbelcijferig in de week; Tom is nu geen koper van halfgeleideraandelen."
+    },
+    {
+      "ticker": "NVDA",
+      "sentiment": "negative",
+      "note_nl": "Daalde dubbelcijferig in de week; Tom is nu geen koper van halfgeleideraandelen."
+    },
+    {
+      "ticker": "INTC",
+      "sentiment": "negative",
+      "note_nl": "Viel mee in de daling van halfgeleiders; Tom is geen koper."
+    },
+    {
+      "ticker": "STX",
+      "sentiment": "negative",
+      "note_nl": "Daalde dubbelcijferig in de week; Tom is nu geen koper van geheugenaandelen."
+    },
+    {
+      "ticker": "WDC",
+      "sentiment": "negative",
+      "note_nl": "Daalde dubbelcijferig in de week; Tom is nu geen koper van geheugenaandelen."
+    },
+    {
+      "ticker": "SNDK",
+      "sentiment": "negative",
+      "note_nl": "Daalde dubbelcijferig in de week; Tom is nu geen koper van geheugenaandelen."
+    },
+    {
+      "ticker": "CRWV",
+      "sentiment": "negative",
+      "note_nl": "De CDS-spread steeg naar circa 1.100 basispunten en Tom wijst op risico door lenen bij levensverzekeraars."
+    },
+    {
+      "ticker": "ORCL",
+      "sentiment": "negative",
+      "note_nl": "De CDS-spread van Oracle bereikte een record."
+    },
+    {
+      "ticker": "FMC",
+      "sentiment": "negative",
+      "note_nl": "Zwakke verwachtingen en circa $4 miljard schuld; hooguit een kleine optie-achtige positie."
+    },
+    {
+      "ticker": "WHR",
+      "sentiment": "negative",
+      "note_nl": "Tom koopt niet zolang de CEO niet is vervangen, gezien 25% omzetdaling en $7 miljard schuld."
+    },
+    {
+      "ticker": "SIX",
+      "sentiment": "negative",
+      "note_nl": "Verwaterd aantal aandelen en circa $5 miljard schuld; Tom past."
+    },
+    {
+      "ticker": "STLA",
+      "sentiment": "negative",
+      "note_nl": "Tom koopt autofabrikanten in het algemeen niet."
+    },
+    {
+      "ticker": "ENPH",
+      "sentiment": "negative",
+      "note_nl": "Tom blijft passen."
+    },
+    {
+      "ticker": "TZOO",
+      "sentiment": "neutral",
+      "note_nl": "Tom heeft er geen interesse in."
+    },
+    {
+      "ticker": "BKNG",
+      "sentiment": "neutral",
+      "note_nl": "Tom heeft er geen interesse in."
+    },
+    {
+      "ticker": "BHC",
+      "sentiment": "neutral",
+      "note_nl": "Goedkoop ten opzichte van $19 miljard schuld, maar zonder duidelijke katalysator."
+    },
+    {
+      "ticker": "BRBR",
+      "sentiment": "negative",
+      "note_nl": "Tom past; vraag naar shakes is te modegevoelig om te voorspellen."
+    },
+    {
+      "ticker": "LMT",
+      "sentiment": "neutral",
+      "note_nl": "Tom geeft op dit niveau de voorkeur aan Boeing."
+    },
+    {
+      "ticker": "BSX",
+      "sentiment": "neutral",
+      "note_nl": "Genoemd onder de overige passes in de vragenronde."
+    },
+    {
+      "ticker": "PLNT",
+      "sentiment": "neutral",
+      "note_nl": "Pass, al kan verstoring door Muse kansen opleveren."
+    },
+    {
+      "ticker": "GPK",
+      "sentiment": "neutral",
+      "note_nl": "Genoemd onder de overige passes in de vragenronde."
+    },
+    {
+      "ticker": "JPM",
+      "sentiment": "positive",
+      "note_nl": "Steeg 17% na de kwartaalcijfers, wat een positieve toon zette voor het cijferseizoen."
+    },
+    {
+      "ticker": "WFC",
+      "sentiment": "positive",
+      "note_nl": "Steeg 11% na de kwartaalcijfers."
+    }
+  ],
+  "sectors": [
+    {
+      "sector": "semiconductors",
+      "sentiment": "negative",
+      "horizon": "short term",
+      "note_nl": "Acht dalende handelsdagen op rij; Tom verwacht dat Chinese, Koreaanse en Japanse concurrenten de markt overspoelen en noemt de grondstoffentrade binnen AI voorlopig klaar."
+    },
+    {
+      "sector": "technology",
+      "sentiment": "negative",
+      "note_nl": "Tom is voorzichtig over AI-bedrijven die hun uitbouw met schulden financieren, al blijft hij positief over AI op lange termijn."
+    },
+    {
+      "sector": "utilities",
+      "sentiment": "positive",
+      "horizon": "short term",
+      "note_nl": "Defensieve sectoren kregen de afgelopen vijf handelsdagen meer vraag, samen met obligaties."
+    },
+    {
+      "sector": "consumer staples",
+      "sentiment": "positive",
+      "horizon": "short term",
+      "note_nl": "Defensieve sector die door vermogensbeheerders wordt gekocht."
+    },
+    {
+      "sector": "healthcare",
+      "sentiment": "positive",
+      "horizon": "2027",
+      "note_nl": "Defensieve vraag; medtech-winst moet dit kwartaal een bodem vormen en daarna versnellen tot 2027."
+    },
+    {
+      "sector": "consumer discretionary",
+      "sentiment": "positive",
+      "note_nl": "Grootste onderweging onder fondsbeheerders sinds 2008, wat Tom als tegengesteld signaal leest."
+    },
+    {
+      "sector": "materials",
+      "sentiment": "positive",
+      "horizon": "multi-year",
+      "note_nl": "Tom verwacht een grotere meerjarige beweging in de grondstoffencyclus."
+    },
+    {
+      "sector": "energy",
+      "sentiment": "positive",
+      "horizon": "multi-year",
+      "note_nl": "Aardgas en olieservice passen in de grondstoffencyclus die Tom verwacht."
+    },
+    {
+      "sector": "defense",
+      "sentiment": "positive",
+      "note_nl": "Boeing won belangrijke defensieprogramma's en de defensiemarge wordt positief."
+    },
+    {
+      "sector": "banks",
+      "sentiment": "positive",
+      "note_nl": "Lage verwachtingen voor de bankcijfers; sterke koersreacties zetten een positieve toon."
+    },
+    {
+      "sector": "real estate",
+      "sentiment": "neutral",
+      "note_nl": "Woningverkopers geven op prijs toe: negatief voor huizenbouwers, positief voor bouwtoeleveranciers."
+    }
+  ]
+}

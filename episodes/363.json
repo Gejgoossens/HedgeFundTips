@@ -1,0 +1,244 @@
+{
+  "episode": 363,
+  "date": "2026-10-02",
+  "url": "https://www.hedgefundtips.com/hedge-fund-tips-with-tom-hayes-videocast-episode-363/",
+  "title_nl": "Smalle markt, achtergestelde defensieve aandelen en kansen in Diageo, PayPal en Disney",
+  "summary_nl": [
+    "Tom wijst op de smalle marktbreedte: de mediane S&P 500-aandeel staat ongeveer 16% lager terwijl de index bijna op recordhoogte staat.",
+    "Hij is voorzichtig over een tweede renteverhoging van de Fed, omdat de 2-/10-jaarscurve dan kan omslaan naar inversie.",
+    "Obligaties, gezondheidszorg en basisconsumptiegoederen zijn volgens hem de meest verwaarloosde groepen sinds de piek van 2000.",
+    "Hij is positief over onder meer PayPal, Disney, GXO Logistics en Comstock Resources en noemt Diageo en Hormel als voorbeelden van herstelverhalen.",
+    "Krediettekenen rond AI-financiering, zoals hogere rente voor CoreWeave en lagere obligatiekoersen van Oracle en Meta, zijn volgens Tom nog niet ingeprijsd in aandelen."
+  ],
+  "tickers": [
+    {
+      "ticker": "DEO",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet herstelpotentieel bij Diageo met een lage waardering en groei bij Guinness en kant-en-klare cocktails.",
+      "theme": "value"
+    },
+    {
+      "ticker": "HRL",
+      "sentiment": "positive",
+      "note_nl": "Hormel is volgens Tom gezonder dan de koersdaling doet denken, met een hoog dividendrendement en lage waardering.",
+      "theme": "dividend"
+    },
+    {
+      "ticker": "PYPL",
+      "sentiment": "positive",
+      "note_nl": "Tom noemt PayPal sterk gegroeid in vrije kasstroom en winst, terwijl de koers 80% onder de top staat.",
+      "theme": "value"
+    },
+    {
+      "ticker": "DIS",
+      "sentiment": "positive",
+      "note_nl": "Disney groeit in vrijwel alle divisies en wordt tegen een lage koers-winstverhouding verhandeld.",
+      "theme": "value"
+    },
+    {
+      "ticker": "GXO",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet GXO als AI-profiteur die in 3 tot 5 jaar meer dan kan verdubbelen.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "CRK",
+      "sentiment": "positive",
+      "note_nl": "Comstock is een gasproducent met lage kosten en profiteert van de vraag van datacenters; Tom ziet een mogelijke verviervoudiging in 3 tot 5 jaar.",
+      "theme": "energy"
+    },
+    {
+      "ticker": "EL",
+      "sentiment": "positive",
+      "note_nl": "Estée Lauder herstelt na kostenbesparingen en een verschuiving naar online, met weer aantrekkende marges en omzetgroei.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "VFC",
+      "sentiment": "positive",
+      "note_nl": "Tom noemt VF Corp en CEO Bracken Darrell 'het juiste paard', met herstel verwacht bij Vans.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "GOOS",
+      "sentiment": "positive",
+      "note_nl": "De winkel was druk en de portefeuille is bezig met bijkopen.",
+      "theme": "consumer"
+    },
+    {
+      "ticker": "PZZA",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet een bekend herstelpatroon en de portefeuille koopt voorzichtig bij op zwakte.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "CPS",
+      "sentiment": "positive",
+      "note_nl": "Cooper Standard profiteert van hybride auto's en Chinese EV-export; de portefeuille overweegt nieuw geld.",
+      "theme": "autos"
+    },
+    {
+      "ticker": "NOV",
+      "sentiment": "positive",
+      "note_nl": "Het stijgende aantal actieve olieboorinstallaties is een positief signaal voor NOV.",
+      "theme": "energy"
+    },
+    {
+      "ticker": "LEN",
+      "sentiment": "positive",
+      "note_nl": "Tom zei kort dat hij Lennar leuk vindt, zonder verdere uitleg."
+    },
+    {
+      "ticker": "ROL",
+      "sentiment": "positive",
+      "note_nl": "Tom vindt Rollins interessant en zegt dat het meer onderzoek verdient."
+    },
+    {
+      "ticker": "PNR",
+      "sentiment": "neutral",
+      "note_nl": "Pentair is volgens Tom prima voor de lange termijn in de range van $45 tot $50."
+    },
+    {
+      "ticker": "FICO",
+      "sentiment": "neutral",
+      "note_nl": "De moat kan tijdelijk onder druk staan door concurrentie; Tom zou rond $400 beginnen met onderzoek."
+    },
+    {
+      "ticker": "CPRT",
+      "sentiment": "positive",
+      "note_nl": "Tom bevestigde dat hij Copart leuk vindt."
+    },
+    {
+      "ticker": "NFLX",
+      "sentiment": "neutral",
+      "note_nl": "Tom raakt meer geïnteresseerd in Netflix, maar geeft de voorkeur aan Disney en is er nog niet."
+    },
+    {
+      "ticker": "UWMC",
+      "sentiment": "negative",
+      "note_nl": "Tom wil de gemelde stijging van het aantal aandelen eerst verifiëren en zou bij juistheid geen zaken doen met zo'n partner."
+    },
+    {
+      "ticker": "GME",
+      "sentiment": "negative",
+      "note_nl": "Tom laat GameStop liggen."
+    },
+    {
+      "ticker": "DKNG",
+      "sentiment": "negative",
+      "note_nl": "Tom vindt DraftKings een te drukke categorie."
+    },
+    {
+      "ticker": "LYFT",
+      "sentiment": "negative",
+      "note_nl": "Tom noemt Lyft een waardeval."
+    },
+    {
+      "ticker": "DPZ",
+      "sentiment": "neutral",
+      "note_nl": "Domino's is een beter bedrijf dan Papa John's, maar met minder relatief opwaarts potentieel."
+    },
+    {
+      "ticker": "CSGP",
+      "sentiment": "negative",
+      "note_nl": "Tom ziet CoStar als softwarebedrijf en laat het liggen."
+    },
+    {
+      "ticker": "BBW",
+      "sentiment": "negative",
+      "note_nl": "Tom laat Build-A-Bear liggen."
+    },
+    {
+      "ticker": "CHTR",
+      "sentiment": "negative",
+      "note_nl": "Tom is niet geïnteresseerd in Charter."
+    },
+    {
+      "ticker": "AMN",
+      "sentiment": "negative",
+      "note_nl": "De omzet van AMN Healthcare keldert, dus Tom laat het liggen."
+    },
+    {
+      "ticker": "GT",
+      "sentiment": "negative",
+      "note_nl": "Koreaanse concurrenten hebben de bandenmarkt uitgehold; Tom zou er hooguit in handelen."
+    },
+    {
+      "ticker": "TTAM",
+      "sentiment": "negative",
+      "note_nl": "Tom heeft liever QXO onder leiding van Brad Jacobs."
+    },
+    {
+      "ticker": "QXO",
+      "sentiment": "positive",
+      "note_nl": "Tom zou liever QXO bezitten met Brad Jacobs als bestuurder."
+    },
+    {
+      "ticker": "IONQ",
+      "sentiment": "negative",
+      "note_nl": "Tom geeft de voorkeur aan quantum-blootstelling met een kasstroomvangnet boven een pure-play."
+    },
+    {
+      "ticker": "AMD",
+      "sentiment": "neutral",
+      "note_nl": "Tom vindt de overname winstverhogend, maar zou geen nieuwe koper zijn op huidige niveaus."
+    },
+    {
+      "ticker": "FRVO",
+      "sentiment": "negative",
+      "note_nl": "Tom wijst de beursgang van Fervo Energy resoluut af vanwege kasverbranding en dalende omzet."
+    },
+    {
+      "ticker": "NVDA",
+      "sentiment": "neutral",
+      "note_nl": "Tom noemde de buyback van $150 miljard als voorbeeld van een gespleten markt waarin de brede markt niet meestijgt."
+    },
+    {
+      "ticker": "META",
+      "sentiment": "neutral",
+      "note_nl": "Tom rekende voor dat een overname van PayPal door Meta direct winstverhogend zou zijn, maar verwacht dit niet."
+    },
+    {
+      "ticker": "ORCL",
+      "sentiment": "negative",
+      "note_nl": "Oracle-obligaties staan ver onder de uitgifteprijs en het CDS-niveau is recordhoog."
+    },
+    {
+      "ticker": "CRWV",
+      "sentiment": "negative",
+      "note_nl": "De leenkosten van CoreWeave zijn gestegen van ongeveer 5% naar 9%."
+    }
+  ],
+  "sectors": [
+    {
+      "sector": "consumer staples",
+      "sentiment": "positive",
+      "note_nl": "Basisconsumptiegoederen zijn zwaar achtergesteld, met het laagste gewicht in de S&P 500 ooit; Tom ziet een koopkans voor de lange termijn."
+    },
+    {
+      "sector": "healthcare",
+      "sentiment": "positive",
+      "note_nl": "Gezondheidszorg is sterk uit de gratie, met de zwakste marktbreedte sinds de piek van 2000."
+    },
+    {
+      "sector": "consumer discretionary",
+      "sentiment": "neutral",
+      "note_nl": "Het gewicht van cyclische consumentengoederen in de S&P 500 is het laagste sinds de financiële crisis."
+    },
+    {
+      "sector": "technology",
+      "sentiment": "negative",
+      "note_nl": "Een handvol AI-aandelen draagt vrijwel alle indexwinst; krediettekenen rond AI-financiering wijzen op risico."
+    },
+    {
+      "sector": "energy",
+      "sentiment": "positive",
+      "note_nl": "Tom geeft de voorkeur aan energiebedrijven met aantoonbare reserves, zoals Comstock, boven andere grondstoffen."
+    },
+    {
+      "sector": "insurance",
+      "sentiment": "negative",
+      "note_nl": "Tom is voorzichtig over verzekeringstussenpersonen vanwege AI-disintermediatie en zachtere premies."
+    }
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "episode": 364,
+  "date": "2026-10-09",
+  "url": "https://www.hedgefundtips.com/hedge-fund-tips-with-tom-hayes-videocast-episode-364/",
+  "title_nl": "Verborgen bear market onder de AI-index en zijn turnaround-ideeën",
+  "summary_nl": [
+    "Tom ziet een verborgen bear market: de S&P 500 staat dicht bij het record, maar de mediane aandelen staan ongeveer 18% lager dit jaar.",
+    "Hij verwacht dat de index rustig blijft terwijl de ongeveer 490 aandelen buiten de AI-leiders een van de grootste stijgingen van de cyclus kunnen maken.",
+    "Tom noemt kleine bedrijven, internationale aandelen en waarde-aandelen als de volgende rotatie na jaren van Amerikaanse groeiaandelen.",
+    "Hij legt zijn kader uit: kwaliteitsbedrijven die 50-80% gedaald zijn, met een gezonde balans, in 8 tot 12 posities.",
+    "Tom is voorzichtig over geheugen- en halfgeleiderbedrijven en noemt de AI-uitgaven en kredietsignalen als risico."
+  ],
+  "tickers": [
+    {
+      "ticker": "PYPL",
+      "sentiment": "positive",
+      "note_nl": "Tom noemt PayPal de grootste positie en ziet de intrinsieke waarde als ruim het dubbele van het huidige niveau.",
+      "theme": "value"
+    },
+    {
+      "ticker": "CRK",
+      "sentiment": "positive",
+      "note_nl": "Tom noemt Comstock de goedkoopste gasproducent en kocht deze week stevig bij.",
+      "theme": "natural gas"
+    },
+    {
+      "ticker": "QXO",
+      "sentiment": "positive",
+      "note_nl": "Tom kocht de hele week bij en ziet Brad Jacobs overnames doen in een zwakke huizenmarkt.",
+      "theme": "roll-up"
+    },
+    {
+      "ticker": "XRAY",
+      "sentiment": "positive",
+      "note_nl": "Tom kocht flink bij; nieuwe CEO herstelt de distributieovereenkomsten en het aandeel staat op ongeveer 6x verwachte winst.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "GXO",
+      "sentiment": "positive",
+      "note_nl": "Tom vindt het aandeel nog steeds goed; logistiek zit in een cyclisch dal en 16 november is er een investeerdersdag.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "EL",
+      "sentiment": "positive",
+      "note_nl": "Na sterke kwartaalcijfers en herstel van de marges bespreekt Tom de turnaround uitgebreid.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "GOOS",
+      "sentiment": "positive",
+      "note_nl": "Omzet groeide 10,3%, de CEO kocht aandelen en het aandeel staat op ongeveer 9x verwachte winst.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "DEO",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet de turnaround doorgaan dankzij kostenbesparingen, Guinness en kant-en-klare cocktails.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "CPS",
+      "sentiment": "positive",
+      "note_nl": "Geen schuldaflossingen tot 2030; Tom blijft bijkopen.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "HRL",
+      "sentiment": "positive",
+      "note_nl": "Insiders kopen en het dividendrendement is ongeveer 6,5% met 65 jaar opeenvolgende verhogingen.",
+      "theme": "dividend"
+    },
+    {
+      "ticker": "VFC",
+      "sentiment": "positive",
+      "note_nl": "Tom verwacht dat Vans als eerste herstelt; Timberland en The North Face herstellen al.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "NOV",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet het als een vroege call in de grondstoffencyclus, samen met Comstock.",
+      "theme": "energy"
+    },
+    {
+      "ticker": "BABA",
+      "sentiment": "positive",
+      "note_nl": "Tom noemt Alibaba de goedkoopste AI-speler ter wereld en kocht ook deze week bij.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "WSO",
+      "sentiment": "neutral",
+      "note_nl": "Tom noemt het een degelijke langetermijngroeier, maar met te weinig opwaarts potentieel voor zijn rendementsdoelen."
+    },
+    {
+      "ticker": "NKE",
+      "sentiment": "negative",
+      "note_nl": "Tom vindt dat er een nieuwe CEO nodig is en verwacht jaren van bodemvorming."
+    },
+    {
+      "ticker": "NVO",
+      "sentiment": "neutral",
+      "note_nl": "Tom is er niet tegen, maar verkiest Pfizer en verwacht een langer herstel dan de markt."
+    },
+    {
+      "ticker": "TSCO",
+      "sentiment": "positive",
+      "note_nl": "Tom vindt het een goed bedrijf, maar het zit niet in zijn portefeuille."
+    },
+    {
+      "ticker": "MU",
+      "sentiment": "negative",
+      "note_nl": "Tom zegt dat Micron handelt op een veelvoud van piekwinsten die zich misschien niet herhalen."
+    },
+    {
+      "ticker": "NVDA",
+      "sentiment": "negative",
+      "note_nl": "Tom wijst op verkopen door insiders terwijl terugkoopprogramma's de aandelen absorberen."
+    },
+    {
+      "ticker": "STX",
+      "sentiment": "negative",
+      "note_nl": "Het aandeel daalde 10% nadat Toshiba plannen aankondigde om de HDD-capaciteit te verdubbelen."
+    },
+    {
+      "ticker": "WDC",
+      "sentiment": "negative",
+      "note_nl": "Het aandeel daalde 7% door het Toshiba-plan, een teken van mogelijk overaanbod in opslag."
+    },
+    {
+      "ticker": "GRAB",
+      "sentiment": "negative",
+      "note_nl": "Tom laat het aandeel liggen vanwege negatieve vrije kasstroom ondanks omzetgroei."
+    },
+    {
+      "ticker": "RH",
+      "sentiment": "negative",
+      "note_nl": "Tom laat het aandeel liggen: ongeveer 4 miljard dollar schuld tegenover 250 miljoen vrije kasstroom."
+    },
+    {
+      "ticker": "KKR",
+      "sentiment": "negative",
+      "note_nl": "Tom laat private credit liggen vanwege de ondoorzichtigheid van de portefeuilles."
+    },
+    {
+      "ticker": "GPI",
+      "sentiment": "neutral",
+      "note_nl": "Tom vindt het nog te vroeg."
+    },
+    {
+      "ticker": "MCD",
+      "sentiment": "neutral",
+      "note_nl": "Prima op lange termijn, maar Tom verwacht een langzamere turnaround dan zijn rendementsdoel vraagt."
+    },
+    {
+      "ticker": "TOST",
+      "sentiment": "negative",
+      "note_nl": "Tom verkiest PayPal; de kasstroom heeft volgens hem het hoogtepunt bereikt."
+    },
+    {
+      "ticker": "TPL",
+      "sentiment": "neutral",
+      "note_nl": "Tom mijdt dit soort vastgoedbezit en verkiest andere energienamen."
+    },
+    {
+      "ticker": "STZ",
+      "sentiment": "neutral",
+      "note_nl": "Prima bedrijf, maar Tom verkiest Diageo vanwege meer opwaarts potentieel."
+    }
+  ],
+  "sectors": [
+    {
+      "sector": "semiconductors",
+      "sentiment": "negative",
+      "horizon": "next 12 months",
+      "note_nl": "Tom koopt geen geheugen- of halfgeleiderbedrijven vanwege de vierjaarlijkse cyclus en verwacht een overvloed aan chips uit Azië."
+    },
+    {
+      "sector": "technology",
+      "sentiment": "negative",
+      "note_nl": "Tom ziet risico's in de AI-uitgaven en in de 'overige inkomsten' van hyperscalers."
+    },
+    {
+      "sector": "energy",
+      "sentiment": "positive",
+      "horizon": "2030",
+      "note_nl": "Tom verwacht sterke groei van de vraag naar aardgas door datacenters."
+    },
+    {
+      "sector": "consumer staples",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet kansen in Diageo, Hormel en de vraag naar eiwitten."
+    },
+    {
+      "sector": "consumer discretionary",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet herstelkansen bij Estée Lauder, Canada Goose en VF Corp."
+    },
+    {
+      "sector": "autos",
+      "sentiment": "positive",
+      "note_nl": "Cooper Standard verdient meer per hybride en elektrische auto dan per benzineauto."
+    },
+    {
+      "sector": "real estate",
+      "sentiment": "neutral",
+      "note_nl": "Tom speelt een herstel van de huizenmarkt liever via QXO dan via RH."
+    },
+    {
+      "sector": "financials",
+      "sentiment": "negative",
+      "note_nl": "Tom laat private credit liggen vanwege ondoorzichtigheid."
+    }
+  ]
+}
