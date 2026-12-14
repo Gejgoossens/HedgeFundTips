@@ -6,7 +6,7 @@
 4. **Checks.** CI runs ktlint, detekt, lint, unit tests and a debug build and attaches the debug APK to the run. The Claude review workflow checks the PR against the issue, `CLAUDE.md` and the spec.
 5. **Human gate.** Download the APK from the PR's CI run, install it on the phone, try it, then merge. Ask for changes by commenting `@claude ...` on the PR.
 6. **Phone update.** Every merge to `main` builds a debug APK and publishes it as a normal (latest) GitHub release `preview-<n>`; Obtainium on the phone installs it with default settings. Pushes to the `preview` branch publish pre-releases (Obtainium only sees those with "Include prereleases" on).
-7. **Release.** Tag `vX.Y.Z` on main. The release workflow builds a signed APK onto GitHub Releases; Obtainium on the phone updates from there.
+7. **Release.** Tag `vX.Y.Z` on main. The release workflow builds a signed APK onto GitHub Releases; Obtainium on the phone updates from there. Note: the main builds are debug-signed and the tagged ones release-signed, and Android refuses an update across keys. Before the first tag, either sign both with the same key or uninstall once.
 
 The episode data pipeline is separate from this flow: a scheduled workflow writes episode JSON to the `data` branch (ADR 0003). It never touches `main`, so branch protection and the PR flow stay as they are.
 
