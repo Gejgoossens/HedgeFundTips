@@ -95,4 +95,15 @@
   <string name="import_done">Posities geïmporteerd: %1$d.</string>
   <string name="import_skipped">Overgeslagen regels: %1$s.</string>
   <string name="import_unreadable">Dit bestand kon niet gelezen worden. Het heeft de kolommen ticker, quantity, average_price en currency nodig.</string>
+  <string name="view_positions">Posities</string>
+  <string name="view_overview">Tom\'s overzicht</string>
+  <string name="overview_summary">Tom is positief over %1$d, negatief over %2$d en neutraal over %3$d van je posities. Nog niet genoemd: %4$d.</string>
+  <string name="overview_negative">Tom is negatief</string>
+  <string name="overview_positive">Tom is positief</string>
+  <string name="overview_neutral">Tom is neutraal</string>
+  <string name="overview_not_mentioned">Niet genoemd door Tom</string>
+  <string name="overview_ideas">Nieuwe ideeën van Tom</string>
+  <string name="overview_ideas_hint">Aandelen die je niet hebt en waar Tom in de laatste 10 afleveringen positief over was.</string>
+  <string name="overview_idea_times">%1$d× genoemd</string>
+  <string name="overview_ideas_none">Geen nieuwe ideeën in de laatste 10 afleveringen.</string>
 </resources>

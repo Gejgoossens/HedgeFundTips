@@ -96,4 +96,15 @@
   <string name="import_done">Positions imported: %1$d.</string>
   <string name="import_skipped">Skipped lines: %1$s.</string>
   <string name="import_unreadable">This file could not be read. It needs the columns ticker, quantity, average_price and currency.</string>
+  <string name="view_positions">Positions</string>
+  <string name="view_overview">Tom\'s view</string>
+  <string name="overview_summary">Tom is positive on %1$d, negative on %2$d and neutral on %3$d of your holdings. Not mentioned yet: %4$d.</string>
+  <string name="overview_negative">Tom is negative</string>
+  <string name="overview_positive">Tom is positive</string>
+  <string name="overview_neutral">Tom is neutral</string>
+  <string name="overview_not_mentioned">Not mentioned by Tom</string>
+  <string name="overview_ideas">New ideas from Tom</string>
+  <string name="overview_ideas_hint">Tickers you don\'t hold that Tom was positive on in the last 10 episodes.</string>
+  <string name="overview_idea_times">Mentioned %1$d×</string>
+  <string name="overview_ideas_none">No new ideas in the last 10 episodes.</string>
 </resources>

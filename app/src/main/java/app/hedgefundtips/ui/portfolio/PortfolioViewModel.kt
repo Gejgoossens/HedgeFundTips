@@ -17,7 +17,6 @@ import kotlinx.coroutines.flow.collectLatest
 import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.distinctUntilChanged
 import kotlinx.coroutines.flow.first
-import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
 
@@ -36,13 +35,19 @@ class PortfolioViewModel @Inject constructor(
     /** Each load gets a number; only the newest load may write, so an older (cached) result never wins. */
     private var lastLoad = 0
 
+    private val view = MutableStateFlow(PortfolioView.Positions)
+    private val controls = combine(filter, refreshing, view) { f, r, v -> Triple(f, r, v) }
+
     val state: StateFlow<PortfolioUiState> = combine(
         positions,
-        episodes.observeEpisodes().map { it.firstOrNull() },
+        // newest first
+        episodes.observeEpisodes(),
         snapshot,
-        filter,
-        refreshing,
-    ) { p, latest, s, f, r -> portfolioState(p, latest, s, f, r) }
+        controls,
+    ) { p, history, s, (f, r, v) ->
+        val base = portfolioState(p, history.firstOrNull(), s, f, r)
+        base.copy(view = v, overview = overviewState(p, history, base.stocks + base.etfs))
+    }
         .stateIn(viewModelScope, SharingStarted.WhileSubscribed(STOP_TIMEOUT_MS), PortfolioUiState())
 
     init {
@@ -53,6 +58,10 @@ class PortfolioViewModel @Inject constructor(
 
     fun selectFilter(newFilter: HoldingFilter) {
         filter.value = newFilter
+    }
+
+    fun selectView(newView: PortfolioView) {
+        view.value = newView
     }
 
     /** Pull to refresh: fetch prices and FX now, whatever the cache age. */

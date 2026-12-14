@@ -4,9 +4,11 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.tooling.preview.Preview
 import app.hedgefundtips.domain.portfolio.PortfolioTotals
 import app.hedgefundtips.ui.components.HoldingRow
+import app.hedgefundtips.ui.components.Sentiment
 import app.hedgefundtips.ui.theme.HedgeFundTipsTheme
 import java.math.BigDecimal
 import java.time.Instant
+import java.time.LocalDate
 
 // Made-up data only.
 private val previewState = PortfolioUiState(
@@ -41,4 +43,44 @@ private fun PortfolioScreenPreview() {
 @Composable
 private fun PortfolioScreenEmptyPreview() {
     HedgeFundTipsTheme { PortfolioScreen(PortfolioUiState(), {}, {}, {}, {}) }
+}
+
+private val previewOverview = previewState.copy(
+    view = PortfolioView.Overview,
+    overview = OverviewUiState(
+        negative = listOf(
+            OverviewRow(
+                "TEST.AS",
+                "Test Company",
+                BigDecimal("-2.4"),
+                Sentiment.Negative,
+                "Voorbeeldnotitie: marges staan onder druk.",
+                12,
+                LocalDate.of(2026, 12, 10),
+                Sentiment.Positive,
+            ),
+        ),
+        positive = listOf(
+            OverviewRow(
+                "DEMO",
+                "Demo Holding",
+                BigDecimal("8.1"),
+                Sentiment.Positive,
+                "Voorbeeldnotitie: sterke vraag.",
+                12,
+                LocalDate.of(2026, 12, 10),
+                null,
+            ),
+        ),
+        notMentioned = listOf(
+            OverviewRow("DEMW.DE", "Demo World ETF", BigDecimal("4.0"), null, null, null, null, null),
+        ),
+        ideas = listOf(IdeaRow("IDEA", "Voorbeeldnotitie: nieuw idee.", 12, LocalDate.of(2026, 12, 10), 2)),
+    ),
+)
+
+@Preview(showBackground = true, widthDp = 390, heightDp = 844)
+@Composable
+private fun PortfolioOverviewPreview() {
+    HedgeFundTipsTheme { PortfolioScreen(previewOverview, {}, {}, {}, {}) }
 }
