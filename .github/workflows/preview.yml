@@ -47,6 +47,8 @@ jobs:
             $KIND --target "$GITHUB_SHA" \
             --title "HedgeFundTips 0.1.${{ github.run_number }}" \
             --notes "Build of $(git log -1 --pretty=%s). Install and update with Obtainium."
-          # Keep only the five newest previews.
-          gh release list --limit 100 --json tagName --jq '.[].tagName' | grep '^preview-' | sort -t- -k2 -nr | tail -n +6 |
+          # Keep the five newest of this kind only, so preview-branch builds never delete the last main release.
+          PRE=$([ "$KIND" = "--prerelease" ] && echo true || echo false)
+          gh release list --limit 100 --json tagName,isPrerelease \
+            --jq ".[] | select(.isPrerelease == $PRE) | .tagName" | grep '^preview-' | sort -t- -k2 -nr | tail -n +6 |
             xargs -r -I{} gh release delete {} --yes --cleanup-tag
