@@ -106,6 +106,8 @@ fun HftApp(navController: NavHostController = rememberNavController()) {
                     onAddPosition = { navController.navigate(AddRoute) },
                     importOutcome = importOutcome,
                     onImport = { picker.launch(CSV_TYPES) },
+                    onSelectView = viewModel::selectView,
+                    onOpenEpisode = { navController.navigate(EpisodeRoute(it)) },
                 )
             }
             composable<EpisodesRoute> {

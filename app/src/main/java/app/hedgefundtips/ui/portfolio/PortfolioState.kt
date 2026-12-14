@@ -23,6 +23,8 @@ data class PortfolioUiState(
     val stocks: List<HoldingRow> = emptyList(),
     val etfs: List<HoldingRow> = emptyList(),
     val refreshing: Boolean = false,
+    val view: PortfolioView = PortfolioView.Positions,
+    val overview: OverviewUiState = OverviewUiState(),
 ) {
     val showStocks: Boolean get() = filter != HoldingFilter.Etfs && stocks.isNotEmpty()
     val showEtfs: Boolean get() = filter != HoldingFilter.Stocks && etfs.isNotEmpty()

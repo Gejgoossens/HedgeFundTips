@@ -53,6 +53,8 @@ fun PortfolioScreen(
     modifier: Modifier = Modifier,
     importOutcome: ImportOutcome? = null,
     onImport: () -> Unit = {},
+    onSelectView: (PortfolioView) -> Unit = {},
+    onOpenEpisode: (Int) -> Unit = {},
 ) {
     val insets = WindowInsets.safeDrawing.asPaddingValues()
     PullToRefreshBox(isRefreshing = state.refreshing, onRefresh = onRefresh, modifier = modifier.fillMaxSize()) {
@@ -82,9 +84,14 @@ fun PortfolioScreen(
                     )
                 }
             } else {
-                item { FilterChips(state.filter, onSelectFilter) }
-                if (state.showStocks) section(R.string.tile_stocks, state.stocks, onOpenStock)
-                if (state.showEtfs) section(R.string.tile_etfs, state.etfs, onOpenStock)
+                item { ViewChips(state.view, onSelectView) }
+                if (state.view == PortfolioView.Overview) {
+                    overview(state.overview, onOpenStock, onOpenEpisode)
+                } else {
+                    item { FilterChips(state.filter, onSelectFilter) }
+                    if (state.showStocks) section(R.string.tile_stocks, state.stocks, onOpenStock)
+                    if (state.showEtfs) section(R.string.tile_etfs, state.etfs, onOpenStock)
+                }
             }
             item {
                 Text(
@@ -150,15 +157,36 @@ private fun ImportRow(outcome: ImportOutcome?, onImport: () -> Unit) {
 }
 
 @Composable
+private fun ViewChips(selected: PortfolioView, onSelect: (PortfolioView) -> Unit) {
+    Chips(
+        options = PortfolioView.entries.map { view ->
+            view to if (view == PortfolioView.Positions) R.string.view_positions else R.string.view_overview
+        },
+        selected = selected,
+        onSelect = onSelect,
+    )
+}
+
+@Composable
 private fun FilterChips(selected: HoldingFilter, onSelect: (HoldingFilter) -> Unit) {
-    Row(horizontalArrangement = Arrangement.spacedBy(4.dp)) {
-        HoldingFilter.entries.forEach { filter ->
-            val isSelected = filter == selected
-            val label = when (filter) {
+    Chips(
+        options = HoldingFilter.entries.map { filter ->
+            filter to when (filter) {
                 HoldingFilter.All -> R.string.filter_all
                 HoldingFilter.Stocks -> R.string.tile_stocks
                 HoldingFilter.Etfs -> R.string.tile_etfs
             }
+        },
+        selected = selected,
+        onSelect = onSelect,
+    )
+}
+
+@Composable
+private fun <T> Chips(options: List<Pair<T, Int>>, selected: T, onSelect: (T) -> Unit) {
+    Row(horizontalArrangement = Arrangement.spacedBy(4.dp)) {
+        options.forEach { (filter, label) ->
+            val isSelected = filter == selected
             Box(
                 Modifier
                     .defaultMinSize(minWidth = 48.dp, minHeight = 48.dp)
