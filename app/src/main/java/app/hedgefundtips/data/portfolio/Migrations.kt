@@ -71,4 +71,13 @@ object Migrations {
             )
         }
     }
+
+    /** Version 5 adds the optional per-mention detail (#38). Existing rows get null until their episode changes. */
+    val MIGRATION_4_5 = object : Migration(4, 5) {
+        override fun migrate(db: SupportSQLiteDatabase) {
+            db.execSQL("ALTER TABLE `episode_tickers` ADD COLUMN `detailNl` TEXT")
+            db.execSQL("ALTER TABLE `episode_tickers` ADD COLUMN `quote` TEXT")
+            db.execSQL("ALTER TABLE `episode_tickers` ADD COLUMN `timestamp` TEXT")
+        }
+    }
 }

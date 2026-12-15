@@ -45,12 +45,13 @@ private val previewStock = StockUiState(
     tomSaid = listOf(
         TomSaid(
             102,
+            "DEMO",
             LocalDate.of(2026, 12, 10),
             Sentiment.Negative,
             "Voorzichtig na een zwak kwartaal.",
             Sentiment.Positive,
         ),
-        TomSaid(95, LocalDate.of(2026, 11, 20), Sentiment.Positive, "Sterke marges.", null),
+        TomSaid(95, "DEMO", LocalDate.of(2026, 11, 20), Sentiment.Positive, "Sterke marges.", null),
     ),
     sectorNotes = listOf(SectorNote(102, "semiconductors", Sentiment.Negative, "Trager jaar verwacht.")),
     news = listOf(NewsItem("Demo Holding beats estimates", "Demo Wire", Instant.EPOCH, "https://example.com/a")),

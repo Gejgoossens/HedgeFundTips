@@ -41,6 +41,7 @@ import app.hedgefundtips.ui.components.SignedEurText
 import app.hedgefundtips.ui.components.formatDecimal
 import app.hedgefundtips.ui.components.formatEur
 import app.hedgefundtips.ui.components.formatMoney
+import app.hedgefundtips.ui.components.sentimentLabel
 import app.hedgefundtips.ui.theme.HftColors
 import java.time.format.DateTimeFormatter
 import java.time.format.FormatStyle
@@ -57,6 +58,8 @@ data class StockActions(
     val onEdit: () -> Unit = {},
     val onDelete: () -> Unit = {},
     val onOpenEpisode: (Int) -> Unit = {},
+    /** Episode number and the ticker as Tom's episode spells it. */
+    val onOpenMention: (Int, String) -> Unit = { _, _ -> },
     val onOpenLink: (String) -> Unit = {},
 )
 
@@ -80,7 +83,7 @@ fun StockScreen(state: StockUiState, actions: StockActions, modifier: Modifier =
         item { ChartBlock(state, actions.onSelectRange) }
         state.position?.let { item { PositionBlock(it) } }
         state.stats?.takeIf { it.hasAnyShown() }?.let { item { KeyStatsBlock(it, state.earningsDate) } }
-        tomSaid(state, actions.onOpenEpisode)
+        tomSaid(state, actions)
         news(state, actions.onOpenLink)
         item {
             Text(
@@ -179,14 +182,15 @@ private fun PositionBlock(position: PositionPart) {
     }
 }
 
-private fun LazyListScope.tomSaid(state: StockUiState, onOpenEpisode: (Int) -> Unit) {
+private fun LazyListScope.tomSaid(state: StockUiState, actions: StockActions) {
     item { Text(stringResource(R.string.stock_tom_said), style = MaterialTheme.typography.titleLarge) }
     if (state.tomLoaded && state.tomSaid.isEmpty() && state.sectorNotes.isEmpty()) {
         item { Text(stringResource(R.string.stock_tom_said_none), style = MaterialTheme.typography.bodyMedium) }
     }
     // Keys carry the index too, so a repeated row can never crash the list.
     itemsIndexed(state.tomSaid, key = { i, said -> "tom-$i-${said.episodeNumber}" }) { _, said ->
-        OutlinedBlock(Modifier.fillMaxWidth().clickable(role = Role.Button) { onOpenEpisode(said.episodeNumber) }) {
+        val open = Modifier.clickable(role = Role.Button) { actions.onOpenMention(said.episodeNumber, said.ticker) }
+        OutlinedBlock(Modifier.fillMaxWidth().then(open)) {
             Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
                 Text(
                     stringResource(R.string.episode_number, said.episodeNumber) + " · " +
@@ -215,7 +219,8 @@ private fun LazyListScope.tomSaid(state: StockUiState, onOpenEpisode: (Int) -> U
         }
     }
     itemsIndexed(state.sectorNotes, key = { i, note -> "sector-$i-${note.episodeNumber}" }) { _, note ->
-        OutlinedBlock(Modifier.fillMaxWidth().clickable(role = Role.Button) { onOpenEpisode(note.episodeNumber) }) {
+        val open = Modifier.clickable(role = Role.Button) { actions.onOpenEpisode(note.episodeNumber) }
+        OutlinedBlock(Modifier.fillMaxWidth().then(open)) {
             Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
                 Text(
                     stringResource(R.string.episode_number, note.episodeNumber) + " · " +
@@ -266,10 +271,4 @@ internal fun LabelValue(label: String, value: String) {
         )
         Text(value, style = MaterialTheme.typography.bodyMedium, color = HftColors.Ink)
     }
-}
-
-private fun sentimentLabel(sentiment: app.hedgefundtips.ui.components.Sentiment): Int = when (sentiment) {
-    app.hedgefundtips.ui.components.Sentiment.Positive -> R.string.sentiment_positive
-    app.hedgefundtips.ui.components.Sentiment.Neutral -> R.string.sentiment_neutral
-    app.hedgefundtips.ui.components.Sentiment.Negative -> R.string.sentiment_negative
 }

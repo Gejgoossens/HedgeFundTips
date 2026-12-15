@@ -107,4 +107,10 @@
   <string name="overview_ideas_hint">Tickers you don\'t hold that Tom was positive on in the last 10 episodes.</string>
   <string name="overview_idea_times">Mentioned %1$d×</string>
   <string name="overview_ideas_none">No new ideas in the last 10 episodes.</string>
+  <string name="mention_detail_title">What he said</string>
+  <string name="mention_quote_title">In his words</string>
+  <string name="mention_timestamp">Around %1$s in the video</string>
+  <string name="mention_no_detail">No more detail for this mention yet.</string>
+  <string name="mention_open_episode">Whole episode</string>
+  <string name="mention_not_found">This mention is not available.</string>
 </resources>

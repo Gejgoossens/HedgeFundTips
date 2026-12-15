@@ -65,4 +65,30 @@ class MigrationsTest {
     fun migration3To4CreatesTheKeyStatsAndNewsCache() {
         assertEquals(expectedStatements(3, 4).sorted(), recordedStatements(Migrations.MIGRATION_3_4).sorted())
     }
+
+    /** ALTER TABLE statements for the columns that tables in both versions gained, in the order Room lists them. */
+    private fun expectedAddedColumns(from: Int, to: Int): List<String> {
+        fun columns(version: Int) = schema(version).getValue("entities").jsonArray.map { it.jsonObject }
+            .associate { entity ->
+                entity.getValue("tableName").jsonPrimitive.content to
+                    entity.getValue("fields").jsonArray.map { it.jsonObject }
+            }
+        val old = columns(from)
+        return columns(to).filterKeys { it in old }.flatMap { (table, fields) ->
+            val known = old.getValue(table).map { it.getValue("columnName").jsonPrimitive.content }
+            fields.filter { it.getValue("columnName").jsonPrimitive.content !in known }.map { field ->
+                val notNull = if (field.getValue("notNull").jsonPrimitive.content == "true") " NOT NULL" else ""
+                "ALTER TABLE `$table` ADD COLUMN `${field.getValue("columnName").jsonPrimitive.content}` " +
+                    field.getValue("affinity").jsonPrimitive.content + notNull
+            }
+        }
+    }
+
+    @Test
+    fun migration4To5AddsTheMentionDetailColumns() {
+        val expected = expectedAddedColumns(4, 5)
+        assertEquals(3, expected.size)
+        assertEquals(expected, recordedStatements(Migrations.MIGRATION_4_5))
+        assertEquals(emptyList<String>(), expectedStatements(4, 5))
+    }
 }

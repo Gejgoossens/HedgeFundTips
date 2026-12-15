@@ -24,6 +24,10 @@ data class EpisodeRoute(val number: Int)
 @Serializable
 data class StockRoute(val ticker: String)
 
+/** What Tom said about [ticker] (as the episode spells it) in episode [episode] (#38). */
+@Serializable
+data class MentionRoute(val episode: Int, val ticker: String)
+
 @Serializable
 data object AddRoute
 

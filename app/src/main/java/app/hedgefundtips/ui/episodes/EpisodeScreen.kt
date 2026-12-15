@@ -1,5 +1,6 @@
 package app.hedgefundtips.ui.episodes
 
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
@@ -20,6 +21,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import app.hedgefundtips.R
@@ -38,6 +40,7 @@ fun EpisodeScreen(
     onBack: () -> Unit,
     onOpenLink: (String) -> Unit,
     modifier: Modifier = Modifier,
+    onOpenMention: (Int, String) -> Unit = { _, _ -> },
 ) {
     val insets = WindowInsets.safeDrawing.asPaddingValues()
     LazyColumn(
@@ -60,7 +63,7 @@ fun EpisodeScreen(
             EpisodeDetailState.NotFound -> item {
                 OutlinedBlock(Modifier.fillMaxWidth()) { Text(stringResource(R.string.episode_not_found)) }
             }
-            is EpisodeDetailState.Loaded -> detail(state.detail, onOpenLink)
+            is EpisodeDetailState.Loaded -> detail(state.detail, onOpenLink, onOpenMention)
         }
         item {
             Text(
@@ -72,7 +75,11 @@ fun EpisodeScreen(
     }
 }
 
-private fun LazyListScope.detail(detail: EpisodeDetail, onOpenLink: (String) -> Unit) {
+private fun LazyListScope.detail(
+    detail: EpisodeDetail,
+    onOpenLink: (String) -> Unit,
+    onOpenMention: (Int, String) -> Unit,
+) {
     item {
         HeaderBlock {
             Text(
@@ -103,12 +110,16 @@ private fun LazyListScope.detail(detail: EpisodeDetail, onOpenLink: (String) -> 
     }
     if (detail.yourHoldings.isNotEmpty()) {
         item { Text(stringResource(R.string.holdings_title), style = MaterialTheme.typography.titleLarge) }
-        items(detail.yourHoldings, key = { "held-" + it.ticker }) { MentionItem(it) }
+        items(detail.yourHoldings, key = { "held-" + it.ticker }) { row ->
+            MentionItem(row) { onOpenMention(detail.number, it) }
+        }
     }
     // "View changed" and sector signals arrive with #14.
     if (detail.newIdeas.isNotEmpty()) {
         item { Text(stringResource(R.string.episode_new_ideas), style = MaterialTheme.typography.titleLarge) }
-        items(detail.newIdeas, key = { "idea-" + it.ticker }) { MentionItem(it) }
+        items(detail.newIdeas, key = { "idea-" + it.ticker }) { row ->
+            MentionItem(row) { onOpenMention(detail.number, it) }
+        }
     }
 }
 
@@ -123,8 +134,8 @@ private fun Section(title: String, content: @Composable () -> Unit) {
 }
 
 @Composable
-private fun MentionItem(row: MentionRow) {
-    OutlinedBlock(Modifier.fillMaxWidth()) {
+private fun MentionItem(row: MentionRow, onOpen: (String) -> Unit) {
+    OutlinedBlock(Modifier.fillMaxWidth().clickable(role = Role.Button) { onOpen(row.ticker) }) {
         Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Column(Modifier.weight(1f)) {

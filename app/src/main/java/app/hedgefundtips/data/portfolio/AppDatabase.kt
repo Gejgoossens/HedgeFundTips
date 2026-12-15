@@ -27,7 +27,7 @@ import app.hedgefundtips.data.market.QuoteCacheEntity
         KeyStatsCacheEntity::class,
         NewsCacheEntity::class,
     ],
-    version = 4,
+    version = 5,
     exportSchema = true,
 )
 @TypeConverters(Converters::class)

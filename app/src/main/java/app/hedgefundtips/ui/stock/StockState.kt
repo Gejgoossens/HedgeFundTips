@@ -34,6 +34,8 @@ data class PositionPart(
 /** One episode's words on this ticker. [wasSentiment] is set when Tom's view changed since his last mention. */
 data class TomSaid(
     val episodeNumber: Int,
+    /** The ticker as the episode spells it (may differ from the position's, e.g. ASML vs ASML.AS). */
+    val ticker: String,
     val date: LocalDate,
     val sentiment: Sentiment,
     val note: String,
@@ -81,6 +83,7 @@ private val HUNDRED = BigDecimal(100)
 private fun tomSaid(insights: StockInsights): List<TomSaid> = insights.mentions.map { m ->
     TomSaid(
         m.episodeNumber,
+        m.mention.ticker,
         m.date,
         m.mention.sentiment.toUi(),
         m.mention.noteNl,

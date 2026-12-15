@@ -20,6 +20,13 @@ import app.hedgefundtips.ui.theme.HftColors
 
 enum class Sentiment { Positive, Neutral, Negative }
 
+/** The word for [sentiment], e.g. for "Was negative". */
+fun sentimentLabel(sentiment: Sentiment): Int = when (sentiment) {
+    Sentiment.Positive -> R.string.sentiment_positive
+    Sentiment.Neutral -> R.string.sentiment_neutral
+    Sentiment.Negative -> R.string.sentiment_negative
+}
+
 /** How Tom spoke about a stock. Readable without colour: a symbol and a word, not just a tint. */
 @Composable
 fun SentimentChip(sentiment: Sentiment, modifier: Modifier = Modifier) {

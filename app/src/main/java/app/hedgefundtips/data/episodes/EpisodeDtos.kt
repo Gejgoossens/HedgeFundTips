@@ -42,6 +42,9 @@ internal data class TickerDto(
     val sentiment: String? = null,
     @SerialName("note_nl") val noteNl: String = "",
     val theme: String? = null,
+    @SerialName("detail_nl") val detailNl: String? = null,
+    val quote: String? = null,
+    val timestamp: String? = null,
 )
 
 @Serializable

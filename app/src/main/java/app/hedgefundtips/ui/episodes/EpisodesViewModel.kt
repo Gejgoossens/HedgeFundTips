@@ -7,6 +7,7 @@ import androidx.navigation.toRoute
 import app.hedgefundtips.data.portfolio.PositionRepository
 import app.hedgefundtips.domain.episodes.EpisodeRepository
 import app.hedgefundtips.ui.navigation.EpisodeRoute
+import app.hedgefundtips.ui.navigation.MentionRoute
 import dagger.hilt.android.lifecycle.HiltViewModel
 import javax.inject.Inject
 import kotlinx.coroutines.flow.SharingStarted
@@ -39,4 +40,18 @@ class EpisodeViewModel @Inject constructor(
         combine(episodes.observeEpisode(number), positions.observePositions()) { episode, p ->
             if (episode == null) EpisodeDetailState.NotFound else EpisodeDetailState.Loaded(episodeDetail(episode, p))
         }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(STOP_TIMEOUT_MS), EpisodeDetailState.Loading)
+}
+
+@HiltViewModel
+class MentionViewModel @Inject constructor(
+    savedStateHandle: SavedStateHandle,
+    episodes: EpisodeRepository,
+    positions: PositionRepository,
+) : ViewModel() {
+    private val route = savedStateHandle.toRoute<MentionRoute>()
+
+    val state: StateFlow<MentionState> =
+        combine(episodes.observeEpisodes(), positions.observePositions()) { e, p ->
+            mentionDetail(route.episode, route.ticker, e, p)?.let { MentionState.Loaded(it) } ?: MentionState.NotFound
+        }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(STOP_TIMEOUT_MS), MentionState.Loading)
 }

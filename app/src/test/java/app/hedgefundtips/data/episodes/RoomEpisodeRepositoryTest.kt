@@ -93,6 +93,17 @@ class RoomEpisodeRepositoryTest {
     }
 
     @Test
+    fun mentionDetailIsStoredAndBlankOrMissingDetailIsNull() = runTest {
+        serveDefault()
+        repository.sync()
+        val tickers = requireNotNull(repository.observeEpisode(101).first()).tickers
+        assertEquals("Tom houdt het als waarde-idee.", tickers[0].detailNl)
+        assertEquals("Still likes it.", tickers[0].quote)
+        assertEquals("12:34", tickers[0].timestamp)
+        assertEquals(listOf(null, null, null), tickers[1].let { listOf(it.detailNl, it.quote, it.timestamp) })
+    }
+
+    @Test
     fun unknownSentimentIsStoredWithFallback() = runTest {
         serveDefault()
         repository.sync()

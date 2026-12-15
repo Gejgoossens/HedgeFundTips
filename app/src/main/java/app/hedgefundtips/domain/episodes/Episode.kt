@@ -16,11 +16,18 @@ enum class Sentiment {
     }
 }
 
+/**
+ * What Tom said about one ticker in one episode. [detailNl], [quote] and [timestamp] are the fuller story for the
+ * mention screen (#38); older episodes may not have them. [quote] and [timestamp] are copied from the source.
+ */
 data class TickerMention(
     val ticker: String,
     val sentiment: Sentiment,
     val noteNl: String,
     val theme: String? = null,
+    val detailNl: String? = null,
+    val quote: String? = null,
+    val timestamp: String? = null,
 )
 
 data class SectorSignal(
