@@ -85,6 +85,8 @@ class RefreshTest(unittest.TestCase):
         with self.assertRaises(KeyboardInterrupt):
             self.run_refresh(run=claude_then_killed)
         self.assertEqual([102], self.store.load_index()["detail_refreshed"])
+        self.assertEqual({"101": 1}, self.store.load_index()["refresh_attempts"])  # the killed try counts
+        self.assertEqual({"101": 1}, self.store.load_index()["refresh_attempts"])  # the killed try counts
         self.assertEqual([], self.store.validate_all())
 
     def test_merge_matches_symbols_and_ignores_blank_fields(self):

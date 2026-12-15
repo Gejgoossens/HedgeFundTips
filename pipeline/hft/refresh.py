@@ -96,13 +96,15 @@ def refresh(data_dir, limit=DEFAULT_LIMIT, get=http_get, run=claude_cli, caption
     done, failed, errors = [], {}, set()
     for item in items:
         log(f"episode {item.episode}: adding detail")
+        # Count the try before Claude runs, so an episode that hangs until the step is killed still gives up.
+        attempts[item.episode] = attempts.get(item.episode, 0) + 1
+        _save_progress(store, index, done, attempts)
         try:
             refresh_one(store, index, item, get, run, captions, log)
         except (SummaryError, ValueError, subprocess.SubprocessError, *FETCH_ERRORS) as e:
             failed[item.episode] = str(e)
             if not isinstance(e, NoDetail):
                 errors.add(item.episode)
-            attempts[item.episode] = attempts.get(item.episode, 0) + 1
             given_up = attempts[item.episode] >= MAX_ATTEMPTS
             log(f"  failed ({e}); {'giving up, kept as it was' if given_up else 'retried next run'}")
             if not given_up:
