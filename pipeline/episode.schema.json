@@ -27,7 +27,10 @@
           "ticker": { "type": "string", "pattern": "^[A-Z0-9^][A-Z0-9.\\-=^]*$" },
           "sentiment": { "$ref": "#/$defs/sentiment" },
           "note_nl": { "type": "string", "minLength": 1 },
-          "theme": { "type": "string", "minLength": 1 }
+          "theme": { "type": "string", "minLength": 1 },
+          "detail_nl": { "type": "string", "minLength": 1 },
+          "quote": { "type": "string", "minLength": 1, "maxLength": 300 },
+          "timestamp": { "type": "string", "pattern": "^(\\d{1,2}:)?\\d{1,2}:\\d{2}$" }
         }
       }
     },

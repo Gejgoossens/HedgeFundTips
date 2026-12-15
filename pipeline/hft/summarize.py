@@ -9,7 +9,7 @@ from .store import PIPELINE_DIR
 # No tools at all (an allowlist, not a denylist): no built-in tools, no MCP servers, no skills or slash commands.
 # Checked against the pinned CLI 2.1.346 (`claude --help`).
 NO_TOOLS_ARGS = ["--tools", "", "--strict-mcp-config", "--disable-slash-commands"]
-OPTIONAL_FIELDS = ("theme", "horizon")
+OPTIONAL_FIELDS = ("theme", "horizon", "detail_nl", "quote", "timestamp")
 
 
 class SummaryError(Exception):
@@ -72,4 +72,25 @@ def summarize(item, notes, run=claude_cli):
             for field in OPTIONAL_FIELDS:
                 if entry.get(field) in ("", None):
                     entry.pop(field, None)
+    for entry in [e for e in data.get("tickers") or [] if isinstance(e, dict)]:
+        drop_unsourced(entry, notes)
     return data
+
+
+def _plain(text):
+    """Lower case, one kind of quote mark and dash, single spaces: how a copied sentence is compared to the notes."""
+    text = text.lower().translate(str.maketrans({"\u2018": "'", "\u2019": "'", "\u201c": '"', "\u201d": '"',
+                                                  "\u2013": "-", "\u2014": "-"}))
+    return " ".join(text.split())
+
+
+def drop_unsourced(entry, notes):
+    """A quote or timestamp is shown as Tom's own words and place in the video, so it must be in the notes:
+    the model may only copy them. Anything it made up or reworded is dropped rather than published."""
+    plain_notes = _plain(notes)
+    quote = entry.get("quote")
+    if isinstance(quote, str) and _plain(quote).strip(" \"'") not in plain_notes:
+        entry.pop("quote")
+    timestamp = entry.get("timestamp")
+    if isinstance(timestamp, str) and not re.search(rf"(?<![\d:]){re.escape(timestamp.strip())}(?![\d:])", notes):
+        entry.pop("timestamp")

@@ -12,6 +12,12 @@ Rules:
   (`AAPL`, `BRK-B`), others with their exchange suffix (`ASML.AS`, `SAP.DE`, `NOVO-B.CO`), indices as on Yahoo
   (`^GSPC`). `sentiment` is `positive`, `neutral` or `negative` as he expressed it; `note_nl` is one line on what
   he said; `theme` (optional) is one word or short phrase such as `value`, `AI`, `dividend`.
+  Three more optional fields give the fuller story behind that one line, for a detail screen in the app:
+  - `detail_nl`: 2 to 4 sentences in Dutch with everything the notes say about this ticker: his reasoning, numbers,
+    price levels, timing, what he did with his own position. Leave it out when the notes say no more than `note_nl`.
+  - `quote`: one short sentence about this ticker copied word for word from the show notes, in the original language.
+    Never translate, shorten inside, or paraphrase it; leave it out when there is no such sentence.
+  - `timestamp`: where in the video he talks about it (`m:ss` or `h:mm:ss`), only when the notes give that time.
 - `sectors`: sector signals he gives, with `sector` in English lower case, `sentiment`, optional `horizon`
   (e.g. `2027`, `Q1`, `short term`) and `note_nl`. Use one of these names whenever it fits (the app matches
   holdings on them): `technology`, `semiconductors`, `software`, `financials`, `banks`, `insurance`, `healthcare`,
@@ -23,9 +29,10 @@ Rules:
 Answer with only the JSON object, no explanation and no code fence, in exactly this shape:
 
 {"episode": 373, "date": "2026-12-11", "url": "https://...", "title_nl": "...", "summary_nl": ["...", "...", "..."],
- "tickers": [{"ticker": "PYPL", "sentiment": "positive", "note_nl": "...", "theme": "value"},
+ "tickers": [{"ticker": "PYPL", "sentiment": "positive", "note_nl": "...", "theme": "value", "detail_nl": "...",
+              "quote": "...", "timestamp": "12:34"},
              {"ticker": "ASML.AS", "sentiment": "neutral", "note_nl": "..."}],
  "sectors": [{"sector": "semiconductors", "sentiment": "negative", "horizon": "2027", "note_nl": "..."}]}
 
-`theme` and `horizon` are optional: leave the key out when there is none, never send an empty string.
+`theme`, `horizon`, `detail_nl`, `quote` and `timestamp` are optional: leave the key out when there is none, never send an empty string.
 `episode`, `date` and `url` are given below; copy them.

@@ -32,6 +32,11 @@
       "additionalProperties": { "type": "integer", "minimum": 1 },
       "propertyNames": { "pattern": "^[0-9]+$" }
     },
+    "detail_refreshed": {
+      "description": "Refresh (#38): published episodes already summarised again to add per-ticker detail. Not used by the app.",
+      "type": "array",
+      "items": { "type": "integer", "minimum": 1 }
+    },
     "skipped": {
       "description": "Episode numbers that will never get a summary: no page (backfill, #3) or a page without show notes. Not used by the app.",
       "type": "array",

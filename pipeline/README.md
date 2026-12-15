@@ -12,6 +12,8 @@ It knows nothing about the owner's portfolio (ADR 0004).
   - `store.py` writes `episodes/<n>.json` and `index.json` (`sha` = SHA-256 of the file bytes) and validates.
   - `run.py` ties it together: `python -m hft.run <data-dir>`, or `--validate <data-dir>`.
   - `backfill.py` does older episodes by number (#3): `python -m hft.backfill [--start N] [--limit N] <data-dir>`.
+  - `refresh.py` summarises published episodes without per-ticker detail again, once each (#38):
+    `python -m hft.refresh [--limit N] <data-dir>`. The Backfill workflow runs it after the backfill, 5 per run.
 - `.github/workflows/episodes.yml` runs it daily and on demand, then commits to `data` as `data: episode <n>`.
 - `.github/workflows/backfill.yml` runs the backfill every 6 hours and on demand (inputs `start`, `limit`).
 

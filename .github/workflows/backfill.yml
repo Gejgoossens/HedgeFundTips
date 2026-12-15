@@ -3,6 +3,7 @@ name: Backfill
 # Older episodes (#3): fetches episode pages by number, about 10 per run, newest first, down to the start number.
 # Runs on a schedule until the range is done, then each run stops after a quick check without starting Claude.
 # Shares the `episodes` concurrency group with the daily workflow, so the two never push to `data` at once.
+# Also summarises already published episodes again, 5 per run, so older ones get the per-ticker detail (#38).
 # Start number: the `start` input, else the repository variable BACKFILL_START, else 270. Lower it to go further back.
 
 on:
@@ -33,6 +34,7 @@ jobs:
       HAS_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN != '' }}
       START: ${{ inputs.start || vars.BACKFILL_START || '270' }}
       LIMIT: ${{ inputs.limit || '10' }}
+      REFRESH_LIMIT: "5"
       PYTHONPATH: pipeline
     steps:
       - if: env.HAS_TOKEN != 'true'
@@ -61,9 +63,10 @@ jobs:
           git fetch origin data
           git worktree add data FETCH_HEAD
           git -C data checkout -B data
-          pending=$(python -m hft.backfill --pending --start "$START" data)
-          echo "Numbers left in the range: $pending"
-          echo "pending=$pending" >> "$GITHUB_OUTPUT"
+          backfill=$(python -m hft.backfill --pending --start "$START" data)
+          refresh=$(python -m hft.refresh --pending data)
+          echo "Numbers left in the range: $backfill; published episodes still without detail: $refresh"
+          echo "pending=$((backfill + refresh))" >> "$GITHUB_OUTPUT"
 
       - if: env.HAS_TOKEN == 'true' && steps.data.outputs.pending != '' && steps.data.outputs.pending != '0'
         name: Install Claude Code
@@ -79,7 +82,10 @@ jobs:
         run: |
           set +e
           python -m hft.backfill --start "$START" --limit "$LIMIT" data
-          echo "code=$?" >> "$GITHUB_OUTPUT"
+          code=$?
+          # Then a few published episodes without per-ticker detail (#38); each is tried once, so this ends.
+          python -m hft.refresh --limit "$REFRESH_LIMIT" data || code=1
+          echo "code=$code" >> "$GITHUB_OUTPUT"
 
       # Same fail-closed commit as the daily workflow: tidy what a kill left behind, validate, then commit.
       - if: always() && env.HAS_TOKEN == 'true' && steps.data.outputs.pending != '' && steps.data.outputs.pending != '0'
@@ -93,7 +99,7 @@ jobs:
             exit 0
           fi
           numbers=$(git diff --cached --name-only -- episodes | sed -E 's#episodes/([0-9]+)\.json#\1#' | sort -n | paste -sd, -)
-          git commit -q -m "data: backfill episode ${numbers:-index}"
+          git commit -q -m "data: backfill or refresh episode ${numbers:-index}"
           git push origin data
 
       - if: env.HAS_TOKEN == 'true' && steps.run.outputs.code != '' && steps.run.outputs.code != '0'
