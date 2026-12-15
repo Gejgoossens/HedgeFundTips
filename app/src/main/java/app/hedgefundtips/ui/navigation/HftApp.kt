@@ -140,7 +140,6 @@ fun HftApp(navController: NavHostController = rememberNavController()) {
                     actions = MentionActions(
                         onBack = { navController.popBackStack() },
                         onOpenEpisode = { navController.navigate(EpisodeRoute(it)) },
-                        onOpenMention = { number, ticker -> navController.navigate(MentionRoute(number, ticker)) },
                         onOpenLink = { uriHandler.openWebLink(it) },
                     ),
                 )
@@ -157,6 +156,7 @@ fun HftApp(navController: NavHostController = rememberNavController()) {
                         onEdit = { navController.navigate(EditPositionRoute(viewModel.ticker)) },
                         onDelete = { viewModel.delete { navController.popBackStack() } },
                         onOpenEpisode = { navController.navigate(EpisodeRoute(it)) },
+                        onOpenMention = { number, ticker -> navController.navigate(MentionRoute(number, ticker)) },
                         onOpenLink = { uriHandler.openWebLink(it) },
                     ),
                 )
