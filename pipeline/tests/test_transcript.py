@@ -4,7 +4,7 @@ import unittest
 from pathlib import Path
 
 from hft.feed import FeedItem
-from hft.notes import post_links
+from hft.notes import post_embeds
 from hft.run import process
 from hft.store import DataDir
 from hft.summarize import build_prompt
@@ -24,14 +24,15 @@ class VideoIdTest(unittest.TestCase):
         ):
             self.assertEqual(VID, video_id(html), html)
 
-    def test_only_the_post_counts_and_its_embed_comes_first(self):
+    def test_only_an_embed_in_the_post_counts(self):
         other = "https://www.youtube.com/watch?v=BBBBBBBBBBB"
-        page = (f'<html><header><a href="{other}">channel trailer</a></header>'
+        page = (f'<html><header><iframe src="https://www.youtube.com/embed/BBBBBBBBBBB"></iframe></header>'
                 f'<div class="entry-content"><p>Notes <a href="https://youtu.be/CCCCCCCCCCC">older clip</a></p>'
                 f'<iframe src="https://www.youtube.com/embed/{VID}"></iframe></div>'
                 f'<aside><a href="{other}">related</a></aside></html>')
-        self.assertEqual(VID, next(filter(None, map(video_id, post_links(page))), None))
-        self.assertEqual([], post_links(f'<html><header><a href="{other}">x</a></header><p>no post</p></html>'))
+        self.assertEqual([f"https://www.youtube.com/embed/{VID}"], post_embeds(page))
+        linked_only = f'<div class="entry-content"><p>See <a href="{other}">episode 300</a></p></div>'
+        self.assertEqual([], post_embeds(linked_only))
 
     def test_none_without_a_video(self):
         self.assertIsNone(video_id(fixture("page.html")))

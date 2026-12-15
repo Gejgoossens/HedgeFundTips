@@ -18,8 +18,8 @@ class _TextExtractor(HTMLParser):
         self.body_parts = []
         self.articles_seen = 0
         self.content_found = False
-        self.content_links = []  # (is_iframe, url) inside the content block
-        self.article_links = []  # (is_iframe, url) inside the first <article>
+        self.content_embeds = []  # frame URLs inside the content block
+        self.article_embeds = []  # frame URLs inside the first <article>
 
     def _in(self, index):
         return any(entry[index] for entry in self.stack)
@@ -37,13 +37,12 @@ class _TextExtractor(HTMLParser):
         if tag not in _VOID:
             self.stack.append((tag, is_content, tag in _SKIP, is_first_article))
         attributes = dict(attrs)
-        url = attributes.get("src") or attributes.get("data-src") or attributes.get("href")
-        if url and tag in ("iframe", "a", "embed"):
-            link = (tag == "iframe", url)
+        url = attributes.get("src") or attributes.get("data-src")
+        if url and tag in ("iframe", "embed"):
             if is_content or self._in(1):
-                self.content_links.append(link)
+                self.content_embeds.append(url)
             if is_first_article or self._in(3):
-                self.article_links.append(link)
+                self.article_embeds.append(url)
 
     def handle_endtag(self, tag):
         for i in range(len(self.stack) - 1, -1, -1):
@@ -82,13 +81,12 @@ def post_notes(html):
     return content[:MAX_CHARS], parser.content_found
 
 
-def post_links(html):
-    """Embedded frames and links of the post block only (same block as post_notes), frames first: a sidebar,
-    footer or teaser link elsewhere on the page must never be taken for the episode's video (#40)."""
+def post_embeds(html):
+    """Embedded frames (iframe/embed) of the post block only, the same block as post_notes. Only an embed counts as
+    the episode's video (#40): a plain link, in the post or elsewhere on the page, may be another episode or clip."""
     parser = _TextExtractor()
     parser.feed(html)
-    links = parser.content_links or parser.article_links
-    return [url for is_frame, url in links if is_frame] + [url for is_frame, url in links if not is_frame]
+    return parser.content_embeds or parser.article_embeds
 
 
 def extract_notes(html):
