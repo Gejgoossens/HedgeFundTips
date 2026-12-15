@@ -67,7 +67,7 @@ fun mentionDetail(number: Int, ticker: String, episodes: List<Episode>, position
 fun videoLink(videoUrl: String?, timestamp: String?): String? {
     if (videoUrl == null || !videoUrl.startsWith("https://www.youtube.com/watch?v=")) return null
     val parts = timestamp?.split(':')?.map { it.toIntOrNull() }
-    val seconds = parts?.takeIf { it.size in CLOCK_PARTS && it.all { n -> n != null } }
+    val seconds = parts?.takeIf { it.size in CLOCK_PARTS && it.all { n -> n != null && n < SECONDS_PER_MINUTE } }
         ?.fold(0) { total, n -> total * SECONDS_PER_MINUTE + requireNotNull(n) }
     return if (seconds == null) videoUrl else "$videoUrl&t=${seconds}s"
 }

@@ -22,9 +22,9 @@ Rules:
   - `quote`: one short sentence about this ticker copied word for word from the transcript or the show notes, in
     the original language. Never translate, shorten inside, or paraphrase it; leave it out when there is no such
     sentence. Leave the `[12:34]` times out of it.
-  - `timestamp`: where in the video he starts talking about it (`m:ss` or `h:mm:ss`): the time of the transcript
-    paragraph where that starts, written exactly as in its `[...]` marker, or a time the show notes give. Leave it
-    out when neither gives one.
+  - `timestamp`: where in the video he starts talking about it (`m:ss` or `h:mm:ss`). With a transcript, the time
+    comes from the paragraph of your `quote`, so a timestamp without a quote is not used. Without a transcript, use
+    a time the show notes give for it, and leave it out when they give none.
 - `sectors`: sector signals he gives, with `sector` in English lower case, `sentiment`, optional `horizon`
   (e.g. `2027`, `Q1`, `short term`) and `note_nl`. Use one of these names whenever it fits (the app matches
   holdings on them): `technology`, `semiconductors`, `software`, `financials`, `banks`, `insurance`, `healthcare`,

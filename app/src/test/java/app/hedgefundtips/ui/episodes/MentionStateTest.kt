@@ -54,6 +54,7 @@ class MentionStateTest {
         assertEquals("$url&t=3723s", videoLink(url, "1:02:03"))
         assertEquals(url, videoLink(url, null))
         assertEquals(url, videoLink(url, "around noon"))
+        assertEquals(url, videoLink(url, "1:99"))
         assertNull(videoLink(null, "12:34"))
         assertNull(videoLink("https://evil.example/watch?v=x", "12:34"))
         val episode = withDetail.copy(videoUrl = url)
