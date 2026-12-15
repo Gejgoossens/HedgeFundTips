@@ -1,0 +1,214 @@
+{
+  "episode": 357,
+  "date": "2026-08-21",
+  "url": "https://www.hedgefundtips.com/hedge-fund-tips-with-tom-hayes-videocast-episode-357/",
+  "title_nl": "Tom Hayes: defensief positioneren, voorzichtig over halfgeleiders en AI-financiering",
+  "summary_nl": [
+    "Tom vertrouwt de bounce in halfgeleiders en geheugenchips niet en verwacht dat instellingen de sterkte gebruiken om risico te verminderen.",
+    "Hij wijst op negatieve vrije kasstromen bij hyperscalers en op OpenAI, dat zonder nieuwe financiering aan het einde van het jaar door zijn geld heen kan zijn.",
+    "Seizoenspatronen in verkiezingsjaren wijzen volgens hem op zwakte van eind augustus tot half oktober, met een rally na de verkiezingen.",
+    "Hij is positief over defensieve aandelen (basisconsumptie en gezondheidszorg) en over uitgebeende consumentenaandelen, en over de lange kant van de Amerikaanse staatsobligaties.",
+    "Hij noemt Comstock Resources en GXO als manieren om te profiteren van AI-vraag zonder hoge hardwarewaarderingen te betalen."
+  ],
+  "tickers": [
+    {
+      "ticker": "XRAY",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet het als zijn keuze voor de komende vijf jaar; sterke winstverbetering en lage waardering, al is er risico.",
+      "theme": "value"
+    },
+    {
+      "ticker": "PYPL",
+      "sentiment": "positive",
+      "note_nl": "Recordkasstroom en terugkoop van aandelen; Tom verwacht dat het bestuur wacht op een veel hoger bod van Stripe en Advent.",
+      "theme": "value"
+    },
+    {
+      "ticker": "EL",
+      "sentiment": "positive",
+      "note_nl": "Resultaten waren sterk en het aandeel steeg ongeveer 17%; Tom ziet over drie tot vijf jaar een verdubbeling.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "CRK",
+      "sentiment": "positive",
+      "note_nl": "Goedkoopste producent in Haynesville en profiteert van stroomvraag van datacenters; Tom koopt bij zwakte.",
+      "theme": "AI power"
+    },
+    {
+      "ticker": "GXO",
+      "sentiment": "positive",
+      "note_nl": "Automatisering verbetert de marges; Tom verwacht minstens een verdubbeling in drie tot vijf jaar.",
+      "theme": "automation"
+    },
+    {
+      "ticker": "BAX",
+      "sentiment": "positive",
+      "note_nl": "Turnaround met nieuw leiderschap; kortetermijnproblemen ziet Tom als tijdelijk.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "PFE",
+      "sentiment": "positive",
+      "note_nl": "Lage waardering, kostenbesparingen en een hogere omzetverwachting voor dit jaar.",
+      "theme": "value"
+    },
+    {
+      "ticker": "VFC",
+      "sentiment": "positive",
+      "note_nl": "Tom heeft deze week bijgekocht; de Vans-turnaround vordert, al duurt het herstel van de groothandel langer.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "DEO",
+      "sentiment": "positive",
+      "note_nl": "Alle regio's groeien behalve Amerikaanse tequila, dat de nieuwe CEO aanpakt.",
+      "theme": "defensive"
+    },
+    {
+      "ticker": "HRL",
+      "sentiment": "positive",
+      "note_nl": "Defensief aandeel met lage waardering en al meer dan 65 jaar een hoger dividend.",
+      "theme": "dividend"
+    },
+    {
+      "ticker": "BABA",
+      "sentiment": "positive",
+      "note_nl": "Meerdere katalysatoren die volgens Tom nog niet in de koers zitten.",
+      "theme": "China"
+    },
+    {
+      "ticker": "GOOS",
+      "sentiment": "positive",
+      "note_nl": "Ruim onder de intrinsieke waarde; Tom ziet China weer aantrekken.",
+      "theme": "China"
+    },
+    {
+      "ticker": "CPS",
+      "sentiment": "positive",
+      "note_nl": "Profiteert van Chinese auto-export en een tekort aan nieuwe voertuigen in de VS.",
+      "theme": "autos"
+    },
+    {
+      "ticker": "NKE",
+      "sentiment": "positive",
+      "note_nl": "Tom zou Nike kopen op een horizon van drie tot vijf jaar."
+    },
+    {
+      "ticker": "CHWY",
+      "sentiment": "neutral",
+      "note_nl": "Neerwaarts risico lijkt beschermd, maar Tom weet niet wanneer de opwaartse kant komt."
+    },
+    {
+      "ticker": "FND",
+      "sentiment": "neutral",
+      "note_nl": "Ziet er interessant uit na een daling van ongeveer 70%, maar Tom verkiest QXO."
+    },
+    {
+      "ticker": "QXO",
+      "sentiment": "positive",
+      "note_nl": "Tom geeft de voorkeur aan QXO boven Floor & Decor voor het herstel van de woningmarkt.",
+      "theme": "housing"
+    },
+    {
+      "ticker": "MOS",
+      "sentiment": "neutral",
+      "note_nl": "Tom zou kopen en niet verkopen, maar is niet happig om bij te kopen zolang de vrije kasstroom negatief is."
+    },
+    {
+      "ticker": "MU",
+      "sentiment": "negative",
+      "note_nl": "Tom verwacht dat Micron lager gaat en vertrouwt de bounce niet.",
+      "theme": "memory"
+    },
+    {
+      "ticker": "SNDK",
+      "sentiment": "neutral",
+      "note_nl": "Tom is er noch long noch short in."
+    },
+    {
+      "ticker": "NVDA",
+      "sentiment": "neutral",
+      "note_nl": "Tom past; valt buiten zijn kader en is geen short.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "TSLA",
+      "sentiment": "negative",
+      "note_nl": "Tom wedt nooit tegen Musk, maar zou het aandeel niet bezitten."
+    },
+    {
+      "ticker": "FLUT",
+      "sentiment": "negative",
+      "note_nl": "Te drukke trade, veel verwatering en hoog regelgevingsrisico; Tom vindt geen gokaandeel leuk.",
+      "theme": "gambling"
+    },
+    {
+      "ticker": "HD",
+      "sentiment": "neutral",
+      "note_nl": "Goed bedrijf, maar niet genoeg dislocatie voor een multibagger."
+    },
+    {
+      "ticker": "ONON",
+      "sentiment": "negative",
+      "note_nl": "Tom ziet het dezelfde weg naar beneden volgen als Under Armour."
+    },
+    {
+      "ticker": "XPO",
+      "sentiment": "neutral",
+      "note_nl": "Genoemd als vergelijking: handelt op ongeveer 24x tegenover GXO op ongeveer 15x."
+    },
+    {
+      "ticker": "BRK-B",
+      "sentiment": "negative",
+      "note_nl": "Tom verwacht niet dat Berkshire de S&P 500 het komende decennium verslaat zonder Buffett.",
+      "theme": "value"
+    }
+  ],
+  "sectors": [
+    {
+      "sector": "semiconductors",
+      "sentiment": "negative",
+      "horizon": "fall 2026",
+      "note_nl": "Tom verwacht dat halfgeleiders en geheugen weer omlaag gaan en vertrouwt de bounce niet."
+    },
+    {
+      "sector": "technology",
+      "sentiment": "negative",
+      "horizon": "next 90 days",
+      "note_nl": "Tom is short tech in zijn positionering voor de komende 90+ dagen."
+    },
+    {
+      "sector": "consumer staples",
+      "sentiment": "positive",
+      "note_nl": "Defensieve keuze; relatief tot de S&P op het laagste niveau in 27 jaar."
+    },
+    {
+      "sector": "healthcare",
+      "sentiment": "positive",
+      "note_nl": "Defensieve keuze; relatief tot de S&P op het laagste niveau in 27 jaar."
+    },
+    {
+      "sector": "consumer discretionary",
+      "sentiment": "positive",
+      "note_nl": "Uitgebeend en dicht bij 10-jaarslaagtes ten opzichte van de S&P; Tom verwacht een kentering."
+    },
+    {
+      "sector": "banks",
+      "sentiment": "negative",
+      "horizon": "next 90 days",
+      "note_nl": "Tom is short banken in zijn positionering voor de komende 90+ dagen."
+    },
+    {
+      "sector": "oil & gas",
+      "sentiment": "positive",
+      "horizon": "2030",
+      "note_nl": "Aardgas profiteert van de groeiende stroomvraag van datacenters."
+    },
+    {
+      "sector": "industrials",
+      "sentiment": "positive",
+      "note_nl": "Productie- en voorraadcycli trekken aan, wat de industriële namen helpt."
+    }
+  ]
+}

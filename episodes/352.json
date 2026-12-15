@@ -1,0 +1,267 @@
+{
+  "episode": 352,
+  "date": "2026-07-18",
+  "url": "https://www.hedgefundtips.com/hedge-fund-tips-with-tom-hayes-videocast-episode-352/",
+  "title_nl": "Rotatie weg van chips en geheugen, PayPal-bod 'beledigend' en consumentenaandelen in beeld",
+  "summary_nl": [
+    "Tom ziet de eerste echte scheur in de drukste trade: halfgeleiders en geheugen zijn deze maand zo'n 25–30% gedaald terwijl de brede markt standhoudt.",
+    "Hij verwacht een meerjarige rotatie naar waarde boven groei, internationaal boven binnenlands en small caps boven large caps.",
+    "Het gerapporteerde overnamebod op PayPal van ongeveer $60,50 per aandeel noemt Tom 'absoluut beledigend'.",
+    "Tom is positief over consumer discretionary, dat volgens hem zijn goedkoopste niveau sinds de COVID- en 2008-bodems heeft bereikt.",
+    "Hij wijst op extreme bullishe stemming en drukke posities in de markt en wil richting het najaar meer defensieve namen toevoegen."
+  ],
+  "tickers": [
+    {
+      "ticker": "PYPL",
+      "sentiment": "positive",
+      "note_nl": "Tom noemt het bod van ~$60,50 beledigend; het bedrijf is volgens hem veel meer waard en hij wacht af hoe het verloopt.",
+      "theme": "value"
+    },
+    {
+      "ticker": "XRAY",
+      "sentiment": "positive",
+      "note_nl": "Nieuwe CEO herstelde distributierelaties en bespaarde kosten; Tom ziet $40–60 over drie tot vijf jaar.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "CRK",
+      "sentiment": "positive",
+      "note_nl": "Zwakke Q1 door weer, maar productie groeit en er zijn twee katalysatoren; de portefeuille kocht bij op zwakte.",
+      "theme": "energy"
+    },
+    {
+      "ticker": "BABA",
+      "sentiment": "positive",
+      "note_nl": "Tom noemt het de goedkoopste AI-aandelenkeuze ter wereld en ziet $250–300 als de aandacht terugkeert.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "VFC",
+      "sentiment": "positive",
+      "note_nl": "CEO Bracken Darrell zet een turnaround neer; Tom ziet $50–60 over een paar jaar en verkiest het boven Nike.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "CPS",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet tot $10 winst per aandeel en een koers van $100 op termijn door vervangingsvraag en operationele hefboom."
+    },
+    {
+      "ticker": "DIS",
+      "sentiment": "positive",
+      "note_nl": "Nieuwe CEO investeert in cruises en parken; streaming is cashflowpositief en Tom ziet verdubbeling tot verdrievoudiging mogelijk.",
+      "theme": "consumer"
+    },
+    {
+      "ticker": "DEO",
+      "sentiment": "positive",
+      "note_nl": "Ongeveer $3 mld vrije kasstroom en groei buiten de VS; volgens Tom de laatste die overeind blijft in alcohol.",
+      "theme": "consumer"
+    },
+    {
+      "ticker": "ETSY",
+      "sentiment": "positive",
+      "note_nl": "Koers ~70% gestegen in een paar maanden; nieuwe CEO verbetert app, loyaliteit en curatie.",
+      "theme": "consumer"
+    },
+    {
+      "ticker": "QXO",
+      "sentiment": "positive",
+      "note_nl": "Koers daalde naar ~$13; de portefeuille was een agressieve koper en kocht bij."
+    },
+    {
+      "ticker": "CCI",
+      "sentiment": "positive",
+      "note_nl": "Daling komt door overschatte Starlink-impact en hoge inflatieverwachtingen; Tom verwacht herstel en de portefeuille kocht bij.",
+      "theme": "dividend"
+    },
+    {
+      "ticker": "PZZA",
+      "sentiment": "neutral",
+      "note_nl": "Tom hoopt dat Papa John's niet wordt verkocht en de turnaround voortzet."
+    },
+    {
+      "ticker": "GOOS",
+      "sentiment": "neutral",
+      "note_nl": "Genoemd naast VF Corp als consumentenaandeel dat de moeite van het bespreken waard is.",
+      "theme": "consumer"
+    },
+    {
+      "ticker": "CLPBY",
+      "sentiment": "neutral",
+      "note_nl": "Het bekijken waard, maar Tom is mogelijk te vroeg; schuld van $3,3 mld tegenover $165 mln cash."
+    },
+    {
+      "ticker": "CPRT",
+      "sentiment": "neutral",
+      "note_nl": "Tom is er al onderzoek naar aan het doen."
+    },
+    {
+      "ticker": "ARE",
+      "sentiment": "positive",
+      "note_nl": "Tom vindt dit life science-vastgoedfonds interessant, op hetzelfde thema als Crown Castle.",
+      "theme": "dividend"
+    },
+    {
+      "ticker": "NKE",
+      "sentiment": "positive",
+      "note_nl": "Tom vindt Nike goed, maar minder aantrekkelijk dan VF Corp."
+    },
+    {
+      "ticker": "GBT",
+      "sentiment": "neutral",
+      "note_nl": "Frans bedrijf in contrastmiddelen, 66% gedaald; waarschijnlijk wat onderzoek waard."
+    },
+    {
+      "ticker": "MU",
+      "sentiment": "negative",
+      "note_nl": "Tom ziet piekwinsten en een geheugencyclus van vier jaar; verwacht verdere daling.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "SNDK",
+      "sentiment": "negative",
+      "note_nl": "Samen met Micron en Lam Research ~25% gedaald in twee weken; Tom verwacht meer neerwaarts.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "LRCX",
+      "sentiment": "negative",
+      "note_nl": "Tom noemt piekwinsten en een vierjaarscyclus en verwacht verdere daling.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "NVDA",
+      "sentiment": "negative",
+      "note_nl": "Tom wijst op een lage waardering op piekwinsten en een koers die twee jaar achterbleef op de markt.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "PSIX",
+      "sentiment": "negative",
+      "note_nl": "Tom noemt het 'een goede short': 100x gestegen, dalende vrije kasstroom en stijgend aantal aandelen.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "LMB",
+      "sentiment": "negative",
+      "note_nl": "Tom raadt het af: ~30x gestegen op de AI-hype met dalende vrije kasstroom en stijgend aantal aandelen.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "OI",
+      "sentiment": "negative",
+      "note_nl": "Tom laat het liggen: laag rendement op kapitaal, hoge schuld en geen dividend."
+    },
+    {
+      "ticker": "BSX",
+      "sentiment": "negative",
+      "note_nl": "Tom zegt al vier weken 'nog niet' en noemt het een kapot momentumaandeel."
+    },
+    {
+      "ticker": "ISRG",
+      "sentiment": "neutral",
+      "note_nl": "Goed bedrijf tegen een goede prijs, maar niet genoeg voor een verdubbeling of verdrievoudiging."
+    },
+    {
+      "ticker": "CBZ",
+      "sentiment": "neutral",
+      "note_nl": "Geen hoge overtuiging; een verdubbeling is mogelijk maar Tom slaapt er niet rustig mee."
+    },
+    {
+      "ticker": "FLUT",
+      "sentiment": "negative",
+      "note_nl": "Tom doet niets met gokwebsites."
+    },
+    {
+      "ticker": "O",
+      "sentiment": "neutral",
+      "note_nl": "Kan volgens Tom niet snel verdubbelen of verdrievoudigen."
+    },
+    {
+      "ticker": "HPQ",
+      "sentiment": "neutral",
+      "note_nl": "Tom ziet onvoldoende opwaarts potentieel."
+    },
+    {
+      "ticker": "FOXF",
+      "sentiment": "neutral",
+      "note_nl": "Hoog risico en hoge beloning; hooguit een idee voor een persoonlijke rekening."
+    },
+    {
+      "ticker": "FWRD",
+      "sentiment": "neutral",
+      "note_nl": "Met schuld en cyclisch; hooguit een kleine calloptie-gok in een persoonlijke rekening."
+    },
+    {
+      "ticker": "HRL",
+      "sentiment": "positive",
+      "note_nl": "Genoemd als defensief aandeel dat Toms filters als goedkoop aanmerken.",
+      "theme": "defensive"
+    },
+    {
+      "ticker": "BAX",
+      "sentiment": "positive",
+      "note_nl": "Genoemd als defensief aandeel dat Toms filters als goedkoop aanmerken.",
+      "theme": "defensive"
+    },
+    {
+      "ticker": "META",
+      "sentiment": "negative",
+      "note_nl": "Het doorverkopen van overtollige rekenkracht zette de uitverkoop in gang; Tom ziet het als teken van tegenvallend rendement op AI-uitgaven.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "^GSPC",
+      "sentiment": "neutral",
+      "note_nl": "Brede markt houdt stand terwijl chips dalen; Tom verwacht een najaarsdip en daarna een eindejaarsrally.",
+      "theme": "market"
+    }
+  ],
+  "sectors": [
+    {
+      "sector": "semiconductors",
+      "sentiment": "negative",
+      "horizon": "short term",
+      "note_nl": "Tom adviseert niets, maar verwacht verdere druk op chips en geheugen na de drukste trade ooit."
+    },
+    {
+      "sector": "technology",
+      "sentiment": "negative",
+      "note_nl": "Hyperscalers zouden hun capex moeten matigen; Tom ziet oververhitte delen onder druk."
+    },
+    {
+      "sector": "consumer discretionary",
+      "sentiment": "positive",
+      "horizon": "end of year",
+      "note_nl": "Goedkoopste niveau sinds de COVID- en 2008-bodems; Tom wil niet tegen de Amerikaanse consument wedden."
+    },
+    {
+      "sector": "consumer staples",
+      "sentiment": "neutral",
+      "horizon": "end of year",
+      "note_nl": "Minder aantrekkelijke schuilplaats dan consumer discretionary als drukke trades wankelen."
+    },
+    {
+      "sector": "industrials",
+      "sentiment": "positive",
+      "note_nl": "Main Street-bedrijven die AI gebruiken om marges te verbeteren profiteren van de rotatie."
+    },
+    {
+      "sector": "energy",
+      "sentiment": "neutral",
+      "note_nl": "Lagere olie- en gasprijzen verlagen inflatieverwachtingen en steunen het consumentenvertrouwen."
+    },
+    {
+      "sector": "real estate",
+      "sentiment": "positive",
+      "horizon": "second half",
+      "note_nl": "Tom verwacht dat dividendbetalers weer in trek komen, met Crown Castle en ARE als voorbeelden."
+    },
+    {
+      "sector": "autos",
+      "sentiment": "positive",
+      "note_nl": "Sterke EV-verkopen en Chinese autoexport zijn rugwind, bijvoorbeeld voor Cooper Standard."
+    }
+  ]
+}

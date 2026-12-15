@@ -1,0 +1,267 @@
+{
+  "episode": 358,
+  "date": "2026-08-29",
+  "url": "https://www.hedgefundtips.com/hedge-fund-tips-with-tom-hayes-videocast-episode-358/",
+  "title_nl": "Geen goede instap bij een goed thema: AI, midterm-seizoen en defensieve aandelen",
+  "summary_nl": [
+    "Tom waarschuwt dat een sterk thema niet automatisch een goed instapmoment is, met Nvidia-cijfers, PCE en Jackson Hole binnen 48 uur.",
+    "Hij blijft een meerjarige AI-bull, maar verwacht nog scherpe correcties van 50% of meer bij halfgeleiders.",
+    "Hij ziet de midterm-verkiezingsperiode als volatiel en noemt gezondheidszorg en basisconsumptiegoederen relatief zo goedkoop als sinds 2000 niet meer.",
+    "PayPal blijft zijn grootste positie, en hij wil dat het bestuur elk overnamebod onder de $80 afwijst.",
+    "Hij vertelde over vernieuwde beleggingscases voor onder meer Dentsply Sirona, Diageo en VF Corp, en kocht bij met dividendgeld."
+  ],
+  "tickers": [
+    {
+      "ticker": "PYPL",
+      "sentiment": "positive",
+      "note_nl": "Grootste positie; Tom wil dat het bestuur biedingen onder $80 afwijst en ziet $120-150 over twee tot drie jaar.",
+      "theme": "value"
+    },
+    {
+      "ticker": "BABA",
+      "sentiment": "positive",
+      "note_nl": "Tom noemt het de goedkoopste AI-aandeel ter wereld bij circa $110, met een doel van $250-300.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "CPS",
+      "sentiment": "positive",
+      "note_nl": "Cyclisch herstel van autotoeleverancier; bij het volgende cyclustop modelleert Tom meer dan $10 winst per aandeel.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "XRAY",
+      "sentiment": "positive",
+      "note_nl": "Nieuwe CEO snijdt kosten en herstelt distributie; kandidaat voor een meervoudig rendement over drie tot vijf jaar.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "DEO",
+      "sentiment": "positive",
+      "note_nl": "Hij vindt de GLP-1-zorgen overdreven en wijst op $3,2 miljard vrije kasstroom.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "VFC",
+      "sentiment": "positive",
+      "note_nl": "Nieuwe CEO Bracken Darrell, balans opgeschoond en 70% van de portefeuille groeit weer.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "CRK",
+      "sentiment": "positive",
+      "note_nl": "Goedkoopste gasproducent van de VS en zijn voorkeursroute naar AI via stroom voor datacenters.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "GXO",
+      "sentiment": "positive",
+      "note_nl": "Zit in de portefeuille; AI-gedreven magazijnautomatisering met 20.000 robots.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "RRC",
+      "sentiment": "positive",
+      "note_nl": "Handelt nu op $30-35 en Tom heeft nog steeds een doel van $60.",
+      "theme": "value"
+    },
+    {
+      "ticker": "EL",
+      "sentiment": "positive",
+      "note_nl": "Cijfers boven verwachting; Tom ziet de herwaardering nog in een vroeg stadium.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "HRL",
+      "sentiment": "positive",
+      "note_nl": "Zwak kwartaal, maar Tom verwacht koper te zijn en noemt het onderliggende bedrijf intact.",
+      "theme": "dividend"
+    },
+    {
+      "ticker": "QXO",
+      "sentiment": "positive",
+      "note_nl": "Zit in de portefeuille; zijn voorkeur om een herstel van de woningmarkt uit te drukken.",
+      "theme": "housing"
+    },
+    {
+      "ticker": "PFE",
+      "sentiment": "positive",
+      "note_nl": "mRNA-platform als calloptie, 9x verwachte winst en 6,3% dividend.",
+      "theme": "dividend"
+    },
+    {
+      "ticker": "AAP",
+      "sentiment": "positive",
+      "note_nl": "Deze week bijgekocht met dividendgeld."
+    },
+    {
+      "ticker": "BF-B",
+      "sentiment": "positive",
+      "note_nl": "Deze week bijgekocht met dividendgeld."
+    },
+    {
+      "ticker": "GOOS",
+      "sentiment": "positive",
+      "note_nl": "Deze week bijgekocht met dividendgeld."
+    },
+    {
+      "ticker": "TTD",
+      "sentiment": "negative",
+      "note_nl": "Tom zegt al een jaar nee; een zwaar gedaald aandeel heeft tijd nodig om een bodem te vormen."
+    },
+    {
+      "ticker": "HIMS",
+      "sentiment": "negative",
+      "note_nl": "Tom past; hij wedt nooit op regelgeving en ziet een overvolle markt."
+    },
+    {
+      "ticker": "GT",
+      "sentiment": "negative",
+      "note_nl": "Koreaanse concurrenten namen marktaandeel; goed genoeg voor een trade, niet om te bezitten."
+    },
+    {
+      "ticker": "SQQQ",
+      "sentiment": "negative",
+      "note_nl": "Geleverde en inverse ETF's verliezen waarde na verloop van tijd en zijn bedoeld voor daghandel."
+    },
+    {
+      "ticker": "MU",
+      "sentiment": "negative",
+      "note_nl": "Daalde na de Nvidia-cijfers samen met de bredere halfgeleiders.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "SNDK",
+      "sentiment": "negative",
+      "note_nl": "Daalde na de Nvidia-cijfers samen met de bredere halfgeleiders.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "NVDA",
+      "sentiment": "neutral",
+      "note_nl": "Cijfers waren beter dan verwacht, maar de rest van de halfgeleiders daalde erna.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "UMG.AS",
+      "sentiment": "neutral",
+      "note_nl": "Tom noemt het de moeite waard om naar te kijken, maar is geen fan van het bedrijf."
+    },
+    {
+      "ticker": "FLO",
+      "sentiment": "neutral",
+      "note_nl": "Verdient volgens Tom nog wat extra onderzoek."
+    },
+    {
+      "ticker": "BFAM",
+      "sentiment": "neutral",
+      "note_nl": "Cijfers zijn 'okay'; Tom haast zich niet om in te stappen."
+    },
+    {
+      "ticker": "DXC",
+      "sentiment": "negative",
+      "note_nl": "Omzet daalt al lang en er is geen duidelijke groeikatalysator."
+    },
+    {
+      "ticker": "EVD.DE",
+      "sentiment": "neutral",
+      "note_nl": "Prima fundamenten, maar een tussenpersoon zonder moat; Tom past."
+    },
+    {
+      "ticker": "WIE.VI",
+      "sentiment": "neutral",
+      "note_nl": "Europees bouwmateriaal; Tom ziet elders betere kapitaalbestedingen."
+    },
+    {
+      "ticker": "BMW.DE",
+      "sentiment": "neutral",
+      "note_nl": "Tom koopt liever de toeleveranciers dan de autofabrikanten."
+    },
+    {
+      "ticker": "WGO",
+      "sentiment": "neutral",
+      "note_nl": "Geen zichtbare katalysator voor een herstel."
+    },
+    {
+      "ticker": "DNUT",
+      "sentiment": "neutral",
+      "note_nl": "Goed product, maar geen bedrijf dat Tom wil bezitten."
+    },
+    {
+      "ticker": "BLDR",
+      "sentiment": "neutral",
+      "note_nl": "Tom geeft de voorkeur aan QXO voor dezelfde woningmarktblootstelling."
+    },
+    {
+      "ticker": "META",
+      "sentiment": "neutral",
+      "note_nl": "Tom heeft geen mening, noch long noch short."
+    },
+    {
+      "ticker": "XLV",
+      "sentiment": "positive",
+      "note_nl": "Gezondheidszorg is dit jaar al dubbelcijferig gestegen en deed het historisch goed in midterm-jaren.",
+      "theme": "healthcare"
+    },
+    {
+      "ticker": "^GSPC",
+      "sentiment": "neutral",
+      "note_nl": "Midterm-jaren leveren historisch gemiddeld 3,3% op; 2026 loopt daar al op vooruit.",
+      "theme": "seasonality"
+    }
+  ],
+  "sectors": [
+    {
+      "sector": "semiconductors",
+      "sentiment": "negative",
+      "horizon": "short term",
+      "note_nl": "Tom verwacht nog meer correcties van 50% of meer voor een volgende stijging."
+    },
+    {
+      "sector": "healthcare",
+      "sentiment": "positive",
+      "note_nl": "Relatief ten opzichte van de S&P 500 het goedkoopst sinds de tech-top van 2000."
+    },
+    {
+      "sector": "consumer staples",
+      "sentiment": "positive",
+      "note_nl": "Relatief ten opzichte van de S&P 500 het goedkoopst sinds de tech-top van 2000."
+    },
+    {
+      "sector": "utilities",
+      "sentiment": "positive",
+      "note_nl": "Hoort bij het SHUT-segment dat relatief historisch laag staat."
+    },
+    {
+      "sector": "communication services",
+      "sentiment": "positive",
+      "note_nl": "Telecom hoort bij het SHUT-segment dat relatief historisch laag staat."
+    },
+    {
+      "sector": "consumer discretionary",
+      "sentiment": "positive",
+      "note_nl": "Allocatie is het laagst sinds 2006; Tom ziet dit als koopkans."
+    },
+    {
+      "sector": "autos",
+      "sentiment": "positive",
+      "note_nl": "Hij geeft de voorkeur aan toeleveranciers boven autofabrikanten; betere betaalbaarheid van woningen helpt."
+    },
+    {
+      "sector": "energy",
+      "sentiment": "positive",
+      "horizon": "2030",
+      "note_nl": "Aardgas levert naar verwachting circa 60% van de stroom voor datacenters."
+    },
+    {
+      "sector": "gold",
+      "sentiment": "negative",
+      "note_nl": "Goudmijnen zijn een algemene vermijdlijst: het management is lastig goed in te schatten."
+    },
+    {
+      "sector": "real estate",
+      "sentiment": "positive",
+      "note_nl": "Betere betaalbaarheid van woningen is een steun voor gerelateerde namen."
+    }
+  ]
+}

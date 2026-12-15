@@ -1,0 +1,426 @@
+{
+  "episode": 351,
+  "date": "2026-07-11",
+  "url": "https://www.hedgefundtips.com/hedge-fund-tips-with-tom-hayes-videocast-episode-351/",
+  "title_nl": "Uitverkoop in halfgeleiders en geheugen; Tom positief over Alibaba, aardgas en defensieve aandelen",
+  "summary_nl": [
+    "Tom ziet de drukke handel in halfgeleiders en geheugen afbrokkelen en verwacht dat één of meer hyperscalers hun kapitaaluitgaven verlagen bij de Q2-cijfers.",
+    "Hij legt uit dat AI-winsten er beter uitzien door afschrijvingen, terwijl de uitgaven bijna 100% van de operationele kasstroom bedragen.",
+    "Tom is positief over Alibaba, omdat de AI-rally volgens hem terugkeert naar China, en over aardgas via Comstock Resources.",
+    "Hij ziet staples en gezondheidszorg als koopjes ten opzichte van de S&P en noemt kleine bedrijven, waarde en internationaal zijn thema's.",
+    "Hij blijft voorzichtig over Micron, SanDisk en Intel en slaat onder meer Whirlpool, Roblox en Sprouts over."
+  ],
+  "tickers": [
+    {
+      "ticker": "BABA",
+      "sentiment": "positive",
+      "note_nl": "Tom koopt al weken onder $100 en ziet Alibaba als kernprofiteur van goedkopere AI-tokens; catalysator is de Trump-Xi-ontmoeting.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "CRK",
+      "sentiment": "positive",
+      "note_nl": "Aardgasbelegging; hij voegt regelmatig toe aan de kernpositie en vindt de blootstelling nog te laag.",
+      "theme": "natural gas"
+    },
+    {
+      "ticker": "QXO",
+      "sentiment": "positive",
+      "note_nl": "Tom koopt deze week en vertrouwt op Brad Jacobs."
+    },
+    {
+      "ticker": "CPS",
+      "sentiment": "positive",
+      "note_nl": "Sterke Amerikaanse autoverkopen en meer hybrides zouden Cooper Standard veel winst moeten opleveren tot het jaareinde.",
+      "theme": "autos"
+    },
+    {
+      "ticker": "GOOS",
+      "sentiment": "positive",
+      "note_nl": "Sterke kwartaalcijfers en een waardering van 12x verwachte winst tegenover 20x gemiddeld; Tom is geduldig.",
+      "theme": "value"
+    },
+    {
+      "ticker": "PYPL",
+      "sentiment": "positive",
+      "note_nl": "Tom houdt van PayPal als manier om in te spelen op koopjes in financials.",
+      "theme": "value"
+    },
+    {
+      "ticker": "DEO",
+      "sentiment": "positive",
+      "note_nl": "Tom noemt Diageo een grote leider in alcoholvrij bier via Guinness Zero.",
+      "theme": "consumer staples"
+    },
+    {
+      "ticker": "AAP",
+      "sentiment": "positive",
+      "note_nl": "Portefeuillepositie; hij ziet meer opwaarts potentieel dan bij LKQ."
+    },
+    {
+      "ticker": "LKQ",
+      "sentiment": "neutral",
+      "note_nl": "Tom haat het niet, maar ziet te weinig opwaarts potentieel ten opzichte van het risico."
+    },
+    {
+      "ticker": "NKE",
+      "sentiment": "neutral",
+      "note_nl": "Tom bezit liever Nike dan Shoe Carnival, maar VF Corp liever dan Nike."
+    },
+    {
+      "ticker": "VFC",
+      "sentiment": "positive",
+      "note_nl": "Tom geeft VF Corp de voorkeur boven Nike, want het heeft meer uitwegen."
+    },
+    {
+      "ticker": "SCVL",
+      "sentiment": "negative",
+      "note_nl": "Tom bezit liever Nike dan Shoe Carnival."
+    },
+    {
+      "ticker": "CAL",
+      "sentiment": "positive",
+      "note_nl": "Tom vindt Caleres wel aardig als cyclische herstelweddenschap bij het dieptepunt."
+    },
+    {
+      "ticker": "JBI",
+      "sentiment": "neutral",
+      "note_nl": "Een interessante speculatie die draait wanneer de woningmarkt draait."
+    },
+    {
+      "ticker": "CNMD",
+      "sentiment": "neutral",
+      "note_nl": "Waarschijnlijk prima met genoeg veiligheidsmarge, maar het duurt enkele jaren."
+    },
+    {
+      "ticker": "LEN",
+      "sentiment": "neutral",
+      "note_nl": "Dichtbij op $60-70, maar Tom wil een grotere veiligheidsmarge."
+    },
+    {
+      "ticker": "CPRT",
+      "sentiment": "neutral",
+      "note_nl": "Hij vindt de these goed, maar heeft nog niet gehandeld."
+    },
+    {
+      "ticker": "OLLI",
+      "sentiment": "neutral",
+      "note_nl": "Nog vroeg; Tom zou wachten tot ongeveer $10 lager."
+    },
+    {
+      "ticker": "MU",
+      "sentiment": "negative",
+      "note_nl": "Tom wijst op veel verkopen door insiders en ziet 6x winst als piekwinst.",
+      "theme": "memory"
+    },
+    {
+      "ticker": "SNDK",
+      "sentiment": "negative",
+      "note_nl": "SanDisk is deze maand ongeveer 15% gedaald; Tom is voorzichtig over geheugen.",
+      "theme": "memory"
+    },
+    {
+      "ticker": "INTC",
+      "sentiment": "negative",
+      "note_nl": "Tom verkocht op $96-97 en verwacht eerst $60 voordat het $200 bereikt, als dat ooit gebeurt."
+    },
+    {
+      "ticker": "WHR",
+      "sentiment": "neutral",
+      "note_nl": "Tom past; hij koopt pas als de CEO wordt vervangen en verwacht herstel bij een herstel van de woningmarkt."
+    },
+    {
+      "ticker": "RBLX",
+      "sentiment": "negative",
+      "note_nl": "Tom is er niet dol op vanwege hoge aandelencompensatie, maar wil het nog bestuderen."
+    },
+    {
+      "ticker": "SFM",
+      "sentiment": "negative",
+      "note_nl": "Tom past en doet niet aan supermarkten; verwacht nog 50% daling."
+    },
+    {
+      "ticker": "AMD",
+      "sentiment": "negative",
+      "note_nl": "Genoemd bij de oververhitte halfgeleiders die Tom vergelijkt met 2000.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "ARM",
+      "sentiment": "negative",
+      "note_nl": "Genoemd bij de oververhitte halfgeleiders die Tom vergelijkt met 2000.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "ASML.AS",
+      "sentiment": "negative",
+      "note_nl": "Genoemd bij de oververhitte halfgeleiders die Tom vergelijkt met 2000.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "AVGO",
+      "sentiment": "negative",
+      "note_nl": "Genoemd bij de oververhitte halfgeleiders; piek $494, nu ongeveer $404.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "NVDA",
+      "sentiment": "negative",
+      "note_nl": "Genoemd bij de oververhitte halfgeleiders; piek $236, nu ongeveer $202.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "QCOM",
+      "sentiment": "negative",
+      "note_nl": "Genoemd bij de oververhitte halfgeleiders; piek $258, nu ongeveer $192.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "SNPS",
+      "sentiment": "negative",
+      "note_nl": "Genoemd bij de oververhitte halfgeleiders; piek $651, nu ongeveer $438.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "CDNS",
+      "sentiment": "negative",
+      "note_nl": "Genoemd bij de oververhitte halfgeleiders die Tom vergelijkt met 2000.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "TER",
+      "sentiment": "negative",
+      "note_nl": "Genoemd bij de oververhitte halfgeleiders; piek $487, nu ongeveer $371.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "TSM",
+      "sentiment": "negative",
+      "note_nl": "Genoemd bij de oververhitte halfgeleiders; piek $479, nu ongeveer $442.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "TXN",
+      "sentiment": "negative",
+      "note_nl": "Genoemd bij de oververhitte halfgeleiders die Tom vergelijkt met 2000.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "MCHP",
+      "sentiment": "negative",
+      "note_nl": "Genoemd bij de oververhitte halfgeleiders die Tom vergelijkt met 2000.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "MPWR",
+      "sentiment": "negative",
+      "note_nl": "Genoemd bij de oververhitte halfgeleiders die Tom vergelijkt met 2000.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "NXPI",
+      "sentiment": "negative",
+      "note_nl": "Genoemd bij de oververhitte halfgeleiders die Tom vergelijkt met 2000.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "STM",
+      "sentiment": "negative",
+      "note_nl": "Genoemd bij de oververhitte halfgeleiders die Tom vergelijkt met 2000.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "ON",
+      "sentiment": "negative",
+      "note_nl": "Genoemd bij de oververhitte halfgeleiders die Tom vergelijkt met 2000.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "ALAB",
+      "sentiment": "negative",
+      "note_nl": "Genoemd bij de oververhitte halfgeleiders die Tom vergelijkt met 2000.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "AMAT",
+      "sentiment": "negative",
+      "note_nl": "Genoemd bij de oververhitte halfgeleiders die Tom vergelijkt met 2000.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "LRCX",
+      "sentiment": "negative",
+      "note_nl": "Genoemd bij de oververhitte halfgeleiders; piek $438, nu ongeveer $358.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "MRVL",
+      "sentiment": "negative",
+      "note_nl": "Genoemd bij de oververhitte halfgeleiders; piek $329, nu ongeveer $248.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "SMH",
+      "sentiment": "negative",
+      "note_nl": "Twee rode maandbalken zoals bij de top van 2000; kan zijwaarts bewegen voor een daling.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "AMZN",
+      "sentiment": "negative",
+      "note_nl": "Tom ziet de schuldenuitgifte als teken dat de vrije kasstroom opraakt.",
+      "theme": "AI capex"
+    },
+    {
+      "ticker": "META",
+      "sentiment": "negative",
+      "note_nl": "Tom ziet de verkoop van overtollige capaciteit als teken dat het geen rendement vindt op eigen AI-projecten.",
+      "theme": "AI capex"
+    },
+    {
+      "ticker": "RNG",
+      "sentiment": "negative",
+      "note_nl": "Tom past vanwege concurrentie in software."
+    },
+    {
+      "ticker": "TTE",
+      "sentiment": "neutral",
+      "note_nl": "Tom past; te laat, betere instap na een uitverkoop in de herfst."
+    },
+    {
+      "ticker": "BNP.PA",
+      "sentiment": "negative",
+      "note_nl": "Tom koopt geen Europese banken."
+    },
+    {
+      "ticker": "CSGP",
+      "sentiment": "negative",
+      "note_nl": "Tom past vanwege het risico van AI-verdringing."
+    },
+    {
+      "ticker": "HUBS",
+      "sentiment": "negative",
+      "note_nl": "Tom past vanwege het risico van AI-verdringing."
+    },
+    {
+      "ticker": "MVST",
+      "sentiment": "negative",
+      "note_nl": "Tom past vanwege belachelijke waarderingen van batterijbedrijven."
+    },
+    {
+      "ticker": "HTZ",
+      "sentiment": "negative",
+      "note_nl": "Tom past; niets voor hem."
+    },
+    {
+      "ticker": "ONTX",
+      "sentiment": "neutral",
+      "note_nl": "Tom past omdat hij geen voorsprong heeft."
+    },
+    {
+      "ticker": "GIS",
+      "sentiment": "positive",
+      "note_nl": "General Mills steeg ongeveer 20% in enkele weken als onderdeel van de beweging in staples.",
+      "theme": "consumer staples"
+    },
+    {
+      "ticker": "CPB",
+      "sentiment": "positive",
+      "note_nl": "Campbell's steeg 10-15% als onderdeel van de beweging in staples.",
+      "theme": "consumer staples"
+    },
+    {
+      "ticker": "KHC",
+      "sentiment": "positive",
+      "note_nl": "Genoemd bij de recente stijging van staples.",
+      "theme": "consumer staples"
+    },
+    {
+      "ticker": "KMB",
+      "sentiment": "positive",
+      "note_nl": "Genoemd bij de recente stijging van staples.",
+      "theme": "consumer staples"
+    },
+    {
+      "ticker": "CL",
+      "sentiment": "positive",
+      "note_nl": "Genoemd bij de recente stijging van staples.",
+      "theme": "consumer staples"
+    },
+    {
+      "ticker": "CLX",
+      "sentiment": "positive",
+      "note_nl": "Genoemd bij de recente stijging van staples.",
+      "theme": "consumer staples"
+    },
+    {
+      "ticker": "CAG",
+      "sentiment": "positive",
+      "note_nl": "Genoemd bij de recente stijging van staples.",
+      "theme": "consumer staples"
+    },
+    {
+      "ticker": "EL",
+      "sentiment": "positive",
+      "note_nl": "Genoemd bij de recente stijging van staples; zit in de portefeuille.",
+      "theme": "consumer staples"
+    }
+  ],
+  "sectors": [
+    {
+      "sector": "semiconductors",
+      "sentiment": "negative",
+      "horizon": "Q2 earnings",
+      "note_nl": "Tom verwacht dat de drukke handel afbrokkelt, met hyperscaler-capex als katalysator."
+    },
+    {
+      "sector": "technology",
+      "sentiment": "negative",
+      "note_nl": "59% van de techaandelen staat 20% of meer onder het 52-wekenhoogtepunt; hij ziet AI-winsten als vertekend."
+    },
+    {
+      "sector": "consumer staples",
+      "sentiment": "positive",
+      "horizon": "midterms",
+      "note_nl": "Staples stonden op historisch lage relatieve niveaus en trekken nu aan; seizoenssterkte richting de tussentijdse verkiezingen."
+    },
+    {
+      "sector": "healthcare",
+      "sentiment": "positive",
+      "horizon": "midterms",
+      "note_nl": "Gezondheidszorg begint beter te presteren dan de S&P na historisch lage niveaus."
+    },
+    {
+      "sector": "utilities",
+      "sentiment": "positive",
+      "horizon": "midterms",
+      "note_nl": "Seizoenssterkte richting de tussentijdse verkiezingen."
+    },
+    {
+      "sector": "communication services",
+      "sentiment": "positive",
+      "horizon": "midterms",
+      "note_nl": "Telecom toont seizoenssterkte richting de tussentijdse verkiezingen."
+    },
+    {
+      "sector": "energy",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet een mogelijk grote kans in energieaandelen en geeft de voorkeur aan aardgas boven olie."
+    },
+    {
+      "sector": "financials",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet koopjes in financials ten opzichte van de S&P, met betalingsverwerkers als manier om daarop in te spelen."
+    },
+    {
+      "sector": "banks",
+      "sentiment": "negative",
+      "note_nl": "Tom koopt geen Europese banken."
+    },
+    {
+      "sector": "autos",
+      "sentiment": "positive",
+      "note_nl": "Sterke Amerikaanse autoverkopen ondersteunen Cooper Standard."
+    }
+  ]
+}

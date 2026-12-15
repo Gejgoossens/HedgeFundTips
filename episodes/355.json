@@ -1,0 +1,382 @@
+{
+  "episode": 355,
+  "date": "2026-08-07",
+  "url": "https://www.hedgefundtips.com/hedge-fund-tips-with-tom-hayes-videocast-episode-355/",
+  "title_nl": "Dead cat bounce in halfgeleiders; Tom kiest voor defensieve aandelen en kwaliteit met korting",
+  "summary_nl": [
+    "Tom noemt de scherpe opleving in halfgeleiders, geheugen en hyperscalers een dead cat bounce en verwacht verdere zwakte in augustus, september en begin oktober.",
+    "De portefeuille heeft een grote hedge in halfgeleiders en geheugen, dus Tom kan met beide uitkomsten leven.",
+    "Hij wil defensieve aandelen, basisconsumptiegoederen en wat cyclische consumentenaandelen, en ziet een dip richting de tussentijdse verkiezingen als koopkans.",
+    "Tom is bezorgd over de AI-financiering: open-weight modellen winnen terrein en hyperscaler-winsten worden gesteund door boekwinsten op belangen in Anthropic, OpenAI en SpaceX.",
+    "Hij is positief over onder meer VF Corp, Stanley Black & Decker, Disney, QXO en PayPal, en vindt gezondheidszorg onderbelicht."
+  ],
+  "tickers": [
+    {
+      "ticker": "VFC",
+      "sentiment": "positive",
+      "note_nl": "Tom vindt de koersdaling na de cijfers overdreven; omzet en vooruitzichten verbeterd en de portefeuille kocht bij.",
+      "theme": "value"
+    },
+    {
+      "ticker": "SWK",
+      "sentiment": "positive",
+      "note_nl": "Winst per aandeel ruim boven verwachting, vooruitzichten verhoogd; Tom ziet de woningbouwsteun van JPMorgan als rugwind."
+    },
+    {
+      "ticker": "DIS",
+      "sentiment": "positive",
+      "note_nl": "Omzet +7%, winst per aandeel +28% en streaming levert nu winst op; vooruitzichten verhoogd."
+    },
+    {
+      "ticker": "QXO",
+      "sentiment": "positive",
+      "note_nl": "De portefeuille koopt bij op de zwakte; Morgan Stanley noemt een koersdoel van $35."
+    },
+    {
+      "ticker": "CPS",
+      "sentiment": "positive",
+      "note_nl": "Sterke autoverkopen en hybrides; Tom ziet geen verandering in de these.",
+      "theme": "autos"
+    },
+    {
+      "ticker": "BABA",
+      "sentiment": "positive",
+      "note_nl": "Nieuw AI-model met aantrekkelijke prijs; Tom verwacht dat het aandeel blijft herstellen.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "CCI",
+      "sentiment": "positive",
+      "note_nl": "SpaceX moet torenruimte huren, dus Crown Castle krijgt hoe dan ook klanten erbij."
+    },
+    {
+      "ticker": "GXO",
+      "sentiment": "positive",
+      "note_nl": "Sterkste verkoopkwartaal in drie jaar; Tom koopt bij op zwakte."
+    },
+    {
+      "ticker": "PFE",
+      "sentiment": "positive",
+      "note_nl": "Pfizer overtrof de verwachtingen en verhoogde de ondergrens van de omzetvooruitzichten.",
+      "theme": "healthcare"
+    },
+    {
+      "ticker": "BAX",
+      "sentiment": "positive",
+      "note_nl": "Tom vindt Baxter een mooi verhaal binnen onderbelichte gezondheidszorg.",
+      "theme": "healthcare"
+    },
+    {
+      "ticker": "XRAY",
+      "sentiment": "positive",
+      "note_nl": "Genoemd als derde voorbeeld van onderbelichte gezondheidszorg.",
+      "theme": "healthcare"
+    },
+    {
+      "ticker": "BA",
+      "sentiment": "positive",
+      "note_nl": "Kleinste 737 kreeg FAA-goedkeuring; Tom verwacht meer kopers boven $300 en $400."
+    },
+    {
+      "ticker": "GOOS",
+      "sentiment": "neutral",
+      "note_nl": "Omzet boven verwachting, maar nieuwe Amerikaanse tarieven kunnen een schaduw werpen."
+    },
+    {
+      "ticker": "EL",
+      "sentiment": "positive",
+      "note_nl": "Tom heeft liever Estée Lauder dan e.l.f. of Coty; prestigeschoonheid doet het beter dan luxe tassen."
+    },
+    {
+      "ticker": "PYPL",
+      "sentiment": "positive",
+      "note_nl": "Kernpositie; na ruim 50% stijging in een maand deels ingeprijsd, de portefeuille koopt nu niet bij.",
+      "theme": "value"
+    },
+    {
+      "ticker": "PZZA",
+      "sentiment": "positive",
+      "note_nl": "Kernpositie; geen verandering in de these."
+    },
+    {
+      "ticker": "WING",
+      "sentiment": "neutral",
+      "note_nl": "Cijfers oké maar wat schuldlastig; beter rond $100."
+    },
+    {
+      "ticker": "ISRG",
+      "sentiment": "neutral",
+      "note_nl": "Concurrentie is het probleem; Tom zou $300 of lager willen."
+    },
+    {
+      "ticker": "ZAL.DE",
+      "sentiment": "neutral",
+      "note_nl": "Het onderzoeken waard: omzet en vrije kasstroom groeien, maar geen margeverbetering."
+    },
+    {
+      "ticker": "OFLX",
+      "sentiment": "positive",
+      "note_nl": "Tom verwacht dat Omega Flex een winnaar wordt, maar het duurt 1 tot 2 jaar."
+    },
+    {
+      "ticker": "AEIS",
+      "sentiment": "negative",
+      "note_nl": "Onderdeel van de halfgeleidergroep waarin Tom de bounce wil verkopen.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "AMAT",
+      "sentiment": "negative",
+      "note_nl": "Onderdeel van de halfgeleidergroep waarin Tom de bounce wil verkopen.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "AMD",
+      "sentiment": "negative",
+      "note_nl": "Onderdeel van de halfgeleidergroep waarin Tom de bounce wil verkopen.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "AMKR",
+      "sentiment": "negative",
+      "note_nl": "Onderdeel van de halfgeleidergroep waarin Tom de bounce wil verkopen.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "ASML.AS",
+      "sentiment": "negative",
+      "note_nl": "Tom zegt dat China geavanceerde lithografiemachines maakt, wat de gracht van ASML aantast.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "ASX",
+      "sentiment": "negative",
+      "note_nl": "Onderdeel van de halfgeleidergroep waarin Tom de bounce wil verkopen.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "BE",
+      "sentiment": "negative",
+      "note_nl": "Bloom Energy daalde meer dan 50%; Tom verwacht dat de bounce weer omslaat.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "CAT",
+      "sentiment": "negative",
+      "note_nl": "Daalde circa 25% voor de bounce na de cijfers; genoemd in de halfgeleidergroep.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "CIEN",
+      "sentiment": "negative",
+      "note_nl": "Ciena daalde meer dan 50%; Tom verwacht dat de bounce weer omslaat.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "CSCO",
+      "sentiment": "negative",
+      "note_nl": "Onderdeel van de halfgeleidergroep waarin Tom de bounce wil verkopen.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "GLW",
+      "sentiment": "negative",
+      "note_nl": "Corning daalde meer dan 50%; Tom verwacht dat de bounce weer omslaat.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "LRCX",
+      "sentiment": "negative",
+      "note_nl": "Onderdeel van de halfgeleidergroep waarin Tom de bounce wil verkopen.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "MKSI",
+      "sentiment": "negative",
+      "note_nl": "Onderdeel van de halfgeleidergroep waarin Tom de bounce wil verkopen.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "RMBS",
+      "sentiment": "negative",
+      "note_nl": "Onderdeel van de halfgeleidergroep waarin Tom de bounce wil verkopen.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "SMTC",
+      "sentiment": "negative",
+      "note_nl": "Onderdeel van de halfgeleidergroep waarin Tom de bounce wil verkopen.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "TTMI",
+      "sentiment": "negative",
+      "note_nl": "Daalde meer dan 60%; Tom verwacht dat de bounce weer omslaat.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "VICR",
+      "sentiment": "negative",
+      "note_nl": "Onderdeel van de halfgeleidergroep waarin Tom de bounce wil verkopen.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "VRT",
+      "sentiment": "negative",
+      "note_nl": "Onderdeel van de halfgeleidergroep waarin Tom de bounce wil verkopen.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "WDC",
+      "sentiment": "negative",
+      "note_nl": "Onderdeel van de halfgeleidergroep waarin Tom de bounce wil verkopen.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "MU",
+      "sentiment": "negative",
+      "note_nl": "Ongeveer 20x omhoog sinds de dieptepunten van 2025; groei is ingeprijsd en Tom verwacht lagere koersen.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "INTC",
+      "sentiment": "negative",
+      "note_nl": "Van $142 naar $81 en terug naar ~$100; Tom verwacht $60 voor $200.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "TSM",
+      "sentiment": "negative",
+      "note_nl": "Van $479 naar $372, bounce naar $414 en die dag weer zwakte.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "AMZN",
+      "sentiment": "negative",
+      "note_nl": "Negatieve vrije kasstroom over 12 maanden.",
+      "theme": "hyperscalers"
+    },
+    {
+      "ticker": "GOOGL",
+      "sentiment": "negative",
+      "note_nl": "Negatieve vrije kasstroom; daalde 4% na vertrek van het hoofd AI-onderzoek.",
+      "theme": "hyperscalers"
+    },
+    {
+      "ticker": "META",
+      "sentiment": "negative",
+      "note_nl": "Negatieve vrije kasstroom over 12 maanden.",
+      "theme": "hyperscalers"
+    },
+    {
+      "ticker": "ORCL",
+      "sentiment": "negative",
+      "note_nl": "Tom noemt het faillissementsrisico hoger dan tijdens de financiële crisis en wijst op de CDS.",
+      "theme": "hyperscalers"
+    },
+    {
+      "ticker": "TLT",
+      "sentiment": "positive",
+      "note_nl": "Tom zou koper zijn van TLT.",
+      "theme": "rates"
+    },
+    {
+      "ticker": "QQQ",
+      "sentiment": "negative",
+      "note_nl": "Bijna terug op het hoogtepunt in vier dagen; Tom verwacht zwakte in de komende dagen, met concentratie zoals in 2000."
+    },
+    {
+      "ticker": "ZG",
+      "sentiment": "negative",
+      "note_nl": "Geen bedrijf dat Tom wil bezitten."
+    },
+    {
+      "ticker": "BSX",
+      "sentiment": "neutral",
+      "note_nl": "Nog niet; een bodem is mogelijk maar het is te vroeg."
+    },
+    {
+      "ticker": "ALB",
+      "sentiment": "neutral",
+      "note_nl": "Tom zou pas terugkopen in de $50."
+    },
+    {
+      "ticker": "NTDOY",
+      "sentiment": "neutral",
+      "note_nl": "Afhankelijk van hits en niets voor Tom."
+    },
+    {
+      "ticker": "ALHC",
+      "sentiment": "negative",
+      "note_nl": "Tom houdt niet van het stijgende aantal aandelen."
+    },
+    {
+      "ticker": "DDD",
+      "sentiment": "negative",
+      "note_nl": "Negatieve kasstroom; Tom wil eerst een kentering zien."
+    },
+    {
+      "ticker": "ROL",
+      "sentiment": "neutral",
+      "note_nl": "Goed bedrijf tegen een goede prijs, maar te weinig opwaarts potentieel."
+    },
+    {
+      "ticker": "DOU",
+      "sentiment": "negative",
+      "note_nl": "Tom geeft de voorkeur aan Estée Lauder."
+    },
+    {
+      "ticker": "ELF",
+      "sentiment": "negative",
+      "note_nl": "Geen teken van verbetering; Tom heeft liever Estée Lauder."
+    },
+    {
+      "ticker": "COTY",
+      "sentiment": "negative",
+      "note_nl": "Geen teken van verbetering; Tom heeft liever Estée Lauder."
+    }
+  ],
+  "sectors": [
+    {
+      "sector": "semiconductors",
+      "sentiment": "negative",
+      "horizon": "Aug-Oct 2026",
+      "note_nl": "Dead cat bounce; Tom verwacht meer pijn tot begin oktober en wil de rips verkopen."
+    },
+    {
+      "sector": "technology",
+      "sentiment": "negative",
+      "note_nl": "Open-weight modellen en gefinancierde AI-uitgaven zetten de hyperscaler-winsten onder druk."
+    },
+    {
+      "sector": "consumer staples",
+      "sentiment": "positive",
+      "note_nl": "Tom wil defensieve basisconsumptiegoederen; winstherzieningen zijn positief."
+    },
+    {
+      "sector": "consumer discretionary",
+      "sentiment": "positive",
+      "note_nl": "Tom wil wat cyclische consumentenaandelen en koopt bij met winsten uit defensieve posities."
+    },
+    {
+      "sector": "healthcare",
+      "sentiment": "positive",
+      "note_nl": "Tom vindt gezondheidszorg onderbelicht door beleggers."
+    },
+    {
+      "sector": "real estate",
+      "sentiment": "positive",
+      "note_nl": "JPMorgans woningbouwverbintenis van $750 miljard helpt woninggerelateerde namen."
+    },
+    {
+      "sector": "autos",
+      "sentiment": "positive",
+      "note_nl": "Sterke autoverkopen in juli, record in hybrides en herstel richting 17 miljoen eenheden."
+    },
+    {
+      "sector": "software",
+      "sentiment": "neutral",
+      "note_nl": "Tom verwacht dat de uiteindelijke AI-winnaar nog niet op de huidige lijst staat."
+    }
+  ]
+}

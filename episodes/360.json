@@ -1,0 +1,421 @@
+{
+  "episode": 360,
+  "date": "2026-09-11",
+  "url": "https://www.hedgefundtips.com/hedge-fund-tips-with-tom-hayes-videocast-episode-360/",
+  "title_nl": "Obligaties kopen, AI-krediet onder druk en bijkopen in turnarounds",
+  "summary_nl": [
+    "Tom ziet bij Brent rond $100 en een 10-jaarsrente van 4,83% opnieuw geld naar AI vluchten, terwijl bedrijven met schulden worden verkocht.",
+    "Hij is positief over de lange Treasury-rente (10 tot 15 jaar, TLT-achtig) en verwacht eerder een rente met een 3 voor de komma dan met een 6.",
+    "Hij is voorzichtig over halfgeleiders en AI-hardware: de kredietmarkt wijst op risico's die de aandelenmarkt negeert, en dat kan tot 2027 duren.",
+    "Hij koopt bij in de hele portefeuille en zou vandaag dezelfde namen met dezelfde gewichten opnieuw opbouwen.",
+    "Hij noemt turnarounds met schulden, zoals AAP, PZZA, PYPL, BABA, CRK en CPS, als kansen die herwaarderen zodra de rente gedekt wordt."
+  ],
+  "tickers": [
+    {
+      "ticker": "TLT",
+      "sentiment": "positive",
+      "note_nl": "Tom is positief over het 10- tot 15-jaarsdeel van de Treasury-curve als instapmoment.",
+      "theme": "bonds"
+    },
+    {
+      "ticker": "AAP",
+      "sentiment": "positive",
+      "note_nl": "Tom kocht deze week bij; verbeterde marges en toeleveringsketen, hoge short interest.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "PZZA",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet Q2 als dieptepunt, maar de turnaround duurt langer dan gewenst.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "PYPL",
+      "sentiment": "positive",
+      "note_nl": "Record vrije kasstroom en grote inkoop eigen aandelen; Tom ziet $120-150 in twee tot drie jaar.",
+      "theme": "value"
+    },
+    {
+      "ticker": "BABA",
+      "sentiment": "positive",
+      "note_nl": "Tom noemt het de goedkoopste AI-aandelen ter wereld, mede door het belang in Moonshot AI.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "CRK",
+      "sentiment": "positive",
+      "note_nl": "Goedkope gasproducent die volgens Tom ongeveer 4x waard is en profiteert van datacenters.",
+      "theme": "gas"
+    },
+    {
+      "ticker": "CPS",
+      "sentiment": "positive",
+      "note_nl": "Kostenbesparing en meer content per hybride auto; Tom ziet op termijn $10+ winst per aandeel.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "BAX",
+      "sentiment": "positive",
+      "note_nl": "Genormaliseerde winst van circa $3,50 ondersteunt een koers van $50; tijdelijke tegenvallers.",
+      "theme": "healthcare"
+    },
+    {
+      "ticker": "QXO",
+      "sentiment": "positive",
+      "note_nl": "Tom verwacht een verdrievoudiging of meer van deze roll-up van Brad Jacobs.",
+      "theme": "rollup"
+    },
+    {
+      "ticker": "DIS",
+      "sentiment": "positive",
+      "note_nl": "Consolideert volgens Tom, met focus op parken en cruises; 'just getting started'.",
+      "theme": "value"
+    },
+    {
+      "ticker": "PFE",
+      "sentiment": "positive",
+      "note_nl": "Breekt uit zijn bandbreedte, 9x winst en ongeveer 6% dividend.",
+      "theme": "dividend"
+    },
+    {
+      "ticker": "XRAY",
+      "sentiment": "positive",
+      "note_nl": "Hersteld sentiment bij tandartsen en terugkoop van aandelen; gevoelig voor rentedaling.",
+      "theme": "healthcare"
+    },
+    {
+      "ticker": "SWK",
+      "sentiment": "positive",
+      "note_nl": "Marges herstellen en de verkoop van XL Industries helpt schuldafbouw."
+    },
+    {
+      "ticker": "VFC",
+      "sentiment": "positive",
+      "note_nl": "Het ergste is voorbij; positieve kasstroom en minder schuld. Tom verkiest het boven Deckers.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "HRL",
+      "sentiment": "positive",
+      "note_nl": "65 jaar dividendverhogingen, ongeveer 13x winst en koers circa 50% lager.",
+      "theme": "dividend"
+    },
+    {
+      "ticker": "DEO",
+      "sentiment": "positive",
+      "note_nl": "3,2 miljard dollar vrije kasstroom en groei in vrijwel alle regio's.",
+      "theme": "consumer staples"
+    },
+    {
+      "ticker": "EL",
+      "sentiment": "positive",
+      "note_nl": "Nieuwe CEO schakelt over van eigen winkels naar online en travel retail."
+    },
+    {
+      "ticker": "ETSY",
+      "sentiment": "positive",
+      "note_nl": "Kasstroom, omzet en gebruikers groeien; Tom zou een koers in de $60 verwelkomen."
+    },
+    {
+      "ticker": "GOOS",
+      "sentiment": "positive",
+      "note_nl": "Koers ver onder de piek met veel hogere omzet; tariefruis is tijdelijk."
+    },
+    {
+      "ticker": "GXO",
+      "sentiment": "positive",
+      "note_nl": "Recordorderportefeuille en weer versnellende vrije kasstroom."
+    },
+    {
+      "ticker": "BA",
+      "sentiment": "positive",
+      "note_nl": "Duopolie met tienjarig orderboek; mogelijk een Chinese order na de Trump-Xi-ontmoeting."
+    },
+    {
+      "ticker": "CCI",
+      "sentiment": "positive",
+      "note_nl": "Zuivere torenbedrijf; Starlink geeft volgens Tom juist meer vraag naar torens.",
+      "theme": "rates"
+    },
+    {
+      "ticker": "NOV",
+      "sentiment": "positive",
+      "note_nl": "Herstelt van een bedrijfstakdepressie; Tom denkt dat nog niet de helft van de stijging is gehaald.",
+      "theme": "energy"
+    },
+    {
+      "ticker": "OTIS",
+      "sentiment": "positive",
+      "note_nl": "Tom vindt Otis aantrekkelijk (uit de AMA)."
+    },
+    {
+      "ticker": "NKE",
+      "sentiment": "positive",
+      "note_nl": "Tom zou Nike kopen op een horizon van drie tot vijf jaar."
+    },
+    {
+      "ticker": "CMG",
+      "sentiment": "positive",
+      "note_nl": "Tom verkiest Chipotle boven Cava."
+    },
+    {
+      "ticker": "LULU",
+      "sentiment": "neutral",
+      "note_nl": "Staat 'in de bullpen' terwijl Tom de nieuwe CEO bestudeert."
+    },
+    {
+      "ticker": "MU",
+      "sentiment": "neutral",
+      "note_nl": "Tom is over Micron noch long noch short.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "INTC",
+      "sentiment": "negative",
+      "note_nl": "Rond $90 verwacht Tom $60 en hij zou het daar waarschijnlijk niet kopen.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "NVDA",
+      "sentiment": "neutral",
+      "note_nl": "CDS verdubbeld naar 82 bp ondanks sterke cijfers; volgen, nog niet alarmerend.",
+      "theme": "AI credit"
+    },
+    {
+      "ticker": "CRWV",
+      "sentiment": "negative",
+      "note_nl": "CDS rond 893 bp; een kredietsignaal om te volgen.",
+      "theme": "AI credit"
+    },
+    {
+      "ticker": "AMD",
+      "sentiment": "negative",
+      "note_nl": "Genoemd bij AI-hardware met parabolische bewegingen die vaak een nieuwe daling voorafgaan.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "AMKR",
+      "sentiment": "negative",
+      "note_nl": "Genoemd bij AI-hardware met risico op een nieuwe daling.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "ASML",
+      "sentiment": "negative",
+      "note_nl": "Genoemd bij AI-hardware met risico op een nieuwe daling.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "ASX",
+      "sentiment": "negative",
+      "note_nl": "Genoemd bij AI-hardware met risico op een nieuwe daling.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "CAT",
+      "sentiment": "negative",
+      "note_nl": "Genoemd in de groep AI-hardware met risico op een nieuwe daling.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "CIEN",
+      "sentiment": "negative",
+      "note_nl": "Genoemd bij AI-hardware met risico op een nieuwe daling.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "GLW",
+      "sentiment": "negative",
+      "note_nl": "Genoemd bij AI-hardware met risico op een nieuwe daling.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "LRCX",
+      "sentiment": "negative",
+      "note_nl": "Genoemd bij AI-hardware met risico op een nieuwe daling.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "MKSI",
+      "sentiment": "negative",
+      "note_nl": "Genoemd bij AI-hardware met risico op een nieuwe daling.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "MRVL",
+      "sentiment": "negative",
+      "note_nl": "Genoemd bij AI-hardware met risico op een nieuwe daling.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "RMBS",
+      "sentiment": "negative",
+      "note_nl": "Genoemd bij AI-hardware met risico op een nieuwe daling.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "STX",
+      "sentiment": "negative",
+      "note_nl": "Genoemd bij AI-hardware met risico op een nieuwe daling.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "TER",
+      "sentiment": "negative",
+      "note_nl": "Genoemd bij AI-hardware met risico op een nieuwe daling.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "VICR",
+      "sentiment": "negative",
+      "note_nl": "Genoemd bij AI-hardware met risico op een nieuwe daling.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "WDC",
+      "sentiment": "negative",
+      "note_nl": "Genoemd bij AI-hardware met risico op een nieuwe daling.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "RDDT",
+      "sentiment": "negative",
+      "note_nl": "Hoge waardering en sterk gestegen aandelencompensatie; Tom past.",
+      "theme": "pass"
+    },
+    {
+      "ticker": "CCL",
+      "sentiment": "negative",
+      "note_nl": "Verdubbeld aantal aandelen en veel meer schuld; Tom past.",
+      "theme": "pass"
+    },
+    {
+      "ticker": "BLDR",
+      "sentiment": "negative",
+      "note_nl": "Omzet en kasstroom dalen zonder teken van herstel; Tom verkiest QXO.",
+      "theme": "pass"
+    },
+    {
+      "ticker": "CHTR",
+      "sentiment": "negative",
+      "note_nl": "Goedkoop maar een smeltend ijsblokje; Tom past.",
+      "theme": "pass"
+    },
+    {
+      "ticker": "CPRI",
+      "sentiment": "negative",
+      "note_nl": "Dalende kasstroom en slechts twee merken; Tom past.",
+      "theme": "pass"
+    },
+    {
+      "ticker": "UBER",
+      "sentiment": "neutral",
+      "note_nl": "Te veel onbekenden; Tom past.",
+      "theme": "pass"
+    },
+    {
+      "ticker": "CAVA",
+      "sentiment": "neutral",
+      "note_nl": "Nog niet genoeg gehaat; Tom past.",
+      "theme": "pass"
+    },
+    {
+      "ticker": "G",
+      "sentiment": "negative",
+      "note_nl": "AI vormt een risico voor de moat; Tom past.",
+      "theme": "pass"
+    },
+    {
+      "ticker": "MNSO",
+      "sentiment": "neutral",
+      "note_nl": "China buiten Alibaba; Tom past.",
+      "theme": "pass"
+    },
+    {
+      "ticker": "DLO",
+      "sentiment": "negative",
+      "note_nl": "Verborgen kredietrisico bij consumenten; Tom past.",
+      "theme": "pass"
+    },
+    {
+      "ticker": "IMB.L",
+      "sentiment": "neutral",
+      "note_nl": "Goed nieuws is al ingeprijsd; Tom past.",
+      "theme": "pass"
+    },
+    {
+      "ticker": "FLO",
+      "sentiment": "neutral",
+      "note_nl": "Voorlopig de verkeerde categorie; Tom past.",
+      "theme": "pass"
+    },
+    {
+      "ticker": "MZTI",
+      "sentiment": "neutral",
+      "note_nl": "Voorlopig de verkeerde categorie; Tom past.",
+      "theme": "pass"
+    },
+    {
+      "ticker": "ZG",
+      "sentiment": "neutral",
+      "note_nl": "Een trade, geen langetermijnbelegging; Tom past.",
+      "theme": "pass"
+    },
+    {
+      "ticker": "DECK",
+      "sentiment": "neutral",
+      "note_nl": "Tom verkiest VFC en NKE boven Deckers.",
+      "theme": "pass"
+    },
+    {
+      "ticker": "LCID",
+      "sentiment": "negative",
+      "note_nl": "Tom wil liever cash dan aandelen; past.",
+      "theme": "pass"
+    }
+  ],
+  "sectors": [
+    {
+      "sector": "semiconductors",
+      "sentiment": "negative",
+      "horizon": "2027",
+      "note_nl": "Tom ziet nog lagere dieptepunten en verwacht een herhaling van de drie dalingen van 50% uit 1995-2000."
+    },
+    {
+      "sector": "technology",
+      "sentiment": "negative",
+      "note_nl": "Tech-CDS staat op het hoogste niveau sinds 2008-2009 en de vrije kasstroom van hyperscalers is sterk gedaald."
+    },
+    {
+      "sector": "banks",
+      "sentiment": "negative",
+      "horizon": "short term",
+      "note_nl": "Tom vindt banken een beetje overgewaardeerd en neemt op korte termijn de andere kant in."
+    },
+    {
+      "sector": "healthcare",
+      "sentiment": "positive",
+      "note_nl": "Zorg presteert historisch het best in tussentijdse verkiezingsjaren; defensieve sectoren hebben een laag gewicht."
+    },
+    {
+      "sector": "consumer staples",
+      "sentiment": "positive",
+      "note_nl": "Tom verwacht dat staples en dividendbetalers stijgen zodra de rente daalt."
+    },
+    {
+      "sector": "consumer discretionary",
+      "sentiment": "neutral",
+      "note_nl": "Aandelen op 52-wekenhoogte zijn schaars; veel consumentennamen zijn uit de gratie."
+    },
+    {
+      "sector": "utilities",
+      "sentiment": "positive",
+      "note_nl": "Defensieve sectoren hebben het laagste marktgewicht sinds de techpiek van 2000."
+    },
+    {
+      "sector": "energy",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet herstel in olieservice en gas voor datacenters; hij gokt op $60 olie vóór $130."
+    }
+  ]
+}

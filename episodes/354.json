@@ -1,0 +1,221 @@
+{
+  "episode": 354,
+  "date": "2026-07-31",
+  "url": "https://www.hedgefundtips.com/hedge-fund-tips-with-tom-hayes-videocast-episode-354/",
+  "title_nl": "Hyperscaler-cijfers als test voor de AI-trade; defensieve herstelverhalen",
+  "summary_nl": [
+    "Tom noemt de cijfers van de hyperscalers het moment van de waarheid voor de AI-trade en verwacht dat de eerste beweging na de cijfers vaak de verkeerde is.",
+    "Zijn basisscenario voor de komende 24 dagen tot drie maanden is dat hij stijgingen in halfgeleiders en geheugenchips verkoopt, met mogelijk een korte opleving bij hyperscalers als zij de investeringen matigen.",
+    "Hij wijst op kredietsignalen zoals de dure verzekering van Oracle-schuld, het negatieve vrije kasstroom van Google en winsten die door boekwinsten op Anthropic en SpaceX worden opgeblazen.",
+    "Tom is positief over defensieve herstelverhalen zoals Diageo, Advance Auto Parts, Baxter en Dentsply Sirona, en noemt het bod van $60,50 op PayPal te laag.",
+    "Hij ziet een lange bullmarkt van nog ongeveer acht jaar, met internationale aandelen, small caps en waarde die dit jaar beter presteren, en verwacht in oktober tech te kopen."
+  ],
+  "tickers": [
+    {
+      "ticker": "PYPL",
+      "sentiment": "positive",
+      "note_nl": "Tom noemt het bod van $60,50 van Stripe en Advent onvoldoende; hij ziet liever dat het bestuur het plan uitvoert met een koers boven $100 over drie tot vijf jaar.",
+      "theme": "value"
+    },
+    {
+      "ticker": "DEO",
+      "sentiment": "positive",
+      "note_nl": "Herstelverhaal onder Dave Lewis met kostenbesparingen en een waardering van ongeveer 12x winst, de laagste sinds de financiële crisis.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "AAP",
+      "sentiment": "positive",
+      "note_nl": "Saaie turnaround met een doel van 7% operationele marge in 2028; Tom verwacht dat het aandeel de komende jaren sterk stijgt.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "BAX",
+      "sentiment": "positive",
+      "note_nl": "Herstelverhaal bij $22-23 met genormaliseerde winst van $3,50 per aandeel en een pad naar $50 over 36 maanden.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "XRAY",
+      "sentiment": "positive",
+      "note_nl": "Tandheelkundeleverancier, 80% gedaald; nieuwe CEO herstelde de distributie en Tom ziet over drie tot vijf jaar mogelijk een multi-bagger.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "VFC",
+      "sentiment": "positive",
+      "note_nl": "Cijfers voldeden aan de verwachtingen; Tom noemt het een tijdsarbitrage op de turnaround van CEO Bracken Darrell en wil bij een verdere daling bijkopen.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "CPS",
+      "sentiment": "positive",
+      "note_nl": "Steeg in een zwakke markt; Tom geeft de voorkeur aan toeleveranciers boven autofabrikanten.",
+      "theme": "picks and shovels"
+    },
+    {
+      "ticker": "SWK",
+      "sentiment": "positive",
+      "note_nl": "Degelijke resultaten met een vrije kasstroom van $700 miljoen; na een grote stijging kan het volgens Tom waarschijnlijk nog hoger."
+    },
+    {
+      "ticker": "BA",
+      "sentiment": "positive",
+      "note_nl": "Meer leveringen van de 737, stabiele 787-productie en een positieve vrije kasstroom van $631 miljoen."
+    },
+    {
+      "ticker": "HRL",
+      "sentiment": "neutral",
+      "note_nl": "Benoeming van een interne CEO noemt Tom een non-event; vorige maand aangedragen als defensief aandeel.",
+      "theme": "defensive"
+    },
+    {
+      "ticker": "BABA",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet Alibaba als de blootstelling aan opkomende markten in de portefeuille; de AI-belangen beginnen op te leveren."
+    },
+    {
+      "ticker": "CRK",
+      "sentiment": "neutral",
+      "note_nl": "Door het belang van circa 70% van Jerry Jones hebben minderheidsaandeelhouders geen verdediging; Tom verwacht dat hij de koers eerst opdrijft."
+    },
+    {
+      "ticker": "CBRL",
+      "sentiment": "positive",
+      "note_nl": "Nieuwe CEO David Deno is goed nieuws en een kans om een goed bedrijf tegen een lage prijs te kopen.",
+      "theme": "value"
+    },
+    {
+      "ticker": "BSX",
+      "sentiment": "neutral",
+      "note_nl": "Tom volgt Boston Scientific wekelijks maar vindt het nog te vroeg."
+    },
+    {
+      "ticker": "INTC",
+      "sentiment": "negative",
+      "note_nl": "Tom verkocht rond $96-97; het aandeel staat nu op ongeveer $85 en volgens hem gaat het lager."
+    },
+    {
+      "ticker": "TSLA",
+      "sentiment": "negative",
+      "note_nl": "Op de vraag waar hij Tesla zou kopen antwoordt Tom: nooit; hij geeft de voorkeur aan bedrijven met vrije kasstroom."
+    },
+    {
+      "ticker": "ORCL",
+      "sentiment": "negative",
+      "note_nl": "De kosten om Oracle-schuld te verzekeren liggen boven het niveau van de financiële crisis en de vrije kasstroom is ingestort.",
+      "theme": "credit"
+    },
+    {
+      "ticker": "NVDA",
+      "sentiment": "negative",
+      "note_nl": "Kredietverzekering (CDS) is in twee maanden bijna verdubbeld en Tom noemt de financiering van klanten circulair.",
+      "theme": "credit"
+    },
+    {
+      "ticker": "BRK-B",
+      "sentiment": "negative",
+      "note_nl": "Uit de vragenronde: 'no go'; Tom verwacht dat het op termijn achterblijft bij de S&P 500."
+    },
+    {
+      "ticker": "INTU",
+      "sentiment": "negative",
+      "note_nl": "Pass: te veel risico dat AI de software vervangt."
+    },
+    {
+      "ticker": "BRBR",
+      "sentiment": "negative",
+      "note_nl": "Pass: eiwitshakes zijn er genoeg."
+    },
+    {
+      "ticker": "TGTX",
+      "sentiment": "negative",
+      "note_nl": "Pass: nog steeds negatieve kasstroom."
+    },
+    {
+      "ticker": "CHTR",
+      "sentiment": "negative",
+      "note_nl": "Pass."
+    },
+    {
+      "ticker": "NFLX",
+      "sentiment": "neutral",
+      "note_nl": "Nog niet."
+    },
+    {
+      "ticker": "USNA",
+      "sentiment": "negative",
+      "note_nl": "Pass: nog geen herstel in China."
+    },
+    {
+      "ticker": "LYFT",
+      "sentiment": "negative",
+      "note_nl": "Pass."
+    },
+    {
+      "ticker": "BMBL",
+      "sentiment": "negative",
+      "note_nl": "Pass."
+    },
+    {
+      "ticker": "HTZ",
+      "sentiment": "negative",
+      "note_nl": "Vermijden."
+    },
+    {
+      "ticker": "PRGO",
+      "sentiment": "negative",
+      "note_nl": "Pass: generieke producent zonder katalysator."
+    },
+    {
+      "ticker": "BW",
+      "sentiment": "neutral",
+      "note_nl": "Onderdeel van de AI-trade die volgens Tom zal omslaan; pas lager koopbaar."
+    },
+    {
+      "ticker": "ACC",
+      "sentiment": "neutral",
+      "note_nl": "Al ongeveer 3x gestegen en nog niet kasstroompositief; mogelijk interessant onder $20 als het omslaat."
+    }
+  ],
+  "sectors": [
+    {
+      "sector": "semiconductors",
+      "sentiment": "negative",
+      "horizon": "short term",
+      "note_nl": "Tom verkoopt stijgingen in halfgeleiders en geheugen en verwacht meer pijn in het najaar, met een bodem over een paar maanden."
+    },
+    {
+      "sector": "technology",
+      "sentiment": "neutral",
+      "horizon": "October",
+      "note_nl": "De AI-trade is volgens Tom niet voorbij; hij verwacht rond oktober tech te kopen, maar het is nog niet zover."
+    },
+    {
+      "sector": "consumer staples",
+      "sentiment": "positive",
+      "note_nl": "Positionering in staples is op het verkeerde moment het laagst; ze doen het nu beter."
+    },
+    {
+      "sector": "healthcare",
+      "sentiment": "positive",
+      "note_nl": "Zorg ten opzichte van de S&P 500 staat op het laagste niveau in 25 jaar."
+    },
+    {
+      "sector": "software",
+      "sentiment": "negative",
+      "note_nl": "Tom ziet te veel risico dat AI software vervangt."
+    },
+    {
+      "sector": "gold",
+      "sentiment": "negative",
+      "horizon": "over time",
+      "note_nl": "Goud, dat niemand wil bij $3.800, gaat waarschijnlijk op termijn lager."
+    },
+    {
+      "sector": "energy",
+      "sentiment": "neutral",
+      "note_nl": "Olie blijft rustig omdat China niet koopt, maar een scenario waarin olie uit de hand loopt is mogelijk."
+    }
+  ]
+}

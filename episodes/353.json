@@ -1,0 +1,260 @@
+{
+  "episode": 353,
+  "date": "2026-07-25",
+  "url": "https://www.hedgefundtips.com/hedge-fund-tips-with-tom-hayes-videocast-episode-353/",
+  "title_nl": "Weg van de drukke chiptrade, naar defensieve aandelen en dividend",
+  "summary_nl": [
+    "Tom ziet de overvolle halfgeleider- en AI-trade als afgegleden van de euforie van juni naar de zelfgenoegzame fase, met meer volatiliteit in het vooruitzicht.",
+    "Hij verwacht dat buy-the-dip-kopers de chipsector tot in de herfst blijven steunen, en wijst op $1,65T aan AI-schuld buiten de balans.",
+    "Hij roteert liever naar defensieve aandelen, basisconsumptie, gezondheidszorg en dividendbetalers dan naar contanten.",
+    "Tom verwacht volatiliteit in september en oktober van dit tussentijdse verkiezingsjaar, gevolgd door een rally aan het jaareinde.",
+    "Het artikel van de week is positief over Crown Castle als enige pure-play toren-REIT met een dividendrendement van circa 5,6%."
+  ],
+  "tickers": [
+    {
+      "ticker": "CCI",
+      "sentiment": "positive",
+      "note_nl": "Enige pure-play Amerikaanse toren-REIT, dividendrendement circa 5,6%, verhoogde verwachtingen en steeds moeilijker te negeren.",
+      "theme": "dividend"
+    },
+    {
+      "ticker": "PYPL",
+      "sentiment": "positive",
+      "note_nl": "Tom vindt het bod van Stripe/Advent van $60,50 te laag en zou bij geen deal meer bijkopen in de hoge $40.",
+      "theme": "value"
+    },
+    {
+      "ticker": "BABA",
+      "sentiment": "positive",
+      "note_nl": "Volgens Tom de goedkoopste AI-aandelen wereldwijd, met groei bij Alibaba Cloud van circa 40%.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "QXO",
+      "sentiment": "positive",
+      "note_nl": "Een gok op Brad Jacobs; Tom heeft geen twijfels en koopt bij.",
+      "theme": "Brad Jacobs"
+    },
+    {
+      "ticker": "CRK",
+      "sentiment": "positive",
+      "note_nl": "Tom vindt het aantrekkelijk op deze koersen door een verwacht aardgastekort door AI.",
+      "theme": "natural gas"
+    },
+    {
+      "ticker": "CPS",
+      "sentiment": "positive",
+      "note_nl": "Gehefeld spel op de top van de autocyclus, waarbij hij op termijn $10 winst per aandeel ziet.",
+      "theme": "autos"
+    },
+    {
+      "ticker": "NOV",
+      "sentiment": "positive",
+      "note_nl": "Aantal boorinstallaties stijgt; Tom denkt dat het de komende jaren hoger werkt."
+    },
+    {
+      "ticker": "AAP",
+      "sentiment": "positive",
+      "note_nl": "Heeft vorig jaar een bodem gevormd; Tom verwacht weerstand rond $110 tot $120."
+    },
+    {
+      "ticker": "DEO",
+      "sentiment": "positive",
+      "note_nl": "Beste spirits-bedrijf met hoge marges, de turnaround onder Dave Lewis is bezig.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "DIS",
+      "sentiment": "positive",
+      "note_nl": "Tom vindt dat het management met de juiste CEO op het goede spoor zit en kosten snijdt."
+    },
+    {
+      "ticker": "ETSY",
+      "sentiment": "positive",
+      "note_nl": "Sterke beweging vanaf de bodem; kan consolideren tot $60 maar wijst op lange termijn hoger."
+    },
+    {
+      "ticker": "XRAY",
+      "sentiment": "positive",
+      "note_nl": "Consolideert na een stijging van $9 naar $14 voor de cijfers; Tom verwacht dat het spannend wordt."
+    },
+    {
+      "ticker": "BA",
+      "sentiment": "positive",
+      "note_nl": "Stroom aan orders op de eerste dag van de airshow en de FAA laat Boeing weer certificaten afgeven."
+    },
+    {
+      "ticker": "VFC",
+      "sentiment": "positive",
+      "note_nl": "Consolideert; Tom ziet het op termijn een stuk hoger werken."
+    },
+    {
+      "ticker": "PZZA",
+      "sentiment": "neutral",
+      "note_nl": "Zit in niemandsland tot de deal wordt gesloten of de cijfers komen."
+    },
+    {
+      "ticker": "HRL",
+      "sentiment": "positive",
+      "note_nl": "Circa 30% boven de dieptepunten met een groot dividend; werkt op termijn hoger.",
+      "theme": "dividend"
+    },
+    {
+      "ticker": "BAX",
+      "sentiment": "positive",
+      "note_nl": "Grote stijging van de bodem en consolideert; Tom verwacht dat het hoger werkt."
+    },
+    {
+      "ticker": "EL",
+      "sentiment": "positive",
+      "note_nl": "Bodem vorig jaar en consolideert in een patroon vergelijkbaar met Advance Auto."
+    },
+    {
+      "ticker": "SWK",
+      "sentiment": "positive",
+      "note_nl": "Consolideert; Tom verwacht dat het hoger werkt."
+    },
+    {
+      "ticker": "PFE",
+      "sentiment": "positive",
+      "note_nl": "Komt uit een korte consolidatie en gaat weer omhoog."
+    },
+    {
+      "ticker": "GOOS",
+      "sentiment": "positive",
+      "note_nl": "Eerder besproken; Tom vindt het aantrekkelijk op deze niveaus."
+    },
+    {
+      "ticker": "GXO",
+      "sentiment": "positive",
+      "note_nl": "Maakt zich klaar voor de volgende stap hoger."
+    },
+    {
+      "ticker": "JFC",
+      "sentiment": "neutral",
+      "note_nl": "Tom wil er nog onderzoek naar doen; kan verdubbelen als het klopt, maar met meer risico."
+    },
+    {
+      "ticker": "LW",
+      "sentiment": "positive",
+      "note_nl": "Tom vindt Lamb Weston aantrekkelijk."
+    },
+    {
+      "ticker": "CELH",
+      "sentiment": "neutral",
+      "note_nl": "Tom haat Celsius niet bij ongeveer $25, maar doet er niet aan mee."
+    },
+    {
+      "ticker": "FMC",
+      "sentiment": "neutral",
+      "note_nl": "Optie-achtige positie van maximaal 2 tot 3%, kan 4 tot 5 keer meer waard worden als faillissement uitblijft."
+    },
+    {
+      "ticker": "1910.HK",
+      "sentiment": "neutral",
+      "note_nl": "Samsonite is toe aan een opleving, verdubbelt waarschijnlijk niet en betaalt dividend.",
+      "theme": "dividend"
+    },
+    {
+      "ticker": "CAT",
+      "sentiment": "negative",
+      "note_nl": "Bouwbedrijven gekoppeld aan datacenters zijn volgens Tom 'out of control'.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "ASTS",
+      "sentiment": "negative",
+      "note_nl": "Goed bedrijf op een goed moment, maar niet tegen een goede prijs; Tom noemt het gokken."
+    },
+    {
+      "ticker": "CLARI.PA",
+      "sentiment": "negative",
+      "note_nl": "Fundamentals verbeteren, maar het aantal aandelen is sterk gestegen; Tom is geneigd te passen."
+    },
+    {
+      "ticker": "EMBC",
+      "sentiment": "negative",
+      "note_nl": "Dalende omzet, meer aandelen en veel schuld; kan werken als trade maar is geen kwaliteit die hij wil."
+    },
+    {
+      "ticker": "NBIS",
+      "sentiment": "negative",
+      "note_nl": "Tom past hier hard voor."
+    },
+    {
+      "ticker": "BSX",
+      "sentiment": "neutral",
+      "note_nl": "Volgens Tom nog te vroeg."
+    },
+    {
+      "ticker": "INTC",
+      "sentiment": "neutral",
+      "note_nl": "Tom noemt Intel op $60 als het paniekmoment in de chipcyclus."
+    },
+    {
+      "ticker": "GOOGL",
+      "sentiment": "negative",
+      "note_nl": "Alphabet had eerder dan verwacht negatieve vrije kasstroom na hogere investeringen."
+    },
+    {
+      "ticker": "ORCL",
+      "sentiment": "negative",
+      "note_nl": "Kredietrisico-opslagen op Oracle bereikten records, van 40 naar 180 basispunten.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "^GSPC",
+      "sentiment": "neutral",
+      "note_nl": "Tom verwacht dat neerwaarts risico vooral in de overvolle sectoren zit, met geld verdienen onder het oppervlak."
+    }
+  ],
+  "sectors": [
+    {
+      "sector": "semiconductors",
+      "sentiment": "negative",
+      "horizon": "fall",
+      "note_nl": "Tom verwacht een correctie in de overvolle sector, met kopers die de dip tot in de herfst blijven kopen."
+    },
+    {
+      "sector": "consumer staples",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet defensieve basisconsumptie als goedkoop in een overspannen markt."
+    },
+    {
+      "sector": "healthcare",
+      "sentiment": "positive",
+      "note_nl": "Geld wordt onder het oppervlak verdiend in gezondheidszorg, aldus Tom."
+    },
+    {
+      "sector": "banks",
+      "sentiment": "negative",
+      "note_nl": "Banken zijn volgens Tom ver vooruitgelopen op zichzelf."
+    },
+    {
+      "sector": "technology",
+      "sentiment": "negative",
+      "note_nl": "De overvolle AI-handel en hyperscalers met negatieve vrije kasstroom en $1,65T aan schuld buiten de balans baren hem zorgen."
+    },
+    {
+      "sector": "real estate",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet torens-REIT Crown Castle als steeds moeilijker te negeren bij dalende rente."
+    },
+    {
+      "sector": "energy",
+      "sentiment": "positive",
+      "note_nl": "Aardgas en boorinstallaties krijgen steun van een verwacht tekort en stijgend aantal installaties."
+    },
+    {
+      "sector": "autos",
+      "sentiment": "positive",
+      "horizon": "2 years",
+      "note_nl": "Tom ziet de top van de autocyclus waarschijnlijk over circa twee jaar."
+    },
+    {
+      "sector": "consumer discretionary",
+      "sentiment": "positive",
+      "note_nl": "Consumentenvertrouwen trekt aan, wat zijn inzet op discretionaire en basisconsumptie ondersteunt."
+    }
+  ]
+}

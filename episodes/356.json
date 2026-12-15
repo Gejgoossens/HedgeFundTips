@@ -1,0 +1,220 @@
+{
+  "episode": 356,
+  "date": "2026-08-15",
+  "url": "https://www.hedgefundtips.com/hedge-fund-tips-with-tom-hayes-videocast-episode-356/",
+  "title_nl": "Tom Hayes: AI-bounce is een dead cat bounce, barbell met defensieve en cyclische consumentenaandelen",
+  "summary_nl": [
+    "Tom ziet de augustusrally in AI- en halfgeleideraandelen als short covering en niet als een nieuwe stijging, en zegt dat hij verkoper zou zijn van deze beweging.",
+    "Hij is op de lange termijn niet negatief over AI, maar verwacht dat het rendement later komt dan de markt inprijst; productiviteitsgroei is de maatstaf die hij volgt.",
+    "Hij houdt een barbell aan van defensieve consumentenstaples en gezondheidszorg (Diageo) tegenover offensieve consumer discretionary (Disney), gebaseerd op een Amerikaanse consument die nog werk heeft.",
+    "Hij heeft een kleine hedge (ongeveer 2% van het vermogen) tegen de AI-trade, gebaseerd op het seizoenspatroon van het midterm-verkiezingsjaar met zwakte tot in oktober.",
+    "Na de kwartaalcijfers noemt hij Cooper Standard en Baxter sterk, en hij kocht bij in onder meer Papa John's, Dentsply Sirona, Comstock Resources, VF Corp en Alibaba."
+  ],
+  "tickers": [
+    {
+      "ticker": "DEO",
+      "sentiment": "positive",
+      "note_nl": "Tom noemt Diageo de defensieve kant van zijn barbell: ongeveer 50% onder de top van 2021 met circa $3 miljard vrije kasstroom.",
+      "theme": "value"
+    },
+    {
+      "ticker": "DIS",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet Disney als de offensieve kant van de barbell; streaming genereert vrije kasstroom en de parken presteren goed.",
+      "theme": "consumer"
+    },
+    {
+      "ticker": "CPS",
+      "sentiment": "positive",
+      "note_nl": "Tijdelijke stijging van inputkosten drukte Q2, maar de jaarverwachting bleef staan en de onderkant werd verhoogd; nieuwe orders groeien sterk."
+    },
+    {
+      "ticker": "BAX",
+      "sentiment": "positive",
+      "note_nl": "Baxter versloeg de verwachtingen en verhoogde de jaarguidance; Tom verwacht wat te verkopen rond $50 en de rest aan te houden."
+    },
+    {
+      "ticker": "XRAY",
+      "sentiment": "positive",
+      "note_nl": "Tom kocht flink bij nadat het management met een aandeleninkoop liet zien wat het de aandelen waard vindt.",
+      "theme": "buyback"
+    },
+    {
+      "ticker": "GXO",
+      "sentiment": "positive",
+      "note_nl": "Tom heeft hier te weinig van in de portefeuille en wil meer aanhouden; GXO bouwt mee aan de logistiek voor AI-datacenters."
+    },
+    {
+      "ticker": "BABA",
+      "sentiment": "positive",
+      "note_nl": "Tom kocht bij onder $100 voor nieuwe klantrekeningen en ziet het aandeel als nog erg goedkoop; hij kiest Alibaba boven Tencent.",
+      "theme": "value"
+    },
+    {
+      "ticker": "CRK",
+      "sentiment": "positive",
+      "note_nl": "Tom kocht de afgelopen weken bij als onderdeel van de energieblootstelling.",
+      "theme": "energy"
+    },
+    {
+      "ticker": "VFC",
+      "sentiment": "positive",
+      "note_nl": "Tom kocht de afgelopen weken bij."
+    },
+    {
+      "ticker": "PZZA",
+      "sentiment": "positive",
+      "note_nl": "Tom kocht bij na de koersdaling na de cijfers, maar niet overdreven veel."
+    },
+    {
+      "ticker": "NOV",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet National Oilwell Varco als de kwalitatief betere manier om in oliediensten te beleggen.",
+      "theme": "energy"
+    },
+    {
+      "ticker": "PNR",
+      "sentiment": "neutral",
+      "note_nl": "Op de watchlist; Tom wacht op een daling richting $50 voordat hij een positie overweegt."
+    },
+    {
+      "ticker": "CPRT",
+      "sentiment": "neutral",
+      "note_nl": "Verdient verder onderzoek, zonder dat Tom al kapitaal inzet."
+    },
+    {
+      "ticker": "ESL",
+      "sentiment": "neutral",
+      "note_nl": "Goed bedrijf tegen een matige prijs; het past nu niet in de portefeuille maar verdient onderzoek."
+    },
+    {
+      "ticker": "ERII",
+      "sentiment": "neutral",
+      "note_nl": "Verdient verder onderzoek, zonder dat Tom al kapitaal inzet."
+    },
+    {
+      "ticker": "VERX",
+      "sentiment": "neutral",
+      "note_nl": "Verdient verder onderzoek, zonder dat Tom al kapitaal inzet."
+    },
+    {
+      "ticker": "INTC",
+      "sentiment": "negative",
+      "note_nl": "Intel geeft voor ongeveer $20 miljard nieuwe aandelen uit, wat bestaande aandeelhouders verwatert; Tom verwacht een lagere koers en zou ook dan waarschijnlijk niet kopen.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "AMD",
+      "sentiment": "negative",
+      "note_nl": "Hoort bij de halfgeleiders met een patroon van lagere toppen tijdens de bounce.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "AMAT",
+      "sentiment": "negative",
+      "note_nl": "Hoort bij de halfgeleiders met een patroon van lagere toppen tijdens de bounce.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "AMKR",
+      "sentiment": "negative",
+      "note_nl": "Hoort bij de halfgeleiders met een patroon van lagere toppen tijdens de bounce.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "ASML.AS",
+      "sentiment": "negative",
+      "note_nl": "Hoort bij de halfgeleiders met een patroon van lagere toppen tijdens de bounce.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "LRCX",
+      "sentiment": "negative",
+      "note_nl": "Hoort bij de halfgeleiders met een patroon van lagere toppen tijdens de bounce.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "MU",
+      "sentiment": "negative",
+      "note_nl": "Hoort bij de halfgeleiders en geheugenaandelen met een patroon van lagere toppen.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "WDC",
+      "sentiment": "negative",
+      "note_nl": "Hoort bij de AI-hardware met een patroon van lagere toppen tijdens de bounce.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "TSM",
+      "sentiment": "negative",
+      "note_nl": "Hoort bij de halfgeleiders met een patroon van lagere toppen tijdens de bounce.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "NVDA",
+      "sentiment": "negative",
+      "note_nl": "Tom vergelijkt het financieringsplatform van ongeveer $500 miljard met hypotheekfinanciering uit 2007-08, met GPU's als afschrijvende onderpand.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "SIGA",
+      "sentiment": "negative",
+      "note_nl": "Tom noemt dit gokken: een binaire weddenschap op goedkeuring zonder omzetgroei en met negatieve vrije kasstroom."
+    },
+    {
+      "ticker": "NNBR",
+      "sentiment": "negative",
+      "note_nl": "De omzet daalt al tien jaar zonder tekenen van stabilisatie."
+    },
+    {
+      "ticker": "BCC",
+      "sentiment": "neutral",
+      "note_nl": "Tom laat het liggen: het aandeel was al een tienvoudiger en wordt gekocht tijdens de daling."
+    }
+  ],
+  "sectors": [
+    {
+      "sector": "semiconductors",
+      "sentiment": "negative",
+      "horizon": "fall 2026",
+      "note_nl": "Tom ziet de augustusbounce als short covering en verwacht een patroon van lagere toppen tot in het najaar."
+    },
+    {
+      "sector": "technology",
+      "sentiment": "negative",
+      "horizon": "18-24 months",
+      "note_nl": "Tom verwacht dat het rendement op AI-investeringen pas over circa 18 tot 24 maanden komt; productiviteitsgroei is nog niet zichtbaar."
+    },
+    {
+      "sector": "software",
+      "sentiment": "neutral",
+      "note_nl": "Aantrekkelijke kasstroommultiples, maar Tom weet niet of AI de sector binnen vijf jaar volledig verdringt, dus blijft het te moeilijk."
+    },
+    {
+      "sector": "consumer staples",
+      "sentiment": "positive",
+      "note_nl": "Defensieve kant van de barbell; het gewicht in de S&P 500 zit op een 25-jaarslaagterecord."
+    },
+    {
+      "sector": "healthcare",
+      "sentiment": "positive",
+      "note_nl": "Defensieve kant van de barbell; de sector presteert beter dan halfgeleiders."
+    },
+    {
+      "sector": "consumer discretionary",
+      "sentiment": "positive",
+      "note_nl": "Offensieve kant van de barbell; het gewicht in de S&P 500 is het laagst in meer dan 15 jaar."
+    },
+    {
+      "sector": "energy",
+      "sentiment": "positive",
+      "note_nl": "Tom heeft brede energieblootstelling en kocht Comstock Resources en National Oilwell Varco."
+    },
+    {
+      "sector": "oil & gas",
+      "sentiment": "positive",
+      "note_nl": "Tom geeft de voorkeur aan National Oilwell Varco boven meer speculatieve namen in oliediensten."
+    }
+  ]
+}
