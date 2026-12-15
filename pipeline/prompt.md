@@ -18,7 +18,8 @@ Rules:
   he said; `theme` (optional) is one word or short phrase such as `value`, `AI`, `dividend`.
   Three more optional fields give the fuller story behind that one line, for a detail screen in the app:
   - `detail_nl`: 2 to 4 sentences in Dutch with everything the sources say about this ticker: his reasoning, numbers,
-    price levels, timing, what he did with his own position. Leave it out when they say no more than `note_nl`.
+    price levels, timing, what he did with his own position. Only numbers, levels and actions the sources state; a
+    report of what he said, never advice. Leave it out when they say no more than `note_nl`.
   - `quote`: one short sentence about this ticker copied word for word from the transcript or the show notes, in
     the original language. Never translate, shorten inside, or paraphrase it; leave it out when there is no such
     sentence. Leave the `[12:34]` times out of it.
