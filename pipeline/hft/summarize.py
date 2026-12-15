@@ -112,7 +112,8 @@ def _quote_time(quote, transcript):
 def drop_unsourced(entry, notes, transcript=""):
     """A quote or timestamp is shown as Tom's own words and place in the video, so it must come from the sources:
     the model may only copy them. A quote must appear in the notes or the transcript, else it is dropped. A quote
-    found in the transcript sets the timestamp to its paragraph. Otherwise a timestamp must appear in the sources."""
+    found in the transcript sets the timestamp to its paragraph. Otherwise a timestamp must be one of the transcript's
+    paragraph times, or (without a transcript) appear in the notes."""
     quote = entry.get("quote")
     quote_time = None
     if isinstance(quote, str):
@@ -124,6 +125,11 @@ def drop_unsourced(entry, notes, transcript=""):
         entry["timestamp"] = quote_time
         return
     timestamp = entry.get("timestamp")
-    sources = f"{notes}\n{transcript}"
-    if isinstance(timestamp, str) and not re.search(rf"(?<![\d:]){re.escape(timestamp.strip())}(?![\d:])", sources):
+    if not isinstance(timestamp, str):
+        return
+    if transcript:
+        # With a transcript, only one of its paragraph times counts: a bare "2:00" in the notes may be a clock time.
+        if timestamp.strip() not in _MARKER.findall(transcript):
+            entry.pop("timestamp")
+    elif not re.search(rf"(?<![\d:]){re.escape(timestamp.strip())}(?![\d:])", notes):
         entry.pop("timestamp")

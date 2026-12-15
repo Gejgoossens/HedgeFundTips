@@ -116,6 +116,13 @@ class SourcedDetailTest(unittest.TestCase):
         drop_unsourced(entry, "notes", transcript)
         self.assertEqual({"quote": "It is the cheapest stock I own", "timestamp": "0:31"}, entry)
 
+    def test_with_a_transcript_only_its_paragraph_times_count(self):
+        transcript = "[0:00] Hello there.\n[0:31] Now PayPal."
+        kept, dropped = {"timestamp": "0:31"}, {"timestamp": "12:34"}  # 12:34 is only in the notes
+        drop_unsourced(kept, self.NOTES, transcript)
+        drop_unsourced(dropped, self.NOTES, transcript)
+        self.assertEqual(({"timestamp": "0:31"}, {}), (kept, dropped))
+
     def test_too_short_quote_is_dropped(self):
         entry = {"quote": "PYPL:"}
         drop_unsourced(entry, self.NOTES)
