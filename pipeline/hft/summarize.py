@@ -89,6 +89,7 @@ _MARKER = re.compile(r"\[(\d{1,2}(?::\d{2}){1,2})\]")
 _MARKS = str.maketrans({"\u2018": "'", "\u2019": "'", "\u201c": '"', "\u201d": '"', "\u2013": "-", "\u2014": "-"})
 # A quote shorter than this ("No.") is found in almost any text, so it proves nothing.
 MIN_QUOTE_CHARS = 15
+MAX_QUOTE_CHARS = 300  # as in episode.schema.json
 
 
 def _plain(text):
@@ -118,8 +119,9 @@ def drop_unsourced(entry, notes, transcript=""):
     quote_time = None
     if isinstance(quote, str):
         plain = _plain(quote).strip(" \"'")
-        quote_time = _quote_time(plain, transcript) if transcript and len(plain) >= MIN_QUOTE_CHARS else None
-        if len(plain) < MIN_QUOTE_CHARS or (quote_time is None and plain not in _plain(_MARKER.sub(" ", notes))):
+        fits = MIN_QUOTE_CHARS <= len(plain) and len(quote) <= MAX_QUOTE_CHARS
+        quote_time = _quote_time(plain, transcript) if transcript and fits else None
+        if not fits or (quote_time is None and plain not in _plain(_MARKER.sub(" ", notes))):
             entry.pop("quote")
     if quote_time:
         entry["timestamp"] = quote_time

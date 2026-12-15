@@ -123,6 +123,12 @@ class SourcedDetailTest(unittest.TestCase):
         drop_unsourced(made_up, self.NOTES, transcript)
         self.assertEqual(({}, {}), (no_quote, made_up))
 
+    def test_too_long_quote_is_dropped_not_the_episode(self):
+        long_quote = "PayPal is cheap. " * 20
+        entry = {"quote": long_quote.strip()}
+        drop_unsourced(entry, long_quote, f"[0:31] {long_quote}")
+        self.assertEqual({}, entry)
+
     def test_too_short_quote_is_dropped(self):
         entry = {"quote": "PYPL:"}
         drop_unsourced(entry, self.NOTES)
