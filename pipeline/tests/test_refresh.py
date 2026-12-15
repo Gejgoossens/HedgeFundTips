@@ -69,6 +69,12 @@ class RefreshTest(unittest.TestCase):
         self.assertNotIn("refresh_attempts", self.store.load_index())
         self.assertEqual([], self.store.validate_all())
 
+    def test_a_summary_without_detail_is_a_failed_try(self):
+        refreshed, failed = self.run_refresh(limit=1, run=lambda prompt: json.dumps(valid_episode(102)))
+        self.assertEqual(([], [102]), (refreshed, list(failed)))
+        self.assertEqual({"102": 1}, self.store.load_index()["refresh_attempts"])
+        self.assertEqual([102, 101], [i.episode for i in pending_items(self.store, self.store.load_index())])
+
     def test_progress_is_saved_after_each_episode(self):
         def claude_then_killed(prompt):
             if "episode: 101" in prompt:

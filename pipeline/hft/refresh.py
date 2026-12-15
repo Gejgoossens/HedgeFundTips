@@ -6,8 +6,8 @@ Usage: python -m hft.refresh [--limit N] <data-dir>   (redo the next batch, newe
 An episode needs a refresh when it has tickers and none of them has a detail field. Claude summarises it again, but
 only the new fields are taken over (detail_nl, quote, timestamp per ticker, matched by symbol, and video_url): the
 published summary, notes, sentiments and ticker list stay exactly as they were, so Tom's view history never changes.
-index["detail_refreshed"] records an episode once one refresh succeeded, even when that gave no detail (thin notes
-and no transcript): it is not tried again. A failure is retried on later runs; after
+index["detail_refreshed"] records an episode once a refresh added detail. A failure, or a summary that added no
+detail (thin notes and a blocked transcript), is retried on later runs. A failure is retried on later runs; after
 MAX_ATTEMPTS failed runs (counted in index["refresh_attempts"]) it is recorded as done anyway, so it can't cost a
 Claude call every run forever.
 """
@@ -73,6 +73,9 @@ def refresh_one(store, index, item, get, run, captions, log):
     errors = episode_errors(merged, item.episode)
     if errors:
         raise SummaryError("; ".join(errors))
+    if needs_refresh(merged):
+        # Counts as a failed try: a later run may get the transcript (often blocked, ADR 0009) and so more detail.
+        raise SummaryError("the new summary added no detail")
     if merged != published:
         store.publish(index, merged, published["date"])
         store.save_index(index)  # right away, so a killed run never leaves a file that doesn't match its sha
