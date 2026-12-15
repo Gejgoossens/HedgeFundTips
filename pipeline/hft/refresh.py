@@ -7,9 +7,9 @@ An episode needs a refresh when it has tickers and none of them has a detail fie
 only the new fields are taken over (detail_nl, quote, timestamp per ticker, matched by symbol, and video_url): the
 published summary, notes, sentiments and ticker list stay exactly as they were, so Tom's view history never changes.
 index["detail_refreshed"] records an episode once a refresh added detail. A failure, or a summary that added no
-detail (thin notes and a blocked transcript), is retried on later runs. A failure is retried on later runs; after
-MAX_ATTEMPTS failed runs (counted in index["refresh_attempts"]) it is recorded as done anyway, so it can't cost a
-Claude call every run forever.
+detail (thin notes and a blocked transcript), is retried on later runs; after MAX_ATTEMPTS such runs (counted in
+index["refresh_attempts"]) it is recorded as done anyway, so it can't cost a Claude call every run forever.
+Exit code 1 only for real failures (and validation problems); "no detail" is expected and keeps the run green.
 """
 import json
 import subprocess
