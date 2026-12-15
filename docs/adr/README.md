@@ -12,3 +12,4 @@ One file per decision: `NNNN-short-title.md` with Context, Decision, Consequence
 | [0006](0006-no-api-keys-ask-in-claude.md) | No API keys in the app; "Ask in Claude" is a share intent |
 | [0007](0007-local-notifications-workmanager.md) | Local notifications from one WorkManager job, no push server |
 | [0008](0008-obtainium-distribution.md) | Distribution through GitHub releases and Obtainium |
+| [0009](0009-youtube-transcript-source.md) | YouTube transcript as a best-effort second source for per-stock detail |

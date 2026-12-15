@@ -1,20 +1,27 @@
-"""Refresh (#38): summarise published episodes again, so mentions made before the detail fields existed get them.
+"""Refresh (#38): add per-ticker detail to episodes published before the detail fields existed.
 
 Usage: python -m hft.refresh [--limit N] <data-dir>   (redo the next batch, newest first)
        python -m hft.refresh --pending <data-dir>     (print how many are left; no network)
 
-An episode needs a refresh when it has tickers and none of them has a detail field. Each episode is tried once:
-index["detail_refreshed"] records it whatever the outcome, so an episode that keeps failing (or whose notes have no
-more to say) never costs a Claude call every run. When a refresh fails, the published file stays as it was.
+An episode needs a refresh when it has tickers and none of them has a detail field. Claude summarises it again, but
+only the new fields are taken over (detail_nl, quote, timestamp per ticker, matched by symbol, and video_url): the
+published summary, notes, sentiments and ticker list stay exactly as they were, so Tom's view history never changes.
+index["detail_refreshed"] records an episode once it is done. A failure is retried on later runs; after
+MAX_ATTEMPTS failed runs (counted in index["refresh_attempts"]) it is recorded as done anyway, so it can't cost a
+Claude call every run forever.
 """
 import json
+import subprocess
 import sys
 
 from .feed import FeedItem
-from .run import http_get, process
-from .store import DataDir
+from .run import FETCH_ERRORS, MIN_NOTES_CHARS, http_get, notes_for
+from .store import DataDir, episode_errors
+from .summarize import SummaryError, claude_cli, summarize
+from .transcript import transcript_for, youtube_snippets
 
 DEFAULT_LIMIT = 5
+MAX_ATTEMPTS = 3
 DETAIL_FIELDS = ("detail_nl", "quote", "timestamp")
 
 
@@ -36,23 +43,70 @@ def pending_items(store, index):
     return items
 
 
-def refresh(data_dir, limit=DEFAULT_LIMIT, get=http_get, process_items=process, log=print):
-    """Redoes the next `limit` episodes through the daily pipeline. Returns (published, failed)."""
+def merge_detail(published, fresh):
+    """A copy of [published] with only the new fields from [fresh]: per ticker (same symbol) the detail fields, and
+    the episode's video_url. Everything else stays as published."""
+    merged = json.loads(json.dumps(published))
+    by_symbol = {}
+    for ticker in fresh.get("tickers") or []:
+        if isinstance(ticker, dict) and isinstance(ticker.get("ticker"), str):
+            by_symbol.setdefault(ticker["ticker"].upper(), ticker)
+    for ticker in merged["tickers"]:
+        source = by_symbol.get(ticker["ticker"].upper(), {})
+        for field in DETAIL_FIELDS:
+            if isinstance(source.get(field), str) and source[field].strip():
+                ticker[field] = source[field]
+    if isinstance(fresh.get("video_url"), str):
+        merged["video_url"] = fresh["video_url"]
+    return merged
+
+
+def refresh_one(store, index, item, get, run, captions, log):
+    """Adds detail to one published episode. Raises on any failure; the published file is then untouched."""
+    published = json.loads(store.episode_path(item.episode).read_text(encoding="utf-8"))
+    notes, _is_post, vid = notes_for(item, get)
+    if len(notes) < MIN_NOTES_CHARS:
+        raise SummaryError(f"no usable show notes ({len(notes)} characters)")
+    transcript = transcript_for(vid, fetch=captions, log=log)
+    merged = merge_detail(published, summarize(item, notes, run=run, transcript=transcript, vid=vid))
+    errors = episode_errors(merged, item.episode)
+    if errors:
+        raise SummaryError("; ".join(errors))
+    if merged != published:
+        store.publish(index, merged, published["date"])
+        store.save_index(index)  # right away, so a killed run never leaves a file that doesn't match its sha
+
+
+def refresh(data_dir, limit=DEFAULT_LIMIT, get=http_get, run=claude_cli, captions=youtube_snippets, log=print):
+    """Redoes the next `limit` episodes. Returns (done, {number: reason} for failures)."""
     store = DataDir(data_dir)
-    items = pending_items(store, store.load_index())[:limit]
-    if not items:
-        return [], {}
-    published, failed = process_items(items, data_dir, get=get, select=lambda new, _index, _limit: new, log=log)
-    index = store.load_index()  # process() saved its own changes
-    numbers = {i.episode for i in items}
-    index["detail_refreshed"] = sorted(set(index.get("detail_refreshed", [])) | numbers)
-    # These episodes are published: a page that now looks empty must not mark them as never-to-be-done.
-    if index.get("skipped"):
-        index["skipped"] = [n for n in index["skipped"] if n not in numbers]
-        if not index["skipped"]:
-            del index["skipped"]
-    store.save_index(index)
-    return published, failed
+    index = store.load_index()
+    items = pending_items(store, index)[:limit]
+    attempts = {int(k): v for k, v in index.get("refresh_attempts", {}).items()}
+    done, failed = [], {}
+    for item in items:
+        log(f"episode {item.episode}: adding detail")
+        try:
+            refresh_one(store, index, item, get, run, captions, log)
+        except (SummaryError, ValueError, subprocess.SubprocessError, *FETCH_ERRORS) as e:
+            failed[item.episode] = str(e)
+            attempts[item.episode] = attempts.get(item.episode, 0) + 1
+            given_up = attempts[item.episode] >= MAX_ATTEMPTS
+            log(f"  failed ({e}); {'giving up, kept as it was' if given_up else 'retried next run'}")
+            if not given_up:
+                continue
+        else:
+            log("  done")
+        attempts.pop(item.episode, None)
+        done.append(item.episode)
+    if items:
+        index["detail_refreshed"] = sorted(set(index.get("detail_refreshed", [])) | set(done))
+        if attempts:
+            index["refresh_attempts"] = {str(k): v for k, v in sorted(attempts.items())}
+        else:
+            index.pop("refresh_attempts", None)
+        store.save_index(index)
+    return [n for n in done if n not in failed], failed
 
 
 def _options(argv):
@@ -81,11 +135,11 @@ def main(argv):
     if pending:
         print(len(pending_items(store, store.load_index())))
         return 0
-    published, failed = refresh(rest[0], limit)
+    refreshed, failed = refresh(rest[0], limit)
     problems = store.validate_all()
     for p in problems:
         print(f"validation: {p}")
-    print(f"refreshed: {published or 'none'}; failed (kept as they were): {sorted(failed) or 'none'}")
+    print(f"refreshed: {refreshed or 'none'}; failed (kept as they were): {sorted(failed) or 'none'}")
     return 1 if problems else 0
 
 

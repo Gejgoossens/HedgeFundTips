@@ -110,6 +110,17 @@ class SourcedDetailTest(unittest.TestCase):
         drop_unsourced(entry, self.NOTES)
         self.assertEqual({"detail_nl": "Blijft."}, entry)
 
+    def test_quote_from_the_transcript_sets_the_time_of_its_paragraph(self):
+        transcript = "[0:00] Hello there.\n[0:31] Now PayPal. It is the cheapest\n[1:02] stock I own, by far."
+        entry = {"quote": "It is the cheapest stock I own", "timestamp": "0:00"}
+        drop_unsourced(entry, "notes", transcript)
+        self.assertEqual({"quote": "It is the cheapest stock I own", "timestamp": "0:31"}, entry)
+
+    def test_too_short_quote_is_dropped(self):
+        entry = {"quote": "PYPL:"}
+        drop_unsourced(entry, self.NOTES)
+        self.assertEqual({}, entry)
+
     def test_part_of_a_longer_time_is_not_a_timestamp(self):
         entry = {"timestamp": "2:03"}
         drop_unsourced(entry, self.NOTES)

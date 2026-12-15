@@ -81,25 +81,49 @@ def summarize(item, notes, run=claude_cli, transcript="", vid=None):
                 if entry.get(field) in ("", None):
                     entry.pop(field, None)
     for entry in [e for e in data.get("tickers") or [] if isinstance(e, dict)]:
-        drop_unsourced(entry, f"{notes}\n{transcript}")
+        drop_unsourced(entry, notes, transcript)
     return data
 
 
+_MARKER = re.compile(r"\[(\d{1,2}(?::\d{2}){1,2})\]")
+_MARKS = str.maketrans({"\u2018": "'", "\u2019": "'", "\u201c": '"', "\u201d": '"', "\u2013": "-", "\u2014": "-"})
+# A quote shorter than this ("No.") is found in almost any text, so it proves nothing.
+MIN_QUOTE_CHARS = 15
+
+
 def _plain(text):
-    """Lower case, one kind of quote mark and dash, single spaces, no [m:ss] transcript times: how a copied sentence
-    is compared to its sources."""
-    text = re.sub(r"\[\d{1,2}(?::\d{2}){1,2}\]", " ", text).lower().translate(str.maketrans({"\u2018": "'", "\u2019": "'", "\u201c": '"', "\u201d": '"',
-                                                  "\u2013": "-", "\u2014": "-"}))
-    return " ".join(text.split())
+    """Lower case, one kind of quote mark and dash, single spaces: how a copied sentence is compared to its sources."""
+    return " ".join(text.lower().translate(_MARKS).split())
 
 
-def drop_unsourced(entry, notes):
-    """A quote or timestamp is shown as Tom's own words and place in the video, so it must be in the sources (show
-    notes and transcript): the model may only copy them. Anything it made up or reworded is dropped."""
-    plain_notes = _plain(notes)
+def _quote_time(quote, transcript):
+    """The [m:ss] of the transcript paragraph where [quote] starts, or None when the transcript doesn't have it."""
+    parts = _MARKER.split(transcript)  # ["", "0:00", text, "0:31", text, ...]
+    starts, joined = [], ""
+    for i in range(1, len(parts) - 1, 2):
+        starts.append((len(joined), parts[i]))
+        joined += _plain(parts[i + 1]) + " "
+    at = joined.find(quote)
+    if at < 0:
+        return None
+    return [time for offset, time in starts if offset <= at][-1]
+
+
+def drop_unsourced(entry, notes, transcript=""):
+    """A quote or timestamp is shown as Tom's own words and place in the video, so it must come from the sources:
+    the model may only copy them. A quote must appear in the notes or the transcript, else it is dropped. A quote
+    found in the transcript sets the timestamp to its paragraph. Otherwise a timestamp must appear in the sources."""
     quote = entry.get("quote")
-    if isinstance(quote, str) and _plain(quote).strip(" \"'") not in plain_notes:
-        entry.pop("quote")
+    quote_time = None
+    if isinstance(quote, str):
+        plain = _plain(quote).strip(" \"'")
+        quote_time = _quote_time(plain, transcript) if transcript and len(plain) >= MIN_QUOTE_CHARS else None
+        if len(plain) < MIN_QUOTE_CHARS or (quote_time is None and plain not in _plain(_MARKER.sub(" ", notes))):
+            entry.pop("quote")
+    if quote_time:
+        entry["timestamp"] = quote_time
+        return
     timestamp = entry.get("timestamp")
-    if isinstance(timestamp, str) and not re.search(rf"(?<![\d:]){re.escape(timestamp.strip())}(?![\d:])", notes):
+    sources = f"{notes}\n{transcript}"
+    if isinstance(timestamp, str) and not re.search(rf"(?<![\d:]){re.escape(timestamp.strip())}(?![\d:])", sources):
         entry.pop("timestamp")
