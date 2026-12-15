@@ -96,7 +96,10 @@ class RoomEpisodeRepositoryTest {
     fun mentionDetailIsStoredAndBlankOrMissingDetailIsNull() = runTest {
         serveDefault()
         repository.sync()
-        val tickers = requireNotNull(repository.observeEpisode(101).first()).tickers
+        val episode = requireNotNull(repository.observeEpisode(101).first())
+        assertEquals("https://www.youtube.com/watch?v=AAAAAAAAAAA", episode.videoUrl)
+        assertEquals(null, repository.observeEpisode(102).first()?.videoUrl)
+        val tickers = episode.tickers
         assertEquals("Tom houdt het als waarde-idee.", tickers[0].detailNl)
         assertEquals("Still likes it.", tickers[0].quote)
         assertEquals("12:34", tickers[0].timestamp)

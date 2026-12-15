@@ -48,6 +48,19 @@ class MentionStateTest {
     }
 
     @Test
+    fun videoLinkStartsAtTheTimestamp() {
+        val url = "https://www.youtube.com/watch?v=AAAAAAAAAAA"
+        assertEquals("$url&t=754s", videoLink(url, "12:34"))
+        assertEquals("$url&t=3723s", videoLink(url, "1:02:03"))
+        assertEquals(url, videoLink(url, null))
+        assertEquals(url, videoLink(url, "around noon"))
+        assertNull(videoLink(null, "12:34"))
+        assertNull(videoLink("https://evil.example/watch?v=x", "12:34"))
+        val episode = withDetail.copy(videoUrl = url)
+        assertEquals("$url&t=754s", mentionDetail(5, "AAA", listOf(episode), positions)?.videoLink)
+    }
+
+    @Test
     fun missingEpisodeOrTickerIsNotFound() {
         assertNull(mentionDetail(6, "AAA", listOf(withDetail), positions))
         assertNull(mentionDetail(5, "ZZZ", listOf(withDetail), positions))

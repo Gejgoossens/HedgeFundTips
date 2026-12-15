@@ -46,4 +46,6 @@ data class Episode(
     val summaryNl: List<String>,
     val tickers: List<TickerMention>,
     val sectors: List<SectorSignal>,
+    /** The episode on YouTube (#40), when the pipeline found it. */
+    val videoUrl: String? = null,
 )

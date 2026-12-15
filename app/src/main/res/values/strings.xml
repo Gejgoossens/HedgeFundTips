@@ -112,5 +112,7 @@
   <string name="mention_timestamp">Around %1$s in the video</string>
   <string name="mention_no_detail">No more detail for this mention yet.</string>
   <string name="mention_open_episode">Whole episode</string>
+  <string name="mention_watch_from">Watch from %1$s</string>
+  <string name="mention_watch">Watch on YouTube</string>
   <string name="mention_not_found">This mention is not available.</string>
 </resources>

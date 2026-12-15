@@ -27,6 +27,7 @@ internal fun EpisodeDto.toRows(sha: String): EpisodeRows {
             titleNl = titleNl,
             summaryNlJson = EpisodeJson.encodeToString(summarySerializer, summaryNl),
             sha = sha,
+            videoUrl = videoUrl?.takeIf { it.startsWith("https://www.youtube.com/") },
         ),
         tickers = tickers.mapIndexed { i, t ->
             EpisodeTickerEntity(
@@ -74,4 +75,5 @@ internal fun EpisodeWithDetails.toDomain() = Episode(
     sectors = sectors.sortedBy { it.position }.map {
         SectorSignal(it.sector, Sentiment.parse(it.sentiment), it.noteNl, it.horizon)
     },
+    videoUrl = episode.videoUrl,
 )

@@ -4,6 +4,8 @@ package app.hedgefundtips.ui.episodes
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.WindowInsets
@@ -81,6 +83,7 @@ fun MentionScreen(state: MentionState, actions: MentionActions, modifier: Modifi
     }
 }
 
+@OptIn(ExperimentalLayoutApi::class)
 private fun LazyListScope.mention(detail: MentionDetail, actions: MentionActions) {
     item { MentionHeader(detail) }
     item { ViewBlock(detail) }
@@ -103,12 +106,22 @@ private fun LazyListScope.mention(detail: MentionDetail, actions: MentionActions
         }
     }
     item {
-        Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+        FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             TextButton(
                 onClick = { actions.onOpenEpisode(detail.episodeNumber) },
                 modifier = Modifier.defaultMinSize(minHeight = 48.dp),
             ) {
                 Text(stringResource(R.string.mention_open_episode) + " →", color = HftColors.Ink)
+            }
+            detail.videoLink?.let { link ->
+                TextButton(
+                    onClick = { actions.onOpenLink(link) },
+                    modifier = Modifier.defaultMinSize(minHeight = 48.dp),
+                ) {
+                    val label = detail.timestamp?.let { stringResource(R.string.mention_watch_from, it) }
+                        ?: stringResource(R.string.mention_watch)
+                    Text("$label ↗", color = HftColors.Ink)
+                }
             }
             if (detail.url.isNotBlank()) {
                 TextButton(
@@ -187,6 +200,7 @@ private val previewDetail = MentionDetail(
     detail = "Tom ziet de marges onder druk staan en verwacht pas in 2027 herstel. Hij noemde een steun rond $40.",
     quote = "Margins are the story here.",
     timestamp = "12:34",
+    videoLink = "https://www.youtube.com/watch?v=AAAAAAAAAAA&t=754s",
 )
 
 @Preview(showBackground = true, widthDp = 390, heightDp = 1000)

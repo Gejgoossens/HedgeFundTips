@@ -26,6 +26,8 @@ data class MentionDetail(
     val detail: String?,
     val quote: String?,
     val timestamp: String?,
+    /** The YouTube link, at [timestamp] when there is one; null when the episode has no video. */
+    val videoLink: String? = null,
 ) {
     val hasMore: Boolean get() = detail != null || quote != null || timestamp != null
 }
@@ -57,5 +59,20 @@ fun mentionDetail(number: Int, ticker: String, episodes: List<Episode>, position
         detail = said.mention.detailNl,
         quote = said.mention.quote,
         timestamp = said.mention.timestamp,
+        videoLink = videoLink(episode.videoUrl, said.mention.timestamp),
     )
 }
+
+/** [videoUrl] at [timestamp] ("12:34" or "1:02:03"), e.g. `...watch?v=abc&t=754s`. Only YouTube links. */
+fun videoLink(videoUrl: String?, timestamp: String?): String? {
+    if (videoUrl == null || !videoUrl.startsWith("https://www.youtube.com/watch?v=")) return null
+    val parts = timestamp?.split(':')?.map { it.toIntOrNull() }
+    val seconds = parts?.takeIf { it.size in CLOCK_PARTS && it.all { n -> n != null } }
+        ?.fold(0) { total, n -> total * SECONDS_PER_MINUTE + requireNotNull(n) }
+    return if (seconds == null) videoUrl else "$videoUrl&t=${seconds}s"
+}
+
+private const val SECONDS_PER_MINUTE = 60
+
+/** m:ss or h:mm:ss. */
+private val CLOCK_PARTS = 2..3

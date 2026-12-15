@@ -2,7 +2,7 @@
   "formatVersion": 1,
   "database": {
     "version": 5,
-    "identityHash": "31b8b12f2b6996591dd0ca582714eac5",
+    "identityHash": "23be81a2df1e8004de021997a925ac53",
     "entities": [
       {
         "tableName": "positions",
@@ -79,7 +79,7 @@
       },
       {
         "tableName": "episodes",
-        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`number` INTEGER NOT NULL, `date` TEXT NOT NULL, `url` TEXT NOT NULL, `titleNl` TEXT NOT NULL, `summaryNlJson` TEXT NOT NULL, `sha` TEXT NOT NULL, PRIMARY KEY(`number`))",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`number` INTEGER NOT NULL, `date` TEXT NOT NULL, `url` TEXT NOT NULL, `titleNl` TEXT NOT NULL, `summaryNlJson` TEXT NOT NULL, `sha` TEXT NOT NULL, `videoUrl` TEXT, PRIMARY KEY(`number`))",
         "fields": [
           {
             "fieldPath": "number",
@@ -116,6 +116,12 @@
             "columnName": "sha",
             "affinity": "TEXT",
             "notNull": true
+          },
+          {
+            "fieldPath": "videoUrl",
+            "columnName": "videoUrl",
+            "affinity": "TEXT",
+            "notNull": false
           }
         ],
         "primaryKey": {
@@ -475,7 +481,7 @@
     "views": [],
     "setupQueries": [
       "CREATE TABLE IF NOT EXISTS room_master_table (id INTEGER PRIMARY KEY,identity_hash TEXT)",
-      "INSERT OR REPLACE INTO room_master_table (id,identity_hash) VALUES(42, '31b8b12f2b6996591dd0ca582714eac5')"
+      "INSERT OR REPLACE INTO room_master_table (id,identity_hash) VALUES(42, '23be81a2df1e8004de021997a925ac53')"
     ]
   }
 }

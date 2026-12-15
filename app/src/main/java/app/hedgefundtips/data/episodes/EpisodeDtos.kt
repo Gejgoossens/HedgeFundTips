@@ -33,6 +33,7 @@ internal data class EpisodeDto(
     @SerialName("summary_nl") val summaryNl: List<String> = emptyList(),
     val tickers: List<TickerDto> = emptyList(),
     val sectors: List<SectorDto> = emptyList(),
+    @SerialName("video_url") val videoUrl: String? = null,
 )
 
 /** `sentiment` is read as text so an unknown value never fails the whole episode. */

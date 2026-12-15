@@ -111,5 +111,7 @@
   <string name="mention_timestamp">Rond %1$s in de video</string>
   <string name="mention_no_detail">Nog geen extra detail voor deze vermelding.</string>
   <string name="mention_open_episode">Hele aflevering</string>
+  <string name="mention_watch_from">Kijk vanaf %1$s</string>
+  <string name="mention_watch">Bekijk op YouTube</string>
   <string name="mention_not_found">Deze vermelding is niet beschikbaar.</string>
 </resources>

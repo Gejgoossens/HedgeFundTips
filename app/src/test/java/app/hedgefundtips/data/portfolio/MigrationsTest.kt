@@ -85,9 +85,9 @@ class MigrationsTest {
     }
 
     @Test
-    fun migration4To5AddsTheMentionDetailColumns() {
+    fun migration4To5AddsTheMentionDetailAndVideoColumns() {
         val expected = expectedAddedColumns(4, 5)
-        assertEquals(3, expected.size)
+        assertEquals(4, expected.size)
         assertEquals(expected, recordedStatements(Migrations.MIGRATION_4_5))
         assertEquals(emptyList<String>(), expectedStatements(4, 5))
     }

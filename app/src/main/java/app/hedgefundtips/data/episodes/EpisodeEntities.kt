@@ -17,6 +17,8 @@ data class EpisodeEntity(
     val summaryNlJson: String,
     /** Content hash from index.json; a different hash means the file changed. */
     val sha: String,
+    /** The episode on YouTube (#40), added in database version 5. */
+    val videoUrl: String? = null,
 )
 
 @Entity(tableName = "episode_tickers", indices = [Index("episodeNumber"), Index("ticker")])
