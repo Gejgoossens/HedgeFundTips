@@ -26,6 +26,11 @@ MAX_ATTEMPTS = 3
 DETAIL_FIELDS = ("detail_nl", "quote", "timestamp")
 
 
+class NoDetail(SummaryError):
+    """The new summary added nothing. Retried like a failure, but expected (thin notes, blocked transcript), so it
+    doesn't turn the workflow red."""
+
+
 def needs_refresh(data):
     tickers = [t for t in data.get("tickers", []) if isinstance(t, dict)]
     return bool(tickers) and not any(field in t for t in tickers for field in DETAIL_FIELDS)
@@ -75,25 +80,28 @@ def refresh_one(store, index, item, get, run, captions, log):
         raise SummaryError("; ".join(errors))
     if needs_refresh(merged):
         # Counts as a failed try: a later run may get the transcript (often blocked, ADR 0009) and so more detail.
-        raise SummaryError("the new summary added no detail")
+        raise NoDetail("the new summary added no detail")
     if merged != published:
         store.publish(index, merged, published["date"])
         store.save_index(index)  # right away, so a killed run never leaves a file that doesn't match its sha
 
 
 def refresh(data_dir, limit=DEFAULT_LIMIT, get=http_get, run=claude_cli, captions=youtube_snippets, log=print):
-    """Redoes the next `limit` episodes. Returns (done, {number: reason} for failures)."""
+    """Redoes the next `limit` episodes. Returns (refreshed, {number: reason} for every try that didn't add detail,
+    the numbers among those that really failed rather than just got no detail)."""
     store = DataDir(data_dir)
     index = store.load_index()
     items = pending_items(store, index)[:limit]
     attempts = {int(k): v for k, v in index.get("refresh_attempts", {}).items()}
-    done, failed = [], {}
+    done, failed, errors = [], {}, set()
     for item in items:
         log(f"episode {item.episode}: adding detail")
         try:
             refresh_one(store, index, item, get, run, captions, log)
         except (SummaryError, ValueError, subprocess.SubprocessError, *FETCH_ERRORS) as e:
             failed[item.episode] = str(e)
+            if not isinstance(e, NoDetail):
+                errors.add(item.episode)
             attempts[item.episode] = attempts.get(item.episode, 0) + 1
             given_up = attempts[item.episode] >= MAX_ATTEMPTS
             log(f"  failed ({e}); {'giving up, kept as it was' if given_up else 'retried next run'}")
@@ -106,7 +114,7 @@ def refresh(data_dir, limit=DEFAULT_LIMIT, get=http_get, run=claude_cli, caption
         done.append(item.episode)
         # After every episode, so a step killed by its timeout keeps what this run learnt.
         _save_progress(store, index, done, attempts)
-    return [n for n in done if n not in failed], failed
+    return [n for n in done if n not in failed], failed, errors
 
 
 def _save_progress(store, index, done, attempts):
@@ -144,12 +152,12 @@ def main(argv):
     if pending:
         print(len(pending_items(store, store.load_index())))
         return 0
-    refreshed, failed = refresh(rest[0], limit)
+    refreshed, failed, errors = refresh(rest[0], limit)
     problems = store.validate_all()
     for p in problems:
         print(f"validation: {p}")
     print(f"refreshed: {refreshed or 'none'}; failed (kept as they were): {sorted(failed) or 'none'}")
-    return 1 if problems else 0
+    return 1 if errors or problems else 0
 
 
 if __name__ == "__main__":

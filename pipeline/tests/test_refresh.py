@@ -45,7 +45,7 @@ class RefreshTest(unittest.TestCase):
 
     def test_only_the_detail_fields_are_taken_over(self):
         before = json.loads(self.store.episode_path(102).read_text())
-        self.assertEqual(([102], {}), self.run_refresh(limit=1))
+        self.assertEqual(([102], {}, set()), self.run_refresh(limit=1))
         after = json.loads(self.store.episode_path(102).read_text())
         self.assertEqual("Tom houdt het als waarde-idee.", after["tickers"][0].pop("detail_nl"))
         self.assertEqual("still likes it as a value idea", after["tickers"][0].pop("quote"))
@@ -61,7 +61,8 @@ class RefreshTest(unittest.TestCase):
     def test_failure_keeps_the_file_and_is_retried_until_given_up(self):
         before = self.store.episode_path(101).read_bytes()
         for run in range(MAX_ATTEMPTS):
-            refreshed, failed = self.run_refresh(run=lambda prompt: "no json")
+            refreshed, failed, errors = self.run_refresh(run=lambda prompt: "no json")
+            self.assertEqual({101, 102}, errors)
             self.assertEqual(([], [101, 102]), (refreshed, sorted(failed)))
             pending = [i.episode for i in pending_items(self.store, self.store.load_index())]
             self.assertEqual([] if run == MAX_ATTEMPTS - 1 else [102, 101], pending)
@@ -70,8 +71,8 @@ class RefreshTest(unittest.TestCase):
         self.assertEqual([], self.store.validate_all())
 
     def test_a_summary_without_detail_is_a_failed_try(self):
-        refreshed, failed = self.run_refresh(limit=1, run=lambda prompt: json.dumps(valid_episode(102)))
-        self.assertEqual(([], [102]), (refreshed, list(failed)))
+        refreshed, failed, errors = self.run_refresh(limit=1, run=lambda prompt: json.dumps(valid_episode(102)))
+        self.assertEqual(([], [102], set()), (refreshed, list(failed), errors))  # retried, but not an error
         self.assertEqual({"102": 1}, self.store.load_index()["refresh_attempts"])
         self.assertEqual([102, 101], [i.episode for i in pending_items(self.store, self.store.load_index())])
 
@@ -95,3 +96,16 @@ class RefreshTest(unittest.TestCase):
                          merged["tickers"][0])
         self.assertEqual("https://www.youtube.com/watch?v=AAAAAAAAAAA", merged["video_url"])
         self.assertNotIn("detail_nl", published["tickers"][0])
+
+
+class MainExitCodeTest(unittest.TestCase):
+    def test_real_failures_exit_1_but_no_detail_does_not(self):
+        from unittest import mock
+
+        from hft import refresh as module
+
+        with tempfile.TemporaryDirectory() as tmp:
+            with mock.patch.object(module, "refresh", return_value=([], {101: "x"}, {101})):
+                self.assertEqual(1, module.main([tmp]))
+            with mock.patch.object(module, "refresh", return_value=([], {101: "no detail"}, set())):
+                self.assertEqual(0, module.main([tmp]))
