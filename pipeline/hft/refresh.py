@@ -6,7 +6,8 @@ Usage: python -m hft.refresh [--limit N] <data-dir>   (redo the next batch, newe
 An episode needs a refresh when it has tickers and none of them has a detail field. Claude summarises it again, but
 only the new fields are taken over (detail_nl, quote, timestamp per ticker, matched by symbol, and video_url): the
 published summary, notes, sentiments and ticker list stay exactly as they were, so Tom's view history never changes.
-index["detail_refreshed"] records an episode once it is done. A failure is retried on later runs; after
+index["detail_refreshed"] records an episode once one refresh succeeded, even when that gave no detail (thin notes
+and no transcript): it is not tried again. A failure is retried on later runs; after
 MAX_ATTEMPTS failed runs (counted in index["refresh_attempts"]) it is recorded as done anyway, so it can't cost a
 Claude call every run forever.
 """
