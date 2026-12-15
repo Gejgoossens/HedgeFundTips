@@ -11,7 +11,7 @@ import sys
 import urllib.request
 
 from .feed import FEED_URL, parse_feed
-from .notes import extract_text, post_notes
+from .notes import extract_text, post_links, post_notes
 from .store import DataDir, episode_errors
 from .summarize import SummaryError, claude_cli, summarize
 from .transcript import transcript_for, video_id, youtube_snippets
@@ -35,7 +35,7 @@ def notes_for(item, get):
     """(show notes, is_post, video id): notes from the episode page, or the feed's own description if the page can't
     be read or has little text. is_post is True only when the page was read and has a post block: only then is
     "no notes" final. A failed fetch or a page without a post block (error or bot-check page) is retried.
-    The video id is the YouTube video on the page or in the feed text (#40), or None."""
+    The video id is the YouTube video in the post (or else the feed text) (#40), or None."""
     notes, is_post, page = "", False, ""
     try:
         if item.url:
@@ -43,7 +43,7 @@ def notes_for(item, get):
             notes, is_post = post_notes(page)
     except FETCH_ERRORS as e:
         print(f"  page for episode {item.episode} not readable ({e}); using the feed text")
-    vid = video_id(page) or video_id(item.description)
+    vid = next(filter(None, map(video_id, post_links(page))), None) or video_id(item.description)
     return (notes if len(notes) > 200 else extract_text(item.description) or notes), is_post, vid
 
 

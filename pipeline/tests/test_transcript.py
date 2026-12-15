@@ -4,6 +4,7 @@ import unittest
 from pathlib import Path
 
 from hft.feed import FeedItem
+from hft.notes import post_links
 from hft.run import process
 from hft.store import DataDir
 from hft.summarize import build_prompt
@@ -22,6 +23,15 @@ class VideoIdTest(unittest.TestCase):
             f'<iframe src="https://www.youtube-nocookie.com/embed/{VID}"></iframe>',
         ):
             self.assertEqual(VID, video_id(html), html)
+
+    def test_only_the_post_counts_and_its_embed_comes_first(self):
+        other = "https://www.youtube.com/watch?v=BBBBBBBBBBB"
+        page = (f'<html><header><a href="{other}">channel trailer</a></header>'
+                f'<div class="entry-content"><p>Notes <a href="https://youtu.be/CCCCCCCCCCC">older clip</a></p>'
+                f'<iframe src="https://www.youtube.com/embed/{VID}"></iframe></div>'
+                f'<aside><a href="{other}">related</a></aside></html>')
+        self.assertEqual(VID, next(filter(None, map(video_id, post_links(page))), None))
+        self.assertEqual([], post_links(f'<html><header><a href="{other}">x</a></header><p>no post</p></html>'))
 
     def test_none_without_a_video(self):
         self.assertIsNone(video_id(fixture("page.html")))
@@ -56,7 +66,8 @@ class ProcessWithTranscriptTest(unittest.TestCase):
         self.tmp = tempfile.TemporaryDirectory()
         self.data = Path(self.tmp.name)
         self.item = FeedItem(102, "2026-12-11", "https://example.com/e/", "T", "")
-        self.page = fixture("page.html").replace("</body>", f'<iframe src="https://www.youtube.com/embed/{VID}"></iframe></body>')
+        embed = f'<iframe src="https://www.youtube.com/embed/{VID}"></iframe>'
+        self.page = fixture("page.html").replace('<div class="entry-content">', '<div class="entry-content">' + embed)
         self.prompts = []
 
     def tearDown(self):
