@@ -69,6 +69,17 @@ class RefreshTest(unittest.TestCase):
         self.assertNotIn("refresh_attempts", self.store.load_index())
         self.assertEqual([], self.store.validate_all())
 
+    def test_progress_is_saved_after_each_episode(self):
+        def claude_then_killed(prompt):
+            if "episode: 101" in prompt:
+                raise KeyboardInterrupt  # stands in for the step being killed by its timeout
+            return self.claude_with_detail(prompt)
+
+        with self.assertRaises(KeyboardInterrupt):
+            self.run_refresh(run=claude_then_killed)
+        self.assertEqual([102], self.store.load_index()["detail_refreshed"])
+        self.assertEqual([], self.store.validate_all())
+
     def test_merge_matches_symbols_and_ignores_blank_fields(self):
         published = {"tickers": [{"ticker": "ASML.AS", "sentiment": "neutral", "note_nl": "x"}]}
         fresh = {"tickers": [{"ticker": "asml.as", "detail_nl": "Meer.", "quote": " "}],

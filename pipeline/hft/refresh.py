@@ -95,19 +95,24 @@ def refresh(data_dir, limit=DEFAULT_LIMIT, get=http_get, run=claude_cli, caption
             given_up = attempts[item.episode] >= MAX_ATTEMPTS
             log(f"  failed ({e}); {'giving up, kept as it was' if given_up else 'retried next run'}")
             if not given_up:
+                _save_progress(store, index, done, attempts)
                 continue
         else:
             log("  done")
         attempts.pop(item.episode, None)
         done.append(item.episode)
-    if items:
-        index["detail_refreshed"] = sorted(set(index.get("detail_refreshed", [])) | set(done))
-        if attempts:
-            index["refresh_attempts"] = {str(k): v for k, v in sorted(attempts.items())}
-        else:
-            index.pop("refresh_attempts", None)
-        store.save_index(index)
+        # After every episode, so a step killed by its timeout keeps what this run learnt.
+        _save_progress(store, index, done, attempts)
     return [n for n in done if n not in failed], failed
+
+
+def _save_progress(store, index, done, attempts):
+    index["detail_refreshed"] = sorted(set(index.get("detail_refreshed", [])) | set(done))
+    if attempts:
+        index["refresh_attempts"] = {str(k): v for k, v in sorted(attempts.items())}
+    else:
+        index.pop("refresh_attempts", None)
+    store.save_index(index)
 
 
 def _options(argv):
