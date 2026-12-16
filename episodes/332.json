@@ -1,0 +1,306 @@
+{
+  "episode": 332,
+  "date": "2026-02-28",
+  "url": "https://www.hedgefundtips.com/hedge-fund-tips-with-tom-hayes-videocast-episode-332/",
+  "title_nl": "Software-uitverkoop, tegenbeweging in AI-aandelen en PayPal als topidee",
+  "summary_nl": [
+    "Tom verwacht een hevige tegenbeweging in software, de Magnificent 7 en andere AI-aandelen, maar ziet die in de herfst weer uitdoven.",
+    "Hij is voorzichtig over de hyperscalers: de kapitaaluitgaven stijgen richting 92% van de operationele kasstroom en hij wil pas na een daling van 30% of meer instappen.",
+    "Tom is positief over defensieve aandelen en turnarounds buiten de AI-trade, zoals PayPal, Dentsply Sirona, Estée Lauder en Diageo.",
+    "Hij verwacht dat 2026 een jaar voor Main Street wordt, met grote belastingteruggaven, deregulering en hypotheekrentes onder de 6%.",
+    "De marktstemming is erg optimistisch, en Tom verwacht sterkte tot april of mei gevolgd door volatiliteit richting de verkiezingen."
+  ],
+  "tickers": [
+    {
+      "ticker": "PYPL",
+      "sentiment": "positive",
+      "note_nl": "Topidee van de week: Tom ziet terugkoop van aandelen en de advertentietak als drijfveren, en heeft geen overnemer nodig.",
+      "theme": "value"
+    },
+    {
+      "ticker": "XRAY",
+      "sentiment": "positive",
+      "note_nl": "Nieuwe CEO heeft ongeveer 300 miljoen aan kosten geschrapt; koers ongeveer 7 keer winst met circa 5% dividendrendement.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "EL",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet het als een defensief aandeel met nieuwe CEO, kostenbesparingen en herstel in China, en verwacht een veel hogere koers.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "AAP",
+      "sentiment": "positive",
+      "note_nl": "Tom steunt een bewezen operator die distributiecentra en winkels heeft afgebouwd en de marge ziet stijgen.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "ETSY",
+      "sentiment": "positive",
+      "note_nl": "Recordomzet, verkoop van Depop en grote aandeleninkoop; vrije kasstroomrendement circa 12%.",
+      "theme": "buyback"
+    },
+    {
+      "ticker": "DEO",
+      "sentiment": "positive",
+      "note_nl": "Koers ongeveer 50% onder het hoogtepunt met ruim 4% dividend; Tom ziet de nieuwe CEO als een reset met lage lat.",
+      "theme": "dividend"
+    },
+    {
+      "ticker": "HRL",
+      "sentiment": "positive",
+      "note_nl": "Dividendaristocraat met circa 4,7% rendement en een waardering op een decennialaag.",
+      "theme": "dividend"
+    },
+    {
+      "ticker": "CPS",
+      "sentiment": "positive",
+      "note_nl": "Herfinanciering verlaagt de rentelasten met ongeveer 13 miljoen per jaar; Tom ziet niets om zich zorgen over te maken.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "CRK",
+      "sentiment": "positive",
+      "note_nl": "Achterdeurtje naar de AI-trade via aardgas; Tom houdt aan en koopt op dit niveau niet bij.",
+      "theme": "energy"
+    },
+    {
+      "ticker": "NOV",
+      "sentiment": "positive",
+      "note_nl": "Energieaandeel dat profiteert van datacenters en mogelijk hogere olieproductie in Venezuela; Tom neemt geen winst.",
+      "theme": "energy"
+    },
+    {
+      "ticker": "BABA",
+      "sentiment": "positive",
+      "note_nl": "Tom noemt het nog steeds de goedkoopste AI-speler ter wereld.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "GXO",
+      "sentiment": "positive",
+      "note_nl": "Morgan Stanley verhoogde het koersdoel naar 75 dollar; Tom prijst de uitvoering van de CEO.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "INTC",
+      "sentiment": "positive",
+      "note_nl": "Tom verwacht een hogere koers naarmate de fabrieken opschalen en er deals met grote klanten komen.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "PZZA",
+      "sentiment": "positive",
+      "note_nl": "Sluit ongeveer 300 verliesgevende winkels, wat Tom vergelijkt met het draaiboek van Advance Auto Parts.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "GOOS",
+      "sentiment": "positive",
+      "note_nl": "Onderdeel van de smallcap-blootstelling; recordomzet en record vrije kasstroom.",
+      "theme": "small caps"
+    },
+    {
+      "ticker": "VFC",
+      "sentiment": "positive",
+      "note_nl": "Consumententurnaround die kan profiteren van grotere belastingteruggaven.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "SWK",
+      "sentiment": "positive",
+      "note_nl": "Genoemd als profiteur van hypotheekrentes onder de 6%.",
+      "theme": "housing"
+    },
+    {
+      "ticker": "QXO",
+      "sentiment": "positive",
+      "note_nl": "Genoemd als profiteur van hypotheekrentes onder de 6%.",
+      "theme": "housing"
+    },
+    {
+      "ticker": "GNRC",
+      "sentiment": "positive",
+      "note_nl": "Genoemd als profiteur van hypotheekrentes onder de 6%.",
+      "theme": "housing"
+    },
+    {
+      "ticker": "POOL",
+      "sentiment": "neutral",
+      "note_nl": "Mooie compounder op lange termijn, maar Tom wil eerst omzetversnelling; waardering iets hoog."
+    },
+    {
+      "ticker": "NVO",
+      "sentiment": "neutral",
+      "note_nl": "Wordt interessant, maar Tom verwacht dat er eerst een bodem moet ontstaan; hij zou dichter bij 30 dollar willen kopen."
+    },
+    {
+      "ticker": "AVTR",
+      "sentiment": "neutral",
+      "note_nl": "Verdient meer onderzoek; iets te veel schulden."
+    },
+    {
+      "ticker": "CAG",
+      "sentiment": "neutral",
+      "note_nl": "Wekelijks besproken; Tom zei ja toen de koers lager was."
+    },
+    {
+      "ticker": "ADBE",
+      "sentiment": "negative",
+      "note_nl": "Zal opveren, maar Tom zou het niet aanraken.",
+      "theme": "software"
+    },
+    {
+      "ticker": "FTNT",
+      "sentiment": "negative",
+      "note_nl": "Te vroeg; waarschijnlijk korte-termijnstijging en later weer verkoop.",
+      "theme": "software"
+    },
+    {
+      "ticker": "PANW",
+      "sentiment": "negative",
+      "note_nl": "Te vroeg; waarschijnlijk korte-termijnstijging en later weer verkoop.",
+      "theme": "software"
+    },
+    {
+      "ticker": "PD",
+      "sentiment": "negative",
+      "note_nl": "Elke SaaS is voor Tom een pass.",
+      "theme": "software"
+    },
+    {
+      "ticker": "DUOL",
+      "sentiment": "negative",
+      "note_nl": "Sterke cijfers, maar het risico op disintermediatie is moeilijk te beoordelen.",
+      "theme": "software"
+    },
+    {
+      "ticker": "HIMS",
+      "sentiment": "negative",
+      "note_nl": "Tom noemt het een doorverkoper zonder toegevoegde waarde; de koersdaling was verdiend."
+    },
+    {
+      "ticker": "STNE",
+      "sentiment": "negative",
+      "note_nl": "Ondoorzichtige Braziliaanse consumentenkrediet; werkt als trade, klein gehouden."
+    },
+    {
+      "ticker": "GT",
+      "sentiment": "negative",
+      "note_nl": "Slecht bedrijf zonder vrije kasstroom in zicht."
+    },
+    {
+      "ticker": "WLN",
+      "sentiment": "negative",
+      "note_nl": "Betalingsbedrijf met een stijgend aantal aandelen."
+    },
+    {
+      "ticker": "ACN",
+      "sentiment": "negative",
+      "note_nl": "AI-risico voor consulting; geen zichtbare bodem."
+    },
+    {
+      "ticker": "BMI",
+      "sentiment": "negative",
+      "note_nl": "Te duur; Tom wil heroverwegen rond 100 dollar."
+    },
+    {
+      "ticker": "DXCM",
+      "sentiment": "negative",
+      "note_nl": "Moeilijk om de koers in een paar jaar te verdubbelen."
+    },
+    {
+      "ticker": "RDDT",
+      "sentiment": "negative",
+      "note_nl": "Aantal aandelen gestegen van 60 naar 186 miljoen; ongeveer 22 keer winst volgend jaar."
+    },
+    {
+      "ticker": "COTY",
+      "sentiment": "negative",
+      "note_nl": "Waardeval zonder katalysator."
+    },
+    {
+      "ticker": "ENR",
+      "sentiment": "negative",
+      "note_nl": "Waardeval ondanks 5% dividendrendement."
+    },
+    {
+      "ticker": "GNTX",
+      "sentiment": "negative",
+      "note_nl": "Dood geld."
+    },
+    {
+      "ticker": "TNC",
+      "sentiment": "negative",
+      "note_nl": "Rendementen te laag voor zijn portefeuille van 8 tot 12 aandelen."
+    },
+    {
+      "ticker": "TDW",
+      "sentiment": "negative",
+      "note_nl": "Tom geeft de voorkeur aan NOV."
+    },
+    {
+      "ticker": "UBER",
+      "sentiment": "negative",
+      "note_nl": "Risico op disintermediatie."
+    },
+    {
+      "ticker": "RHI",
+      "sentiment": "negative",
+      "note_nl": "Niets voor Tom."
+    },
+    {
+      "ticker": "NTR.TO",
+      "sentiment": "negative",
+      "note_nl": "Te laat."
+    },
+    {
+      "ticker": "KDP",
+      "sentiment": "negative",
+      "note_nl": "Kasgenerator die nergens heen gaat."
+    }
+  ],
+  "sectors": [
+    {
+      "sector": "software",
+      "sentiment": "negative",
+      "horizon": "fall",
+      "note_nl": "Tom verwacht een hevige tegenbeweging, daarna verkoop door gevangen institutionelen; hij mijdt de sector."
+    },
+    {
+      "sector": "technology",
+      "sentiment": "negative",
+      "horizon": "fall",
+      "note_nl": "Hyperscalers nog niet kopen; Tom wacht op een daling van 30% of meer in de herfst."
+    },
+    {
+      "sector": "consumer staples",
+      "sentiment": "positive",
+      "note_nl": "Beste start van een jaar ooit, terwijl defensieve aandelen nog dicht bij 25-jaarslaagtes ten opzichte van de S&P 500 staan."
+    },
+    {
+      "sector": "energy",
+      "sentiment": "positive",
+      "note_nl": "Sector waar iedereen bearish op was; Tom ziet kansen via datacenters, aardgas en olieservice."
+    },
+    {
+      "sector": "real estate",
+      "sentiment": "neutral",
+      "horizon": "two years",
+      "note_nl": "Het huizenaanbod groeit en kopers kunnen de komende twee jaar lagere prijzen vinden."
+    },
+    {
+      "sector": "consumer discretionary",
+      "sentiment": "positive",
+      "horizon": "Q1",
+      "note_nl": "Grote belastingteruggaven moeten restaurants, retailers en autoverkopen een impuls geven."
+    },
+    {
+      "sector": "financials",
+      "sentiment": "negative",
+      "horizon": "three to five years",
+      "note_nl": "Tom is sceptisch over private credit en private equity door het ontbreken van mark-to-market; nu vals alarm."
+    }
+  ]
+}

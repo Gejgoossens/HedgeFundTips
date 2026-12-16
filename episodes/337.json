@@ -1,0 +1,197 @@
+{
+  "episode": 337,
+  "date": "2026-04-03",
+  "url": "https://www.hedgefundtips.com/hedge-fund-tips-with-tom-hayes-videocast-episode-337/",
+  "title_nl": "Tom Hayes: koop de angst, consumentenaandelen en gezondheidszorg in beeld",
+  "summary_nl": [
+    "Tom vergelijkt de week met de Liberation Day-dip van vorig jaar, nu door de Iran-oorlog, met extreme angst, recordaankopen van puts en een Fear & Greed-index van 10.",
+    "Hij verwacht dat het conflict eindigt wanneer Trump de overwinning uitroept, gevolgd door een felle rally.",
+    "Tom is positief over consumer discretionary, gezondheidszorg (met Pfizer) en langlopende obligaties, omdat hij dalende rentes verwacht.",
+    "Hij heeft geen blootstelling aan mega-cap tech en software en verwacht dat instituties in een opleving zullen verkopen.",
+    "Papa John's kreeg de meeste aandacht na een tweede overnamebod van 47 dollar per aandeel, dat Tom te laag vindt."
+  ],
+  "tickers": [
+    {
+      "ticker": "PZZA",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet een keerpunt in uitvoering en wil niet verkopen bij een tweede overnamebod van 47 dollar.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "CCI",
+      "sentiment": "positive",
+      "note_nl": "Tom verwacht dat Crown Castle profiteert van dalende rentes; 2026 is het laagste punt voor organische groei.",
+      "theme": "dividend"
+    },
+    {
+      "ticker": "PFE",
+      "sentiment": "positive",
+      "note_nl": "Dividend van 6,3% bij ongeveer 9x verwachte winst, met kostenbesparingen en nieuwe deals.",
+      "theme": "dividend"
+    },
+    {
+      "ticker": "VFC",
+      "sentiment": "positive",
+      "note_nl": "Tom verwacht een herstel van Vans onder CEO Bracken Darrell en ziet meer potentieel dan bij Nike.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "DIS",
+      "sentiment": "positive",
+      "note_nl": "Tom noemt Disney nu een parkenbedrijf dat media bezit en waardeert de focus op ervaringen."
+    },
+    {
+      "ticker": "BABA",
+      "sentiment": "positive",
+      "note_nl": "Tom noemt Alibaba het goedkoopste AI-bedrijf ter wereld en voegde de positie toe voor nieuwe rekeningen.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "QXO",
+      "sentiment": "positive",
+      "note_nl": "Tom kocht extra bij de daling naar 18 dollar en verwacht herstel van de woningmarkt."
+    },
+    {
+      "ticker": "EL",
+      "sentiment": "positive",
+      "note_nl": "Tom kocht deze week meer, ook voor nieuwe rekeningen."
+    },
+    {
+      "ticker": "CRK",
+      "sentiment": "positive",
+      "note_nl": "Aardgasproducent, los van het Iran-thema; Tom ziet een potentieel van 50 dollar."
+    },
+    {
+      "ticker": "NOV",
+      "sentiment": "positive",
+      "note_nl": "Tom kocht rond 13 dollar en het aandeel steeg ongeveer 60%."
+    },
+    {
+      "ticker": "GOOS",
+      "sentiment": "positive",
+      "note_nl": "Genoemd als consumentenaandeel dat profiteert van herstellend consumentenvertrouwen."
+    },
+    {
+      "ticker": "CPS",
+      "sentiment": "neutral",
+      "note_nl": "Tom wees op het plan van GM om de productie van zware trucks te verhogen samen met Cooper Standard."
+    },
+    {
+      "ticker": "BA",
+      "sentiment": "neutral",
+      "note_nl": "De Trump-Xi-top in mei is de volgende katalysator voor Boeing."
+    },
+    {
+      "ticker": "LW",
+      "sentiment": "neutral",
+      "note_nl": "Tom vindt Lamb Weston prima, met een activist betrokken."
+    },
+    {
+      "ticker": "SMG",
+      "sentiment": "positive",
+      "note_nl": "Tom zei tegen een kijker dat die er voor kan gaan."
+    },
+    {
+      "ticker": "NKE",
+      "sentiment": "neutral",
+      "note_nl": "Prima op drie jaar, maar Tom geeft de voorkeur aan VF Corp."
+    },
+    {
+      "ticker": "UBI.PA",
+      "sentiment": "neutral",
+      "note_nl": "Waard om te onderzoeken, met ongeveer 1 miljard vrije kasstroom, maar Tom kent de gamingsector niet goed."
+    },
+    {
+      "ticker": "META",
+      "sentiment": "negative",
+      "note_nl": "Tom is geen koper: capex is boven 90% van de operationele kasstroom.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "MSFT",
+      "sentiment": "negative",
+      "note_nl": "Moet volgens Tom veel lager noteren voordat hij interesse heeft."
+    },
+    {
+      "ticker": "GOOGL",
+      "sentiment": "negative",
+      "note_nl": "Moet volgens Tom veel lager noteren voordat hij interesse heeft."
+    },
+    {
+      "ticker": "KNSL",
+      "sentiment": "negative",
+      "note_nl": "Goede cijfers, maar het aandeel is te hard gestegen en Tom wil niet de laatste houder zijn."
+    },
+    {
+      "ticker": "MIDD",
+      "sentiment": "negative",
+      "note_nl": "Tom is eruit: geen katalysator voor groei en het aandeel staat al 12 jaar stil."
+    },
+    {
+      "ticker": "PTON",
+      "sentiment": "negative",
+      "note_nl": "Dalende omzet en stijgend aantal aandelen; hooguit een korte bounce naar ongeveer 10 dollar."
+    },
+    {
+      "ticker": "AS",
+      "sentiment": "negative",
+      "note_nl": "Al verdrievoudigd en hoge aandelenvergoedingen; Tom wil een koers van 17 tot 20 dollar."
+    },
+    {
+      "ticker": "ENOV",
+      "sentiment": "negative",
+      "note_nl": "Stijgend aantal aandelen en management dat Tom wantrouwt; hij ziet een bounce naar ongeveer 50 dollar om te vertrekken."
+    },
+    {
+      "ticker": "EVO.ST",
+      "sentiment": "neutral",
+      "note_nl": "Geen slecht bedrijf, maar Tom ziet betere kansen elders."
+    },
+    {
+      "ticker": "XLE",
+      "sentiment": "positive",
+      "note_nl": "De energie-ETF brak uit; Tom verwacht dat energieaandelen meerdere jaren stijgen.",
+      "theme": "energy"
+    }
+  ],
+  "sectors": [
+    {
+      "sector": "consumer discretionary",
+      "sentiment": "positive",
+      "horizon": "short term",
+      "note_nl": "Tom noemt het zijn favoriete contrarische trade en verwacht een sterkere opleving dan tech."
+    },
+    {
+      "sector": "healthcare",
+      "sentiment": "positive",
+      "note_nl": "Gezondheidszorg test na een uitbraak opnieuw het hogere niveau, zichtbaar in Pfizer."
+    },
+    {
+      "sector": "technology",
+      "sentiment": "negative",
+      "horizon": "fall",
+      "note_nl": "Tom verwacht een felle bounce, maar dat instituties daarin verkopen tot in het najaar; hij heeft geen blootstelling."
+    },
+    {
+      "sector": "software",
+      "sentiment": "negative",
+      "horizon": "fall",
+      "note_nl": "Waarschijnlijk een korte opleving, die instituties volgens Tom gebruiken om uit te stappen."
+    },
+    {
+      "sector": "energy",
+      "sentiment": "positive",
+      "note_nl": "Tom verwacht dat energieaandelen vele jaren stijgen, met slechts een korte daling na het einde van de oorlog."
+    },
+    {
+      "sector": "oil & gas",
+      "sentiment": "neutral",
+      "note_nl": "Olie- en gasexploratie is een langetermijnthema, maar bij energiediensten wacht Tom op een terugval."
+    },
+    {
+      "sector": "real estate",
+      "sentiment": "positive",
+      "note_nl": "Tom verwacht een herfinancieringsgolf en herstel van de woningmarkt wanneer de rentes dalen."
+    }
+  ]
+}

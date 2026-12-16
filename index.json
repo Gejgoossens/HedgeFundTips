@@ -1,6 +1,56 @@
 {
-  "updated": "2026-12-16T05:58:13Z",
+  "updated": "2026-12-16T17:09:39Z",
   "episodes": [
+    {
+      "episode": 332,
+      "date": "2026-02-28",
+      "sha": "a98eb3cd9dc36f7a614688c36ce8b90b65d343299ecdefe18353d0c5a080001c"
+    },
+    {
+      "episode": 333,
+      "date": "2026-03-07",
+      "sha": "e726a6a27e132c902b6ebb77b5bcc8189ce6b9ba88e91a2790319f5e075346e8"
+    },
+    {
+      "episode": 334,
+      "date": "2026-03-14",
+      "sha": "07b56fe5a1791c57f86dabde32a0c1e6f64c6cd9ec7f95440fc7ef22e1df2c5d"
+    },
+    {
+      "episode": 335,
+      "date": "2026-03-21",
+      "sha": "5d1e74f251641ee67e175dee241bf513eb126aac8b33280e903dad209c766308"
+    },
+    {
+      "episode": 336,
+      "date": "2026-03-28",
+      "sha": "1bb57a8b7e6b6e2c3fc234c2ac5b37eb2e1251af783707bf83d443c067bfe912"
+    },
+    {
+      "episode": 337,
+      "date": "2026-04-03",
+      "sha": "641b488d687a7167b8439a27be97303a545e57a7bcda6e4892b390f8603bc203"
+    },
+    {
+      "episode": 338,
+      "date": "2026-04-11",
+      "sha": "fabdae5e343a8efd1f811660ab9a18396bc693477dd811e16ec05271f51cce05"
+    },
+    {
+      "episode": 339,
+      "date": "2026-04-17",
+      "sha": "b80baf673bd9225d02af595d357007676789d13954b6eaf31bd9ff616c7091da"
+    },
+    {
+      "episode": 340,
+      "date": "2026-04-25",
+      "sha": "8a644a913f625940b839af2a4e70eb5d34c33e18aa5e476c1fd80b12fc9f358f"
+    },
+    {
+      "episode": 341,
+      "date": "2026-05-01",
+      "sha": "92368e6e9581b599e241ee998115552aeb337c13169d1801fa0552bddb9a1fed"
+    },
     {
       "episode": 342,
       "date": "2026-05-09",

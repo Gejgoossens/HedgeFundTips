@@ -1,0 +1,254 @@
+{
+  "episode": 336,
+  "date": "2026-03-28",
+  "url": "https://www.hedgefundtips.com/hedge-fund-tips-with-tom-hayes-videocast-episode-336/",
+  "title_nl": "Tom Hayes: koopt dislocatie in cashgenererende bedrijven na Iran-uitverkoop",
+  "summary_nl": [
+    "Tom vergelijkt de uitverkoop rond Iran met de tariefperiode vorig jaar en ziet extreme pessimisme, record put-aankopen en veel shortvolume als contraire signalen.",
+    "Hij richt zich op bedrijven met vrije kasstroom die door de uitverkoop te laag zijn gewaardeerd en voegt toe op rode dagen, zonder de bodem te voorspellen.",
+    "Zijn belangrijkste ideeën zijn Alibaba, VF Corp, Disney en PayPal, en hij verwacht dat consumer discretionary kan herstellen als de benzineprijzen dalen.",
+    "Tom is voorzichtig over de Magnificent 7, geheugenchips, software en private equity, en verwacht dat energieaandelen verkopen zodra het conflict is opgelost.",
+    "Hij verwacht een herstelrally in de komende weken en mogelijk een terugval van ruim 10% richting de midterms."
+  ],
+  "tickers": [
+    {
+      "ticker": "BABA",
+      "sentiment": "positive",
+      "note_nl": "Tom noemt Alibaba de goedkoopste AI-aandeel ter wereld, met sterke cloudgroei en positieve vrije kasstroom.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "VFC",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet een herstelverhaal onder CEO Bracken Darrell en een mogelijke verdubbeling of verdrievoudiging in drie tot vijf jaar.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "DIS",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet beschermd neerwaarts risico en flinke opwaartse kansen, met de parkenactiviteiten als belangrijkste waarde.",
+      "theme": "value"
+    },
+    {
+      "ticker": "PYPL",
+      "sentiment": "positive",
+      "note_nl": "Tom noemt PayPal een manier om verwaarloosde financials en software tegelijk te bezitten, met een waardering van ongeveer 8x winst.",
+      "theme": "value"
+    },
+    {
+      "ticker": "PZZA",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet een turnaround onder de nieuwe CEO en wijst op een dividendrendement van 5,2%.",
+      "theme": "dividend"
+    },
+    {
+      "ticker": "CPS",
+      "sentiment": "positive",
+      "note_nl": "Tom noemt de Stifel-upgrade als bewijs van nieuwe orders en marktaandeelwinst, met ruimte voor overnames.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "DEO",
+      "sentiment": "positive",
+      "note_nl": "Tom wijst op de koersdaling van ongeveer 50%, een waardering van circa 11x winst en een nieuwe CEO die het bedrijf moet herstellen.",
+      "theme": "value"
+    },
+    {
+      "ticker": "INTC",
+      "sentiment": "positive",
+      "note_nl": "Tom vindt dat Lip-Bu Tan goed uitvoert en dat de nieuwe processor laat zien dat Intel grote volumes kan leveren.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "AAP",
+      "sentiment": "positive",
+      "note_nl": "Tom zegt dat de turnaround onder Shane O'Kelly goed verloopt en dat het aandeel in de portefeuille blijft.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "CRK",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet Comstock als manier om te profiteren van de energiecrisis via Amerikaanse gasexporteurs.",
+      "theme": "energy"
+    },
+    {
+      "ticker": "NOV",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet dit als zijn blootstelling aan olieservice en wil na een oplossing van het conflict bijkopen voor de lange termijn.",
+      "theme": "energy"
+    },
+    {
+      "ticker": "EL",
+      "sentiment": "neutral",
+      "note_nl": "Tom heeft nog niet bijgekocht en wil eerst meer duidelijkheid over de Puig-deal."
+    },
+    {
+      "ticker": "MOS",
+      "sentiment": "neutral",
+      "note_nl": "Tom vindt de grondstoffencyclus aantrekkelijk maar wil eerst een kwartaal met positieve vrije kasstroom zien."
+    },
+    {
+      "ticker": "MELI",
+      "sentiment": "neutral",
+      "note_nl": "Tom noemt het een geweldig bedrijf tegen een matige prijs en zou rond $1.250 kopen, tegenover ongeveer $1.650 nu."
+    },
+    {
+      "ticker": "CLX",
+      "sentiment": "positive",
+      "note_nl": "Tom zegt dat hij Clorox een goed bedrijf vindt."
+    },
+    {
+      "ticker": "EDEN",
+      "sentiment": "neutral",
+      "note_nl": "Tom vindt de cijfers meer onderzoek waard, maar kent het bedrijf niet goed."
+    },
+    {
+      "ticker": "OLX",
+      "sentiment": "neutral",
+      "note_nl": "Tom ziet geen verandering en verwacht dat de turnaround langer duurt dan de meeste mensen denken."
+    },
+    {
+      "ticker": "TCEHY",
+      "sentiment": "neutral",
+      "note_nl": "Tom vindt Tencent prima, maar haalt meer rendement uit Alibaba."
+    },
+    {
+      "ticker": "MU",
+      "sentiment": "negative",
+      "note_nl": "Tom ziet geheugenchips als een terugkerende cyclus van tekort en overaanbod en zou op dit niveau geen koper zijn.",
+      "theme": "memory"
+    },
+    {
+      "ticker": "KKR",
+      "sentiment": "negative",
+      "note_nl": "Tom zegt dat het aandeel hard kan stijgen, maar dat hij grote koersstijgingen niet zou najagen.",
+      "theme": "private equity"
+    },
+    {
+      "ticker": "GDRX",
+      "sentiment": "negative",
+      "note_nl": "Tom ziet geen duidelijke moat en vindt het bedrijf makkelijk te kopiëren."
+    },
+    {
+      "ticker": "YELP",
+      "sentiment": "negative",
+      "note_nl": "Tom ziet hooguit een technische opleving, met krimpende marges."
+    },
+    {
+      "ticker": "IT",
+      "sentiment": "negative",
+      "note_nl": "Tom ziet Gartner als een opleving met software, niet als een aandeel voor de lange termijn."
+    },
+    {
+      "ticker": "SSP",
+      "sentiment": "negative",
+      "note_nl": "Tom noemt E.W. Scripps een slecht bedrijf."
+    },
+    {
+      "ticker": "SMCI",
+      "sentiment": "negative",
+      "note_nl": "Tom geeft een harde pass en noemt het een kapotte meme-aandeel."
+    },
+    {
+      "ticker": "UMG.AS",
+      "sentiment": "negative",
+      "note_nl": "Tom houdt niet van het bedrijf."
+    },
+    {
+      "ticker": "GPN",
+      "sentiment": "negative",
+      "note_nl": "Tom geeft de voorkeur aan PayPal vanwege het stijgende aantal aandelen en de grotere omzetdaling bij Global Payments."
+    },
+    {
+      "ticker": "ORCL",
+      "sentiment": "neutral",
+      "note_nl": "Tom verwacht een opleving, maar zou het aandeel niet najagen."
+    },
+    {
+      "ticker": "AAPL",
+      "sentiment": "neutral",
+      "note_nl": "Tom verwacht een opleving, maar zou het aandeel niet najagen."
+    },
+    {
+      "ticker": "NVDA",
+      "sentiment": "neutral",
+      "note_nl": "Tom verwacht een opleving, maar zou het aandeel niet najagen."
+    },
+    {
+      "ticker": "^GSPC",
+      "sentiment": "neutral",
+      "note_nl": "Tom verwacht een herstelrally, daarna mogelijk een terugval van ruim 10% richting de midterms.",
+      "theme": "index"
+    }
+  ],
+  "sectors": [
+    {
+      "sector": "consumer discretionary",
+      "sentiment": "positive",
+      "horizon": "short term",
+      "note_nl": "Institutionele beheerders zijn het sterkst onderwogen sinds oktober 2022, wat Tom als contraire koopsignaal ziet."
+    },
+    {
+      "sector": "energy",
+      "sentiment": "negative",
+      "horizon": "short term",
+      "note_nl": "Tom verwacht dat energieaandelen verkopen zodra het conflict is opgelost, en wil dan bijkopen voor de lange termijn."
+    },
+    {
+      "sector": "software",
+      "sentiment": "negative",
+      "note_nl": "Tom mijdt software omdat de waardering niet terugkomt als de moat verdwijnt."
+    },
+    {
+      "sector": "semiconductors",
+      "sentiment": "negative",
+      "note_nl": "Tom ziet geheugenchips als een cyclus van tekort en overaanbod en zou niet kopen op dit niveau."
+    },
+    {
+      "sector": "financials",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet financials als goedkoop ten opzichte van de historie."
+    },
+    {
+      "sector": "banks",
+      "sentiment": "positive",
+      "horizon": "short term",
+      "note_nl": "Tom verwacht een herstelrally in banken als de angst voor private credit afneemt."
+    },
+    {
+      "sector": "healthcare",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet gezondheidszorg als goedkoop ten opzichte van de historie."
+    },
+    {
+      "sector": "real estate",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet vastgoed als goedkoop ten opzichte van de historie."
+    },
+    {
+      "sector": "materials",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet materialen als goedkoop ten opzichte van de historie."
+    },
+    {
+      "sector": "utilities",
+      "sentiment": "negative",
+      "note_nl": "Tom ziet nutsbedrijven als duur ten opzichte van de historie."
+    },
+    {
+      "sector": "industrials",
+      "sentiment": "negative",
+      "note_nl": "Tom ziet industrie als duur ten opzichte van de historie."
+    },
+    {
+      "sector": "technology",
+      "sentiment": "positive",
+      "note_nl": "De relatieve koers-winstverhouding van tech is de laagste in jaren, en Tom zegt dat hij tech heeft gekocht."
+    },
+    {
+      "sector": "gold",
+      "sentiment": "neutral",
+      "note_nl": "Goud is teruggevallen van circa $5.500 naar circa $4.100, wat volgens Tom elke cyclus gebeurt."
+    }
+  ]
+}

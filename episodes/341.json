@@ -1,0 +1,275 @@
+{
+  "episode": 341,
+  "date": "2026-05-01",
+  "url": "https://www.hedgefundtips.com/hedge-fund-tips-with-tom-hayes-videocast-episode-341/",
+  "title_nl": "Reliefrally, consumentenherstel en winst nemen op Intel",
+  "summary_nl": [
+    "Tom verwacht dat de relief rally nog 2% tot 3% doorloopt, gesteund door Q1-winstgroei boven 15%, gevolgd door een zomerpauze van ongeveer 10% en een jaarafsluiting met een S&P in het midden van de enkele procenten plus.",
+    "Hij ziet de recordlage consumentenstemming als contraire koopindicator en noemt consumer discretionary na eerdere dieptepunten steeds beloond.",
+    "Tom verkocht zijn hele Intel-positie op $96 tot $97 omdat hij halfgeleiders voor zichzelf uit ziet lopen, en bouwde zo cash op voor een mogelijke zomerpauze.",
+    "Hij licht turnaround-ideeën toe zoals Papa John's, Cooper Standard, VF Corp en Advance Auto Parts, elk met nieuw management en een aangepakte balans.",
+    "Over AI zegt hij dat we in het vierde of vijfde inning zitten en dat later dit jaar een beter instapmoment kan komen."
+  ],
+  "tickers": [
+    {
+      "ticker": "PZZA",
+      "sentiment": "positive",
+      "note_nl": "Tom kocht wat bij na een stijging van circa 20% vanaf de dieptepunten en ziet nieuw management en refranchising als hefboom.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "CPS",
+      "sentiment": "positive",
+      "note_nl": "Tom houdt het aandeel sinds 2022; herfinanciering haalt solvabiliteitsrisico weg en hij ziet veel winstpotentieel.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "VFC",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet nieuw management en groei in de merken en noemt $50+ binnen twee tot drie jaar.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "AAP",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet een mogelijke verdubbeling binnen twee tot drie jaar na sluiting van verliesgevende winkels.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "NOV",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet een meerjarige cyclus waarvan de opwaartse kant nog niet begonnen is.",
+      "theme": "energy cycle"
+    },
+    {
+      "ticker": "BABA",
+      "sentiment": "positive",
+      "note_nl": "Tom kocht bij met nieuw geld en ziet groeiend marktaandeel in cloud in China.",
+      "theme": "China"
+    },
+    {
+      "ticker": "CRK",
+      "sentiment": "positive",
+      "note_nl": "Tom kocht deze week bij en ziet over de jaren veel opwaarts potentieel.",
+      "theme": "natural gas"
+    },
+    {
+      "ticker": "PYPL",
+      "sentiment": "positive",
+      "note_nl": "Venmo wordt een aparte eenheid en Tom geeft de voorkeur aan PayPal boven andere betaalbedrijven.",
+      "theme": "value"
+    },
+    {
+      "ticker": "HRL",
+      "sentiment": "positive",
+      "note_nl": "Tom kocht bij en ziet de margedruk als een blik in de achteruitkijkspiegel.",
+      "theme": "staples"
+    },
+    {
+      "ticker": "BAX",
+      "sentiment": "positive",
+      "note_nl": "Tom kocht een beetje bij en voelt zich comfortabel op het huidige niveau."
+    },
+    {
+      "ticker": "SWK",
+      "sentiment": "positive",
+      "note_nl": "Omzet en bevestigde outlook waren goed; Tom verwacht dat de opwaartse trend hervat wordt."
+    },
+    {
+      "ticker": "ETSY",
+      "sentiment": "positive",
+      "note_nl": "Kwartaalcijfers verbeteren en Tom geeft de nieuwe CEO krediet."
+    },
+    {
+      "ticker": "GNRC",
+      "sentiment": "positive",
+      "note_nl": "Hogere omzetverwachting door datacenter-orderboek; sommige tranches staan 2x tot 3x hoger."
+    },
+    {
+      "ticker": "BA",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet een Trump-Xi-ontmoeting als erg nuttig voor Boeing."
+    },
+    {
+      "ticker": "DIS",
+      "sentiment": "positive",
+      "note_nl": "Tom noemt het behouden van ESPN een goede zet en ziet het aandeel weer een bod krijgen."
+    },
+    {
+      "ticker": "DEO",
+      "sentiment": "positive",
+      "note_nl": "Tom verwacht dat een WK-impuls voor bier ook Diageo helpt."
+    },
+    {
+      "ticker": "ARE",
+      "sentiment": "positive",
+      "note_nl": "Uit de AMA: Tom vindt Alexandria Real Estate aantrekkelijk."
+    },
+    {
+      "ticker": "NVO",
+      "sentiment": "neutral",
+      "note_nl": "Tom vindt Novo Nordisk prima, maar wordt pas geïnteresseerder ongeveer $10 lager."
+    },
+    {
+      "ticker": "HUN",
+      "sentiment": "neutral",
+      "note_nl": "Het aandeel is verdubbeld; Tom zegt dat het weer kan verdubbelen, maar kopers zijn wat laat."
+    },
+    {
+      "ticker": "CMG",
+      "sentiment": "positive",
+      "note_nl": "Past volgens Tom bij de vraag naar restaurants."
+    },
+    {
+      "ticker": "NKE",
+      "sentiment": "neutral",
+      "note_nl": "Tom vindt Nike prima, maar het duurt langer dan verwacht en het kan eerst lager."
+    },
+    {
+      "ticker": "SMG",
+      "sentiment": "neutral",
+      "note_nl": "Tom vindt Scotts Miracle-Gro prima."
+    },
+    {
+      "ticker": "FRVIA",
+      "sentiment": "neutral",
+      "note_nl": "Tom wil meer onderzoek naar klanten vanwege Chinese concurrentie in Europa."
+    },
+    {
+      "ticker": "INTC",
+      "sentiment": "neutral",
+      "note_nl": "Tom verkocht de hele positie rond $96-$97 en verwacht dat veel perfecte uitvoering al is ingeprijsd.",
+      "theme": "exit"
+    },
+    {
+      "ticker": "KGS",
+      "sentiment": "negative",
+      "note_nl": "Vrije kasstroom gehalveerd, vlakke omzet en volgens Tom niet aantrekkelijk."
+    },
+    {
+      "ticker": "WOOF",
+      "sentiment": "negative",
+      "note_nl": "Tom zou Petco mijden vanwege stijgend aantal aandelen en veel schuld."
+    },
+    {
+      "ticker": "GT",
+      "sentiment": "negative",
+      "note_nl": "Negatieve vrije kasstroom en concurrentie uit Korea; Tom zou het mijden, al kan het een trade zijn."
+    },
+    {
+      "ticker": "GPN",
+      "sentiment": "negative",
+      "note_nl": "Tom is niet verliefd op betaalbedrijven behalve PayPal."
+    },
+    {
+      "ticker": "FI",
+      "sentiment": "negative",
+      "note_nl": "Tom ziet bij Fiserv minder uitwegen dan bij PayPal."
+    },
+    {
+      "ticker": "TAC",
+      "sentiment": "negative",
+      "note_nl": "Na een stijging van 8x met groeiend aantal aandelen en vertragende omzet laat Tom het liggen."
+    },
+    {
+      "ticker": "CMP",
+      "sentiment": "negative",
+      "note_nl": "Lage return on capital en laat in de cyclus; Tom laat het liggen."
+    },
+    {
+      "ticker": "MTN",
+      "sentiment": "neutral",
+      "note_nl": "Geweldig bedrijf maar te veel variabelen; Tom laat het liggen."
+    },
+    {
+      "ticker": "CMCT",
+      "sentiment": "negative",
+      "note_nl": "Negatieve vrije kasstroom en veel meer aandelen; Tom laat het liggen."
+    },
+    {
+      "ticker": "NOMD",
+      "sentiment": "negative",
+      "note_nl": "Tom houdt niet van de merken en ziet circa $2,5 miljard schuld."
+    },
+    {
+      "ticker": "RHI",
+      "sentiment": "neutral",
+      "note_nl": "Geen interesse, al verwacht Tom minder AI-schade dan gevreesd."
+    },
+    {
+      "ticker": "INTU",
+      "sentiment": "neutral",
+      "note_nl": "Tom heeft hier geen mening over."
+    },
+    {
+      "ticker": "CSL",
+      "sentiment": "neutral",
+      "note_nl": "Tom heeft hier geen mening over."
+    },
+    {
+      "ticker": "CAG",
+      "sentiment": "neutral",
+      "note_nl": "Genoemd als voorbeeld in een mand voedingsaandelen met hoog dividendrendement; Tom beveelt geen namen aan."
+    },
+    {
+      "ticker": "GIS",
+      "sentiment": "neutral",
+      "note_nl": "Genoemd als voorbeeld in een mand voedingsaandelen met hoog dividendrendement."
+    },
+    {
+      "ticker": "MKC",
+      "sentiment": "neutral",
+      "note_nl": "Genoemd als voorbeeld in een mand voedingsaandelen met hoog dividendrendement."
+    },
+    {
+      "ticker": "CPB",
+      "sentiment": "neutral",
+      "note_nl": "Genoemd als voorbeeld in een mand voedingsaandelen met hoog dividendrendement."
+    },
+    {
+      "ticker": "^GSPC",
+      "sentiment": "positive",
+      "note_nl": "Tom verwacht nog 2% tot 3% omhoog, dan een zomerpauze van circa 10% en een jaareinde met een plus in het midden van de enkele procenten."
+    }
+  ],
+  "sectors": [
+    {
+      "sector": "consumer discretionary",
+      "sentiment": "positive",
+      "horizon": "2026",
+      "note_nl": "Recordlage consumentenstemming ziet Tom als contraire koopindicator; de waardering is extreem laag ten opzichte van de S&P 500."
+    },
+    {
+      "sector": "semiconductors",
+      "sentiment": "negative",
+      "horizon": "summer",
+      "note_nl": "Tom vindt de sector wat voor zichzelf uitlopen en verkocht Intel in de sterkte."
+    },
+    {
+      "sector": "energy",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet een meerjarige cyclus bij oliedienstverlening, met de rigcount nog ver te laag."
+    },
+    {
+      "sector": "consumer staples",
+      "sentiment": "positive",
+      "note_nl": "Voedingsaandelen handelen op dividendrendementen die zelden voorkomen; Tom beveelt geen specifieke namen aan."
+    },
+    {
+      "sector": "technology",
+      "sentiment": "neutral",
+      "note_nl": "Tom ziet AI in het vierde of vijfde inning en verwacht in het najaar een beter instapmoment."
+    },
+    {
+      "sector": "real estate",
+      "sentiment": "positive",
+      "horizon": "second half 2026",
+      "note_nl": "Tom ziet huisvesting als een verhaal voor de tweede helft van 2026."
+    },
+    {
+      "sector": "financials",
+      "sentiment": "negative",
+      "note_nl": "Over private credit zegt Tom dat de waarderingen 'make believe' zijn en dat herfinanciering het probleem 3 tot 5 jaar uitstelt."
+    }
+  ]
+}

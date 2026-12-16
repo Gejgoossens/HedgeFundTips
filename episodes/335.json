@@ -1,0 +1,234 @@
+{
+  "episode": 335,
+  "date": "2026-03-21",
+  "url": "https://www.hedgefundtips.com/hedge-fund-tips-with-tom-hayes-videocast-episode-335/",
+  "title_nl": "Angst en recordhedging: Tom ziet een koopmoment-opstelling na de Iran-schok",
+  "summary_nl": [
+    "Tom vergelijkt de marktval met de tariefschrik van vorig jaar en verwacht dat de beurs herstelt zodra schepen weer door de Straat van Hormuz komen.",
+    "Hij wijst op recordhedging, extreme angst en de laagste netto aandelenposities sinds de COVID-bodem als teken dat de markt klaar is voor een scherpe stijging.",
+    "Voor energie verwacht hij de komende maanden een adempauze na de drukke handel in olie en goud, met een meerjarenvisie die positief blijft.",
+    "Hij loopt vooral ideeën in consumentenbestedingen langs (VF Corp, Disney), plus Alibaba na de cijfers en updates over NOV en Comstock.",
+    "Tom verwacht dat de indices dit jaar maar 5% tot 8% stijgen en ziet internationale aandelen en een zwakkere dollar de komende jaren als kans."
+  ],
+  "tickers": [
+    {
+      "ticker": "NOV",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet NOV als 'pick-and-shovel'-spel op energie, met nieuwe Venezuela-orders, maar verwacht eerst een adempauze.",
+      "theme": "energy"
+    },
+    {
+      "ticker": "CRK",
+      "sentiment": "positive",
+      "note_nl": "Goedkoopste producent met een sterke locatie; Tom ziet de koers op termijn ver boven $50, na een adempauze.",
+      "theme": "energy"
+    },
+    {
+      "ticker": "BABA",
+      "sentiment": "positive",
+      "note_nl": "Tom gebruikte de cijfers als koopmoment en noemt het het goedkoopste AI-aandeel ter wereld, met consolidatie als verwachting.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "VFC",
+      "sentiment": "positive",
+      "note_nl": "Volgens Tom een koopje: kosten eruit, schuld afgelost en Vans begint te draaien; hij ziet een verdrievoudiging in drie tot vijf jaar.",
+      "theme": "value"
+    },
+    {
+      "ticker": "DIS",
+      "sentiment": "positive",
+      "note_nl": "Tom waardeert alleen de parken (Experiences) al op ongeveer $80 per aandeel, met streaming en ESPN als bonus.",
+      "theme": "value"
+    },
+    {
+      "ticker": "XRAY",
+      "sentiment": "positive",
+      "note_nl": "Ondanks $2,5 miljard schuld ziet Tom een goed bedrijf tegen een lage prijs, met hervatting van inkoop binnen vier kwartalen.",
+      "theme": "value"
+    },
+    {
+      "ticker": "PYPL",
+      "sentiment": "positive",
+      "note_nl": "Tom noemt het zijn financials-spel met recordlage waardering en verwacht dat CEO Lores het HP-draaiboek volgt.",
+      "theme": "value"
+    },
+    {
+      "ticker": "PZZA",
+      "sentiment": "neutral",
+      "note_nl": "Tom noemt het bod van $47 onaanvaardbaar en wil de koers naar $80-$100 zien gaan; bij $28 zou hij kopen als hij cash heeft."
+    },
+    {
+      "ticker": "GXO",
+      "sentiment": "positive",
+      "note_nl": "De recente daling is volgens Tom ruis; hij ziet de komende jaren een bedrijf met sterke operationele hefboom.",
+      "theme": "logistics"
+    },
+    {
+      "ticker": "QXO",
+      "sentiment": "positive",
+      "note_nl": "Tom verwacht dat Brad Jacobs aandeelhouders de komende jaren veel geld laat verdienen.",
+      "theme": "rollup"
+    },
+    {
+      "ticker": "SWK",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet de daling als angst voor kosten en gedwongen verkopen en verwacht grote operationele hefboom bij herstel van de woningmarkt.",
+      "theme": "housing"
+    },
+    {
+      "ticker": "CPS",
+      "sentiment": "positive",
+      "note_nl": "Schuld geherfinancierd en kosten eruit; bij verdere daling wil Tom nieuwe rekeningen erin zetten.",
+      "theme": "value"
+    },
+    {
+      "ticker": "BAX",
+      "sentiment": "positive",
+      "note_nl": "Tom verwacht dat CEO Hider het Danaher-draaiboek toepast en noemt $60 over drie tot vijf jaar als voorbeeld.",
+      "theme": "healthcare"
+    },
+    {
+      "ticker": "BA",
+      "sentiment": "positive",
+      "note_nl": "Tom wacht op een grote China-order en verwacht dat het aandeel rust neemt en dit jaar waarschijnlijk boven $300 komt."
+    },
+    {
+      "ticker": "AAP",
+      "sentiment": "positive",
+      "note_nl": "Het herstel begint net en lijkt volgens Tom op het patroon na de financiële crisis, met grote operationele hefboom.",
+      "theme": "cyclical"
+    },
+    {
+      "ticker": "INTC",
+      "sentiment": "neutral",
+      "note_nl": "Na een sterke stijging neemt het aandeel rust; Tom nam winst op de helft van de positie."
+    },
+    {
+      "ticker": "HRL",
+      "sentiment": "neutral",
+      "note_nl": "Tom doet voorlopig niets en incasseert ongeveer 6% dividend; hij verwacht dat het aandeel met de tijd hoger werkt.",
+      "theme": "dividend"
+    },
+    {
+      "ticker": "DEO",
+      "sentiment": "positive",
+      "note_nl": "Tom noemt het best in class, met consumenten in opkomende markten die duurdere merken kopen.",
+      "theme": "consumer staples"
+    },
+    {
+      "ticker": "EL",
+      "sentiment": "neutral",
+      "note_nl": "Na een verdrievoudiging vanaf de bodem verwacht Tom consolidatie voor de volgende stijging."
+    },
+    {
+      "ticker": "ETSY",
+      "sentiment": "positive",
+      "note_nl": "Recordomzet en record vrije kasstroom, terwijl het aandeel nauwelijks bewoog."
+    },
+    {
+      "ticker": "GOOS",
+      "sentiment": "positive",
+      "note_nl": "Record omzet en kasstroom, terwijl het aandeel volgens Tom niet te verkopen is."
+    },
+    {
+      "ticker": "CCI",
+      "sentiment": "positive",
+      "note_nl": "Rentegevoelig aandeel in een duopolie; Tom verwacht dat het in de loop van de tijd hoger gaat.",
+      "theme": "rates"
+    },
+    {
+      "ticker": "PFE",
+      "sentiment": "positive",
+      "note_nl": "Het herstel begint net."
+    },
+    {
+      "ticker": "NKE",
+      "sentiment": "positive",
+      "note_nl": "Tom noemt het 'a buy here' op drie tot vijf jaar, al kan het eerst tegenzitten."
+    },
+    {
+      "ticker": "CPB",
+      "sentiment": "neutral",
+      "note_nl": "Solide merken tegen ongeveer 9x winst, maar Tom ziet geen verdrievoudiging en neemt het niet op."
+    },
+    {
+      "ticker": "CPRT",
+      "sentiment": "positive",
+      "note_nl": "Tom vindt het een aandeel dat hij mooi vindt."
+    },
+    {
+      "ticker": "CPNG",
+      "sentiment": "positive",
+      "note_nl": "Duur, maar Tom vindt het op dit niveau aantrekkelijk."
+    },
+    {
+      "ticker": "BROS",
+      "sentiment": "negative",
+      "note_nl": "Tom vindt het overgewaardeerd (ongeveer 55x winst), maar zou bij $30 fors inkopen."
+    },
+    {
+      "ticker": "NOMD",
+      "sentiment": "neutral",
+      "note_nl": "Merken zijn volgens Tom niet sterk genoeg; hij zou niet haasten om te kopen ondanks 7% rendement."
+    }
+  ],
+  "sectors": [
+    {
+      "sector": "consumer discretionary",
+      "sentiment": "positive",
+      "horizon": "short term",
+      "note_nl": "Fondsbeheerders zijn het meest ondergewogen sinds december 2022; Tom verwacht herstel zodra het vertrouwen terugkeert."
+    },
+    {
+      "sector": "energy",
+      "sentiment": "neutral",
+      "horizon": "short term",
+      "note_nl": "Tom verwacht de komende maanden een adempauze na een drukke handel en wacht enkele weken, maar houdt een meerjarenvisie."
+    },
+    {
+      "sector": "oil & gas",
+      "sentiment": "neutral",
+      "horizon": "short term",
+      "note_nl": "Hedgefondsposities in olie zijn het hoogst sinds 2020; Tom ziet een mogelijke daling naar ongeveer $75 zodra schepen door de straat komen."
+    },
+    {
+      "sector": "gold",
+      "sentiment": "negative",
+      "horizon": "short term",
+      "note_nl": "Na een drukke handel is goud volgens Tom begonnen te dalen."
+    },
+    {
+      "sector": "software",
+      "sentiment": "neutral",
+      "note_nl": "Tom verwacht dat software als eerste stuitert, maar bezit het niet en denkt dat de multiples mogelijk niet terugkomen."
+    },
+    {
+      "sector": "technology",
+      "sentiment": "negative",
+      "horizon": "fall 2026",
+      "note_nl": "Capex van big tech is 92% van de operationele kasstroom; Tom zou een stuiter verkopen richting het najaar en pas later kopen."
+    },
+    {
+      "sector": "banks",
+      "sentiment": "neutral",
+      "note_nl": "Tom is 'not anxiously urgent' op financials en let op, ondanks een technische uitbraak."
+    },
+    {
+      "sector": "industrials",
+      "sentiment": "positive",
+      "note_nl": "Tom verwacht dat industriële productie en de woningcyclus omhoog draaien, en ziet herstel in grote magazijnverhuur."
+    },
+    {
+      "sector": "healthcare",
+      "sentiment": "positive",
+      "note_nl": "De sector werd geraakt door angst voor overheidsuitgaven, maar Tom zegt dat mensen ziek blijven worden en ziekenhuizen producten blijven gebruiken."
+    },
+    {
+      "sector": "real estate",
+      "sentiment": "positive",
+      "horizon": "May",
+      "note_nl": "Tom verwacht dat de woningmarkt lagere rentes krijgt, mogelijk pas in mei."
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "episode": 339,
+  "date": "2026-04-17",
+  "url": "https://www.hedgefundtips.com/hedge-fund-tips-with-tom-hayes-videocast-episode-339/",
+  "title_nl": "Markt herstelt na Iran-dip: Tom over saaie dividendbedrijven, software en AI-capex",
+  "summary_nl": [
+    "Tom ziet dat de S&P zijn oorlogsverliezen heeft goedgemaakt en verwacht een stijging richting 7.100–7.300, gevolgd door zwakte in de zomer en herfst.",
+    "Hij noemt de Amerikaanse blokkade van Iran schaakmat en wijst op extreem bearish positionering en recordlage consumentenvertrouwen als contra-indicatoren.",
+    "Tom ziet saaie, kasstroomrijke bedrijven zoals consumentenstaples en dividendbetalers als een beter alternatief voor contanten, maar benadrukt dat hij het concept illustreert en geen namen aanbeveelt.",
+    "Hij verwacht dat de huidige software-bounce wordt verkocht en dat hyperscalers onder druk komen door negatieve vrije kasstroom en hoge capex.",
+    "Hij verwacht dat opkomende markten, small caps en huizenmarkt beter gaan presteren, mede door verwachte renteverlagingen onder Warsh."
+  ],
+  "tickers": [
+    {
+      "ticker": "PYPL",
+      "sentiment": "positive",
+      "note_nl": "Tom kocht het afgelopen maand elk mogelijk aandeel en ziet stijgende vrije kasstroom en terugkopen van ongeveer 15% van de aandelen.",
+      "theme": "value"
+    },
+    {
+      "ticker": "DEO",
+      "sentiment": "positive",
+      "note_nl": "Tom voegde deze week aandelen toe na de 'kitchen sink'-update van nieuwe CEO Dave Lewis; het aandeel staat op ongeveer 12x verwachte winst.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "HRL",
+      "sentiment": "positive",
+      "note_nl": "Tom voegde deze week aandelen toe en ziet een margeomslag met een dividendrendement van ongeveer 5,6%.",
+      "theme": "dividend"
+    },
+    {
+      "ticker": "BABA",
+      "sentiment": "positive",
+      "note_nl": "Tom noemt het de goedkoopste AI-aandeel ter wereld en verwacht nieuwe hoogtepunten, waarschijnlijk $200 voor het einde van het jaar.",
+      "theme": "emerging markets"
+    },
+    {
+      "ticker": "CPS",
+      "sentiment": "positive",
+      "note_nl": "Al ongeveer 6x de instapkoers van de portefeuille; Tom verwacht dat het nog verdrievoudigt.",
+      "theme": "value"
+    },
+    {
+      "ticker": "CRK",
+      "sentiment": "positive",
+      "note_nl": "Tom verwacht dat het aandeel over enkele jaren nog verdrievoudigt; geen nieuwe update, vasthouden.",
+      "theme": "energy"
+    },
+    {
+      "ticker": "INTC",
+      "sentiment": "positive",
+      "note_nl": "Niemand wilde het op $18–19, nu wil iedereen het op ongeveer $65; Tom verwacht meer kopers boven $100.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "VFC",
+      "sentiment": "positive",
+      "note_nl": "Na een upgrade van Seaport Research verwacht Tom dat het aandeel nog verdubbelt; hij verkiest het boven Nike.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "NKE",
+      "sentiment": "neutral",
+      "note_nl": "Tom ziet Nike als turnaround met een cultuurprobleem en geeft de voorkeur aan VF Corp."
+    },
+    {
+      "ticker": "NVO",
+      "sentiment": "neutral",
+      "note_nl": "Tom is er niet tegen, maar ziet margedruk door GLP-1-prijsconcurrentie en geen beste besteding van kapitaal."
+    },
+    {
+      "ticker": "MGPI",
+      "sentiment": "neutral",
+      "note_nl": "Waarschijnlijk prima met goede vrije kasstroom, maar het aantal aandelen steeg 25% en er is verwateringsrisico."
+    },
+    {
+      "ticker": "IGV",
+      "sentiment": "negative",
+      "note_nl": "Tom verwacht dat de software-bounce de komende vier tot zes weken wordt verkocht, met IGV tot ongeveer 101.",
+      "theme": "software"
+    },
+    {
+      "ticker": "VITL",
+      "sentiment": "negative",
+      "note_nl": "Geen teken van een omslag, met stijgend aantal aandelen en negatieve vrije kasstroom; Tom passeert."
+    },
+    {
+      "ticker": "NCMI",
+      "sentiment": "negative",
+      "note_nl": "Omzet nog minder dan de helft van het niveau van voor COVID; Tom noemt het 'toast' en passeert."
+    },
+    {
+      "ticker": "WHR",
+      "sentiment": "negative",
+      "note_nl": "Geen teken van een omslag; Tom ziet betere manieren om op huizen te spelen, zoals GXO en QXO."
+    },
+    {
+      "ticker": "GXO",
+      "sentiment": "neutral",
+      "note_nl": "Genoemd als betere manier om op de huizenmarkt te spelen dan Whirlpool."
+    },
+    {
+      "ticker": "QXO",
+      "sentiment": "neutral",
+      "note_nl": "Genoemd als betere manier om op de huizenmarkt te spelen dan Whirlpool."
+    },
+    {
+      "ticker": "CAG",
+      "sentiment": "neutral",
+      "note_nl": "Tom noemt het dividendrendement van ongeveer 9,8% als illustratie van het concept; het dividend kan wel worden verlaagd.",
+      "theme": "dividend"
+    },
+    {
+      "ticker": "CPB",
+      "sentiment": "neutral",
+      "note_nl": "Genoemd met een dividendrendement van ongeveer 7,8% als voorbeeld van het concept.",
+      "theme": "dividend"
+    },
+    {
+      "ticker": "GIS",
+      "sentiment": "neutral",
+      "note_nl": "Genoemd met een dividendrendement van ongeveer 7,03% als voorbeeld van het concept.",
+      "theme": "dividend"
+    },
+    {
+      "ticker": "CLX",
+      "sentiment": "neutral",
+      "note_nl": "Genoemd met een dividendrendement van ongeveer 4,75% tegenover historisch 2,2%.",
+      "theme": "dividend"
+    },
+    {
+      "ticker": "MKC",
+      "sentiment": "neutral",
+      "note_nl": "Genoemd met een dividendrendement van ongeveer 3,57% tegenover historisch 1,8%.",
+      "theme": "dividend"
+    },
+    {
+      "ticker": "KO",
+      "sentiment": "positive",
+      "note_nl": "Tom noemt Buffetts aankoop in 1989 die nu bijna $1 miljard per jaar aan dividend oplevert.",
+      "theme": "dividend"
+    },
+    {
+      "ticker": "IWM",
+      "sentiment": "positive",
+      "note_nl": "Tom verwacht dat small caps de komende jaren beter presteren; IWM werkt terug naar het recordhoogtepunt.",
+      "theme": "small caps"
+    },
+    {
+      "ticker": "NVDA",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet dat Nvidia begint uit te breken."
+    },
+    {
+      "ticker": "JPM",
+      "sentiment": "positive",
+      "note_nl": "Tom las de cijfers als sterk, met minder voorzieningen dan verwacht en geen zorgen over private credit."
+    },
+    {
+      "ticker": "GS",
+      "sentiment": "positive",
+      "note_nl": "Tom zag een beat, al was de handel in vastrentende waarden de uitzondering."
+    },
+    {
+      "ticker": "C",
+      "sentiment": "positive",
+      "note_nl": "Tom zag een soortgelijke beat bij Citi."
+    },
+    {
+      "ticker": "WFC",
+      "sentiment": "positive",
+      "note_nl": "Tom zag een soortgelijke beat bij Wells Fargo."
+    },
+    {
+      "ticker": "F",
+      "sentiment": "negative",
+      "note_nl": "Tom passeert Ford vanwege de race naar de bodem in de auto-industrie."
+    },
+    {
+      "ticker": "MOS",
+      "sentiment": "negative",
+      "note_nl": "Tom passeert Mosaic vanwege weddenschappen op operatie en grondstoffencyclus en negatieve vrije kasstroom."
+    },
+    {
+      "ticker": "TRI",
+      "sentiment": "negative",
+      "note_nl": "Tom houdt niet van het bedrijf en passeert."
+    },
+    {
+      "ticker": "MORN",
+      "sentiment": "negative",
+      "note_nl": "Tom houdt niet van het bedrijf en passeert."
+    },
+    {
+      "ticker": "^GSPC",
+      "sentiment": "positive",
+      "note_nl": "Tom verwacht een rally naar ongeveer 7.100–7.300 in de komende weken, mogelijk met een overshoot, daarna zwakte in zomer en herfst."
+    }
+  ],
+  "sectors": [
+    {
+      "sector": "software",
+      "sentiment": "negative",
+      "horizon": "4-6 weeks",
+      "note_nl": "Tom verwacht dat de huidige bounce wordt verkocht, met een betere instap later dit jaar; sommige namen krijgen blijvend een lagere waardering."
+    },
+    {
+      "sector": "technology",
+      "sentiment": "negative",
+      "horizon": "short term",
+      "note_nl": "Hyperscalers hebben negatieve vrije kasstroom bij ongeveer $680 miljard aan uitgaven; Tom verwacht capex-verlagingen als laatste uitverkoop van de AI-trade."
+    },
+    {
+      "sector": "banks",
+      "sentiment": "positive",
+      "horizon": "Q1",
+      "note_nl": "Banken openden het kwartaalcijferseizoen sterk; Tom ziet technologie als volgende fase."
+    },
+    {
+      "sector": "consumer staples",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet staples en dividendbetalers als uit de gratie en als beter alternatief voor contanten, maar keurt geen individuele namen goed."
+    },
+    {
+      "sector": "real estate",
+      "sentiment": "positive",
+      "horizon": "2026",
+      "note_nl": "Tom verwacht dat renteverlagingen onder Warsh de huizenmarkt een impuls geven; lagere huizenprijzen bieden kansen voor kopers."
+    },
+    {
+      "sector": "gold",
+      "sentiment": "negative",
+      "note_nl": "Tom noemt goud een 'dead-cat bounce' voordat het weer daalt."
+    },
+    {
+      "sector": "energy",
+      "sentiment": "neutral",
+      "note_nl": "Tom wijst op de afwijking tussen energie en technologie, hetzelfde patroon als in 2000; olie is lager."
+    }
+  ]
+}

@@ -1,0 +1,259 @@
+{
+  "episode": 333,
+  "date": "2026-03-07",
+  "url": "https://www.hedgefundtips.com/hedge-fund-tips-with-tom-hayes-videocast-episode-333/",
+  "title_nl": "Iran, olie en de Straat van Hormuz bepalen de markt; focus op huizenmarkt en dividend",
+  "summary_nl": [
+    "Tom ziet de richting van de markt afhangen van of olietankers door de Straat van Hormuz komen; als dat lukt verwacht hij dalende olie en meer renteverlagingen.",
+    "Hij verwacht op korte termijn een tegengestelde opleving in software en de Magnificent 7, die hij een 'head fake' noemt, gevolgd door een correctie van 10% tot 15% richting de verkiezingen.",
+    "Tom is positief over defensieve aandelen en dividendbetalers, en over small caps, internationale aandelen en value boven growth.",
+    "Hij gaf updates over Stanley Black & Decker, Generac en Advance Auto Parts, en noemde Hormel, Dentsply Sirona en Pfizer als dividendbetalers.",
+    "In de vragenronde gaf hij veel aandelen een pass, vooral software, biotech en bedrijven die hun aandeelhouders verwateren."
+  ],
+  "tickers": [
+    {
+      "ticker": "SWK",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet het herstel van de huizenmarkt en het afgeronde herstructureringsplan als een gunstige uitgangspositie.",
+      "theme": "housing"
+    },
+    {
+      "ticker": "GNRC",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet Generac als profiteur van de bouw van datacenters tegen een redelijke waardering.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "AAP",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet een turnaround met terugkerende marges onder de nieuwe CEO.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "PZZA",
+      "sentiment": "positive",
+      "note_nl": "Tom zegt dat de portefeuille deze week heeft bijgekocht en kondigt een uitgebreide update aan.",
+      "theme": "consumer"
+    },
+    {
+      "ticker": "PYPL",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet het aandeel in drie tot vijf jaar verdubbelen door inkoop van eigen aandelen en uitvoering.",
+      "theme": "value"
+    },
+    {
+      "ticker": "VFC",
+      "sentiment": "positive",
+      "note_nl": "Tom gebruikt VF Corp als casus voor zijn raamwerk; de schuld is verlaagd en de nieuwe CEO is een turnaround-specialist.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "BABA",
+      "sentiment": "neutral",
+      "note_nl": "Tom wacht op de cijfers en de top tussen Xi en Trump, maar houdt het aandeel en ziet het als enige Chinese aandeel dat hij wil bezitten.",
+      "theme": "China"
+    },
+    {
+      "ticker": "HRL",
+      "sentiment": "positive",
+      "note_nl": "Tom noemt Hormel een dividendaristocraat met een dividendrendement van 4,75%.",
+      "theme": "dividend"
+    },
+    {
+      "ticker": "XRAY",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet een turnaround met een nieuwe CEO, een dividendrendement van 5% en positieve free cash flow.",
+      "theme": "dividend"
+    },
+    {
+      "ticker": "PFE",
+      "sentiment": "positive",
+      "note_nl": "Tom noemt het dividendrendement van 6,5% en een gratis optie op het orale afslankmiddel van Metsera.",
+      "theme": "dividend"
+    },
+    {
+      "ticker": "CPS",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet de koersdaling als kortetermijnoverreactie en verwacht dat de herfinanciering doorgaat.",
+      "theme": "value"
+    },
+    {
+      "ticker": "CRK",
+      "sentiment": "positive",
+      "note_nl": "Tom koppelt Comstock aan de stroomvraag van datacenters via aardgas.",
+      "theme": "energy"
+    },
+    {
+      "ticker": "QXO",
+      "sentiment": "positive",
+      "note_nl": "Tom noemt QXO als profiteur van herstel op de huizenmarkt.",
+      "theme": "housing"
+    },
+    {
+      "ticker": "CCL",
+      "sentiment": "neutral",
+      "note_nl": "Placeholder",
+      "theme": "x"
+    },
+    {
+      "ticker": "MELI",
+      "sentiment": "neutral",
+      "note_nl": "Tom vindt het een goed bedrijf, maar de koersdaling is nog niet groot genoeg; hij kijkt rond $1.250 beter.",
+      "theme": "emerging markets"
+    },
+    {
+      "ticker": "DOW",
+      "sentiment": "neutral",
+      "note_nl": "Tom kijkt bij chemie liever naar Dow, dat al is begonnen te herstellen."
+    },
+    {
+      "ticker": "CSGP",
+      "sentiment": "negative",
+      "note_nl": "Tom geeft CoStar een pass vanwege dalende marges, een stijgend aantal aandelen en verdubbelde aandelencompensatie."
+    },
+    {
+      "ticker": "IT",
+      "sentiment": "neutral",
+      "note_nl": "Tom verwacht een bounce met software, maar doet niet mee omdat hij de AI-risico's niet kan inschatten."
+    },
+    {
+      "ticker": "NTDOY",
+      "sentiment": "negative",
+      "note_nl": "Tom geeft Nintendo een pass; het is een gok op toekomstige games en past niet in zijn raamwerk."
+    },
+    {
+      "ticker": "UWMC",
+      "sentiment": "negative",
+      "note_nl": "Tom geeft UWM een pass vanwege negatieve free cash flow, meer aandelen en veel schuld; Rocket Companies vindt hij beter."
+    },
+    {
+      "ticker": "PENN",
+      "sentiment": "negative",
+      "note_nl": "Tom geeft Penn een pass; hij wil een nieuwe CEO en ziet negatieve free cash flow."
+    },
+    {
+      "ticker": "GRAB",
+      "sentiment": "negative",
+      "note_nl": "Tom geeft Grab een pass vanwege een snel groeiend aantal aandelen en stijgende aandelencompensatie."
+    },
+    {
+      "ticker": "WB",
+      "sentiment": "negative",
+      "note_nl": "Tom geeft Weibo een pass omdat het bedrijf aandelen blijft uitgeven."
+    },
+    {
+      "ticker": "MRNA",
+      "sentiment": "negative",
+      "note_nl": "Tom geeft individuele biotechs zoals Moderna een pass vanwege onvoorspelbare uitkomsten."
+    },
+    {
+      "ticker": "NVCR",
+      "sentiment": "negative",
+      "note_nl": "Tom geeft Novocure een pass vanwege geldverbranding en een stijgend aantal aandelen."
+    },
+    {
+      "ticker": "BRBR",
+      "sentiment": "negative",
+      "note_nl": "Tom geeft BellRing een pass; het vertrouwen herstellen duurt waarschijnlijk jaren."
+    },
+    {
+      "ticker": "ADV",
+      "sentiment": "negative",
+      "note_nl": "Tom geeft een pass vanwege ingestorte cashflow, $1,6 miljard schuld en eerdere verwatering."
+    },
+    {
+      "ticker": "MTN",
+      "sentiment": "negative",
+      "note_nl": "Tom vindt dat Vail Resorts beter privaat kan zijn en geeft een pass."
+    },
+    {
+      "ticker": "RBLX",
+      "sentiment": "negative",
+      "note_nl": "Tom is niet geïnteresseerd in Roblox onder $60 en geeft een pass."
+    },
+    {
+      "ticker": "SIRI",
+      "sentiment": "negative",
+      "note_nl": "Tom noemt Sirius XM een valstrik voor value-beleggers en geeft een pass."
+    },
+    {
+      "ticker": "BBWI",
+      "sentiment": "negative",
+      "note_nl": "Tom geeft Bath & Body Works een pass omdat het een retailer is."
+    },
+    {
+      "ticker": "IOSP",
+      "sentiment": "negative",
+      "note_nl": "Tom noemt Innospec een redelijk bedrijf voor een redelijke prijs, niet genoeg gedaald voor een verdubbeling."
+    },
+    {
+      "ticker": "CLNX",
+      "sentiment": "negative",
+      "note_nl": "Tom noemt Cellnex een valstrik met $20,4 miljard schuld en geeft een pass."
+    },
+    {
+      "ticker": "RH",
+      "sentiment": "negative",
+      "note_nl": "Tom geeft RH een pass vanwege de altijd hoge waardering."
+    },
+    {
+      "ticker": "RRGB",
+      "sentiment": "negative",
+      "note_nl": "Tom geeft Red Robin een pass vanwege 15 jaar vlakke omzet en veel schuld ten opzichte van de cash."
+    },
+    {
+      "ticker": "TLT",
+      "sentiment": "positive",
+      "note_nl": "Speculanten hebben hun kleinste longpositie ooit; Tom leest dit als obligaties omhoog en rentes omlaag."
+    }
+  ],
+  "sectors": [
+    {
+      "sector": "software",
+      "sentiment": "negative",
+      "horizon": "short term",
+      "note_nl": "Tom verwacht een korte, hevige opleving die hij een head fake noemt; later is het de tijd om te kopen als niemand de dip wil kopen."
+    },
+    {
+      "sector": "technology",
+      "sentiment": "negative",
+      "note_nl": "Tom ziet tech als zeer uitgerekt ten opzichte van de brede markt en verwacht dat sommige Magnificent 7-bedrijven hun capex terugschroeven."
+    },
+    {
+      "sector": "healthcare",
+      "sentiment": "positive",
+      "horizon": "midterm year",
+      "note_nl": "Gezondheidszorg levert in midterm-jaren gemiddeld +9%."
+    },
+    {
+      "sector": "consumer discretionary",
+      "sentiment": "positive",
+      "note_nl": "Tom verwacht een krachtige rally zodra het consumentenvertrouwen herstelt, bijvoorbeeld bij PayPal, restaurants en Nike."
+    },
+    {
+      "sector": "consumer staples",
+      "sentiment": "positive",
+      "note_nl": "Tom blijft in defensieve aandelen en dividendbetalers zoals Hormel."
+    },
+    {
+      "sector": "real estate",
+      "sentiment": "positive",
+      "note_nl": "Tom verwacht een herfinancieringsgolf nu de hypotheekrente onder de 6% komt."
+    },
+    {
+      "sector": "energy",
+      "sentiment": "neutral",
+      "note_nl": "Tom verwacht dat de olieprijs snel daalt als de schepen door de Straat van Hormuz komen."
+    },
+    {
+      "sector": "utilities",
+      "sentiment": "positive",
+      "note_nl": "Bijna alle groei van de Amerikaanse stroomvraag tot 2030 komt van datacenters."
+    },
+    {
+      "sector": "financials",
+      "sentiment": "negative",
+      "note_nl": "Tom noemt private credit op termijn een groot probleem."
+    }
+  ]
+}

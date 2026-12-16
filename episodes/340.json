@@ -1,0 +1,261 @@
+{
+  "episode": 340,
+  "date": "2026-04-25",
+  "url": "https://www.hedgefundtips.com/hedge-fund-tips-with-tom-hayes-videocast-episode-340/",
+  "title_nl": "Tom Hayes: opwaartse inhaalslag, daarna pullback; Intel, QXO en turnarounds in consumentenaandelen",
+  "summary_nl": [
+    "Tom verwacht nog enkele weken opwaarts potentieel door de inhaalslag van CTA's, instellingen en particulieren, gevolgd door een correctie van 3–5%.",
+    "Hij ziet de Iran- en Hormuz-berichten als ruis die de bedrijfsfundamenten niet verandert, met winstgroei in Q1 van 13,2%.",
+    "Hij is positief over Intel onder leiding van Lip-Bu Tan en wil geen winst nemen, al sluit hij consolidatie op korte termijn niet uit.",
+    "In consumentenaandelen met recordlage sentiment wijst hij op turnarounds met bewezen leiders, zoals VF Corp, Papa John's en Cooper Standard.",
+    "Bij AI geeft hij de voorkeur aan saaie bedrijven met margegroei boven hyperscalers met hoge waarderingen en een capex boven 90% van de operationele kasstroom."
+  ],
+  "tickers": [
+    {
+      "ticker": "INTC",
+      "sentiment": "positive",
+      "note_nl": "Tom heeft veel aandelen vanaf lage koersen en wil geen winst nemen; ziet $100, maar consolidatie is mogelijk.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "QXO",
+      "sentiment": "positive",
+      "note_nl": "Tom houdt vast na de overname van Top Build van circa $17 miljard; $19–20 is volgens hem een betere instap.",
+      "theme": "roll-up"
+    },
+    {
+      "ticker": "BA",
+      "sentiment": "positive",
+      "note_nl": "Sterke cijfers over Q1 en een grote orderportefeuille; hij ziet een mogelijke Chinese order als volgende stap omhoog.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "VFC",
+      "sentiment": "positive",
+      "note_nl": "Turnaround onder Bracken Darrell met minder schuld en groeimerken; Tom verkiest het boven Nike.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "PZZA",
+      "sentiment": "positive",
+      "note_nl": "Turnaround onder CEO Todd Penegor; Tom vindt het bod van $47 veel te laag.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "CPS",
+      "sentiment": "positive",
+      "note_nl": "Autoleverancier met volumes op een dieptepunt van 40 jaar; Tom ziet circa $6 winst per aandeel tegen 2028.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "PYPL",
+      "sentiment": "positive",
+      "note_nl": "Een van de grootste comebacks met recordomzet en recordkasstroom en grote inkoop van eigen aandelen.",
+      "theme": "value"
+    },
+    {
+      "ticker": "DIS",
+      "sentiment": "positive",
+      "note_nl": "Prijszettingsmacht in de pretparken en recordkasstroom tegen een lage historische waardering.",
+      "theme": "value"
+    },
+    {
+      "ticker": "CRK",
+      "sentiment": "positive",
+      "note_nl": "Joint venture met NextEra voor stroom aan datacenters; Tom wacht op betere instapkoersen na de stijging.",
+      "theme": "energy"
+    },
+    {
+      "ticker": "BABA",
+      "sentiment": "positive",
+      "note_nl": "Nieuw klantgeld ging erin rond $110–120; Tom ziet het als toll taker van Chinese online retail en houder van AI-belangen.",
+      "theme": "China"
+    },
+    {
+      "ticker": "BAX",
+      "sentiment": "neutral",
+      "note_nl": "Special situation met een binair karakter; lage correlatie met de index is bewust.",
+      "theme": "special situation"
+    },
+    {
+      "ticker": "HRL",
+      "sentiment": "positive",
+      "note_nl": "Tom bezit het aandeel en koopt op rode dagen; verschuiving naar eiwitrijke producten past bij GLP-1-gebruikers.",
+      "theme": "staples"
+    },
+    {
+      "ticker": "DEO",
+      "sentiment": "positive",
+      "note_nl": "Guinness Zero is de snelst groeiende groep; dezelfde aanpak als bij Hormel: kopen op rode dagen.",
+      "theme": "staples"
+    },
+    {
+      "ticker": "CCI",
+      "sentiment": "neutral",
+      "note_nl": "Geen verandering in de visie; een wachtspel dat interessanter wordt als de rente daalt.",
+      "theme": "dividend"
+    },
+    {
+      "ticker": "NOV",
+      "sentiment": "positive",
+      "note_nl": "Tom's voorkeurskeuze voor de olie-capexcyclus, maar het aandeel is flink gestegen en hij wacht op betere niveaus.",
+      "theme": "energy"
+    },
+    {
+      "ticker": "GNRC",
+      "sentiment": "positive",
+      "note_nl": "Bijna $1 miljard orderportefeuille voor noodstroom van datacenters; beter dan CLSK volgens Tom."
+    },
+    {
+      "ticker": "SWK",
+      "sentiment": "positive",
+      "note_nl": "Een manier om de datacenterbouw te spelen via de benodigde gereedschappen."
+    },
+    {
+      "ticker": "GXO",
+      "sentiment": "positive",
+      "note_nl": "De indicator voor vrachtvraag stijgt, wat Tom naar verwachting helpt."
+    },
+    {
+      "ticker": "STM.DE",
+      "sentiment": "neutral",
+      "note_nl": "Verdient meer onderzoek naar groeifactoren en moat; vrije kasstroom groeit."
+    },
+    {
+      "ticker": "BMI",
+      "sentiment": "neutral",
+      "note_nl": "Kwaliteitsbedrijf dat Tom meer zou liggen bij $100."
+    },
+    {
+      "ticker": "ZTS",
+      "sentiment": "neutral",
+      "note_nl": "Prima manier om een herstel in gezondheidszorg te spelen."
+    },
+    {
+      "ticker": "CELH",
+      "sentiment": "neutral",
+      "note_nl": "Interessanter onder $25; mogelijk een verdubbeling, maar met argusogen volgen."
+    },
+    {
+      "ticker": "SCL",
+      "sentiment": "positive",
+      "note_nl": "Chemische turnaround die Tom over het algemeen aanspreekt.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "AAPL",
+      "sentiment": "neutral",
+      "note_nl": "Tom zou het aandeel nu niet kopen, maar noemt het een geweldig bedrijf; de overdracht naar Ternus is productgericht."
+    },
+    {
+      "ticker": "NVDA",
+      "sentiment": "negative",
+      "note_nl": "Waardering van circa 50x vrije kasstroom en afhankelijk van TSMC-capaciteit; Intel is volgens hem het verhaal van morgen."
+    },
+    {
+      "ticker": "BIRD",
+      "sentiment": "negative",
+      "note_nl": "De stijging na een AI-pivot noemt Tom een 'train wreck' en een meme."
+    },
+    {
+      "ticker": "SNAP",
+      "sentiment": "negative",
+      "note_nl": "Kritiek op hoge aandelenvergoedingen en een stijgend aantal aandelen."
+    },
+    {
+      "ticker": "LULU",
+      "sentiment": "neutral",
+      "note_nl": "Ziet er goedkoop uit, maar Tom twijfelt over de nieuwe CEO."
+    },
+    {
+      "ticker": "CLSK",
+      "sentiment": "negative",
+      "note_nl": "Speculatief met negatieve vrije kasstroom; Tom verkiest SWK, GNRC en INTC."
+    },
+    {
+      "ticker": "FICO",
+      "sentiment": "neutral",
+      "note_nl": "Tom laat het nu liggen; opnieuw bekijken rond $600."
+    },
+    {
+      "ticker": "ISRG",
+      "sentiment": "neutral",
+      "note_nl": "Inbreuk op de moat; opnieuw bekijken rond $350."
+    },
+    {
+      "ticker": "CNH",
+      "sentiment": "neutral",
+      "note_nl": "Nog niet genoeg gedaald."
+    },
+    {
+      "ticker": "MOS",
+      "sentiment": "negative",
+      "note_nl": "Cyclisch, met veel schuld en negatieve vrije kasstroom."
+    },
+    {
+      "ticker": "PGNY",
+      "sentiment": "negative",
+      "note_nl": "Aandelenvergoeding is te groot ten opzichte van de vrije kasstroom."
+    },
+    {
+      "ticker": "CSIQ",
+      "sentiment": "negative",
+      "note_nl": "Tom houdt niet van het bedrijf, al kan het aandeel stijgen."
+    },
+    {
+      "ticker": "^GSPC",
+      "sentiment": "positive",
+      "note_nl": "Nog enkele weken opwaarts potentieel, daarna een pullback van 3–5%; weerstand rond 7.300.",
+      "theme": "markt"
+    }
+  ],
+  "sectors": [
+    {
+      "sector": "consumer discretionary",
+      "sentiment": "positive",
+      "horizon": "short term",
+      "note_nl": "Sentiment op een record laag en relatieve waardering het laagst sinds 2022; Tom ziet kansen bij turnarounds."
+    },
+    {
+      "sector": "energy",
+      "sentiment": "positive",
+      "note_nl": "Actieve fondsen hebben weinig energie en Tom ziet een olie-capexcyclus zoals in de jaren 2000; hij geeft de voorkeur aan aardgas."
+    },
+    {
+      "sector": "uranium",
+      "sentiment": "negative",
+      "note_nl": "Tom vindt uranium te ver weg en geeft de voorkeur aan aardgas."
+    },
+    {
+      "sector": "software",
+      "sentiment": "positive",
+      "horizon": "4 weeks",
+      "note_nl": "Tom verwacht binnen ongeveer vier weken een inhaalbod, waarin vastzittende instellingen verkopen."
+    },
+    {
+      "sector": "technology",
+      "sentiment": "neutral",
+      "note_nl": "Hyperscalers zijn volgens hem AI-kostenposten met hoge waarderingen; saaie bedrijven met margegroei verkiest hij."
+    },
+    {
+      "sector": "consumer staples",
+      "sentiment": "positive",
+      "note_nl": "Defensieve aandelen zijn uitverkocht terwijl beleggers AI najoegen; Tom koopt op rode dagen."
+    },
+    {
+      "sector": "real estate",
+      "sentiment": "neutral",
+      "note_nl": "Meer verkopers dan kopers van woningen; Tom verwacht lagere prijzen en betere betaalbaarheid."
+    },
+    {
+      "sector": "autos",
+      "sentiment": "positive",
+      "note_nl": "Volumes op een dieptepunt van 40 jaar en een gemiddelde autoleeftijd van 14,5 jaar."
+    },
+    {
+      "sector": "airlines",
+      "sentiment": "neutral",
+      "note_nl": "Geen duidelijke uitspraak; alleen Boeing is besproken als vliegtuigbouwer."
+    }
+  ]
+}

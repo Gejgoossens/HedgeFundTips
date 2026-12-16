@@ -1,0 +1,243 @@
+{
+  "episode": 338,
+  "date": "2026-04-11",
+  "url": "https://www.hedgefundtips.com/hedge-fund-tips-with-tom-hayes-videocast-episode-338/",
+  "title_nl": "Tom Hayes: markt als gespannen veer na Iran-bestand, kansen in kwaliteitsbedrijven",
+  "summary_nl": [
+    "Tom vergelijkt de week met de rebound na Liberation Day en zegt dat de portefeuille bij elke rode dag bijkocht, tot de margelimiet.",
+    "Hij noemt de markt een gespannen veer: ongeveer 4% neerwaarts risico bij mislukte gesprekken en ongeveer 10% opwaarts bij een akkoord of bestand.",
+    "De winstverwachtingen voor de S&P stijgen (320 dollar dit jaar, 372 volgend jaar) en sentiment en positionering waren extreem angstig vlak voor de rally.",
+    "Hij geeft de voorkeur aan AI-gerelateerde bedrijven met voorspelbare kasstromen boven populaire hypes, zoals Intel, Alibaba en Comstock.",
+    "Verder ziet hij kansen in herstel van huizenmarkt, industrie en consument (QXO, GXO, Advance Auto Parts, Cooper Standard) en verwacht hij onrust richting de verkiezingen in het najaar."
+  ],
+  "tickers": [
+    {
+      "ticker": "QXO",
+      "sentiment": "positive",
+      "note_nl": "Uitgelichte naam: overnamestrategie van Brad Jacobs in een gefragmenteerde markt, nu met de Kodiak-overname.",
+      "theme": "housing"
+    },
+    {
+      "ticker": "GXO",
+      "sentiment": "positive",
+      "note_nl": "Recordomzet en winst; Tom vindt de koersverwachting van het bedrijf conservatief en verwacht ongeveer 20% winstgroei.",
+      "theme": "logistics"
+    },
+    {
+      "ticker": "INTC",
+      "sentiment": "positive",
+      "note_nl": "Favoriete turnaround onder CEO Lip-Bu Tan; Tom verkoopt de resterende positie niet en verwacht ongeveer 100 dollar.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "BABA",
+      "sentiment": "positive",
+      "note_nl": "Een van de goedkoopste tech- en cloudnamen; Tom kocht bij in de $120s en verwacht profijt van Chinese consumptie.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "AAP",
+      "sentiment": "positive",
+      "note_nl": "Tom verwacht dat consumenten meer uitgeven aan auto-onderdelen nu de druk aan de pomp afneemt.",
+      "theme": "consumer"
+    },
+    {
+      "ticker": "CPS",
+      "sentiment": "positive",
+      "note_nl": "Een van de twee belangrijkste namen in het auto-thema na sterke uitgaven aan voertuigen en onderdelen.",
+      "theme": "consumer"
+    },
+    {
+      "ticker": "CRK",
+      "sentiment": "positive",
+      "note_nl": "Profiteert van de snel stijgende vraag naar stroom voor datacenters; lange termijn $50-60.",
+      "theme": "energy"
+    },
+    {
+      "ticker": "XRAY",
+      "sentiment": "positive",
+      "note_nl": "Tom houdt van de zorgposities en kocht bij tijdens de daling.",
+      "theme": "healthcare"
+    },
+    {
+      "ticker": "BAX",
+      "sentiment": "positive",
+      "note_nl": "Tom houdt van de zorgposities en kocht bij tijdens de daling.",
+      "theme": "healthcare"
+    },
+    {
+      "ticker": "BA",
+      "sentiment": "positive",
+      "note_nl": "Kan richting weerstand bewegen op een mogelijk China-akkoord, maar het kan ook sell-the-news worden.",
+      "theme": "China"
+    },
+    {
+      "ticker": "DIS",
+      "sentiment": "positive",
+      "note_nl": "Tom is het eens met een analist die het aandeel een koopje vindt, met nieuwe CEO en ontslagen op komst."
+    },
+    {
+      "ticker": "EL",
+      "sentiment": "neutral",
+      "note_nl": "Aandeel kreeg klappen door fusiegesprekken met Puig; Tom ziet mogelijk grote synergie."
+    },
+    {
+      "ticker": "PYPL",
+      "sentiment": "positive",
+      "note_nl": "Tom prefereert PayPal boven banken voor herstel in financiële diensten en software.",
+      "theme": "value"
+    },
+    {
+      "ticker": "SWK",
+      "sentiment": "positive",
+      "note_nl": "Profiteert van verouderde Amerikaanse woningen en nieuwe auto's; een gespannen veer.",
+      "theme": "housing"
+    },
+    {
+      "ticker": "GNRC",
+      "sentiment": "positive",
+      "note_nl": "Noodgeneratoren voor datacenters; een pick-and-shovel-spel en gespannen veer.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "PZZA",
+      "sentiment": "positive",
+      "note_nl": "Genoemd als bedrijf dat profiteert van consumenten die weer uitgeven.",
+      "theme": "consumer"
+    },
+    {
+      "ticker": "VFC",
+      "sentiment": "positive",
+      "note_nl": "Genoemd (via North Face) als bedrijf dat profiteert van consumenten die weer uitgeven.",
+      "theme": "consumer"
+    },
+    {
+      "ticker": "GOOS",
+      "sentiment": "positive",
+      "note_nl": "Genoemd als bedrijf dat profiteert van consumenten die weer uitgeven.",
+      "theme": "consumer"
+    },
+    {
+      "ticker": "RRC",
+      "sentiment": "positive",
+      "note_nl": "Voorbeeld van geduld: gekocht rond $11, nu $40-42 tegen een intrinsieke waarde van ongeveer $60.",
+      "theme": "energy"
+    },
+    {
+      "ticker": "BSX",
+      "sentiment": "neutral",
+      "note_nl": "Tom houdt van het bedrijf maar wil meer koersdaling voor een verdubbeling of verdrievoudiging."
+    },
+    {
+      "ticker": "HOG",
+      "sentiment": "neutral",
+      "note_nl": "Heeft turnaround-kenmerken maar nog geen omzetherstel; Tom is nog geen eigenaar."
+    },
+    {
+      "ticker": "PNDORA.CO",
+      "sentiment": "neutral",
+      "note_nl": "Ziet er op het eerste gezicht goed uit met veel vrije kasstroom; verdient meer onderzoek."
+    },
+    {
+      "ticker": "SNBR",
+      "sentiment": "negative",
+      "note_nl": "Tom noemt het een zeer speculatieve gok met een balans die insolvent lijkt."
+    },
+    {
+      "ticker": "FLO",
+      "sentiment": "negative",
+      "note_nl": "Tom koopt het niet vanwege de schuld en weinig kasgeld, al ziet hij een verdubbeling als de solvabiliteit goed is."
+    },
+    {
+      "ticker": "DV",
+      "sentiment": "negative",
+      "note_nl": "Lage rendementen op kapitaal, groeiend aantal aandelen en uit de hand lopende aandelencompensatie."
+    },
+    {
+      "ticker": "RKT",
+      "sentiment": "negative",
+      "note_nl": "Tom wil hypotheekherstel spelen, maar niet via deze naam."
+    },
+    {
+      "ticker": "BTMD",
+      "sentiment": "negative",
+      "note_nl": "Pass: micro-cap met één product buiten zijn kader."
+    },
+    {
+      "ticker": "RH",
+      "sentiment": "negative",
+      "note_nl": "Pass: te vroeg, weinig kasgeld en veel schuld."
+    },
+    {
+      "ticker": "SE",
+      "sentiment": "negative",
+      "note_nl": "Pass: Tom geeft voor de regio de voorkeur aan Alibaba."
+    },
+    {
+      "ticker": "HPK",
+      "sentiment": "negative",
+      "note_nl": "Pass: te zwaar belast met schulden."
+    },
+    {
+      "ticker": "FUL",
+      "sentiment": "negative",
+      "note_nl": "Pass: niet genoeg gedaald voor een snelle verdubbeling, ongeveer 2 miljard schuld."
+    },
+    {
+      "ticker": "^GSPC",
+      "sentiment": "positive",
+      "note_nl": "Tom verwacht doorstoot naar nieuwe hoogtes, met 6.952 als breakout-niveau en 7.175 en 7.328 daarboven.",
+      "theme": "index"
+    }
+  ],
+  "sectors": [
+    {
+      "sector": "technology",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet goedkope waarde in techbedrijven met voorspelbare kasstromen, maar verwacht dat de hyperscalers eerst bouncen en later een betere instap bieden.",
+      "horizon": "najaar"
+    },
+    {
+      "sector": "semiconductors",
+      "sentiment": "positive",
+      "note_nl": "Intel en Alibaba's chipactiviteiten worden genoemd als kansen; Tom geeft de voorkeur aan pick-and-shovel-spelers."
+    },
+    {
+      "sector": "banks",
+      "sentiment": "neutral",
+      "note_nl": "Winstgroei houdt stand, maar de koersen zijn niet genoeg gedaald om enthousiast te worden."
+    },
+    {
+      "sector": "healthcare",
+      "sentiment": "positive",
+      "note_nl": "Zorguitgaven ondersteunen groei en banen; Tom koopt bij op zorgposities."
+    },
+    {
+      "sector": "energy",
+      "sentiment": "neutral",
+      "note_nl": "Bij een flinke daling in de komende maanden staat Tom open om bij te kopen voor drie tot vier jaar.",
+      "horizon": "3-4 jaar"
+    },
+    {
+      "sector": "autos",
+      "sentiment": "positive",
+      "note_nl": "Uitgaven aan voertuigen en onderdelen stegen het sterkst; Tom verwacht dat consumenten blijven uitgeven."
+    },
+    {
+      "sector": "real estate",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet de Amerikaanse woningmarkt in een cyclisch dal met een tailwind van 5 tot 7 jaar door uitgestelde starters.",
+      "horizon": "5-7 jaar"
+    },
+    {
+      "sector": "industrials",
+      "sentiment": "positive",
+      "note_nl": "Maakindustrie blijft groeien en reshoring is volgens Tom echt."
+    },
+    {
+      "sector": "consumer discretionary",
+      "sentiment": "positive",
+      "note_nl": "Consumentenvertrouwen herstelt, belastingteruggaven liggen 14% hoger en het bestand geeft ruimte om uit te geven."
+    }
+  ]
+}
