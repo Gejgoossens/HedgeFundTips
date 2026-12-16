@@ -1,0 +1,262 @@
+{
+  "episode": 344,
+  "date": "2026-05-23",
+  "url": "https://www.hedgefundtips.com/hedge-fund-tips-with-tom-hayes-videocast-episode-344/",
+  "title_nl": "Rotatie uit tech en halfgeleiders verwacht zodra Iran-situatie is opgelost",
+  "summary_nl": [
+    "Tom ziet een markt die door één trade wordt gedragen: alleen tech en halfgeleiders werken, terwijl hoge olie en rentes (10-jaars 4,61%) alles met schulden omlaag duwen.",
+    "Hij verwacht dat na een oplossing rond Iran en de Straat van Hormuz geld roteert van halfgeleiders naar cyclische aandelen, dividendbetalers, defensieve namen en gezondheidszorg.",
+    "Tom noemt dit een positioneringsvisie en geen bearish visie: de portefeuille is grotendeels belegd en hij kocht bij dips bij, onder meer Alibaba, VF Corp, QXO en Canada Goose.",
+    "Hij acht een correctie van 8-10% rond de midterms realistisch, vooral in tech en halfgeleiders, en verwacht dat hyperscalers hun capex bij de Q2-cijfers terugschroeven en de AI-trade in 2027 hervat.",
+    "Tom is voorzichtig over halfgeleiders, CoreWeave, Meta en de mega-IPO's van SpaceX en OpenAI, en zegt: 'geen IPO-FOMO'."
+  ],
+  "tickers": [
+    {
+      "ticker": "BABA",
+      "sentiment": "positive",
+      "note_nl": "Tom noemt Alibaba de goedkoopste AI-speler ter wereld en kocht deze week bij in de lage $120.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "KWEB",
+      "sentiment": "positive",
+      "note_nl": "Tom verwacht dat het gat tussen Chinese tech en Amerikaanse tech zich sluit."
+    },
+    {
+      "ticker": "EL",
+      "sentiment": "positive",
+      "note_nl": "Defensieve turnaround met eerste margeverbetering en organische groei in vier jaar, plus 1,75% dividend.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "CCI",
+      "sentiment": "positive",
+      "note_nl": "Defensieve turnaround als pure tower-speler met ongeveer 5% dividend; Tom zegt dat hij vroeg is.",
+      "theme": "dividend"
+    },
+    {
+      "ticker": "VFC",
+      "sentiment": "positive",
+      "note_nl": "Tom kocht de dip na de cijfers en wil meer bijkopen als de markt dat toelaat.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "AAP",
+      "sentiment": "positive",
+      "note_nl": "Bedrijf leverde sterke cijfers en voert uit wat het beloofde; Tom ziet het als vroeg stadium.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "PYPL",
+      "sentiment": "positive",
+      "note_nl": "Tom noemt PayPal 'waarschijnlijk onze volgende Intel' en vindt dat beleggers het vertrouwen op het verkeerde moment verliezen.",
+      "theme": "value"
+    },
+    {
+      "ticker": "PZZA",
+      "sentiment": "neutral",
+      "note_nl": "Tom ziet liever geen verkoop tegen $47 en wil dat het management blijft uitvoeren."
+    },
+    {
+      "ticker": "GOOS",
+      "sentiment": "positive",
+      "note_nl": "Tom blijft bijkopen; de markt beloont het aandeel nog niet.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "QXO",
+      "sentiment": "positive",
+      "note_nl": "Tom gebruikte de zwakte in de woningmarkt om bij te kopen.",
+      "theme": "housing"
+    },
+    {
+      "ticker": "DEO",
+      "sentiment": "positive",
+      "note_nl": "Nieuwe CEO Dave Lewis snijdt in management en lagen; Tom ziet dit terug in de vrije kasstroom van ongeveer $3 mld.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "XRAY",
+      "sentiment": "neutral",
+      "note_nl": "Tom houdt in zijn waardering rekening met het juridische risico."
+    },
+    {
+      "ticker": "BREE.L",
+      "sentiment": "neutral",
+      "note_nl": "Tom vindt Breedon meer onderzoek waard en zag niets ernstig mis.",
+      "theme": "watch"
+    },
+    {
+      "ticker": "INTC",
+      "sentiment": "negative",
+      "note_nl": "Tom denkt dat Intel rond $60 te koop kan zijn, na de run naar ongeveer $105."
+    },
+    {
+      "ticker": "CRWV",
+      "sentiment": "negative",
+      "note_nl": "Tom zegt dat CoreWeave altijd een harde pass is geweest: vooral een doorverkoper van Nvidia-GPU's."
+    },
+    {
+      "ticker": "META",
+      "sentiment": "negative",
+      "note_nl": "Tom zou op $600 niet kopen: geen terugkoop van aandelen en banen worden geschrapt om capex te financieren."
+    },
+    {
+      "ticker": "NVDA",
+      "sentiment": "neutral",
+      "note_nl": "Tom verwacht een beat en een raise, maar daarna waarschijnlijk een koersdaling."
+    },
+    {
+      "ticker": "TLT",
+      "sentiment": "positive",
+      "note_nl": "Tom noemt de grafiek een reden om positief te zijn over obligaties, met dalende rentes in de komende maanden."
+    },
+    {
+      "ticker": "XLF",
+      "sentiment": "neutral",
+      "note_nl": "Financials presteren relatief onder de lage punten van de GFC en COVID; Tom vond nog niets."
+    },
+    {
+      "ticker": "STLA",
+      "sentiment": "negative",
+      "note_nl": "Tom past op autofabrikanten en geeft de voorkeur aan toeleveranciers."
+    },
+    {
+      "ticker": "AMCR",
+      "sentiment": "neutral",
+      "note_nl": "Tom past: niet genoeg dislocatie, maar hij kijkt opnieuw als de koers veel lager komt."
+    },
+    {
+      "ticker": "ARRY",
+      "sentiment": "negative",
+      "note_nl": "Tom past omdat hij niet in zonne-energie speelt."
+    },
+    {
+      "ticker": "TJX",
+      "sentiment": "neutral",
+      "note_nl": "Tom zegt dat deze aandelen hem zijn ontglipt."
+    },
+    {
+      "ticker": "TGT",
+      "sentiment": "neutral",
+      "note_nl": "Tom zegt dat deze aandelen hem zijn ontglipt."
+    },
+    {
+      "ticker": "CRM",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet Salesforce als diep verankerd; softwaretrade kan de komende 3 maanden opveren na een BofA-upgrade.",
+      "theme": "software"
+    },
+    {
+      "ticker": "NOW",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet ServiceNow als diep verankerd; softwaretrade kan de komende 3 maanden opveren na een BofA-upgrade.",
+      "theme": "software"
+    },
+    {
+      "ticker": "MU",
+      "sentiment": "neutral",
+      "note_nl": "Genoemd in het Seagate-versus-Micron debat over of vraag naar geheugen cyclisch of structureel is."
+    },
+    {
+      "ticker": "STX",
+      "sentiment": "neutral",
+      "note_nl": "Genoemd in het Seagate-versus-Micron debat over of vraag naar geheugen cyclisch of structureel is."
+    },
+    {
+      "ticker": "AMZN",
+      "sentiment": "negative",
+      "note_nl": "Tom verwacht een adempauze bij hyperscalers door lage vrije kasstroom en stijgende capex.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "GOOGL",
+      "sentiment": "negative",
+      "note_nl": "Tom verwacht een adempauze bij hyperscalers door lage vrije kasstroom en stijgende capex.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "TSLA",
+      "sentiment": "negative",
+      "note_nl": "Tom verwacht een adempauze bij hyperscalers door lage vrije kasstroom en stijgende capex.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "MSFT",
+      "sentiment": "negative",
+      "note_nl": "Tom verwacht een adempauze bij hyperscalers door lage vrije kasstroom en stijgende capex.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "^GSPC",
+      "sentiment": "neutral",
+      "note_nl": "S&P stond op ongeveer 7.475; Tom vindt een terugval naar 7.175 of 6.952 voor de verkiezingen niet schokkend."
+    }
+  ],
+  "sectors": [
+    {
+      "sector": "semiconductors",
+      "sentiment": "negative",
+      "horizon": "short term",
+      "note_nl": "Tom vindt de trade te ver en te snel gegaan, de meest drukke trade, en verwacht een adempauze in de zomer."
+    },
+    {
+      "sector": "software",
+      "sentiment": "positive",
+      "horizon": "3 months",
+      "note_nl": "Tom verwacht dat de koude softwaretrade de komende 3 maanden opveert."
+    },
+    {
+      "sector": "technology",
+      "sentiment": "negative",
+      "horizon": "short term",
+      "note_nl": "Tom verwacht een 'sell the news' en rotatie weg uit tech zodra Iran is opgelost."
+    },
+    {
+      "sector": "technology",
+      "sentiment": "positive",
+      "horizon": "2027",
+      "note_nl": "Tom verwacht dat de AI-trade in 2027 hervat als rendementen op investeringen zichtbaar worden."
+    },
+    {
+      "sector": "healthcare",
+      "sentiment": "positive",
+      "note_nl": "Relatieve prestaties zijn het laagst sinds 2000; Tom ziet groeiende vrije kasstroom en lage multiples."
+    },
+    {
+      "sector": "consumer staples",
+      "sentiment": "positive",
+      "note_nl": "Tom houdt van defensieve namen zoals staples, die relatief op het laagste niveau sinds 2000 staan."
+    },
+    {
+      "sector": "financials",
+      "sentiment": "neutral",
+      "note_nl": "Financials presteren zeer zwak relatief aan de S&P 500; Tom zoekt maar vond nog niets."
+    },
+    {
+      "sector": "real estate",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet woningmarkt als mogelijk herstel met meer verkopers dan kopers en een mogelijke rentewind later dit jaar."
+    },
+    {
+      "sector": "autos",
+      "sentiment": "negative",
+      "note_nl": "Tom past op autofabrikanten en geeft de voorkeur aan toeleveranciers."
+    },
+    {
+      "sector": "biotech",
+      "sentiment": "negative",
+      "note_nl": "Tom past op individuele biotechaandelen."
+    },
+    {
+      "sector": "utilities",
+      "sentiment": "neutral",
+      "note_nl": "Tom verwacht dat defensieve dividendbetalers de volgende sterke groep worden."
+    },
+    {
+      "sector": "materials",
+      "sentiment": "neutral",
+      "note_nl": "Breedon (bouwmaterialen) staat op de lijst om verder te onderzoeken."
+    }
+  ]
+}

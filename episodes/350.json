@@ -1,0 +1,271 @@
+{
+  "episode": 350,
+  "date": "2026-07-04",
+  "url": "https://www.hedgefundtips.com/hedge-fund-tips-with-tom-hayes-videocast-episode-350/",
+  "title_nl": "Terug naar de toekomst: rotatie weg van drukke halfgeleidershandel naar vergeten waarde",
+  "summary_nl": [
+    "Tom noemt de week een 'back to the future'-trade: nu Iran op de achtergrond raakt, keert de brede marktdeelname van januari en februari terug.",
+    "Hij verwacht dat een of meer hyperscalers hun capex in de Q2-cijfers terugschroeven, nadat Meta overtollige rekenkracht wil gaan verkopen; halfgeleiders en geheugen zijn volgens hem de drukste trade.",
+    "Tom is niet negatief over AI zelf, maar over de prijzen die ervoor worden betaald, en verwacht geen crash zoals in 2000 omdat de economie sterk is.",
+    "Hij ziet rotatie naar consumentenaandelen (staples en discretionary) en gezondheidszorg, die relatief op een 26-jarig dieptepunt staan, en ook naar opkomende markten en China.",
+    "Hij verwacht de echte pijn in private credit en noemt de Fed onder Walsh data-afhankelijk, met dalende inflatieverwachtingen door lagere benzineprijzen."
+  ],
+  "tickers": [
+    {
+      "ticker": "DIS",
+      "sentiment": "positive",
+      "note_nl": "Tom bespreekt sterke Q2-cijfers, de laagste relatieve waardering in bijna dertig jaar (13x winst) en prefereert Disney boven Netflix.",
+      "theme": "value"
+    },
+    {
+      "ticker": "BABA",
+      "sentiment": "positive",
+      "note_nl": "De portefeuille kocht Alibaba de afgelopen twee weken; de visie is ongewijzigd, met grootschalige inkoop van eigen aandelen.",
+      "theme": "China"
+    },
+    {
+      "ticker": "BAX",
+      "sentiment": "positive",
+      "note_nl": "Baxter begint te bewegen nu gezondheidszorg omhoog roteert; de portefeuille bouwde posities op.",
+      "theme": "healthcare"
+    },
+    {
+      "ticker": "DEO",
+      "sentiment": "positive",
+      "note_nl": "Diageo steeg ongeveer 4%; Tom zegt dat het aandeel kan verdubbelen als de VS weer goed gaat.",
+      "theme": "staples"
+    },
+    {
+      "ticker": "CPS",
+      "sentiment": "positive",
+      "note_nl": "Na ~40% terugval ziet Tom consolidatie na een stijging van ~600%; volumes zijn de drijfveer, niet olie.",
+      "theme": "value"
+    },
+    {
+      "ticker": "CCI",
+      "sentiment": "positive",
+      "note_nl": "De portefeuille kocht bij; Tom ziet Starlink als koppenjagerij en torens als duopolie met een sterke gracht.",
+      "theme": "dividend"
+    },
+    {
+      "ticker": "PYPL",
+      "sentiment": "positive",
+      "note_nl": "Steeg tijdens de uitverkoop van halfgeleiders; de portefeuille bouwde posities op.",
+      "theme": "value"
+    },
+    {
+      "ticker": "XRAY",
+      "sentiment": "positive",
+      "note_nl": "Steeg tijdens de uitverkoop van halfgeleiders; de portefeuille bouwde posities op.",
+      "theme": "value"
+    },
+    {
+      "ticker": "QXO",
+      "sentiment": "neutral",
+      "note_nl": "Tom komt volgende week terug op de overname omdat de cijfers in de kop niet klopten met zijn informatie."
+    },
+    {
+      "ticker": "TSCO",
+      "sentiment": "neutral",
+      "note_nl": "Tom kijkt er veel naar en ziet een grote koopje, maar heeft nog niet gehandeld."
+    },
+    {
+      "ticker": "ETSY",
+      "sentiment": "neutral",
+      "note_nl": "Tom is het eens met een artikel dat er redenen zijn retailaandelen niet op te geven."
+    },
+    {
+      "ticker": "RH",
+      "sentiment": "neutral",
+      "note_nl": "Meubelaandelen kunnen terugveren met de woningmarkt, maar Tom is niet zeker dat RH de beste keuze is."
+    },
+    {
+      "ticker": "MU",
+      "sentiment": "negative",
+      "note_nl": "Micron daalde 17% in twee dagen binnen de drukste trade ter wereld.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "AMD",
+      "sentiment": "negative",
+      "note_nl": "AMD daalde 12% in twee dagen binnen de overvolle halfgeleiderhandel.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "INTC",
+      "sentiment": "negative",
+      "note_nl": "Intel daalde 14% in twee dagen binnen de overvolle halfgeleiderhandel.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "MRVL",
+      "sentiment": "negative",
+      "note_nl": "Marvell daalde 19% in twee dagen binnen de overvolle halfgeleiderhandel.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "CRWV",
+      "sentiment": "negative",
+      "note_nl": "Tom noemt CoreWeave een doorverkoper van Nvidia-GPU's in een commoditybedrijf en raadt af het achterna te lopen.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "NBIS",
+      "sentiment": "negative",
+      "note_nl": "Het plan van Meta om rekenkracht te verkopen kan neoclouds raken; converteerbare obligaties van Nebius stonden onder druk.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "ALB",
+      "sentiment": "negative",
+      "note_nl": "Tom zou op deze niveaus niet kopen; het aandeel zou veel lager moeten.",
+      "theme": "value"
+    },
+    {
+      "ticker": "FUL",
+      "sentiment": "neutral",
+      "note_nl": "Tom laat H.B. Fuller liggen: te weinig groei en niet genoeg koersdislocatie voor zijn rendementseis.",
+      "theme": "value"
+    },
+    {
+      "ticker": "IBM",
+      "sentiment": "neutral",
+      "note_nl": "Aandeel is verdubbeld; Tom past op deze niveaus.",
+      "theme": "value"
+    },
+    {
+      "ticker": "FTDR",
+      "sentiment": "neutral",
+      "note_nl": "Aandeel is 4x gestegen en veel goed nieuws zit volgens Tom al in de koers.",
+      "theme": "value"
+    },
+    {
+      "ticker": "AMSF",
+      "sentiment": "neutral",
+      "note_nl": "Kwaliteitsbedrijf, maar de vrije kasstroom daalde; Tom mijdt verzekeraars vanwege private credit.",
+      "theme": "insurance"
+    },
+    {
+      "ticker": "ZTS",
+      "sentiment": "neutral",
+      "note_nl": "Goedkoop, maar Tom denkt dat herstel langer duurt; hij is pas rond $50 erg geïnteresseerd.",
+      "theme": "value"
+    },
+    {
+      "ticker": "STRT",
+      "sentiment": "negative",
+      "note_nl": "Aandeel is 5x gestegen in een jaar; Tom zegt dat het mogelijk een goede short is.",
+      "theme": "value"
+    },
+    {
+      "ticker": "ZG",
+      "sentiment": "neutral",
+      "note_nl": "Tom koopt Zillow niet: geen voorsprong en meer concurrentie."
+    },
+    {
+      "ticker": "TREE",
+      "sentiment": "negative",
+      "note_nl": "Tom vindt LendingTree te ondoorzichtig, met risico in een recessie."
+    },
+    {
+      "ticker": "WDAY",
+      "sentiment": "negative",
+      "note_nl": "Tom mijdt software vanwege het risico dat AI het verdringt.",
+      "theme": "software"
+    },
+    {
+      "ticker": "ADBE",
+      "sentiment": "neutral",
+      "note_nl": "Waarschijnlijk goedkoop en kan terugveren, maar Tom mijdt software vanwege AI-risico.",
+      "theme": "software"
+    },
+    {
+      "ticker": "ACN",
+      "sentiment": "negative",
+      "note_nl": "Tom mijdt software en diensten vanwege het risico van AI-verdringing.",
+      "theme": "software"
+    },
+    {
+      "ticker": "NFLX",
+      "sentiment": "neutral",
+      "note_nl": "Tom geeft de voorkeur aan Disney, omdat Netflix al een premiumwaardering heeft.",
+      "theme": "value"
+    },
+    {
+      "ticker": "CMCSA",
+      "sentiment": "negative",
+      "note_nl": "Tom zegt nee tegen Comcast."
+    },
+    {
+      "ticker": "AXON",
+      "sentiment": "negative",
+      "note_nl": "Aantal aandelen stijgt en kasstroom daalt."
+    },
+    {
+      "ticker": "NOV",
+      "sentiment": "positive",
+      "note_nl": "Tom geeft de voorkeur aan NOV boven een nieuwe Oslo-genoteerde boordienstverlener."
+    },
+    {
+      "ticker": "XLV",
+      "sentiment": "positive",
+      "note_nl": "De gezondheidszorg-ETF breekt uit naar recordhoogtes terwijl de sector relatief op een 26-jarig dieptepunt stond.",
+      "theme": "healthcare"
+    }
+  ],
+  "sectors": [
+    {
+      "sector": "semiconductors",
+      "sentiment": "negative",
+      "horizon": "Q3",
+      "note_nl": "Tom noemt het de drukste trade ter wereld en verwacht een abrupte afbouw van hefboom en een pullback in Q3."
+    },
+    {
+      "sector": "technology",
+      "sentiment": "negative",
+      "horizon": "short term",
+      "note_nl": "Hij raadt aan de drukke AI-trade te mijden, al is een tegenbeweging in juli mogelijk; hij is niet negatief over AI zelf."
+    },
+    {
+      "sector": "software",
+      "sentiment": "negative",
+      "note_nl": "Tom mijdt software vanwege het risico dat AI bedrijven verdringt en omdat private credit hierin geleend heeft."
+    },
+    {
+      "sector": "consumer staples",
+      "sentiment": "positive",
+      "note_nl": "Relatieve prestatie versus de S&P 500 staat op een 26-jarig dieptepunt; Tom noemt het een kans van een generatie."
+    },
+    {
+      "sector": "consumer discretionary",
+      "sentiment": "positive",
+      "note_nl": "Relatief het zwakst sinds 2013; dalende benzineprijzen moeten de consument steunen."
+    },
+    {
+      "sector": "healthcare",
+      "sentiment": "positive",
+      "note_nl": "Gezondheidszorg staat relatief op een 26-jarig dieptepunt en de sector-ETF breekt uit naar recordhoogtes."
+    },
+    {
+      "sector": "insurance",
+      "sentiment": "negative",
+      "note_nl": "Tom mijdt verzekeraars in het algemeen omdat hun portefeuilles vol private credit kunnen zitten."
+    },
+    {
+      "sector": "financials",
+      "sentiment": "negative",
+      "note_nl": "Tom verwacht de echte pijn in private credit, met opnamebeperkingen bij onder meer Blue Owl en Apollo."
+    },
+    {
+      "sector": "real estate",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet torens als sterke, dividendgevende kasmachines met een duopolistische gracht."
+    },
+    {
+      "sector": "industrials",
+      "sentiment": "positive",
+      "horizon": "short term",
+      "note_nl": "Kleine bedrijven en cyclische aandelen profiteren van aantrekkende maakindustrie en brede rotatie."
+    }
+  ]
+}

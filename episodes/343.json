@@ -1,0 +1,244 @@
+{
+  "episode": 343,
+  "date": "2026-05-15",
+  "url": "https://www.hedgefundtips.com/hedge-fund-tips-with-tom-hayes-videocast-episode-343/",
+  "title_nl": "Sterke index, zwakke breedte: Iran, olie en een rotatie weg uit tech",
+  "summary_nl": [
+    "Tom ziet een markt die op indexniveau sterk lijkt maar eronder zwak is, omdat bijna alle winst van deze maand uit tech komt.",
+    "Hij verwacht dat de huidige opstelling scherp omkeert zodra er een nieuwsbericht over een oplossing in Iran komt of olie onder de $100 zakt.",
+    "Tom is voorzichtig over halfgeleiders, die hij als een cyclische grondstoffencyclus ziet, maar dit verandert zijn langetermijnvisie op AI niet.",
+    "De belangrijkste ideeën zijn PayPal, Dentsply Sirona en Alibaba, waarbij hij bijkoopt op posities die in de min staan.",
+    "Hij ziet kansen in opkomende markten, small en mid caps en gezondheidszorg, en verwacht dat Europese staatsschuld een onderschat risico is."
+  ],
+  "tickers": [
+    {
+      "ticker": "PYPL",
+      "sentiment": "positive",
+      "note_nl": "Tom is positief na sterke Q1-cijfers en een zelffinancierde inkoop van ongeveer 15% van de aandelen per jaar; hij koopt mee met het bedrijf.",
+      "theme": "value"
+    },
+    {
+      "ticker": "XRAY",
+      "sentiment": "positive",
+      "note_nl": "Tom kocht deze week bij tegen $10-11 en noemt de turnaround verbeterend, met Q1-omzet boven de verwachting.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "BABA",
+      "sentiment": "positive",
+      "note_nl": "Tom kocht nieuwe ADR's in de $120s en noemt Alibaba de goedkoopste AI-speler ter wereld; hij verwacht steun van de Trump-Xi-top.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "9988.HK",
+      "sentiment": "positive",
+      "note_nl": "Het grootste deel van de Alibaba-positie zit in Hongkongse aandelen."
+    },
+    {
+      "ticker": "CPS",
+      "sentiment": "positive",
+      "note_nl": "Tom stemde met het bedrijf mee en prijst CEO Jeff Edwards; hij verwacht veel winstkracht zodra de volumes terugkomen."
+    },
+    {
+      "ticker": "BAX",
+      "sentiment": "positive",
+      "note_nl": "Tom noemt Baxter een verbeterende turnaround in de zorg, die wordt afgeremd door margin-call-verkopen.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "PFE",
+      "sentiment": "neutral",
+      "note_nl": "Tom wijst op overnames, kostenbesparingen en circa $80 miljard aan cash als plan tegen het verlies van patenten, en volgt het wekelijks."
+    },
+    {
+      "ticker": "QXO",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet huizenreparaties en herstel van de Amerikaanse bouwuitgaven als rugwind."
+    },
+    {
+      "ticker": "HD",
+      "sentiment": "positive",
+      "note_nl": "Tom noemt Home Depot samen met QXO als profiterend van dezelfde bouwtrends."
+    },
+    {
+      "ticker": "GXO",
+      "sentiment": "positive",
+      "note_nl": "De CEO ziet Amazon niet als bedreiging; het grootste deel van het bedrijf zit in Europa, waar Amazon minder ontwikkeld is."
+    },
+    {
+      "ticker": "VFC",
+      "sentiment": "positive",
+      "note_nl": "Tom verkiest VF Corp boven Lululemon vanwege de optionaliteit na verkoop van Supreme en Dickies en schuldaflossing."
+    },
+    {
+      "ticker": "CRK",
+      "sentiment": "positive",
+      "note_nl": "Tom noemt Comstock een goedkope energienaam met veel optionaliteit.",
+      "theme": "energy"
+    },
+    {
+      "ticker": "NOV",
+      "sentiment": "positive",
+      "note_nl": "Tom vindt NOV nog steeds goedkoop, ook al is het aandeel flink gestegen.",
+      "theme": "energy"
+    },
+    {
+      "ticker": "BXP",
+      "sentiment": "neutral",
+      "note_nl": "Tom vindt BXP wel aantrekkelijk, maar heeft er geen positie in."
+    },
+    {
+      "ticker": "ALC",
+      "sentiment": "neutral",
+      "note_nl": "Alcon is het bekijken waard, maar Tom betwijfelt of hij actie onderneemt."
+    },
+    {
+      "ticker": "TPK.L",
+      "sentiment": "neutral",
+      "note_nl": "Travis Perkins lijkt onderzoek waard na een controle van de balans."
+    },
+    {
+      "ticker": "LULU",
+      "sentiment": "neutral",
+      "note_nl": "Tom wil er niet tegen wedden of er groot op inzetten, en ziet een risico van één merk."
+    },
+    {
+      "ticker": "CAG",
+      "sentiment": "negative",
+      "note_nl": "Tom verwacht dat Conagra het dividend verlaagt en geeft de voorkeur aan Hormel.",
+      "theme": "dividend"
+    },
+    {
+      "ticker": "HRL",
+      "sentiment": "positive",
+      "note_nl": "Tom geeft Hormel de voorkeur boven Conagra.",
+      "theme": "dividend"
+    },
+    {
+      "ticker": "INTC",
+      "sentiment": "negative",
+      "note_nl": "Tom stapte uit net onder $100 en ziet het aandeel mogelijk terug naar $60 gaan voordat het hoger gaat."
+    },
+    {
+      "ticker": "QCOM",
+      "sentiment": "negative",
+      "note_nl": "Qualcomm daalde dubbele cijfers intraday, wat Tom een voorproefje noemt van een haastige uittocht uit halfgeleiders."
+    },
+    {
+      "ticker": "BA",
+      "sentiment": "neutral",
+      "note_nl": "Tom verwacht een Boeing-order rond de Trump-Xi-top, maar ziet bij $240 euforie opkomen."
+    },
+    {
+      "ticker": "RKT",
+      "sentiment": "negative",
+      "note_nl": "Tom houdt van het hypotheekthema maar passeerde vanwege verdubbeld aantal aandelen en veel schuld."
+    },
+    {
+      "ticker": "UWMC",
+      "sentiment": "negative",
+      "note_nl": "Tom houdt niet van het management van United Wholesale."
+    },
+    {
+      "ticker": "ZTS",
+      "sentiment": "negative",
+      "note_nl": "Tom denkt dat er iets stuk is gegaan en kijkt er pas weer naar onder $60."
+    },
+    {
+      "ticker": "TMDX",
+      "sentiment": "negative",
+      "note_nl": "Tom passeert: een jong groeibedrijf dat pas kort beursgenoteerd is."
+    },
+    {
+      "ticker": "XPEL",
+      "sentiment": "negative",
+      "note_nl": "Tom passeert: het groeiverhaal is volgens hem voorbij."
+    },
+    {
+      "ticker": "MELI",
+      "sentiment": "neutral",
+      "note_nl": "Tom passeert: niet genoeg gedaald."
+    },
+    {
+      "ticker": "WGO",
+      "sentiment": "negative",
+      "note_nl": "Tom passeert: niet genoeg korting voor het rente- en consumentenrisico."
+    },
+    {
+      "ticker": "SYK",
+      "sentiment": "neutral",
+      "note_nl": "Tom noemt het van hoge kwaliteit maar niet genoeg gedaald; hij wil terugkijken rond $250-275."
+    },
+    {
+      "ticker": "ABT",
+      "sentiment": "neutral",
+      "note_nl": "Tom passeert: niet genoeg gedaald."
+    },
+    {
+      "ticker": "BSX",
+      "sentiment": "neutral",
+      "note_nl": "Geen prioriteit voor Tom; hij is meer geïnteresseerd na een daling van 85-90%."
+    },
+    {
+      "ticker": "CELH",
+      "sentiment": "negative",
+      "note_nl": "Tom blijft passeren."
+    },
+    {
+      "ticker": "SOFI",
+      "sentiment": "negative",
+      "note_nl": "Tom wil er absoluut niets mee."
+    },
+    {
+      "ticker": "^GSPC",
+      "sentiment": "neutral",
+      "note_nl": "Tom verwacht een eindstand rond 7.700 en denkt dat de markt eerst terugvalt voordat hij hoger gaat.",
+      "theme": "index"
+    }
+  ],
+  "sectors": [
+    {
+      "sector": "semiconductors",
+      "sentiment": "negative",
+      "horizon": "short term",
+      "note_nl": "Tom verwacht een gewelddadige uittocht uit drukke halfgeleidernamen en ziet een cyclische grondstoffencyclus."
+    },
+    {
+      "sector": "technology",
+      "sentiment": "negative",
+      "horizon": "short term",
+      "note_nl": "Tom verwacht dat de rotatie weg uit tech scherp omkeert bij een oplossing in Iran of lagere olie."
+    },
+    {
+      "sector": "healthcare",
+      "sentiment": "positive",
+      "note_nl": "Gezondheidszorg handelt met 58% korting op omzet en het S&P-gewicht is het laagste sinds 2000; middenterm-jaren waren meestal positief."
+    },
+    {
+      "sector": "energy",
+      "sentiment": "positive",
+      "note_nl": "Tom noemt meerdere energienamen goedkoop, met lage prijzen door korte-termijn sentiment."
+    },
+    {
+      "sector": "consumer staples",
+      "sentiment": "positive",
+      "horizon": "short term",
+      "note_nl": "Defensieve namen worden meestal gekocht ten opzichte van discretionaire bij hogere volatiliteit, en dividendbetalers zijn goedkoop."
+    },
+    {
+      "sector": "financials",
+      "sentiment": "neutral",
+      "note_nl": "Financials zijn volgens Tom nog niet genoeg gedaald, maar hij kijkt er opnieuw naar vanwege de dividenden."
+    },
+    {
+      "sector": "banks",
+      "sentiment": "neutral",
+      "note_nl": "Tom kijkt nog eens naar banken omdat ze dividend betalen."
+    },
+    {
+      "sector": "real estate",
+      "sentiment": "neutral",
+      "note_nl": "Tom noemt de hypotheekcyclus een thema, maar passeerde Rocket vanwege schuld."
+    }
+  ]
+}

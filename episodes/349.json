@@ -1,0 +1,255 @@
+{
+  "episode": 349,
+  "date": "2026-06-27",
+  "url": "https://www.hedgefundtips.com/hedge-fund-tips-with-tom-hayes-videocast-episode-349/",
+  "title_nl": "Tom verwacht dat de AI- en halfgeleiderrally afkoelt en wijst op defensieve aandelen",
+  "summary_nl": [
+    "Tom zegt dat de terugval van de Magnificent 7 zich heeft voltrokken en verwacht dat de AI- en halfgeleidersector hierna volgt.",
+    "Volgens Tom hebben hyperscalers weinig vrije kasstroom meer en verwacht hij dat investeringstoezeggingen worden teruggeschroefd, met de eerste tekenen bij de Q2-cijfers.",
+    "Tom ziet defensieve sectoren als consumentenbasisgoederen, zorg, vastgoed en nutsbedrijven op de laagste relatieve waardering sinds 2000.",
+    "Tom blijft positief over Alibaba en vindt de reactie op GXO en QXO overdreven.",
+    "Tom verwacht dat de rente op 10-jaars obligaties voor het einde van het jaar lager uitkomt, waarschijnlijk onder de 4%."
+  ],
+  "tickers": [
+    {
+      "ticker": "BABA",
+      "sentiment": "positive",
+      "note_nl": "Tom noemt Alibaba een calloptie op de toekomst van AI en vindt dat recente zwakte een kans was.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "GXO",
+      "sentiment": "positive",
+      "note_nl": "Tom vindt de koersdaling door het logistieke aanbod van Amazon overdreven, mede door lange contracten en hoge retentie.",
+      "theme": "logistics"
+    },
+    {
+      "ticker": "QXO",
+      "sentiment": "positive",
+      "note_nl": "Tom vindt de zorgen over prijs en verwatering rond de TopBuild-deal overdreven.",
+      "theme": "housing"
+    },
+    {
+      "ticker": "PYPL",
+      "sentiment": "positive",
+      "note_nl": "Tom zegt dat omzet, vrije kasstroom en marges verbeteren en dat niemand het advertentiebedrijf in modellen heeft.",
+      "theme": "value"
+    },
+    {
+      "ticker": "CRK",
+      "sentiment": "positive",
+      "note_nl": "Tom noemt Comstock de producent met de laagste kosten en zegt dat de portefeuille de hele week heeft bijgekocht.",
+      "theme": "natural gas"
+    },
+    {
+      "ticker": "CPS",
+      "sentiment": "positive",
+      "note_nl": "Tom zegt dat hoge autoverkopen en de opmars van hybrides goed zijn voor Cooper Standard.",
+      "theme": "autos"
+    },
+    {
+      "ticker": "DEO",
+      "sentiment": "positive",
+      "note_nl": "Tom zegt dat de portefeuille Diageo bezit en verwacht steun van het WK voetbal.",
+      "theme": "defensive"
+    },
+    {
+      "ticker": "PFE",
+      "sentiment": "positive",
+      "note_nl": "Tom verwacht dat Pfizer een groot deel van de GLP-1-markt pakt met het maandelijkse Metsera-middel.",
+      "theme": "GLP-1"
+    },
+    {
+      "ticker": "HRL",
+      "sentiment": "positive",
+      "note_nl": "Tom noemt het dividendrendement van circa 6% een vergoeding tijdens het wachten op herwaardering van defensieve aandelen.",
+      "theme": "dividend"
+    },
+    {
+      "ticker": "CCI",
+      "sentiment": "positive",
+      "note_nl": "Tom noemt het dividend van circa 5% en zegt dat hij tevreden is met Crown Castle.",
+      "theme": "dividend"
+    },
+    {
+      "ticker": "DIS",
+      "sentiment": "positive",
+      "note_nl": "Tom prijst Disney voor de sterke bioscoopresultaten, met Toy Story 5 als grootste filmdebuut van 2026."
+    },
+    {
+      "ticker": "ETSY",
+      "sentiment": "positive",
+      "note_nl": "Tom zegt dat Etsy op alle fronten goed presteert en wijst op de anti-Amazon-advertentiecampagne."
+    },
+    {
+      "ticker": "VFC",
+      "sentiment": "positive",
+      "note_nl": "Tom verwacht dat lagere benzineprijzen en meer klandizie bij Vans goed zijn voor VF Corp."
+    },
+    {
+      "ticker": "WHR",
+      "sentiment": "neutral",
+      "note_nl": "Tom wil op een gegeven moment instappen en ziet een CEO-wissel als mogelijke katalysator."
+    },
+    {
+      "ticker": "ERIE",
+      "sentiment": "neutral",
+      "note_nl": "Tom noemt Erie een langetermijncompounder, maar wil eerst de blootstelling aan private credit begrijpen en wacht af."
+    },
+    {
+      "ticker": "RBLX",
+      "sentiment": "neutral",
+      "note_nl": "Tom vindt Roblox interessanter dan in lange tijd, maar zegt dat meer onderzoek nodig is."
+    },
+    {
+      "ticker": "ERII",
+      "sentiment": "neutral",
+      "note_nl": "Tom noemt Energy Recovery interessant vanwege de kaspositie, maar het kan tijd kosten om een positie op te bouwen."
+    },
+    {
+      "ticker": "OLN",
+      "sentiment": "neutral",
+      "note_nl": "Tom zegt dat Olin twee jaar dood geld kan zijn en dat hij meer interesse heeft bij $10-15."
+    },
+    {
+      "ticker": "JACK",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet beaten-down restaurantaandelen als een koop en als een consumentensentimenttrade."
+    },
+    {
+      "ticker": "WEN",
+      "sentiment": "neutral",
+      "note_nl": "Tom is niet verliefd op Wendy's, maar verwacht dat het wel goed komt."
+    },
+    {
+      "ticker": "MU",
+      "sentiment": "negative",
+      "note_nl": "Tom noemt Micron de nieuwe GameStop en verwacht een scherpe daling bij geheugenaandelen.",
+      "theme": "memory"
+    },
+    {
+      "ticker": "CIEN",
+      "sentiment": "negative",
+      "note_nl": "Tom wijst op de daling van Ciena na een parabolische stijging, een voorbeeld van grafieken die beginnen te breken."
+    },
+    {
+      "ticker": "NFLX",
+      "sentiment": "negative",
+      "note_nl": "Tom is geen koper op dit niveau en wordt pas geïnteresseerd tussen $40 en $60."
+    },
+    {
+      "ticker": "ACN",
+      "sentiment": "negative",
+      "note_nl": "Tom zegt dat Accenture door AI wordt weggedrukt en dat een bodem niet op korte termijn komt."
+    },
+    {
+      "ticker": "MAT",
+      "sentiment": "negative",
+      "note_nl": "Tom noemt Mattel een plek waar geld naartoe gaat om te sterven en vermijdt het.",
+      "theme": "avoid"
+    },
+    {
+      "ticker": "UHS",
+      "sentiment": "neutral",
+      "note_nl": "Tom noemt het een prima bedrijf, maar ziet met 50-70% opwaarts potentieel te weinig voor zijn rendementsdoel."
+    },
+    {
+      "ticker": "RGL",
+      "sentiment": "negative",
+      "note_nl": "Tom laat Regional Health Properties links liggen vanwege de sterk gestegen aandelenaantallen en zwakke operators."
+    },
+    {
+      "ticker": "GPK",
+      "sentiment": "negative",
+      "note_nl": "Tom laat Graphic Packaging links liggen vanwege de hoge schuld en trage groei."
+    },
+    {
+      "ticker": "TNDM",
+      "sentiment": "negative",
+      "note_nl": "Tom laat Tandem Diabetes links liggen vanwege negatieve vrije kasstroom en trage groei."
+    },
+    {
+      "ticker": "FMS",
+      "sentiment": "negative",
+      "note_nl": "Tom ziet bij Fresenius Medical Care geen verdubbeling of verdrievoudiging in zicht."
+    },
+    {
+      "ticker": "EPAM",
+      "sentiment": "negative",
+      "note_nl": "Tom krijgt geen vertrouwen in EPAM vanwege de softwarerisico's."
+    },
+    {
+      "ticker": "COIN",
+      "sentiment": "negative",
+      "note_nl": "Tom zegt dat hij geen voorsprong heeft in crypto en laat Coinbase links liggen."
+    },
+    {
+      "ticker": "CALM",
+      "sentiment": "negative",
+      "note_nl": "Tom vindt dat Cal-Maine niet beursgenoteerd zou moeten zijn en zijn stijging al heeft gemaakt."
+    },
+    {
+      "ticker": "AWK",
+      "sentiment": "negative",
+      "note_nl": "Tom vindt dat waterbedrijven zoals American Water Works niet beursgenoteerd zouden moeten zijn."
+    },
+    {
+      "ticker": "AWR",
+      "sentiment": "negative",
+      "note_nl": "Tom vindt dat waterbedrijven zoals American States Water niet beursgenoteerd zouden moeten zijn."
+    }
+  ],
+  "sectors": [
+    {
+      "sector": "semiconductors",
+      "sentiment": "negative",
+      "horizon": "short term",
+      "note_nl": "Tom verwacht dat sommige halfgeleider- en geheugenaandelen snel 80-90% kunnen dalen zodra een hyperscaler bezuinigt."
+    },
+    {
+      "sector": "technology",
+      "sentiment": "negative",
+      "note_nl": "Tom verwacht dat de AI-handel afkoelt, met maanden van op en neer bewegen in plaats van één grote daling."
+    },
+    {
+      "sector": "consumer staples",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet defensieve basisgoederen op de laagste relatieve waardering sinds 2000."
+    },
+    {
+      "sector": "healthcare",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet zorgaandelen op de laagste relatieve waardering sinds 2000."
+    },
+    {
+      "sector": "real estate",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet REITs op de laagste relatieve waardering sinds 2000."
+    },
+    {
+      "sector": "utilities",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet nutsbedrijven op de laagste relatieve waardering sinds 2000."
+    },
+    {
+      "sector": "banks",
+      "sentiment": "neutral",
+      "note_nl": "Tom zegt dat dit niet het moment is om banken te kopen omdat de stijging al heeft plaatsgevonden, maar verwacht later een kans."
+    },
+    {
+      "sector": "insurance",
+      "sentiment": "negative",
+      "note_nl": "Tom wijst erop dat verzekeraars veel private credit bezitten, waardoor portefeuilles goed bekeken moeten worden."
+    },
+    {
+      "sector": "consumer discretionary",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet een sterke consument en lagere benzineprijzen als steun voor woningbouwers en consumentenaandelen."
+    },
+    {
+      "sector": "energy",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet aardgas als brandstof voor de AI-uitbouw."
+    }
+  ]
+}

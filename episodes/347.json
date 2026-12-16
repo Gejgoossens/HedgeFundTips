@@ -1,0 +1,263 @@
+{
+  "episode": 347,
+  "date": "2026-06-13",
+  "url": "https://www.hedgefundtips.com/hedge-fund-tips-with-tom-hayes-videocast-episode-347/",
+  "title_nl": "Lek in de AI-trade: Tom is geen koper van de dip en positief over turnarounds en healthcare",
+  "summary_nl": [
+    "Tom ziet een lek in de AI-trade na Broadcoms lagere omzetverwachting van $1,2 miljard en is geen koper van de dip.",
+    "Hij noemt het een pauze in het vijfde inning van AI, met ruimte voor indices om 8-10% terug te vallen en individuele namen 25-50%.",
+    "Healthcare en consumentenstaples zijn volgens hem relatief het aantrekkelijkst gewaardeerd sinds maart 2000.",
+    "Hij verwacht dat Main Street-turnarounds sterk herstellen zodra de Iran-situatie oplost en olie, inflatieverwachtingen en rentes dalen.",
+    "De meeste tijd besteedde hij aan PayPal, Baxter, Pfizer, Advance Auto Parts en Estée Lauder; de SpaceX-IPO laat hij op de huidige waardering liggen."
+  ],
+  "tickers": [
+    {
+      "ticker": "PYPL",
+      "sentiment": "positive",
+      "note_nl": "Tom is enthousiast over de advertentietak en ziet de waardering kunnen stijgen van ~8x naar 18-20x; hij blijft kopen bij dalingen.",
+      "theme": "value"
+    },
+    {
+      "ticker": "AAP",
+      "sentiment": "positive",
+      "note_nl": "Turnaround met sterkste vergelijkbare omzet in vijf jaar; Tom ziet een mogelijke verdrievoudiging in drie tot vijf jaar.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "EL",
+      "sentiment": "positive",
+      "note_nl": "Overstap naar directe verkoop aan consumenten; hefboomplay op herstel in China en een zwakkere dollar.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "BAX",
+      "sentiment": "positive",
+      "note_nl": "Eerste schone kwartaal onder nieuwe CEO; Tom ziet 2027 als eerste echt normale jaar.",
+      "theme": "healthcare"
+    },
+    {
+      "ticker": "PFE",
+      "sentiment": "positive",
+      "note_nl": "Kwartaalcijfers boven verwachting, latere generieke concurrentie voor Vyndamax en een pijplijn in obesitas met maandelijkse dosering.",
+      "theme": "healthcare"
+    },
+    {
+      "ticker": "CRK",
+      "sentiment": "positive",
+      "note_nl": "De portefeuille koopt bij zwakte bij; Tom rekent op $50-60 als uitstapniveau en kijkt naar langetermijnwaarde.",
+      "theme": "energy"
+    },
+    {
+      "ticker": "VFC",
+      "sentiment": "positive",
+      "note_nl": "Vans-sneakers kunnen de volgende hit worden, een teken dat het bedrijf de bocht neemt; een directeur kocht aandelen.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "CPS",
+      "sentiment": "positive",
+      "note_nl": "Hybride verkopen stijgen door hoge brandstofprijzen en Novelis start een fabriek na branden weer op."
+    },
+    {
+      "ticker": "QXO",
+      "sentiment": "positive",
+      "note_nl": "Hogere woningverkopen en meer verkopers zijn volgens Tom goed voor het aandeel."
+    },
+    {
+      "ticker": "SWK",
+      "sentiment": "positive",
+      "note_nl": "Hogere woningverkopen en meer verkopers zijn volgens Tom goed voor het aandeel."
+    },
+    {
+      "ticker": "DEO",
+      "sentiment": "positive",
+      "note_nl": "Rond het WK worden ongeveer een miljard pints verwacht."
+    },
+    {
+      "ticker": "DIS",
+      "sentiment": "positive",
+      "note_nl": "Volgens een analist zijn de komende filmreleases goed voor het aandeel."
+    },
+    {
+      "ticker": "ETSY",
+      "sentiment": "neutral",
+      "note_nl": "Britse toezichthouder onderzoekt de overname van Depop door eBay, wat Etsy nu raakt."
+    },
+    {
+      "ticker": "NOV",
+      "sentiment": "positive",
+      "note_nl": "Schalieboorders voegen rigs toe voor de langste reeks sinds 2022."
+    },
+    {
+      "ticker": "MZTI",
+      "sentiment": "neutral",
+      "note_nl": "Verdient meer onderzoek; kasstroom groeit en marges bodemden enkele jaren terug.",
+      "theme": "restaurants"
+    },
+    {
+      "ticker": "PODD",
+      "sentiment": "neutral",
+      "note_nl": "Diabetesnamen zijn waarschijnlijk toe aan een kentering."
+    },
+    {
+      "ticker": "CMCO",
+      "sentiment": "neutral",
+      "note_nl": "Tom vindt het aantrekkelijk maar wil eerst begrijpen waarom de schuld steeg en de vrije kasstroom daalde."
+    },
+    {
+      "ticker": "AVTR",
+      "sentiment": "neutral",
+      "note_nl": "Piek in 2021 zonder herstel; Tom is er niet enthousiast over."
+    },
+    {
+      "ticker": "VNA.DE",
+      "sentiment": "neutral",
+      "note_nl": "Grootste Europese woningverhuurder tegen half de eerdere koers, maar niet het beste gebruik van kapitaal.",
+      "theme": "real estate"
+    },
+    {
+      "ticker": "WING",
+      "sentiment": "neutral",
+      "note_nl": "Past in zijn herstelthema voor restaurants; hij twijfelt en neigt naar passen.",
+      "theme": "restaurants"
+    },
+    {
+      "ticker": "AVGO",
+      "sentiment": "negative",
+      "note_nl": "Lagere omzetverwachting van $1,2 miljard was volgens Tom de trigger voor het uiteenvallen van de AI-trade.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "MU",
+      "sentiment": "negative",
+      "note_nl": "Parabolische koersstijging die nu scheurt; een bodem zoekt hij pas na nog ~20% daling.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "SNDK",
+      "sentiment": "negative",
+      "note_nl": "Genoemd als parabolische koers die nu begint te scheuren.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "CIEN",
+      "sentiment": "negative",
+      "note_nl": "Ging parabolisch zoals in 2000 voordat het scheurde.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "NOK",
+      "sentiment": "negative",
+      "note_nl": "Genoemd als parabolische koers die nu begint te scheuren.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "SMH",
+      "sentiment": "negative",
+      "note_nl": "Tom noemt het de nieuwe AMC en GameStop en verwacht dat veel calls waardeloos aflopen.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "INTC",
+      "sentiment": "neutral",
+      "note_nl": "Tom verkocht rond $96-97 en denkt dat $60 waarschijnlijker is dan $200.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "GOOGL",
+      "sentiment": "negative",
+      "note_nl": "De uitgifte van ~$85 miljard aan aandelen is volgens Tom een teken dat de vrije kasstroom op is; de Berkshire-aankoop noemt hij een top-tick."
+    },
+    {
+      "ticker": "META",
+      "sentiment": "negative",
+      "note_nl": "Staat in de rij voor aandelenuitgifte; Tom zou pas kopen ver onder $500.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "BRK-B",
+      "sentiment": "neutral",
+      "note_nl": "Tom is teleurgesteld over de aankopen van Greg Abel en bezit het niet omdat Buffett het niet meer leidt."
+    },
+    {
+      "ticker": "LKQ",
+      "sentiment": "neutral",
+      "note_nl": "Goed bedrijf maar niet tegen een geweldige prijs; dalende vrije kasstroom en veel schuld."
+    },
+    {
+      "ticker": "MKTX",
+      "sentiment": "negative",
+      "note_nl": "Tom ziet de moat niet en laat het liggen."
+    },
+    {
+      "ticker": "RGS",
+      "sentiment": "negative",
+      "note_nl": "Tom noemt het stervende retail en laat het liggen."
+    },
+    {
+      "ticker": "RRX",
+      "sentiment": "negative",
+      "note_nl": "Volgens Tom te laat, na een verdubbeling vanaf de bodem."
+    },
+    {
+      "ticker": "FLUT",
+      "sentiment": "negative",
+      "note_nl": "Druk bezette markt voor sportweddenschappen; Tom past."
+    },
+    {
+      "ticker": "MYGN",
+      "sentiment": "negative",
+      "note_nl": "Negatieve kasstroom en blijft aandelen uitgeven; eerder een trade dan een belegging."
+    }
+  ],
+  "sectors": [
+    {
+      "sector": "technology",
+      "sentiment": "negative",
+      "horizon": "short term",
+      "note_nl": "Tom verwacht dat individuele namen 25-50% kunnen dalen, met betere instapmomenten richting de verkiezingen."
+    },
+    {
+      "sector": "semiconductors",
+      "sentiment": "negative",
+      "horizon": "short term",
+      "note_nl": "De unwind gaat volgens Tom door met schokken; de grafiek zakt waarschijnlijk naar de trendlijn in twee tot drie maanden."
+    },
+    {
+      "sector": "healthcare",
+      "sentiment": "positive",
+      "note_nl": "Relatief het aantrekkelijkst gewaardeerd sinds maart 2000 en de laagste koers/omzet-verhouding."
+    },
+    {
+      "sector": "consumer staples",
+      "sentiment": "positive",
+      "note_nl": "Relatief het aantrekkelijkst gewaardeerd sinds maart 2000; stijgende short interest ziet hij als keerpuntsignaal."
+    },
+    {
+      "sector": "energy",
+      "sentiment": "neutral",
+      "note_nl": "Een van de goedkoopste sectoren op koers/omzet; olie hangt af van de Straat van Hormuz."
+    },
+    {
+      "sector": "materials",
+      "sentiment": "neutral",
+      "note_nl": "Een van de goedkoopste sectoren op koers/omzet."
+    },
+    {
+      "sector": "communication services",
+      "sentiment": "negative",
+      "note_nl": "Samen met vastgoed de duurste sector op koers/omzet."
+    },
+    {
+      "sector": "real estate",
+      "sentiment": "negative",
+      "note_nl": "Samen met communicatiediensten de duurste sector op koers/omzet."
+    },
+    {
+      "sector": "retail",
+      "sentiment": "positive",
+      "horizon": "short term",
+      "note_nl": "Tom verwacht dat Main Street-turnarounds sterk herstellen als de Iran-situatie oplost."
+    }
+  ]
+}

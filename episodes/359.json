@@ -1,0 +1,460 @@
+{
+  "episode": 359,
+  "date": "2026-09-04",
+  "url": "https://www.hedgefundtips.com/hedge-fund-tips-with-tom-hayes-videocast-episode-359/",
+  "title_nl": "Uit de drukke trades, in wat niemand wil: obligaties, defensieve aandelen en turnarounds",
+  "summary_nl": [
+    "Tom waarschuwt voor de zwakste seizoensmaanden met recordwaarderingen en wil uit overvolle trades zoals halfgeleiders en geheugen stappen.",
+    "Hij is positief over de 10-jaars Treasury rond 5% en verwacht geen renteverhoging van de Fed voor de verkiezingen, terwijl de markt ongeveer 60% kans inprijst.",
+    "Hij ziet een rotatie naar impopulaire defensieve sectoren, vooral gezondheidszorg en daarna basisconsumptiegoederen.",
+    "Hij ziet signalen van risico rond AI in de kredietmarkt, met sterk gestegen verzekeringskosten voor schulden van Nvidia, Oracle en hyperscalers.",
+    "Hij noemt turnarounds als Disney, PayPal, Pfizer en Dentsply Sirona en blijft voorzichtig over Tesla, Intel en Caterpillar."
+  ],
+  "tickers": [
+    {
+      "ticker": "DIS",
+      "sentiment": "positive",
+      "note_nl": "Sterke kwartaalcijfers, recordresultaat bij Experiences en lage waardering ten opzichte van het verleden.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "PYPL",
+      "sentiment": "positive",
+      "note_nl": "Mislukt Stripe-bod is volgens Tom goed nieuws; hij koopt bij onder de gemiddelde instapkoers van ongeveer $49.",
+      "theme": "value"
+    },
+    {
+      "ticker": "ETSY",
+      "sentiment": "positive",
+      "note_nl": "Sterke cijfers en terugkoop van aandelen; na de sterke stijging kan een adempauze komen.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "PFE",
+      "sentiment": "positive",
+      "note_nl": "Zeer impopulair, ongeveer 6% dividend bij een waardering van 9x winst.",
+      "theme": "dividend"
+    },
+    {
+      "ticker": "XRAY",
+      "sentiment": "positive",
+      "note_nl": "Waardering van ongeveer 7x winst, na een daling van 80%; hij ziet kans op een verdubbeling of meer.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "BAX",
+      "sentiment": "positive",
+      "note_nl": "Daling van 80% vanaf de top; hij ziet een verdubbeling in drie jaar.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "SWK",
+      "sentiment": "positive",
+      "note_nl": "Ongeveer 4% dividend, kosten omlaag en volgens Tom meer dan 50% opwaarts potentieel.",
+      "theme": "dividend"
+    },
+    {
+      "ticker": "PZZA",
+      "sentiment": "positive",
+      "note_nl": "Turnaround onder de nieuwe CEO; Tom koopt voorzichtig bij.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "VFC",
+      "sentiment": "positive",
+      "note_nl": "Heeft de voorkeur boven Deckers; Tom ziet een multibagger als het bedrijf herstelt.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "DEO",
+      "sentiment": "positive",
+      "note_nl": "De sector is volgens Tom te hard gedaald; Diageo genereert nog veel vrije kasstroom.",
+      "theme": "value"
+    },
+    {
+      "ticker": "CPS",
+      "sentiment": "positive",
+      "note_nl": "Profiteert van sterke autoverkopen en hybrides; Tom ziet nog veel opwaarts potentieel.",
+      "theme": "autos"
+    },
+    {
+      "ticker": "AAP",
+      "sentiment": "positive",
+      "note_nl": "Tom verwacht dat het herstel doorzet onder de huidige CEO.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "CRK",
+      "sentiment": "positive",
+      "note_nl": "Aardgas als de 'derde afgeleide' van AI; sterk gestegen na nieuwe deals.",
+      "theme": "natural gas"
+    },
+    {
+      "ticker": "QXO",
+      "sentiment": "positive",
+      "note_nl": "Beweegt omgekeerd aan de 10-jaarsrente; Tom verwacht herstel als de rente daalt.",
+      "theme": "housing"
+    },
+    {
+      "ticker": "HRL",
+      "sentiment": "positive",
+      "note_nl": "Tom koopt bij op zwakte; uitgebreide bespreking volgt.",
+      "theme": "value"
+    },
+    {
+      "ticker": "CCI",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet de Starlink-dreiging juist als gunstig voor het bedrijf.",
+      "theme": "towers"
+    },
+    {
+      "ticker": "NKE",
+      "sentiment": "neutral",
+      "note_nl": "Tom zou Nike kopen, maar geeft de voorkeur aan VFC."
+    },
+    {
+      "ticker": "CPRT",
+      "sentiment": "positive",
+      "note_nl": "Tom vindt Copart aantrekkelijk, maar heeft geen ruimte in de portefeuille."
+    },
+    {
+      "ticker": "ROL",
+      "sentiment": "neutral",
+      "note_nl": "Op lange termijn prima, maar geen eerste keuze."
+    },
+    {
+      "ticker": "NVO",
+      "sentiment": "neutral",
+      "note_nl": "Waarschijnlijk prima, zonder haast."
+    },
+    {
+      "ticker": "GXO",
+      "sentiment": "positive",
+      "note_nl": "Heeft de voorkeur als directe herstelspeler in logistiek."
+    },
+    {
+      "ticker": "AEIS",
+      "sentiment": "negative",
+      "note_nl": "Onderdeel van Toms halfgeleidermand waarin de portefeuille short zit.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "AMAT",
+      "sentiment": "negative",
+      "note_nl": "Onderdeel van de halfgeleidermand; koers dicht bij belangrijk breukniveau.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "AMD",
+      "sentiment": "negative",
+      "note_nl": "Onderdeel van de halfgeleidermand; Tom let op een breuk onder belangrijke niveaus.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "AMKR",
+      "sentiment": "negative",
+      "note_nl": "Onderdeel van de halfgeleidermand.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "ASML",
+      "sentiment": "negative",
+      "note_nl": "Onderdeel van de halfgeleidermand; Tom let op het niveau rond 1.530.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "ASX",
+      "sentiment": "negative",
+      "note_nl": "Onderdeel van de halfgeleidermand.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "BE",
+      "sentiment": "negative",
+      "note_nl": "Onderdeel van de halfgeleidermand.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "CAT",
+      "sentiment": "negative",
+      "note_nl": "In een jaar 4x gestegen; Tom vindt de waardering te hoog en ziet een mogelijke terugval van 50% van de stijging.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "CIEN",
+      "sentiment": "negative",
+      "note_nl": "Onderdeel van de halfgeleidermand.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "CSCO",
+      "sentiment": "negative",
+      "note_nl": "Onderdeel van de halfgeleidermand.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "GLW",
+      "sentiment": "negative",
+      "note_nl": "Onderdeel van de halfgeleidermand.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "INTC",
+      "sentiment": "negative",
+      "note_nl": "Na een piek van $142 ziet Tom waarschijnlijk eerst $60 voor $200.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "LRCX",
+      "sentiment": "negative",
+      "note_nl": "Onderdeel van de halfgeleidermand.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "LSCC",
+      "sentiment": "negative",
+      "note_nl": "Onderdeel van de mand; heeft de julilaagte al doorbroken.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "MKSI",
+      "sentiment": "negative",
+      "note_nl": "Onderdeel van de halfgeleidermand.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "MRVL",
+      "sentiment": "negative",
+      "note_nl": "Onderdeel van de halfgeleidermand.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "MU",
+      "sentiment": "negative",
+      "note_nl": "Onderdeel van de mand; Tom is niet individueel short.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "RMBS",
+      "sentiment": "negative",
+      "note_nl": "Onderdeel van de halfgeleidermand.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "SMTC",
+      "sentiment": "negative",
+      "note_nl": "Onderdeel van de halfgeleidermand.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "STX",
+      "sentiment": "negative",
+      "note_nl": "Mogelijk een drievoudige top.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "TER",
+      "sentiment": "negative",
+      "note_nl": "Een breuk van het steunniveau kan een verdere daling naar ongeveer 150 tot 200 inluiden.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "TSM",
+      "sentiment": "negative",
+      "note_nl": "Onderdeel van de halfgeleidermand.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "TTMI",
+      "sentiment": "negative",
+      "note_nl": "Onderdeel van de halfgeleidermand.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "VICR",
+      "sentiment": "negative",
+      "note_nl": "Heeft de julilaagte al doorbroken.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "VRT",
+      "sentiment": "negative",
+      "note_nl": "Onderdeel van de halfgeleidermand.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "WDC",
+      "sentiment": "negative",
+      "note_nl": "Onderdeel van de halfgeleidermand.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "NVDA",
+      "sentiment": "negative",
+      "note_nl": "De kosten om Nvidia-schuld te verzekeren zijn sinds juni verdubbeld; Tom is niet individueel short.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "ORCL",
+      "sentiment": "negative",
+      "note_nl": "Kredietverzekering ongeveer 4x duurder in een jaar; Tom let op de kredietsignalen.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "AMZN",
+      "sentiment": "negative",
+      "note_nl": "Kosten voor kredietverzekering zijn meer dan verdubbeld.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "GOOGL",
+      "sentiment": "negative",
+      "note_nl": "Kosten voor kredietverzekering zijn meer dan verdubbeld.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "MSFT",
+      "sentiment": "negative",
+      "note_nl": "Kosten voor kredietverzekering zijn meer dan verdubbeld.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "TSLA",
+      "sentiment": "negative",
+      "note_nl": "Duidelijk niet: volgens Tom is het aandeel op perfectie geprijsd.",
+      "theme": "EV"
+    },
+    {
+      "ticker": "HOOD",
+      "sentiment": "negative",
+      "note_nl": "De koersverhoging van Morgan Stanley komt te laat; retail zit al volledig in.",
+      "theme": "retail"
+    },
+    {
+      "ticker": "DECK",
+      "sentiment": "neutral",
+      "note_nl": "Kan verdubbelen, maar minder opwaarts potentieel dan VFC.",
+      "theme": "consumer"
+    },
+    {
+      "ticker": "PTLO",
+      "sentiment": "negative",
+      "note_nl": "Goed product maar nog geen goed bedrijf; hooguit een trade, geen belegging om vast te houden."
+    },
+    {
+      "ticker": "STN",
+      "sentiment": "neutral",
+      "note_nl": "Volgens Tom juist maar te vroeg."
+    },
+    {
+      "ticker": "GTM",
+      "sentiment": "negative",
+      "note_nl": "Geen omzetgroei in drie jaar."
+    },
+    {
+      "ticker": "HDB",
+      "sentiment": "negative",
+      "note_nl": "Negatieve vrije kasstroom en stijgend aantal aandelen."
+    },
+    {
+      "ticker": "PSIX",
+      "sentiment": "negative",
+      "note_nl": "Dead cat bounce in de AI-trade.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "BWXT",
+      "sentiment": "negative",
+      "note_nl": "Kernenergie is nog 5 tot 10 jaar weg.",
+      "theme": "nuclear"
+    },
+    {
+      "ticker": "IBST",
+      "sentiment": "negative",
+      "note_nl": "Risico door Britse woningmarkt en rente."
+    },
+    {
+      "ticker": "BTRW",
+      "sentiment": "negative",
+      "note_nl": "Risico door Britse woningmarkt en rente."
+    },
+    {
+      "ticker": "LVMH",
+      "sentiment": "negative",
+      "note_nl": "Heeft een plan nodig om de groei weer te versnellen."
+    },
+    {
+      "ticker": "BSX",
+      "sentiment": "negative",
+      "note_nl": "Volgens Tom een gebroken groeiaandeel."
+    },
+    {
+      "ticker": "RICK",
+      "sentiment": "negative",
+      "note_nl": "Geen steun van institutionele beleggers en recessierisico."
+    },
+    {
+      "ticker": "JUN3",
+      "sentiment": "negative",
+      "note_nl": "Tom geeft de voorkeur aan GXO."
+    },
+    {
+      "ticker": "^GSPC",
+      "sentiment": "negative",
+      "note_nl": "Recordwaarderingen en zwakke seizoensmaanden; daarna verwacht Tom een jaareindrally.",
+      "theme": "seasonality"
+    }
+  ],
+  "sectors": [
+    {
+      "sector": "healthcare",
+      "sentiment": "positive",
+      "horizon": "short term",
+      "note_nl": "Laagste koersverhouding tot de S&P in 27 jaar; Tom noemt het een generatiekans bij de juiste keuze."
+    },
+    {
+      "sector": "consumer staples",
+      "sentiment": "positive",
+      "horizon": "short term",
+      "note_nl": "Impopulair en historisch goedkoop ten opzichte van de S&P."
+    },
+    {
+      "sector": "consumer discretionary",
+      "sentiment": "positive",
+      "horizon": "12 to 36 months",
+      "note_nl": "Restaurants en discretionair zijn zwak, wat Tom over 12 tot 36 maanden als kans ziet."
+    },
+    {
+      "sector": "semiconductors",
+      "sentiment": "negative",
+      "horizon": "short term",
+      "note_nl": "Overvolle trade die weer omlaag draait; Tom verwacht zwakte de komende maanden."
+    },
+    {
+      "sector": "technology",
+      "sentiment": "negative",
+      "horizon": "short term",
+      "note_nl": "AI-namen zijn fors gestegen en Tom ziet kredietsignalen die de aandelenmarkt negeert."
+    },
+    {
+      "sector": "energy",
+      "sentiment": "positive",
+      "note_nl": "Aardgas en energie zijn het echte knelpunt in de volgende AI-fase."
+    },
+    {
+      "sector": "real estate",
+      "sentiment": "positive",
+      "note_nl": "Torenbedrijven kunnen volgens Tom profiteren van een mogelijke Starlink-netwerkvernieuwing."
+    },
+    {
+      "sector": "autos",
+      "sentiment": "positive",
+      "note_nl": "Autoverkopen blijven sterk, met vraag naar hybrides."
+    },
+    {
+      "sector": "materials",
+      "sentiment": "neutral",
+      "note_nl": "Kosten en tarieven blijven aandachtspunten."
+    }
+  ]
+}

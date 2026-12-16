@@ -1,0 +1,273 @@
+{
+  "episode": 345,
+  "date": "2026-05-30",
+  "url": "https://www.hedgefundtips.com/hedge-fund-tips-with-tom-hayes-videocast-episode-345/",
+  "title_nl": "Tom Hayes: AI-handel overgekocht, rotatie naar defensieve aandelen mogelijk bij Iran-deal",
+  "summary_nl": [
+    "Tom is niet bearish en grotendeels belegd, maar voorzichtig over geheugenchips, halfgeleiders en andere AI-aandelen die explosief zijn gestegen.",
+    "Hij verwacht bij een Iran-deal een krachtige rotatie naar de 'everything trade': defensieve aandelen, basisconsumptie, industrie, consumenten en gezondheidszorg.",
+    "Hij wijst op extreme waarderingen en posities: Shiller K/W van 40,8, recordaankopen van calls door particulieren en een halfgeleiderindex van 22% van de S&P 500.",
+    "Tom acht een correctie van 8-10% onder leiding van halfgeleiders en AI mogelijk, maar zegt niet specifiek een daling te voorspellen.",
+    "Hij bespreekt kansen als Cooper Standard, Advance Auto Parts, Dentsply Sirona en PayPal en vergroot posities in XRAY, CRK, QXO en PYPL."
+  ],
+  "tickers": [
+    {
+      "ticker": "CPS",
+      "sentiment": "positive",
+      "note_nl": "Tom verwacht dubbelcijferige EBITDA-marges en ziet een mogelijke twintigvoudiger vanaf circa $5, wat hij de uitzondering noemt.",
+      "theme": "value"
+    },
+    {
+      "ticker": "AAP",
+      "sentiment": "positive",
+      "note_nl": "Herstel onder de nieuwe CEO; Tom ziet op lange termijn een koers van $150.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "XRAY",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet $40-60 aan waarde tegenover een koers van circa $10 en heeft zijn positie fors vergroot.",
+      "theme": "value"
+    },
+    {
+      "ticker": "PYPL",
+      "sentiment": "positive",
+      "note_nl": "Goed bedrijf voor een goede prijs met terugkoop van circa 15% van de aandelen; Tom verwacht een verdrievoudiging, misschien meer.",
+      "theme": "value"
+    },
+    {
+      "ticker": "HRL",
+      "sentiment": "positive",
+      "note_nl": "Cijfers beter dan verwacht; Tom noemt de stijging van 9-10% het begin van het herstel.",
+      "theme": "dividend"
+    },
+    {
+      "ticker": "BABA",
+      "sentiment": "positive",
+      "note_nl": "Tom noemt het de goedkoopste AI-aandelenkans ter wereld, met versnellende cloudgroei.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "CRK",
+      "sentiment": "positive",
+      "note_nl": "Reserves zijn volgens Tom veel meer waard dan de koers; hij heeft extra gekocht.",
+      "theme": "value"
+    },
+    {
+      "ticker": "QXO",
+      "sentiment": "positive",
+      "note_nl": "De portefeuille heeft de positie vergroot."
+    },
+    {
+      "ticker": "BA",
+      "sentiment": "neutral",
+      "note_nl": "Hogere 737 MAX-productie goedgekeurd; Tom wil zien wat er gebeurt als de koers terug is op $300."
+    },
+    {
+      "ticker": "NOV",
+      "sentiment": "neutral",
+      "note_nl": "Tom verwacht een tijdelijke terugval van oliebedrijven na een Iran-deal, met de lange termijntrend intact.",
+      "theme": "energy"
+    },
+    {
+      "ticker": "DIS",
+      "sentiment": "positive",
+      "note_nl": "Tom is positief over de nieuwe CEO en de Star Wars-strategie."
+    },
+    {
+      "ticker": "EL",
+      "sentiment": "neutral",
+      "note_nl": "Gesprekken over overname van Puig beëindigd; Tom vindt dat prima."
+    },
+    {
+      "ticker": "DEO",
+      "sentiment": "positive",
+      "note_nl": "Tom noemt de groei van kant-en-klare cocktails een rugwind."
+    },
+    {
+      "ticker": "PZZA",
+      "sentiment": "positive",
+      "note_nl": "Terug naar de basis met speelgoedpartnerschappen; Tom verwacht dat het gaat werken."
+    },
+    {
+      "ticker": "VFC",
+      "sentiment": "positive",
+      "note_nl": "Voorbeeld van goede cijfers met dalende koers; Tom ziet op lange termijn $50-60."
+    },
+    {
+      "ticker": "MZTI",
+      "sentiment": "positive",
+      "note_nl": "Recordomzet en lage schuld, koers circa 50% lager; verdient meer onderzoek."
+    },
+    {
+      "ticker": "MAGN",
+      "sentiment": "neutral",
+      "note_nl": "Verdient meer onderzoek; katalysator, CEO en balans nog te beoordelen."
+    },
+    {
+      "ticker": "WING",
+      "sentiment": "neutral",
+      "note_nl": "Nog niet: hoge schuld ten opzichte van FCF."
+    },
+    {
+      "ticker": "MBUU",
+      "sentiment": "neutral",
+      "note_nl": "Kijkt pas als de rente fors daalt."
+    },
+    {
+      "ticker": "DHR",
+      "sentiment": "neutral",
+      "note_nl": "Goed bedrijf, maar nog niet genoeg gedaald voor het gewenste rendement."
+    },
+    {
+      "ticker": "ASOS.L",
+      "sentiment": "neutral",
+      "note_nl": "Kleine positie om te volgen; omzet moet omslaan."
+    },
+    {
+      "ticker": "MC.PA",
+      "sentiment": "neutral",
+      "note_nl": "Tom noemt Kering, een China-herstelspel; op drie tot vijf jaar acceptabel, wil een lagere instap."
+    },
+    {
+      "ticker": "INTC",
+      "sentiment": "negative",
+      "note_nl": "Tom nam winst bij circa $97 en ziet een terugval naar $60 voordat het $200 bereikt.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "AMD",
+      "sentiment": "negative",
+      "note_nl": "Waardering van circa 153x winst vindt Tom extreem.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "WHR",
+      "sentiment": "negative",
+      "note_nl": "Nog geen keerpunt en aandelen uitgegeven; Tom zegt nee.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "CPB",
+      "sentiment": "negative",
+      "note_nl": "Tom geeft de voorkeur aan Hormel."
+    },
+    {
+      "ticker": "ZTS",
+      "sentiment": "negative",
+      "note_nl": "Diergezondheid noemt Tom een plek waar geld naartoe gaat om te sterven; kopers rond $60."
+    },
+    {
+      "ticker": "FLGT",
+      "sentiment": "negative",
+      "note_nl": "Tom doet niet aan individuele biotech en laat het liggen."
+    },
+    {
+      "ticker": "BYND",
+      "sentiment": "negative",
+      "note_nl": "Tom zegt nee."
+    },
+    {
+      "ticker": "AVAV",
+      "sentiment": "negative",
+      "note_nl": "Negatieve vrije kasstroom en verdubbeld aantal aandelen."
+    },
+    {
+      "ticker": "LYFT",
+      "sentiment": "negative",
+      "note_nl": "Tom ziet een waardeval."
+    },
+    {
+      "ticker": "ADT",
+      "sentiment": "negative",
+      "note_nl": "Geen omzetgroei."
+    },
+    {
+      "ticker": "CVLT",
+      "sentiment": "negative",
+      "note_nl": "Geen margeherstel."
+    },
+    {
+      "ticker": "TOST",
+      "sentiment": "negative",
+      "note_nl": "Overlapt met PayPal."
+    },
+    {
+      "ticker": "MCK",
+      "sentiment": "neutral",
+      "note_nl": "Geen dislocatie in de koers."
+    },
+    {
+      "ticker": "MELI",
+      "sentiment": "neutral",
+      "note_nl": "Geen dislocatie in de koers."
+    },
+    {
+      "ticker": "MU",
+      "sentiment": "negative",
+      "note_nl": "Tom wijst op de zich herhalende vierjaarlijkse geheugencyclus.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "NVDA",
+      "sentiment": "negative",
+      "note_nl": "Tom stelt dat de koers-winstverhouding op piekwinsten rust die eigenlijk cyclisch zijn.",
+      "theme": "semiconductors"
+    }
+  ],
+  "sectors": [
+    {
+      "sector": "semiconductors",
+      "sentiment": "negative",
+      "horizon": "short term",
+      "note_nl": "Tom is voorzichtig na de explosieve stijging en acht een correctie van 8-10% mogelijk."
+    },
+    {
+      "sector": "technology",
+      "sentiment": "negative",
+      "horizon": "short term",
+      "note_nl": "AI-gerelateerde namen zijn volgens Tom overgekocht, met recordaankopen van calls door particulieren."
+    },
+    {
+      "sector": "consumer staples",
+      "sentiment": "positive",
+      "note_nl": "Tom verwacht een krachtige terugkeer naar het gemiddelde na de zwakste relatieve prestatie sinds 2000."
+    },
+    {
+      "sector": "healthcare",
+      "sentiment": "positive",
+      "note_nl": "Relatieve prestatie ten opzichte van de S&P 500 is de laagste sinds 2000; Tom verwacht herstel."
+    },
+    {
+      "sector": "consumer discretionary",
+      "sentiment": "positive",
+      "note_nl": "Tom wil niet tegen de Amerikaanse consument wedden zolang die werk heeft."
+    },
+    {
+      "sector": "industrials",
+      "sentiment": "positive",
+      "note_nl": "Onderdeel van de 'everything trade' waar Tom rotatie naartoe verwacht."
+    },
+    {
+      "sector": "utilities",
+      "sentiment": "positive",
+      "note_nl": "Defensieve sectoren zijn volgens Tom goedkoop na de daling van hun gewicht in de S&P 500."
+    },
+    {
+      "sector": "energy",
+      "sentiment": "neutral",
+      "horizon": "short term",
+      "note_nl": "Tom verwacht een tijdelijke terugval van oliebedrijven na een Iran-deal, met de lange termijntrend intact."
+    },
+    {
+      "sector": "real estate",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet betere betaalbaarheid en positiviteit rond bouwmaterialen als de rente niet verder stijgt."
+    },
+    {
+      "sector": "biotech",
+      "sentiment": "negative",
+      "note_nl": "Tom doet niet aan individuele biotech en maakt hierop geen uitzonderingen."
+    }
+  ]
+}

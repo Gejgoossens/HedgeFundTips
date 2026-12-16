@@ -1,0 +1,313 @@
+{
+  "episode": 348,
+  "date": "2026-06-19",
+  "url": "https://www.hedgefundtips.com/hedge-fund-tips-with-tom-hayes-videocast-episode-348/",
+  "title_nl": "Terug naar de toekomst: AI-handel koelt af, turnaround-aandelen in beeld",
+  "summary_nl": [
+    "Tom verwacht dat het Iran-akkoord olieprijzen, renteverwachtingen en inflatieverwachtingen verlaagt en dat de markt weer breder wordt.",
+    "Hij ziet de AI-handel als overvol en verwacht een afkoeling, met hyperscalers die mogelijk hun capex terugschroeven in de Q2-cijfers.",
+    "Defensieve sectoren zoals gezondheidszorg en basisconsumptiegoederen noemt hij historisch goedkoop ten opzichte van technologie.",
+    "Hij benadrukt turnaround-aandelen die sterk gedaald zijn terwijl de kasstroom groeide, zoals PayPal, Etsy, Dentsply Sirona, VF Corp en Baxter.",
+    "Over de nieuwe Fed-voorzitter Warsh is hij kritisch op de afgeplatte rentecurve, en zomervolatiliteit zou hem niet verbazen."
+  ],
+  "tickers": [
+    {
+      "ticker": "PYPL",
+      "sentiment": "positive",
+      "note_nl": "Ruim 80% onder het hoogtepunt van 2021 met recordomzet, ttegen ongeveer 8x winst en grote inkoop van eigen aandelen; verborgen advertentiebedrijf.",
+      "theme": "value"
+    },
+    {
+      "ticker": "BABA",
+      "sentiment": "positive",
+      "note_nl": "Tom koopt bij met nieuw geld en noemt het de goedkoopste AI-speler ter wereld; verwacht wel een schudbeurt.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "ETSY",
+      "sentiment": "positive",
+      "note_nl": "Ongeveer 11x winst met groeiende omzet en kasstroom en inkoop van eigen aandelen; hoe hoger de koers, hoe minder positief.",
+      "theme": "value"
+    },
+    {
+      "ticker": "XRAY",
+      "sentiment": "positive",
+      "note_nl": "Nieuwe CEO, dividendverlaging geeft kasstroom en bestuurders kochten aandelen; Tom ziet een mogelijke vier- tot vijfvoudiger.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "VFC",
+      "sentiment": "positive",
+      "note_nl": "CEO Bracken Darrell voert een turnaround uit, schuld is verlaagd en drie van vier merken groeien.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "BAX",
+      "sentiment": "positive",
+      "note_nl": "Saaie ziekenhuisproducten tegen ongeveer 9x winst, de laagste waardering in 20 jaar; zijn favoriete medische-hulpmiddelennaam.",
+      "theme": "value"
+    },
+    {
+      "ticker": "HRL",
+      "sentiment": "positive",
+      "note_nl": "Dividendaandeel met 65 jaar opeenvolgende verhogingen en circa 5% rendement; vraagt geduld.",
+      "theme": "dividend"
+    },
+    {
+      "ticker": "DEO",
+      "sentiment": "positive",
+      "note_nl": "Betere kwartaalcijfers dan gevreesd; Tom noemt de neergang cyclisch en niet structureel.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "PZZA",
+      "sentiment": "neutral",
+      "note_nl": "Tom zou zich niet verzetten tegen een overname door Brookfield van $47, hoewel dat niet zijn eerste keus is.",
+      "theme": "overname"
+    },
+    {
+      "ticker": "CRK",
+      "sentiment": "positive",
+      "note_nl": "Ziet het als een verborgen AI-speler via aardgas met de beste activa op de beste locatie.",
+      "theme": "energy"
+    },
+    {
+      "ticker": "QXO",
+      "sentiment": "positive",
+      "note_nl": "Geeft Brad Jacobs een pass op beloning en aandelenuitgifte, omdat overnames waarde toevoegen."
+    },
+    {
+      "ticker": "CPS",
+      "sentiment": "positive",
+      "note_nl": "Koppelt ongeveer $10 winst per aandeel aan autoverkopen van 17 tot 18 miljoen per jaar in de VS."
+    },
+    {
+      "ticker": "GXO",
+      "sentiment": "positive",
+      "note_nl": "Een spel van drie tot vijf jaar dat volgens Tom nog niet is begonnen."
+    },
+    {
+      "ticker": "NOV",
+      "sentiment": "neutral",
+      "note_nl": "Flinke stijging gehad en kan afkoelen als olie daalt; Tom houdt het nog enkele jaren aan.",
+      "theme": "energy"
+    },
+    {
+      "ticker": "GOOS",
+      "sentiment": "positive",
+      "note_nl": "Tom zegt dat het nog steeds een koop is, met een groeiduw voorbij dure parka's."
+    },
+    {
+      "ticker": "SAP",
+      "sentiment": "neutral",
+      "note_nl": "Tom wil het graag tussen $120 en $140 en verwacht een neerwaartse overshoot."
+    },
+    {
+      "ticker": "CMG",
+      "sentiment": "neutral",
+      "note_nl": "Tom voelt zich comfortabel en ziet een goede langetermijnpositie, maar weet niet of dit de bodem is."
+    },
+    {
+      "ticker": "IFF",
+      "sentiment": "neutral",
+      "note_nl": "Begint te herstellen; verdient verder onderzoek."
+    },
+    {
+      "ticker": "DAR",
+      "sentiment": "neutral",
+      "note_nl": "Begint te herstellen; verdient verder onderzoek."
+    },
+    {
+      "ticker": "MGPI",
+      "sentiment": "negative",
+      "note_nl": "Dalende omzet en stijgend aantal aandelen moeten eerst begrepen worden."
+    },
+    {
+      "ticker": "MU",
+      "sentiment": "negative",
+      "note_nl": "Vierjarige cyclus van tekort en overcapaciteit; aandeel op ongeveer 3x piekwinst.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "INTC",
+      "sentiment": "neutral",
+      "note_nl": "De portefeuille verkocht tegen $96-$97; veel is volgens Tom ingeprijsd en hij verwacht eerst lagere koersen."
+    },
+    {
+      "ticker": "ADBE",
+      "sentiment": "negative",
+      "note_nl": "Goedkoop, maar Tom ziet de moat tegenover AI niet en zou pas rond $100 geïnteresseerd zijn."
+    },
+    {
+      "ticker": "TTD",
+      "sentiment": "negative",
+      "note_nl": "Niet iets voor Tom."
+    },
+    {
+      "ticker": "SYM",
+      "sentiment": "negative",
+      "note_nl": "Aantal aandelen verdrievoudigd; valt in zijn te-moeilijk-bakje."
+    },
+    {
+      "ticker": "LDOS",
+      "sentiment": "neutral",
+      "note_nl": "Geen voorsprong en niet kapot genoeg."
+    },
+    {
+      "ticker": "FMC",
+      "sentiment": "negative",
+      "note_nl": "Hoog risico: negatieve kasstroom en hoge schuld; vergelijkbaar met een optie die waardeloos kan aflopen."
+    },
+    {
+      "ticker": "SGRY",
+      "sentiment": "negative",
+      "note_nl": "Aantal aandelen sterk gestegen door veel aandelenbeloning; Tom past."
+    },
+    {
+      "ticker": "UTZ",
+      "sentiment": "neutral",
+      "note_nl": "Onder zijn rendementsdoel; Tom past."
+    },
+    {
+      "ticker": "CALM",
+      "sentiment": "neutral",
+      "note_nl": "Al gestegen en geen mispricing; Tom past."
+    },
+    {
+      "ticker": "KHC",
+      "sentiment": "negative",
+      "note_nl": "Te veel schuld; Tom past."
+    },
+    {
+      "ticker": "Z",
+      "sentiment": "negative",
+      "note_nl": "Volgens Tom kan het bedrijf zichzelf niet uit de put halen; hij past."
+    },
+    {
+      "ticker": "SFM",
+      "sentiment": "neutral",
+      "note_nl": "Tom mijdt supermarkten."
+    },
+    {
+      "ticker": "FDP",
+      "sentiment": "negative",
+      "note_nl": "Slecht bedrijf volgens Tom; hij past."
+    },
+    {
+      "ticker": "DOCS",
+      "sentiment": "neutral",
+      "note_nl": "Geen interesse; Tom geeft de voorkeur aan VFC."
+    },
+    {
+      "ticker": "VYX",
+      "sentiment": "negative",
+      "note_nl": "Geen kentering in omzet of kasstroom; Tom past."
+    },
+    {
+      "ticker": "CNM",
+      "sentiment": "negative",
+      "note_nl": "Aantal aandelen stijgt en kasstroom daalt; Tom past."
+    },
+    {
+      "ticker": "TOMRA.OL",
+      "sentiment": "negative",
+      "note_nl": "Dalende kasstroom en omzet en stijgende schuld; Tom past."
+    },
+    {
+      "ticker": "LULU",
+      "sentiment": "neutral",
+      "note_nl": "Kapot aandeel dat tijd nodig heeft; Tom past."
+    },
+    {
+      "ticker": "MDT",
+      "sentiment": "neutral",
+      "note_nl": "Goedkoop, maar geen kans op verdubbeling of verdrievoudiging."
+    },
+    {
+      "ticker": "GOOGL",
+      "sentiment": "negative",
+      "note_nl": "Hyperscaler die ongeveer $80-85 miljard aan aandelen uitgaf; Tom zou niet per se kopen.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "META",
+      "sentiment": "negative",
+      "note_nl": "Overweegt aandelenuitgifte om capex te financieren; Tom zou niet per se kopen.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "NVDA",
+      "sentiment": "neutral",
+      "note_nl": "Haalde circa $20 miljard op in de schuldenmarkt.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "MSFT",
+      "sentiment": "neutral",
+      "note_nl": "Gemelde verlaging van uitgaven bij Oracle ziet Tom als een capex-probleem.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "ORCL",
+      "sentiment": "neutral",
+      "note_nl": "Microsoft zou uitgaven bij Oracle verlagen, wat Tom als een capex-probleem leest.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "^GSPC",
+      "sentiment": "neutral",
+      "note_nl": "Tom verwacht rustige indices doordat AI afkoelt, met winst onder de oppervlakte; waardering rond 20x winst."
+    }
+  ],
+  "sectors": [
+    {
+      "sector": "semiconductors",
+      "sentiment": "negative",
+      "horizon": "short term",
+      "note_nl": "Volgens Bank of America de meest overvolle handel ter wereld; Tom verwacht een afkoeling en betere instapmomenten later dit jaar."
+    },
+    {
+      "sector": "technology",
+      "sentiment": "negative",
+      "note_nl": "AI is ongeveer 40% van het indexgewicht en Tom verwacht dat de handel afkoelt."
+    },
+    {
+      "sector": "healthcare",
+      "sentiment": "positive",
+      "horizon": "60-90 dagen",
+      "note_nl": "Een van de goedkoopste S&P-sectoren, met de grootste relatieve waarde ten opzichte van tech in 26 jaar."
+    },
+    {
+      "sector": "consumer staples",
+      "sentiment": "positive",
+      "horizon": "60-90 dagen",
+      "note_nl": "Goedkoop ten opzichte van tech; Tom verwacht dat de kloof als een elastiek terugveert."
+    },
+    {
+      "sector": "consumer discretionary",
+      "sentiment": "positive",
+      "note_nl": "Als dood beschouwd, maar hier verwacht Tom het herstel van de consument."
+    },
+    {
+      "sector": "real estate",
+      "sentiment": "positive",
+      "horizon": "60-90 dagen",
+      "note_nl": "Vraag naar rendement stijgt naarmate de rente daalt, wat REITs ondersteunt."
+    },
+    {
+      "sector": "materials",
+      "sentiment": "neutral",
+      "note_nl": "Positionering is extreem laag en het is de moeite waard opnieuw te bekijken."
+    },
+    {
+      "sector": "autos",
+      "sentiment": "neutral",
+      "note_nl": "Tom mijdt autofabrikanten als BMW en Mercedes."
+    },
+    {
+      "sector": "energy",
+      "sentiment": "neutral",
+      "note_nl": "Aardgas is uit de gratie terwijl Tom de vraag onbeperkt acht."
+    }
+  ]
+}

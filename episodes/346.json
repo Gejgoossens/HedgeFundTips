@@ -1,0 +1,274 @@
+{
+  "episode": 346,
+  "date": "2026-06-05",
+  "url": "https://www.hedgefundtips.com/hedge-fund-tips-with-tom-hayes-videocast-episode-346/",
+  "title_nl": "Markt op één trade: Tom Hayes verwacht rotatie naar defensieve en uit de gratie geraakte aandelen",
+  "summary_nl": [
+    "Sinds de Iran-oorlog begon werkt alleen de AI- en halfgeleidertrade, terwijl de meeste kwaliteitsbedrijven uit de gratie zijn.",
+    "Tom noemt de positionering uitgerekt: recordaantal call-opties bij particulieren, recordschuld op marge en nauwelijks vraag naar bescherming.",
+    "Zijn basisscenario is dat de oorlog wordt opgelost, waarna olie, rentes en de AI-trade dalen en de rest van de markt stijgt.",
+    "Op korte en middellange termijn is hij voorzichtig over AI, maar op lange termijn blijft hij positief; de koersdaling van Broadcom ziet hij als eerste teken.",
+    "In zijn portefeuille van turnaround-aandelen koopt hij bij op rode dagen, omdat de fundamentals herstellen terwijl de koersen achterblijven."
+  ],
+  "tickers": [
+    {
+      "ticker": "PYPL",
+      "sentiment": "positive",
+      "note_nl": "Tom verwacht dat het aandeel minstens $150 wordt en koopt bij op rode dagen.",
+      "theme": "value"
+    },
+    {
+      "ticker": "PZZA",
+      "sentiment": "positive",
+      "note_nl": "Tom verwacht lelijke kwartaalcijfers in deze fase van de turnaround en blijft liever doorgaan dan het bod van $47 te accepteren.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "VFC",
+      "sentiment": "positive",
+      "note_nl": "De turnaround verschuift van kosten- en balansherstel naar groei; Tom ziet mogelijk meer opwaarts potentieel bij Vans.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "AAP",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet een turnaround met het doel van 7% operationele marge in FY28 en noemt een verdrievoudiging mogelijk.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "BABA",
+      "sentiment": "positive",
+      "note_nl": "Tom noemt Alibaba de goedkoopste manier om wereldwijd op AI te spelen, met verborgen waarde in aandelenbelangen.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "KWEB",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet Chinese e-commercebedrijven als een generatiekans ten opzichte van de QQQ.",
+      "theme": "China"
+    },
+    {
+      "ticker": "QQQ",
+      "sentiment": "neutral",
+      "note_nl": "Genoemd als vergelijkingspunt voor de kans in KWEB.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "DEO",
+      "sentiment": "positive",
+      "note_nl": "Defensief aandeel met ongeveer $3 miljard vrije kasstroom, lage waardering en een nieuwe CEO die kosten snijdt.",
+      "theme": "defensive"
+    },
+    {
+      "ticker": "EL",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet een nog vroeg cyclisch herstel, met ongeveer 70% van de omzet buiten de VS.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "BAX",
+      "sentiment": "positive",
+      "note_nl": "Koers zit al een jaar vast terwijl omzet en kasstroom herstellen; Tom koopt bij.",
+      "theme": "healthcare"
+    },
+    {
+      "ticker": "XRAY",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet herstel onder de nieuwe CEO die distributieafspraken herstelde en geld naar R&D stuurt.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "SWK",
+      "sentiment": "positive",
+      "note_nl": "Marges herstellen en Tom ziet ongeveer $10 winst per aandeel in deze cyclus, nog voor het woningherstel.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "ETSY",
+      "sentiment": "positive",
+      "note_nl": "Bijna recordkasstroom en veel inkoop van eigen aandelen; Tom verwacht een herwaardering richting waarde.",
+      "theme": "value"
+    },
+    {
+      "ticker": "QXO",
+      "sentiment": "positive",
+      "note_nl": "Tom wedt op Brad Jacobs als leider over een horizon van drie tot vijf jaar.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "CCI",
+      "sentiment": "positive",
+      "note_nl": "Zuivere torenbedrijf met recordkasstroom; Tom verwacht dat het aandeel stijgt als de oorlog eindigt.",
+      "theme": "dividend"
+    },
+    {
+      "ticker": "HRL",
+      "sentiment": "positive",
+      "note_nl": "Kasstroom herstelt en het dividendrendement is ongeveer 6%, maar Tom verwacht pas beweging na de oorlog.",
+      "theme": "dividend"
+    },
+    {
+      "ticker": "DIS",
+      "sentiment": "neutral",
+      "note_nl": "Tom noemt het aandeel 'dead money' totdat de ommekeer komt, ondanks herstelde kasstroom."
+    },
+    {
+      "ticker": "GOOS",
+      "sentiment": "positive",
+      "note_nl": "Recordomzet en hersteld kasstroom, maar de markt wil het aandeel nog niet.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "NOV",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet een vroege seculiere olieservicecase en verwacht een instapkans rond $16 bij een Iran-deal.",
+      "theme": "energy"
+    },
+    {
+      "ticker": "PFE",
+      "sentiment": "positive",
+      "note_nl": "Tom vindt de angst voor patentverlies overdreven, met herstellende kasstroom en een lage waardering.",
+      "theme": "dividend"
+    },
+    {
+      "ticker": "GXO",
+      "sentiment": "positive",
+      "note_nl": "Vrije kasstroom herstelt met recordomzet; marges zijn de volgende stap.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "TLT",
+      "sentiment": "positive",
+      "note_nl": "Tom zegt dat hij hier koper van TLT zou zijn omdat hij verwacht dat de rentes dalen."
+    },
+    {
+      "ticker": "AVGO",
+      "sentiment": "negative",
+      "note_nl": "Tom ziet de gemiste guidance als eerste scheur in de oververhitte AI-aandelen.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "INTC",
+      "sentiment": "neutral",
+      "note_nl": "Tom nam winst bij $96-97 en verwacht eerst $60 voordat het aandeel mogelijk $200 haalt.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "GOOGL",
+      "sentiment": "neutral",
+      "note_nl": "Tom begrijpt de aandelenuitgifte van ongeveer $80 miljard, maar ziet de financiering van AI-uitgaven als risico.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "AMZN",
+      "sentiment": "neutral",
+      "note_nl": "Volgens de getoonde grafiek is Amazon als enige hyperscaler positief in verwacht AI-rendement.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "MSFT",
+      "sentiment": "negative",
+      "note_nl": "Impliciet AI-rendement 2025-2030 van -9,2% volgens de getoonde grafiek.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "META",
+      "sentiment": "negative",
+      "note_nl": "Impliciet AI-rendement 2025-2030 van -28,8% volgens de getoonde grafiek.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "ORCL",
+      "sentiment": "negative",
+      "note_nl": "Impliciet AI-rendement 2025-2030 van -35,6% volgens de getoonde grafiek.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "SPX.L",
+      "sentiment": "neutral",
+      "note_nl": "Staat op Toms lijst voor meer onderzoek."
+    },
+    {
+      "ticker": "MKC",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet het aandeel op lange termijn positief, omdat houders betaald worden om te wachten.",
+      "theme": "dividend"
+    },
+    {
+      "ticker": "CMG",
+      "sentiment": "positive",
+      "note_nl": "Tom verwacht dat de turnaround van de restaurants gaat werken.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "CNMD",
+      "sentiment": "positive",
+      "note_nl": "Tom sprak positief over Conmed.",
+      "theme": "healthcare"
+    },
+    {
+      "ticker": "DG",
+      "sentiment": "neutral",
+      "note_nl": "Tom vindt Dollar General prima, maar het herstel is volgens hem al gemist."
+    },
+    {
+      "ticker": "CPRT",
+      "sentiment": "neutral",
+      "note_nl": "Staat op Toms lijst voor meer onderzoek."
+    },
+    {
+      "ticker": "ZAL.DE",
+      "sentiment": "neutral",
+      "note_nl": "Staat op Toms lijst voor meer onderzoek."
+    },
+    {
+      "ticker": "VTY.L",
+      "sentiment": "neutral",
+      "note_nl": "Vistry staat op Toms lijst voor meer onderzoek."
+    },
+    {
+      "ticker": "BRK-B",
+      "sentiment": "positive",
+      "note_nl": "Tom noemt de aankoop van Taylor Morrison door Berkshire een slimme gok op normaliserende rentes."
+    }
+  ],
+  "sectors": [
+    {
+      "sector": "technology",
+      "sentiment": "negative",
+      "horizon": "short term",
+      "note_nl": "Tom is op korte en middellange termijn voorzichtig over AI, maar blijft op lange termijn positief."
+    },
+    {
+      "sector": "semiconductors",
+      "sentiment": "negative",
+      "horizon": "short term",
+      "note_nl": "Halfgeleiders zijn een recordaandeel van ongeveer 18% van de S&P; Tom verwacht dat de drukte op korte termijn afneemt."
+    },
+    {
+      "sector": "consumer staples",
+      "sentiment": "positive",
+      "note_nl": "Defensieve sectoren zijn historisch laag gewogen in de S&P; Tom wil hier blootstelling."
+    },
+    {
+      "sector": "healthcare",
+      "sentiment": "positive",
+      "note_nl": "Zorg is al vier jaar uit de gratie en insiders kopen; Tom noemt het een generatiekans."
+    },
+    {
+      "sector": "utilities",
+      "sentiment": "positive",
+      "note_nl": "Defensieve sectoren zijn op het laagste gewicht in de S&P sinds 2000; Tom wil blootstelling."
+    },
+    {
+      "sector": "real estate",
+      "sentiment": "positive",
+      "note_nl": "Tom verwacht dat vastgoed en woningmarkt aantrekken als de rentes dalen na het einde van de oorlog."
+    },
+    {
+      "sector": "energy",
+      "sentiment": "neutral",
+      "note_nl": "Insiders in energie kopen niet na de recente stijging; Tom verwacht dalende oliekoersen bij een Iran-deal."
+    }
+  ]
+}

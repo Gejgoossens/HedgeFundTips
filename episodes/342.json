@@ -1,0 +1,300 @@
+{
+  "episode": 342,
+  "date": "2026-05-09",
+  "url": "https://www.hedgefundtips.com/hedge-fund-tips-with-tom-hayes-videocast-episode-342/",
+  "title_nl": "Tom wordt voorzichtiger op halfgeleiders en AI, positief over defensieve aandelen en huizenmarkt",
+  "summary_nl": [
+    "Tom is deze week voorzichtiger, maar blijft grotendeels belegd; hij nam winst op Intel en Generac en heeft hedges tegen de halfgeleidersector.",
+    "Hij wijst op extreme signalen: de put/call-ratio is op het laagste punt in een jaar en defensieve sectoren wegen het minst in de S&P 500 sinds 2000.",
+    "Tom ziet kansen in wat uit de gratie is: defensieve aandelen, zorg en medische hulpmiddelen, en bedrijven die profiteren van lagere rentes in huizen en auto's.",
+    "Over AI verwacht hij dat de vrije kasstroom van hyperscalers onder druk blijft staan, met een afrekening in het najaar, maar de markt is volgens hem nog niet bij het koopmoment.",
+    "Zijn lange-termijnbeeld blijft ongewijzigd: de 17-jaarscyclus wijst op minstens nog acht jaar sterke markten."
+  ],
+  "tickers": [
+    {
+      "ticker": "PYPL",
+      "sentiment": "positive",
+      "note_nl": "Q1 beter dan verwacht, groot terugkoop- en kostenbesparingsplan; Tom blijft bijkopen.",
+      "theme": "value"
+    },
+    {
+      "ticker": "SWK",
+      "sentiment": "positive",
+      "note_nl": "Herstructurering afgerond; Tom ziet veel operationele hefboom zodra de huizenmarkt aantrekt.",
+      "theme": "housing"
+    },
+    {
+      "ticker": "ETSY",
+      "sentiment": "positive",
+      "note_nl": "Omzet en dienstenomzet groeiden sterker dan verwacht, terugkoopprogramma gaat door."
+    },
+    {
+      "ticker": "DEO",
+      "sentiment": "positive",
+      "note_nl": "Cijfers boven verwachting; Tom noemt het een defensief aandeel om rustig mee te slapen.",
+      "theme": "defensive"
+    },
+    {
+      "ticker": "BABA",
+      "sentiment": "positive",
+      "note_nl": "Aandeel stijgt na bounce van China-index; Tom bezit nog alle aandelen.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "CPS",
+      "sentiment": "positive",
+      "note_nl": "Q1 beter dan verwacht; Tom ziet bij herstel van volumes een winst per aandeel van $10 of meer.",
+      "theme": "autos"
+    },
+    {
+      "ticker": "XRAY",
+      "sentiment": "positive",
+      "note_nl": "Q1 beter dan verwacht; Tom is gerust over de turnaround.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "BAX",
+      "sentiment": "neutral",
+      "note_nl": "Q1 iets beter dan verwacht; vroege tekenen van stabilisatie onder de nieuwe CEO.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "GXO",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet de intrede van Amazon in logistiek als non-issue voor GXO."
+    },
+    {
+      "ticker": "DIS",
+      "sentiment": "positive",
+      "note_nl": "Nieuwe CEO met digitaal plan; Tom vindt het het enige entertainmentbedrijf waar hij zich prettig bij voelt."
+    },
+    {
+      "ticker": "QXO",
+      "sentiment": "positive",
+      "note_nl": "Profiteert van aantrekkende woningverkopen; Tom verkiest QXO boven Builders FirstSource.",
+      "theme": "housing"
+    },
+    {
+      "ticker": "PFE",
+      "sentiment": "positive",
+      "note_nl": "Q1 boven verwachting; onderdeel van de zorgsector waar Tom terugkeer naar het gemiddelde verwacht.",
+      "theme": "healthcare"
+    },
+    {
+      "ticker": "EL",
+      "sentiment": "positive",
+      "note_nl": "Omzet en winst boven verwachting, outlook verhoogd; Tom ziet de turnaround werken.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "VFC",
+      "sentiment": "positive",
+      "note_nl": "Vraag naar Vans keert terug; Tom verwacht meer groei in de komende kwartalen.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "CRK",
+      "sentiment": "positive",
+      "note_nl": "Aardgas is zwak, maar Tom ziet het als een 3-5 jaars investering met groot potentieel.",
+      "theme": "energy"
+    },
+    {
+      "ticker": "NOV",
+      "sentiment": "positive",
+      "note_nl": "Olieservicebedrijven breken uit en bereiden zich voor op een boom.",
+      "theme": "energy"
+    },
+    {
+      "ticker": "CCI",
+      "sentiment": "neutral",
+      "note_nl": "Verkoop van glasvezel- en small-cellactiviteiten afgerond en outlook 2026 bijgewerkt."
+    },
+    {
+      "ticker": "BA",
+      "sentiment": "neutral",
+      "note_nl": "Tom denkt dat de Boeing-deal met China gunstig kan uitpakken, maar zegt 'we zullen zien'."
+    },
+    {
+      "ticker": "PZZA",
+      "sentiment": "neutral",
+      "note_nl": "Enige bedrijf dat niet beter was dan verwacht; Tom verwacht dat de CEO het omkeert en ziet groene scheuten.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "HRL",
+      "sentiment": "positive",
+      "note_nl": "Tom verkiest Hormel boven General Mills en Dollar Tree.",
+      "theme": "defensive"
+    },
+    {
+      "ticker": "SYK",
+      "sentiment": "neutral",
+      "note_nl": "Goed bedrijf, maar Tom is niet enthousiast bij ongeveer $294."
+    },
+    {
+      "ticker": "ZBH",
+      "sentiment": "neutral",
+      "note_nl": "Prima om op lange termijn te bezitten."
+    },
+    {
+      "ticker": "TFX",
+      "sentiment": "neutral",
+      "note_nl": "Verdient volgens Tom meer onderzoek."
+    },
+    {
+      "ticker": "GEHC",
+      "sentiment": "neutral",
+      "note_nl": "Tom vindt het een goed bedrijf, maar doet het niet."
+    },
+    {
+      "ticker": "MKC",
+      "sentiment": "neutral",
+      "note_nl": "Prima langetermijn-dividendaandeel en beter dan cash.",
+      "theme": "dividend"
+    },
+    {
+      "ticker": "UL",
+      "sentiment": "neutral",
+      "note_nl": "Defensief en beter dan cash, maar niet het beste gebruik van kapitaal.",
+      "theme": "defensive"
+    },
+    {
+      "ticker": "PRDSY",
+      "sentiment": "neutral",
+      "note_nl": "Interessante vondst die kan werken als er terugkopen komen."
+    },
+    {
+      "ticker": "FOXF",
+      "sentiment": "neutral",
+      "note_nl": "Rentespel dat ongeveer drie jaar kan duren en een beetje te veel schuld heeft."
+    },
+    {
+      "ticker": "MU",
+      "sentiment": "negative",
+      "note_nl": "Lage koers-winstverhouding van ongeveer 3 is misleidend omdat het piekwinst weerspiegelt.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "SOXX",
+      "sentiment": "negative",
+      "note_nl": "Op de vraag of halfgeleider-ETF's gaan afkoelen antwoordde Tom ja.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "INTC",
+      "sentiment": "negative",
+      "note_nl": "Tom nam 100% van de winst; volgens hem is al meer ingeprijsd dan het de komende jaren kan leveren.",
+      "theme": "semiconductors"
+    },
+    {
+      "ticker": "GNRC",
+      "sentiment": "negative",
+      "note_nl": "Volledig verkocht; veel van de woningmarktwind is volgens Tom al ingeprijsd."
+    },
+    {
+      "ticker": "AMZN",
+      "sentiment": "negative",
+      "note_nl": "Vrije kasstroom na capex is rond nul; Tom verwacht een afrekening bij hyperscalers.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "META",
+      "sentiment": "negative",
+      "note_nl": "Vrije kasstroom na capex is rond nul; Tom verwacht een afrekening bij hyperscalers.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "GOOGL",
+      "sentiment": "negative",
+      "note_nl": "Vrije kasstroommarge na capex nadert nul; afschrijvingen drukken de winst.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "MSFT",
+      "sentiment": "negative",
+      "note_nl": "Vrije kasstroommarge na capex rond 10%, ver onder eerdere niveaus; afschrijvingen drukken de winst.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "BLDR",
+      "sentiment": "negative",
+      "note_nl": "Te direct afhankelijk van de woningmarktomslag; Tom ziet duidelijk neerwaarts risico.",
+      "theme": "housing"
+    },
+    {
+      "ticker": "WHR",
+      "sentiment": "negative",
+      "note_nl": "Nog steeds geen turnaround; Tom zegt: nog niet.",
+      "theme": "housing"
+    },
+    {
+      "ticker": "SHOP",
+      "sentiment": "negative",
+      "note_nl": "Waardering te hoog ten opzichte van groei die niet snel genoeg versnelt; Tom is eroverheen."
+    },
+    {
+      "ticker": "FIG",
+      "sentiment": "negative",
+      "note_nl": "Zeer hoge waardering (87x winst, 43x kasstroom) ten opzichte van de omzet."
+    }
+  ],
+  "sectors": [
+    {
+      "sector": "semiconductors",
+      "sentiment": "negative",
+      "horizon": "fall 2026",
+      "note_nl": "Tom is voorzichtig, heeft hedges en verwacht zwakte richting het najaar en de verkiezingen."
+    },
+    {
+      "sector": "technology",
+      "sentiment": "negative",
+      "horizon": "fall 2026",
+      "note_nl": "AI-uitgaven van hyperscalers drukken de vrije kasstroom; Tom verwacht een afrekening."
+    },
+    {
+      "sector": "consumer staples",
+      "sentiment": "positive",
+      "note_nl": "Zwaartepunt op historisch laag niveau; Tom verwacht meer vraag naar dividend als de Fed verlaagt."
+    },
+    {
+      "sector": "healthcare",
+      "sentiment": "positive",
+      "note_nl": "Weging in de S&P is sterk gedaald; Tom noemt het een generatiemoment om de juiste namen te kopen."
+    },
+    {
+      "sector": "utilities",
+      "sentiment": "positive",
+      "note_nl": "Defensieve sectoren wegen het minst sinds 2000; Tom verwacht herstel."
+    },
+    {
+      "sector": "real estate",
+      "sentiment": "positive",
+      "note_nl": "Tom let op REIT's als vervolg op de rotatie naar dividend."
+    },
+    {
+      "sector": "autos",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet het dieptepunt van de autoverkopen en verwacht herstel naar 17-17,5 miljoen."
+    },
+    {
+      "sector": "consumer discretionary",
+      "sentiment": "positive",
+      "note_nl": "Tom verwacht herstel in woningbouw en gerelateerde sectoren naarmate de rente daalt."
+    },
+    {
+      "sector": "financials",
+      "sentiment": "neutral",
+      "note_nl": "Onder het gemiddelde en Tom verwacht een bid, maar nog niet goedkoop genoeg."
+    },
+    {
+      "sector": "energy",
+      "sentiment": "positive",
+      "note_nl": "Olieservice breekt uit en winstherzieningen voor exploratie en productie zijn sterk positief."
+    },
+    {
+      "sector": "industrials",
+      "sentiment": "positive",
+      "note_nl": "Winstverwachtingen voor industrie zijn de afgelopen 60 dagen omhoog bijgesteld."
+    }
+  ]
+}
