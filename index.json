@@ -1,6 +1,46 @@
 {
-  "updated": "2026-12-17T05:43:44Z",
+  "updated": "2026-12-17T12:54:51Z",
   "episodes": [
+    {
+      "episode": 305,
+      "date": "2025-08-23",
+      "sha": "cfae2b32e8653b70cf450f7630a8f6617e473c35782df13cd30341d4ea3e0e0e"
+    },
+    {
+      "episode": 306,
+      "date": "2025-08-30",
+      "sha": "bc228f9b75979d6be3a0f990fbbfb66a6e1b7db1529a8c4c86bde47570eb84a8"
+    },
+    {
+      "episode": 307,
+      "date": "2025-09-06",
+      "sha": "df06218a964f4f12384d947883dada48bed206e3df733a8bc773bc60c307e53c"
+    },
+    {
+      "episode": 308,
+      "date": "2025-09-13",
+      "sha": "1c8e00e97e18d8c8d380cd1b48dccc6eaa35ee2f10fe18747df30828c857790d"
+    },
+    {
+      "episode": 309,
+      "date": "2025-09-20",
+      "sha": "38969091ea1974365277ef7d7215ebc3b025635ad6874e483e71d5fbd1f71503"
+    },
+    {
+      "episode": 310,
+      "date": "2025-09-26",
+      "sha": "5efb4b02c602df5b98a39bd19c0a91ed06948d96e191852b88679d5dff207fb8"
+    },
+    {
+      "episode": 311,
+      "date": "2025-10-04",
+      "sha": "0f5b97aac6784961d4f550561abdaf7c9ca8193517058a670d3276334935d81e"
+    },
+    {
+      "episode": 312,
+      "date": "2025-10-10",
+      "sha": "5cafb657b11a7e00ffd9e2219d75a967efc12ce82f01ebeedaf5102a4f95fb1f"
+    },
     {
       "episode": 313,
       "date": "2025-10-18",
@@ -17,6 +57,11 @@
       "sha": "e1d4c723121dcdbd142dc1ab111de6f6f25d5346f7fd38b55fa36a1b04aa0aaf"
     },
     {
+      "episode": 316,
+      "date": "2025-11-08",
+      "sha": "2bab2ce1edb3d8fc512fae79f65dd6cbc331486c1d79f91d931e4f8ca613921f"
+    },
+    {
       "episode": 317,
       "date": "2025-11-12",
       "sha": "02c90194708e33e0c592ca16f8e7e5f44d2c1a7a49f421417103b1d0d063a7d0"
@@ -25,6 +70,11 @@
       "episode": 318,
       "date": "2025-11-22",
       "sha": "bc593fe83b79a9a74283c6409f5121ca9e77ee1002596cd3b2597217d6163af8"
+    },
+    {
+      "episode": 319,
+      "date": "2025-11-28",
+      "sha": "f7c3b87fa027e320055effb19d9df5e2d5a61d4f0837a07099069ddc8b7794de"
     },
     {
       "episode": 320,
@@ -297,9 +347,5 @@
       "sha": "b8d1087e0216d92bdb9978d7a0fbb7d8a054cc0cc93ca6537372b1769adb38d9"
     }
   ],
-  "daily_from": 371,
-  "backfill_attempts": {
-    "316": 1,
-    "319": 1
-  }
+  "daily_from": 371
 }
