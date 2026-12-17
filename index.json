@@ -1,6 +1,41 @@
 {
-  "updated": "2026-12-17T00:01:52Z",
+  "updated": "2026-12-17T05:43:44Z",
   "episodes": [
+    {
+      "episode": 313,
+      "date": "2025-10-18",
+      "sha": "d5da58678e9472a9b9ef6542d2c43ff5e20ac367b885c9588f0f5c370609cf93"
+    },
+    {
+      "episode": 314,
+      "date": "2025-10-25",
+      "sha": "d4a6772e670abf55acd5b02c0396596ae2b618eff00c29497acfc80524ec80fa"
+    },
+    {
+      "episode": 315,
+      "date": "2025-10-31",
+      "sha": "e1d4c723121dcdbd142dc1ab111de6f6f25d5346f7fd38b55fa36a1b04aa0aaf"
+    },
+    {
+      "episode": 317,
+      "date": "2025-11-12",
+      "sha": "02c90194708e33e0c592ca16f8e7e5f44d2c1a7a49f421417103b1d0d063a7d0"
+    },
+    {
+      "episode": 318,
+      "date": "2025-11-22",
+      "sha": "bc593fe83b79a9a74283c6409f5121ca9e77ee1002596cd3b2597217d6163af8"
+    },
+    {
+      "episode": 320,
+      "date": "2025-12-06",
+      "sha": "746bae40a0a0037c53b4ce2566d06534927f7609e576bb7b7a67da49d324c549"
+    },
+    {
+      "episode": 321,
+      "date": "2025-12-13",
+      "sha": "dd77a680a8ff5efa2d43b015e617c2b472a3b417f1a2e20b69b35ce5eadefb73"
+    },
     {
       "episode": 322,
       "date": "2025-12-20",
@@ -10,6 +45,11 @@
       "episode": 323,
       "date": "2025-12-26",
       "sha": "9aa6fc6338f688522779d171249eba7396a28c51408d5d22ebef86673c06931f"
+    },
+    {
+      "episode": 324,
+      "date": "2026-01-03",
+      "sha": "8729398d876b289d521bca07421eb57d359c32ebd883ddf6961dae517d9e72dd"
     },
     {
       "episode": 325,
@@ -259,6 +299,7 @@
   ],
   "daily_from": 371,
   "backfill_attempts": {
-    "324": 1
+    "316": 1,
+    "319": 1
   }
 }
