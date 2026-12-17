@@ -1,6 +1,56 @@
 {
-  "updated": "2026-12-17T12:54:51Z",
+  "updated": "2026-12-17T21:59:55Z",
   "episodes": [
+    {
+      "episode": 295,
+      "date": "2025-06-14",
+      "sha": "ebc88b836705d75ad59b5f70d1ab1f39c95c9853c31adc91b8c5e5f750481291"
+    },
+    {
+      "episode": 296,
+      "date": "2025-06-21",
+      "sha": "7345bbb75f73c80737d38d160a578ea54834a3f05ec78dab8680047f77707818"
+    },
+    {
+      "episode": 297,
+      "date": "2025-06-28",
+      "sha": "31a0bd2d26b5a82e15f671817842fe39ec604dfd539f42fc22a3616cef85f12b"
+    },
+    {
+      "episode": 298,
+      "date": "2025-07-05",
+      "sha": "ac402210de1578a0e70332d972f3ad08badf422c20df6b3c1ede768ba626818a"
+    },
+    {
+      "episode": 299,
+      "date": "2025-07-11",
+      "sha": "18b0ddee53bce82c1b67ac9238ef29658482cc471139a78a893893cf1735c6d6"
+    },
+    {
+      "episode": 300,
+      "date": "2025-07-19",
+      "sha": "0e14aa7836412f8df523c379cb8ecc21def95abe024efc5bd82eb5c7e63a8eff"
+    },
+    {
+      "episode": 301,
+      "date": "2025-07-26",
+      "sha": "bd789803bd53a47326aea2cb9d7e08454429bf3d1315ced34fe9f55d382f6426"
+    },
+    {
+      "episode": 302,
+      "date": "2025-08-02",
+      "sha": "545b4a4b6fe8a5666e1f3c0f55eac9712e8914aa6ba4f6404aa2b694252aacb1"
+    },
+    {
+      "episode": 303,
+      "date": "2025-08-09",
+      "sha": "011f5c39345d8cbc7c3df6fc14224207c69b8825e9c302550937604cb1b8308e"
+    },
+    {
+      "episode": 304,
+      "date": "2025-08-16",
+      "sha": "4b3abcadd8e339e5a8e9c0c3e67f3681b938317de89b12894c38a6aaaa5d9c71"
+    },
     {
       "episode": 305,
       "date": "2025-08-23",
