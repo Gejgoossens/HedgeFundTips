@@ -1,0 +1,303 @@
+{
+  "episode": 326,
+  "date": "2026-01-17",
+  "url": "https://www.hedgefundtips.com/hedge-fund-tips-with-tom-hayes-videocast-episode-326/",
+  "title_nl": "2026 als verkiezingsjaar: aandelen kiezen loont, indexen blijven bescheiden",
+  "summary_nl": [
+    "Tom verwacht in het tussentijdse verkiezingsjaar 2026 bescheiden indexrendementen met een S&P 500-koersdoel van 7.300 aan het einde van het jaar.",
+    "Hij is positief over dividendaandelen, cyclische bedrijven, multinationals, gezondheidszorg en energiediensten, mede door een versoepelend rentebeleid en een zwakkere dollar.",
+    "Een havikachtige Fed-voorzitter zoals Kevin Warsh ziet hij als het grootste risico voor een correctie van 15% tot 20%.",
+    "Hij verwacht dat kleine bedrijven en internationale aandelen beter presteren dan grote Amerikaanse techaandelen.",
+    "Zijn belangrijkste ideeën deze week zijn Dentsply Sirona, GXO Logistics en NOV, naast QXO en Stanley Black & Decker."
+  ],
+  "tickers": [
+    {
+      "ticker": "XRAY",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet een verdubbeling tot verdrievoudiging in drie tot vijf jaar bij een cyclisch dieptepunt.",
+      "theme": "value"
+    },
+    {
+      "ticker": "GXO",
+      "sentiment": "positive",
+      "note_nl": "Turnaround met nieuwe CEO; Tom ziet een verdubbeling in drie tot vijf jaar."
+    },
+    {
+      "ticker": "NOV",
+      "sentiment": "positive",
+      "note_nl": "Profiteert van Venezuela en meer boorvolume; Tom noemt een koers van 40 tot 50 dollar mogelijk."
+    },
+    {
+      "ticker": "HRL",
+      "sentiment": "positive",
+      "note_nl": "Goedkoopste waardering in meer dan tien jaar, met ongeveer 5,2% dividendrendement.",
+      "theme": "dividend"
+    },
+    {
+      "ticker": "DEO",
+      "sentiment": "positive",
+      "note_nl": "Sterk gedaald en goedkoop, met een turnaround onder nieuwe CEO Dave Lewis.",
+      "theme": "dividend"
+    },
+    {
+      "ticker": "QXO",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet de koers opnieuw verdubbelen, al kan het na de sterke stijging even consolideren."
+    },
+    {
+      "ticker": "SWK",
+      "sentiment": "positive",
+      "note_nl": "Herstellende marges en profiteert van lagere hypotheekrentes; Tom ziet een verdubbeling."
+    },
+    {
+      "ticker": "INTC",
+      "sentiment": "positive",
+      "note_nl": "Nu een weddenschap op geavanceerde chipproductie en de foundry onder CEO Lip-Bu Tan."
+    },
+    {
+      "ticker": "BABA",
+      "sentiment": "positive",
+      "note_nl": "Al langer een positie; Qwen groeit snel en China remt prijsoorlogen.",
+      "theme": "emerging markets"
+    },
+    {
+      "ticker": "PYPL",
+      "sentiment": "positive",
+      "note_nl": "Betaalt mee aan Microsoft Copilot Checkout; de Honey-rechtszaak heeft volgens Tom geen impact."
+    },
+    {
+      "ticker": "CPS",
+      "sentiment": "positive",
+      "note_nl": "Profiteert van extra productie bij een Ford-fabriek; Tom verwacht een veel hogere koers."
+    },
+    {
+      "ticker": "CRK",
+      "sentiment": "positive",
+      "note_nl": "Gasprijzen verbeteren; Tom rekent het bedrijf tot zijn AI-ideeën.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "BA",
+      "sentiment": "positive",
+      "note_nl": "Leveringen nemen toe en Boeing versloeg Airbus op orders; Tom mikt op ongeveer 300 dollar."
+    },
+    {
+      "ticker": "DIS",
+      "sentiment": "positive",
+      "note_nl": "Tom is te spreken over het kapitaalbeleid in pretparken en cruises."
+    },
+    {
+      "ticker": "VFC",
+      "sentiment": "positive",
+      "note_nl": "Volgens Tom begint de turnaround te werken, gezien de sterke vraag naar Vans-schoenen."
+    },
+    {
+      "ticker": "PFE",
+      "sentiment": "positive",
+      "note_nl": "Genoemd als onderdeel van de portefeuilleblootstelling aan gezondheidszorg.",
+      "theme": "healthcare"
+    },
+    {
+      "ticker": "BAX",
+      "sentiment": "positive",
+      "note_nl": "Genoemd als onderdeel van de portefeuilleblootstelling aan gezondheidszorg.",
+      "theme": "healthcare"
+    },
+    {
+      "ticker": "GNRC",
+      "sentiment": "neutral",
+      "note_nl": "Profiteert van huizenmarkt, maar volgens Tom minder aantrekkelijk dan QXO en Stanley Black & Decker."
+    },
+    {
+      "ticker": "HUN",
+      "sentiment": "neutral",
+      "note_nl": "Goed geleid familiebedrijf dat meeprofiteert van een cyclisch herstel."
+    },
+    {
+      "ticker": "FMC",
+      "sentiment": "neutral",
+      "note_nl": "Tom denkt dat het werkt, maar ziet balansrisico en wil een kleine positie van 2 tot 3%."
+    },
+    {
+      "ticker": "CNMD",
+      "sentiment": "neutral",
+      "note_nl": "Volgens Tom prima; vorige week besproken."
+    },
+    {
+      "ticker": "DAVA",
+      "sentiment": "negative",
+      "note_nl": "Tom mijdt het door het risico dat AI het consultingmodel verstoort.",
+      "theme": "software"
+    },
+    {
+      "ticker": "DUOL",
+      "sentiment": "negative",
+      "note_nl": "Tom denkt dat elke AI-chatbot dit kan nabootsen.",
+      "theme": "software"
+    },
+    {
+      "ticker": "OKTA",
+      "sentiment": "negative",
+      "note_nl": "Cijfers zijn prima, maar Tom kan geen duurzame moat bevestigen.",
+      "theme": "software"
+    },
+    {
+      "ticker": "CLVT",
+      "sentiment": "negative",
+      "note_nl": "Tom zegt dat je er weg moet blijven, hooguit als trade.",
+      "theme": "software"
+    },
+    {
+      "ticker": "PROP",
+      "sentiment": "negative",
+      "note_nl": "Negatieve vrije kasstroom en veel verwatering; Tom noemt het gokken.",
+      "theme": "energy"
+    },
+    {
+      "ticker": "PUMP",
+      "sentiment": "negative",
+      "note_nl": "Tom geeft hetzelfde antwoord als bij PROP: laag kwalitatief.",
+      "theme": "energy"
+    },
+    {
+      "ticker": "BLDR",
+      "sentiment": "negative",
+      "note_nl": "Dalende omzet en veel schuld; Tom ziet betere keuzes in de huizenmarkt."
+    },
+    {
+      "ticker": "STAA",
+      "sentiment": "negative",
+      "note_nl": "Nog negatieve vrije kasstroom; Tom wacht op een kentering die langer kan duren."
+    },
+    {
+      "ticker": "BBY",
+      "sentiment": "negative",
+      "note_nl": "Tom ziet een waardeval zonder katalysator."
+    },
+    {
+      "ticker": "PRGO",
+      "sentiment": "negative",
+      "note_nl": "Volgens Tom dood geld."
+    },
+    {
+      "ticker": "BKR",
+      "sentiment": "negative",
+      "note_nl": "Tom geeft de voorkeur aan NOV en vindt BKR te laat."
+    },
+    {
+      "ticker": "CALM",
+      "sentiment": "negative",
+      "note_nl": "Tom vindt het te laat om in te stappen."
+    },
+    {
+      "ticker": "HIMS",
+      "sentiment": "negative",
+      "note_nl": "Tom ziet een tussenpartij die onder druk komt."
+    },
+    {
+      "ticker": "CPNG",
+      "sentiment": "negative",
+      "note_nl": "Hoge waardering van 58 keer winst in een markt met lage groei."
+    },
+    {
+      "ticker": "TEM",
+      "sentiment": "negative",
+      "note_nl": "Negatieve vrije kasstroom."
+    },
+    {
+      "ticker": "OSCR",
+      "sentiment": "neutral",
+      "note_nl": "Valt buiten Toms werkterrein."
+    },
+    {
+      "ticker": "UPS",
+      "sentiment": "negative",
+      "note_nl": "Tom houdt niet van de CEO."
+    },
+    {
+      "ticker": "MDLN",
+      "sentiment": "negative",
+      "note_nl": "Tom mijdt bedrijven met minder dan vijf jaar rapportagegeschiedenis."
+    },
+    {
+      "ticker": "STM",
+      "sentiment": "negative",
+      "note_nl": "Negatieve vrije kasstroom."
+    },
+    {
+      "ticker": "MSTR",
+      "sentiment": "neutral",
+      "note_nl": "Tom ziet de bitcoinstijging als verlichting van het kredietrisico bij MicroStrategy."
+    },
+    {
+      "ticker": "^GSPC",
+      "sentiment": "neutral",
+      "note_nl": "Koersdoel 7.300 eind 2026; bescheiden rendement verwacht met zwakte van mei tot de verkiezingen.",
+      "theme": "index"
+    },
+    {
+      "ticker": "AFRM",
+      "sentiment": "positive",
+      "note_nl": "Zou kunnen profiteren van een voorgestelde limiet van 10% op creditcardrentes.",
+      "theme": "fintech"
+    },
+    {
+      "ticker": "SOFI",
+      "sentiment": "positive",
+      "note_nl": "Zou kunnen profiteren van een voorgestelde limiet van 10% op creditcardrentes.",
+      "theme": "fintech"
+    },
+    {
+      "ticker": "UPST",
+      "sentiment": "positive",
+      "note_nl": "Zou kunnen profiteren van een voorgestelde limiet van 10% op creditcardrentes.",
+      "theme": "fintech"
+    }
+  ],
+  "sectors": [
+    {
+      "sector": "consumer staples",
+      "sentiment": "positive",
+      "horizon": "2026",
+      "note_nl": "Tom wijst op historisch sterke prestaties van staples in verkiezingsjaren, met Hormel en Diageo als voorbeelden."
+    },
+    {
+      "sector": "healthcare",
+      "sentiment": "positive",
+      "horizon": "2026",
+      "note_nl": "Historisch de best presterende sector in tussentijdse verkiezingsjaren, gemiddeld ongeveer 9%."
+    },
+    {
+      "sector": "energy",
+      "sentiment": "positive",
+      "horizon": "2026",
+      "note_nl": "Tom's grote verrassing van het jaar; het gewicht in de S&P 500 is op een laagterecord."
+    },
+    {
+      "sector": "industrials",
+      "sentiment": "positive",
+      "note_nl": "Cyclische bedrijven profiteren van een sterke reële economie en onshoring."
+    },
+    {
+      "sector": "banks",
+      "sentiment": "neutral",
+      "note_nl": "Sector is al gestegen; Tom zou niet achter de koers aan lopen."
+    },
+    {
+      "sector": "software",
+      "sentiment": "negative",
+      "note_nl": "Tom mijdt software omdat hij geen blijvende moat kan bevestigen, mede door AI."
+    },
+    {
+      "sector": "technology",
+      "sentiment": "negative",
+      "horizon": "2026",
+      "note_nl": "Tom verwacht dat beleggers met veel Magnificent 7 teleurgesteld raken."
+    },
+    {
+      "sector": "real estate",
+      "sentiment": "negative",
+      "note_nl": "Tom heeft een contrair beeld: bij dalende rentes dalen huizenprijzen doordat veel eigenaren tegelijk verkopen."
+    }
+  ]
+}

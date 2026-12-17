@@ -1,0 +1,364 @@
+{
+  "episode": 329,
+  "date": "2026-02-06",
+  "url": "https://www.hedgefundtips.com/hedge-fund-tips-with-tom-hayes-videocast-episode-329/",
+  "title_nl": "Rotatie van tech naar cyclicals en de PayPal-uitverkoop",
+  "summary_nl": [
+    "Tom verwacht dat de winstgroei verschuift van de Magnificent 7 naar de overige 493 bedrijven, met cyclicals, small caps, healthcare en staples als voordeelhouders.",
+    "Hij ziet de koersdaling van PayPal na de Q4-cijfers en de CEO-wissel als een omweg en heeft de positie uitgebreid vanwege ~$6B aan verwachte vrije kasstroom en een buyback van ~$6B.",
+    "Tom is voorzichtig over dure software, momentumaandelen en AI-hyperscalers als Meta, omdat de kapitaalinvesteringen stijgen en de vrije kasstroom daalt.",
+    "Hij verwacht een kortetermijnbounce van de dollar en daarna weer een neerwaartse trend, wat exporteurs en bedrijven met veel buitenlandse omzet helpt.",
+    "Hij verwacht na de recente uitverkoop een tegenbeweging in goud en zilver, gevolgd door lagere prijzen op termijn, en meer afwaarderingen in private credit en private equity."
+  ],
+  "tickers": [
+    {
+      "ticker": "PYPL",
+      "sentiment": "positive",
+      "note_nl": "Tom heeft bijgekocht na de daling; ziet ~$6B vrije kasstroom, een grote buyback en een lage waardering.",
+      "theme": "value"
+    },
+    {
+      "ticker": "VFC",
+      "sentiment": "positive",
+      "note_nl": "Meer dan 75% van het bedrijf groeit weer; Tom ziet een weg naar $50.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "BABA",
+      "sentiment": "positive",
+      "note_nl": "Voorbeeld voor de PayPal-situatie: veel vrije kasstroom en diep pessimisme, daarna groot herstel.",
+      "theme": "value"
+    },
+    {
+      "ticker": "DIS",
+      "sentiment": "positive",
+      "note_nl": "De opvolging met nieuwe CEO D'Amaro ziet Tom als katalysator voor de volgende stap omhoog."
+    },
+    {
+      "ticker": "INTC",
+      "sentiment": "positive",
+      "note_nl": "Tom houdt de resterende helft van de positie aan en vertrouwt op CEO Lip-Bu Tan."
+    },
+    {
+      "ticker": "PZZA",
+      "sentiment": "positive",
+      "note_nl": "Bouwt een bodem; profiteert van herstellend consumentenvertrouwen."
+    },
+    {
+      "ticker": "CPS",
+      "sentiment": "positive",
+      "note_nl": "Grote winnaar van ~$10 naar ~$30; herfinanciering of goed Q4 kan de volgende stap geven."
+    },
+    {
+      "ticker": "XRAY",
+      "sentiment": "positive",
+      "note_nl": "Sterk gestegen en een van de grootste posities; Tom wil graag meer kopen bij een terugval."
+    },
+    {
+      "ticker": "QXO",
+      "sentiment": "positive",
+      "note_nl": "Profiteert van huizenmarktherstel; heeft consolidatie en meer deals nodig.",
+      "theme": "housing"
+    },
+    {
+      "ticker": "GNRC",
+      "sentiment": "positive",
+      "note_nl": "Hersteld van onder $100 naar boven $176, met orderportefeuille voor datacentergeneratoren.",
+      "theme": "housing"
+    },
+    {
+      "ticker": "SWK",
+      "sentiment": "positive",
+      "note_nl": "Komt terug vóór het huizenherstel; lagere rente is de volgende drijfveer.",
+      "theme": "housing"
+    },
+    {
+      "ticker": "EL",
+      "sentiment": "positive",
+      "note_nl": "China-herstelspel dat weinigen wilden bezitten, nu ver boven de bodem.",
+      "theme": "China"
+    },
+    {
+      "ticker": "GOOS",
+      "sentiment": "positive",
+      "note_nl": "China-spel met recordomzet en kasstroom; Tom ziet nog veel meer potentieel.",
+      "theme": "China"
+    },
+    {
+      "ticker": "DEO",
+      "sentiment": "positive",
+      "note_nl": "Komt terug van ~$85 naar ~$97 nu de rotatie breder wordt."
+    },
+    {
+      "ticker": "BAX",
+      "sentiment": "positive",
+      "note_nl": "Sterk herstel zonder nieuw rapport, volgens Tom door de rotatie naar healthcare."
+    },
+    {
+      "ticker": "HRL",
+      "sentiment": "positive",
+      "note_nl": "Herstelt en betaalt een groot dividend dat al 65 jaar wordt verhoogd.",
+      "theme": "dividend"
+    },
+    {
+      "ticker": "PFE",
+      "sentiment": "positive",
+      "note_nl": "Begint te herstellen; de Seagen-oncologie is het langetermijnpotentieel."
+    },
+    {
+      "ticker": "GXO",
+      "sentiment": "positive",
+      "note_nl": "Presteert goed onder CEO Patrick Kelleher en profiteert van een zwakkere dollar."
+    },
+    {
+      "ticker": "NOV",
+      "sentiment": "positive",
+      "note_nl": "Tom verwacht dat olie hoger gaat en dat de Venezolaanse oliesector helpt.",
+      "theme": "energy"
+    },
+    {
+      "ticker": "CRK",
+      "sentiment": "positive",
+      "note_nl": "Grote winnaar van ~$8-10 naar de $20s; gekocht toen het uit de gratie was.",
+      "theme": "energy"
+    },
+    {
+      "ticker": "BA",
+      "sentiment": "positive",
+      "note_nl": "Sterk presterend en consolideert voor wat Tom verwacht als de volgende stap omhoog."
+    },
+    {
+      "ticker": "AAP",
+      "sentiment": "positive",
+      "note_nl": "Komt 'uit de dood' terug en begint te herstellen."
+    },
+    {
+      "ticker": "ETSY",
+      "sentiment": "neutral",
+      "note_nl": "Grote vrije-kasstroomgenerator; Tom wil eerst wennen aan de nieuwe CEO."
+    },
+    {
+      "ticker": "CCI",
+      "sentiment": "positive",
+      "note_nl": "Nu een pure speler; bouwt een bodem en betaalt dividend in afwachting van lagere rente.",
+      "theme": "dividend"
+    },
+    {
+      "ticker": "BIDU",
+      "sentiment": "positive",
+      "note_nl": "Grote winnaar en onderdeel van de doorbraak in opkomende markten.",
+      "theme": "China"
+    },
+    {
+      "ticker": "DOW",
+      "sentiment": "neutral",
+      "note_nl": "Tom vindt het 'een beetje' leuk."
+    },
+    {
+      "ticker": "CAG",
+      "sentiment": "neutral",
+      "note_nl": "Waarschijnlijk prima op dit niveau."
+    },
+    {
+      "ticker": "CPB",
+      "sentiment": "neutral",
+      "note_nl": "Waarschijnlijk prima op dit niveau."
+    },
+    {
+      "ticker": "KMB",
+      "sentiment": "neutral",
+      "note_nl": "Prima voor rendement en bescherming, maar geen verdubbelaar."
+    },
+    {
+      "ticker": "DVA",
+      "sentiment": "neutral",
+      "note_nl": "Zou hoger moeten gaan, maar laat na de stijging."
+    },
+    {
+      "ticker": "FND",
+      "sentiment": "neutral",
+      "note_nl": "Tom zou het waarschijnlijk overwegen als huizenmarktspel.",
+      "theme": "housing"
+    },
+    {
+      "ticker": "TFX",
+      "sentiment": "neutral",
+      "note_nl": "Interessant tussen $75 en $100; kan een paar jaar nodig hebben voor een bodem."
+    },
+    {
+      "ticker": "LYB",
+      "sentiment": "neutral",
+      "note_nl": "Mogelijke gok, bij voorkeur onder $50."
+    },
+    {
+      "ticker": "FMC",
+      "sentiment": "neutral",
+      "note_nl": "Hoog risico en hoge beloning; klein houden, als een optie."
+    },
+    {
+      "ticker": "PLTR",
+      "sentiment": "negative",
+      "note_nl": "Sterke cijfers, maar bij ~100x vrije kasstroom ziet Tom weinig veiligheidsmarge.",
+      "theme": "valuation"
+    },
+    {
+      "ticker": "META",
+      "sentiment": "negative",
+      "note_nl": "Stijgende capex en dalende vrije kasstroom; interessant om later te kopen, nog niet.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "HUBS",
+      "sentiment": "neutral",
+      "note_nl": "Te moeilijk te beoordelen of AI de concurrentievoordelen aantast.",
+      "theme": "software"
+    },
+    {
+      "ticker": "ROP",
+      "sentiment": "neutral",
+      "note_nl": "Waarschijnlijk een overreactie in de uitverkoop; moeilijk te beoordelen.",
+      "theme": "software"
+    },
+    {
+      "ticker": "WKL.AS",
+      "sentiment": "neutral",
+      "note_nl": "Kan een paar jaar nodig hebben om een bodem te vormen.",
+      "theme": "software"
+    },
+    {
+      "ticker": "CNXC",
+      "sentiment": "neutral",
+      "note_nl": "Financiële cijfers zien er prima uit, maar valt in de te-moeilijk-bak.",
+      "theme": "software"
+    },
+    {
+      "ticker": "TTD",
+      "sentiment": "neutral",
+      "note_nl": "Te moeilijk te beoordelen of AI de concurrentievoordelen aantast.",
+      "theme": "software"
+    },
+    {
+      "ticker": "CHTR",
+      "sentiment": "negative",
+      "note_nl": "Kan bouncen, maar de kabelactiviteit is onaantrekkelijk."
+    },
+    {
+      "ticker": "IRDM",
+      "sentiment": "neutral",
+      "note_nl": "Kan werken, maar valt in de te-moeilijk-bak."
+    },
+    {
+      "ticker": "AFX.DE",
+      "sentiment": "negative",
+      "note_nl": "Goedkoper, maar de grafiek is gebroken en heeft mogelijk ~2 jaar nodig voor een nieuwe bodem."
+    },
+    {
+      "ticker": "TZOO",
+      "sentiment": "neutral",
+      "note_nl": "Mogelijke trade op consumer discretionary zonder duurzaam concurrentievoordeel."
+    },
+    {
+      "ticker": "TRIP",
+      "sentiment": "neutral",
+      "note_nl": "Mogelijke trade zonder duurzaam concurrentievoordeel; heeft de voorkeur boven Travelzoo."
+    },
+    {
+      "ticker": "BRO",
+      "sentiment": "neutral",
+      "note_nl": "Geweldig bedrijf voor een goede prijs, maar geen aanstaande verdubbeling."
+    },
+    {
+      "ticker": "RACE",
+      "sentiment": "neutral",
+      "note_nl": "Op dit niveau denkt Tom dat een zeldzame Ferrari meer kan stijgen dan het aandeel."
+    },
+    {
+      "ticker": "STM",
+      "sentiment": "negative",
+      "note_nl": "Negatieve vrije kasstroom en geen omzetverbetering; Tom past."
+    },
+    {
+      "ticker": "CSWI",
+      "sentiment": "neutral",
+      "note_nl": "Niet het juiste moment; Tom past."
+    },
+    {
+      "ticker": "SMCI",
+      "sentiment": "negative",
+      "note_nl": "Niets voor Tom; hij past."
+    },
+    {
+      "ticker": "RBLX",
+      "sentiment": "negative",
+      "note_nl": "Nog niet, misschien nooit; Tom past."
+    },
+    {
+      "ticker": "BTC-USD",
+      "sentiment": "neutral",
+      "note_nl": "Tom heeft hier geen voordeel en past.",
+      "theme": "crypto"
+    },
+    {
+      "ticker": "ETH-USD",
+      "sentiment": "neutral",
+      "note_nl": "Tom heeft hier geen voordeel en past.",
+      "theme": "crypto"
+    }
+  ],
+  "sectors": [
+    {
+      "sector": "technology",
+      "sentiment": "negative",
+      "note_nl": "Rotatie uit tech; Magnificent 7-winstgroei vertraagt van de midden-30% naar ~15% in Q3."
+    },
+    {
+      "sector": "software",
+      "sentiment": "negative",
+      "note_nl": "Dure software is een gebied waar Tom geen materiële blootstelling wil; moeilijk te beoordelen of AI de concurrentievoordelen aantast."
+    },
+    {
+      "sector": "materials",
+      "sentiment": "positive",
+      "note_nl": "Profiteert van de rotatie naar de overige 493 bedrijven."
+    },
+    {
+      "sector": "industrials",
+      "sentiment": "positive",
+      "note_nl": "Profiteert van de rotatie en van ISM-productie boven 50."
+    },
+    {
+      "sector": "financials",
+      "sentiment": "positive",
+      "note_nl": "Genoemd als favoriet gebied bij de rotatie naar cyclicals."
+    },
+    {
+      "sector": "energy",
+      "sentiment": "positive",
+      "horizon": "next year",
+      "note_nl": "Tom verwacht dat WTI-olie het komende jaar hoger gaat; grootste instroom sinds oktober 2023."
+    },
+    {
+      "sector": "healthcare",
+      "sentiment": "positive",
+      "note_nl": "Profiteert van de rotatie en van AI-productiviteit; shortposities op een niveau dat Tom met koopkansen associeert."
+    },
+    {
+      "sector": "consumer staples",
+      "sentiment": "positive",
+      "horizon": "mid-February",
+      "note_nl": "Shortposities zijn extreem en seizoenspatroon wordt medio februari gunstig."
+    },
+    {
+      "sector": "real estate",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet de woningbouwboom net beginnen dankzij lagere rente en betere betaalbaarheid.",
+      "horizon": "housing"
+    },
+    {
+      "sector": "gold",
+      "sentiment": "negative",
+      "horizon": "over time",
+      "note_nl": "Na de uitverkoop eerst een bounce, daarna lagere prijzen op termijn."
+    }
+  ]
+}

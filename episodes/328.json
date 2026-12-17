@@ -1,0 +1,270 @@
+{
+  "episode": 328,
+  "date": "2026-01-31",
+  "url": "https://www.hedgefundtips.com/hedge-fund-tips-with-tom-hayes-videocast-episode-328/",
+  "title_nl": "PayPal-aankopen, zwakkere dollar en bredere marktdeelname",
+  "summary_nl": [
+    "Tom verwacht dat de indices zijwaarts met een opwaartse neiging bewegen tot april, zwakker worden richting de midterms en daarna herstellen.",
+    "Hij is positief over bredere marktdeelname: small caps, mid caps, internationale en opkomende markten doen het volgens hem beter dan de grote techbedrijven.",
+    "Hij kocht de afgelopen dagen fors PayPal en nam ongeveer de helft van zijn Intel-positie af na de koersstijging.",
+    "Hij verwacht dat de dollar de komende jaren verzwakt en noemt energie, grondstoffen en small-cap value daarvan de profiteurs.",
+    "Hij noemt goud parabolisch en is voorzichtig over de Magnificent 7 en over bedrijven met veel verwatering."
+  ],
+  "tickers": [
+    {
+      "ticker": "PYPL",
+      "sentiment": "positive",
+      "note_nl": "Tom koopt zoveel mogelijk vóór de cijfers; hij ziet record-omzet, sterke vrije kasstroom en inkoop van eigen aandelen.",
+      "theme": "value"
+    },
+    {
+      "ticker": "INTC",
+      "sentiment": "positive",
+      "note_nl": "Tom nam ongeveer de helft winst en houdt de rest als low-risk optie op foundry en AI-chips.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "BABA",
+      "sentiment": "positive",
+      "note_nl": "Een belangrijke manier om te spelen op opkomende markten; hij verwacht een koers boven $200.",
+      "theme": "emerging markets"
+    },
+    {
+      "ticker": "BA",
+      "sentiment": "positive",
+      "note_nl": "Beste kwartaal sinds 2018, recordorderboek en verwachte positieve vrije kasstroom vanaf 2026.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "VFC",
+      "sentiment": "positive",
+      "note_nl": "Vans herstelt, The North Face compenseert; hij verwacht een 4-5x op zijn instapkoers.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "SWK",
+      "sentiment": "positive",
+      "note_nl": "Het zware herstelwerk is gedaan en operationele hefboom komt op gang; hij ziet meer dan verdubbeling.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "AAP",
+      "sentiment": "positive",
+      "note_nl": "Turnaround met operationele hefboom die nu begint; hij ziet meer dan verdubbeling.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "DIS",
+      "sentiment": "neutral",
+      "note_nl": "De volgende stap hangt af van de opvolging van de CEO; streaming moet versnellen en parken waren uitverkocht."
+    },
+    {
+      "ticker": "CRK",
+      "sentiment": "positive",
+      "note_nl": "Profiteert van AI en een zwakke dollar; volgens Tom is het pas begonnen.",
+      "theme": "energy"
+    },
+    {
+      "ticker": "NOV",
+      "sentiment": "positive",
+      "note_nl": "Zwakke-dollar energiespeler, vroeger in zijn beweging dan offshore-drillers; verkiest het boven Transocean.",
+      "theme": "energy"
+    },
+    {
+      "ticker": "CPS",
+      "sentiment": "positive",
+      "note_nl": "Lage kredietspreads kunnen een herfinanciering mogelijk maken die extra vrije kasstroom oplevert.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "XRAY",
+      "sentiment": "positive",
+      "note_nl": "Grootste dentale leverancier in een impopulaire sector; Tom kocht bij en benadert zijn doelaantal aandelen.",
+      "theme": "healthcare"
+    },
+    {
+      "ticker": "GNRC",
+      "sentiment": "positive",
+      "note_nl": "Over het hoofd geziene AI pick-and-shovel; stormen en stroomuitval helpen de omzet.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "GXO",
+      "sentiment": "positive",
+      "note_nl": "Ongeveer 75% van de omzet komt uit het buitenland, een voordeel bij een zwakke dollar.",
+      "theme": "weak dollar"
+    },
+    {
+      "ticker": "QXO",
+      "sentiment": "neutral",
+      "note_nl": "Bouwmaterialen-roll-up, genoemd in een kop over aandelen die baat kunnen hebben bij koud weer."
+    },
+    {
+      "ticker": "GOOS",
+      "sentiment": "positive",
+      "note_nl": "Small-cap positie voor wat hij een generatiekans in small caps noemt.",
+      "theme": "small caps"
+    },
+    {
+      "ticker": "BIDU",
+      "sentiment": "positive",
+      "note_nl": "Een kleinere manier dan Alibaba om te spelen op opkomende markten.",
+      "theme": "emerging markets"
+    },
+    {
+      "ticker": "OFLX",
+      "sentiment": "neutral",
+      "note_nl": "Ruim 80% gedaald, veel kas en geen schulden; Tom wil meer onderzoek doen."
+    },
+    {
+      "ticker": "UNH",
+      "sentiment": "neutral",
+      "note_nl": "Hij zou ruimte kunnen maken bij $250-260, maar twijfelt of het zover komt."
+    },
+    {
+      "ticker": "LULU",
+      "sentiment": "neutral",
+      "note_nl": "Hij zou rond de huidige koers waarschijnlijk kopen als hij geen VFC had; wil een nieuwe CEO of productkatalysator."
+    },
+    {
+      "ticker": "ZTS",
+      "sentiment": "neutral",
+      "note_nl": "Neerwaarts risico lijkt beschermd door vrije kasstroom, maar 18x winst op 7% groei is aaaan de dure kant."
+    },
+    {
+      "ticker": "CPRT",
+      "sentiment": "neutral",
+      "note_nl": "Geweldig bedrijf dat de S&P op lange termijn kan verslaan, maar onder zijn rendementseis."
+    },
+    {
+      "ticker": "LEG",
+      "sentiment": "neutral",
+      "note_nl": "Gehefboeld herstel in huisvesting, niet zonder risico."
+    },
+    {
+      "ticker": "RHI",
+      "sentiment": "neutral",
+      "note_nl": "Verdient onderzoek en kan verdubbelen, maar is geen bedrijf dat hij wil."
+    },
+    {
+      "ticker": "XRX",
+      "sentiment": "neutral",
+      "note_nl": "Interessant als trade, maar heeft een katalysator nodig zoals een nieuwe CEO."
+    },
+    {
+      "ticker": "NE",
+      "sentiment": "neutral",
+      "note_nl": "Hij vindt het energiethema aantrekkelijk maar wacht liever op terugvallen."
+    },
+    {
+      "ticker": "VAL",
+      "sentiment": "neutral",
+      "note_nl": "Hij vindt het energiethema aantrekkelijk maar wacht liever op terugvallen."
+    },
+    {
+      "ticker": "NVDA",
+      "sentiment": "negative",
+      "note_nl": "Tom waarschuwt voor managers die eigen aandelen inkopen na een grote stijging terwijl ze zelf verkopen, met Jensen Huang als voorbeeld."
+    },
+    {
+      "ticker": "HOOD",
+      "sentiment": "negative",
+      "note_nl": "Na een stijging van 20-25x veel meer aandelen en hoge aandelenvergoedingen; Tom past.",
+      "theme": "dilution"
+    },
+    {
+      "ticker": "EOSE",
+      "sentiment": "negative",
+      "note_nl": "Technologie-gok met negatieve vrije kasstroom en veel schuld; buiten zijn kader.",
+      "theme": "dilution"
+    },
+    {
+      "ticker": "GDDY",
+      "sentiment": "negative",
+      "note_nl": "Fundamenten lijken prima, maar na een daling van 50% kan het jaren duren voor een bodem; hij zou niet kopen."
+    },
+    {
+      "ticker": "RIG",
+      "sentiment": "negative",
+      "note_nl": "Aantal aandelen is in enkele jaren met ongeveer 50% gestegen; hij verkiest NOV.",
+      "theme": "dilution"
+    },
+    {
+      "ticker": "CRSP",
+      "sentiment": "negative",
+      "note_nl": "Binaire technologie-gok zonder duidelijke katalysator, met risico op verwatering of totaalverlies."
+    },
+    {
+      "ticker": "CMRC",
+      "sentiment": "negative",
+      "note_nl": "Sterke verwatering ondanks positieve vrije kasstroom; valt in de te-moeilijk-stapel.",
+      "theme": "dilution"
+    },
+    {
+      "ticker": "CLOV",
+      "sentiment": "negative",
+      "note_nl": "Negatieve vrije kasstroom en dalende omzet; Tom past."
+    },
+    {
+      "ticker": "NRP",
+      "sentiment": "negative",
+      "note_nl": "Na een zeer grote stijging is veel goed nieuws volgens hem al ingeprijsd; Tom past."
+    },
+    {
+      "ticker": "BHC",
+      "sentiment": "negative",
+      "note_nl": "Waarschijnlijk een waardeval, al lijkt het neerwaartse risico beschermd; Tom past."
+    },
+    {
+      "ticker": "ALGN",
+      "sentiment": "negative",
+      "note_nl": "Hij verkiest Dentsply Sirona boven Align in dental."
+    }
+  ],
+  "sectors": [
+    {
+      "sector": "energy",
+      "sentiment": "positive",
+      "horizon": "coming years",
+      "note_nl": "Tom ziet energie als profiteur van een zwakkere dollar en volgt de 'winnaars van de jaren zeventig'."
+    },
+    {
+      "sector": "materials",
+      "sentiment": "positive",
+      "note_nl": "Instroom in grondstoffen- en materialenfondsen staat volgens hem nog in de beginfase."
+    },
+    {
+      "sector": "gold",
+      "sentiment": "negative",
+      "horizon": "short term",
+      "note_nl": "Goud is parabolisch; Tom suggereert winst te nemen, want een breuk komt zonder waarschuwing en kan diep zijn."
+    },
+    {
+      "sector": "real estate",
+      "sentiment": "positive",
+      "note_nl": "Vastgoed (REITs) hoort bij de jaren-zeventig-winnaars waar Tom op let."
+    },
+    {
+      "sector": "technology",
+      "sentiment": "negative",
+      "horizon": "2026",
+      "note_nl": "Cyclische bedrijven doen het beter dan tech; de Magnificent 7 groeien langzamer tegen hoge waarderingen."
+    },
+    {
+      "sector": "healthcare",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet kansen in de impopulaire gezondheidszorgsector, bijvoorbeeld in dental."
+    },
+    {
+      "sector": "industrials",
+      "sentiment": "positive",
+      "horizon": "2026",
+      "note_nl": "Sterke BBP-groei is gunstig voor cyclische bedrijven."
+    },
+    {
+      "sector": "consumer staples",
+      "sentiment": "neutral",
+      "note_nl": "Geldmarktgeld kan richting dividendbetalers stromen als de rente daalt."
+    }
+  ]
+}

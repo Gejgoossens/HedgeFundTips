@@ -1,6 +1,51 @@
 {
-  "updated": "2026-12-16T17:09:39Z",
+  "updated": "2026-12-17T00:01:52Z",
   "episodes": [
+    {
+      "episode": 322,
+      "date": "2025-12-20",
+      "sha": "bee5204e59bb17b5e96aa8995a0d2f38771852a042478d8cd736f17fead18005"
+    },
+    {
+      "episode": 323,
+      "date": "2025-12-26",
+      "sha": "9aa6fc6338f688522779d171249eba7396a28c51408d5d22ebef86673c06931f"
+    },
+    {
+      "episode": 325,
+      "date": "2026-01-09",
+      "sha": "fb0dcc5e9538d45a1a6b7e594699618c4e74be408c0ca46a1af96f50c481cb59"
+    },
+    {
+      "episode": 326,
+      "date": "2026-01-17",
+      "sha": "d6dc6dfe8ae2c6e1e191a9ec8ba713fb4ff5c3e0d3b7bca7d1c0dcd0be4a794c"
+    },
+    {
+      "episode": 327,
+      "date": "2026-01-24",
+      "sha": "78271348089f68cb8770a866bd22aa706e53f126d8b72e02686fd1ab49510a5d"
+    },
+    {
+      "episode": 328,
+      "date": "2026-01-31",
+      "sha": "5ae748346d99d653397574765325ad51db20ec0e669c5337c0a0a95a11bc17d9"
+    },
+    {
+      "episode": 329,
+      "date": "2026-02-06",
+      "sha": "0ab8320442f751ca2c6fec632daff52353d6232bffb9714b44dc4c822ed287c6"
+    },
+    {
+      "episode": 330,
+      "date": "2026-02-14",
+      "sha": "1f0e612b72cdc2983f7b716878ff73cb46636fb6203c48fbb7623f544d58a988"
+    },
+    {
+      "episode": 331,
+      "date": "2026-02-18",
+      "sha": "91c70f0901f7d67eec06a089167b53089d71a99047aece38bc0b45ef8a9a7cb9"
+    },
     {
       "episode": 332,
       "date": "2026-02-28",
@@ -212,5 +257,8 @@
       "sha": "b8d1087e0216d92bdb9978d7a0fbb7d8a054cc0cc93ca6537372b1769adb38d9"
     }
   ],
-  "daily_from": 371
+  "daily_from": 371,
+  "backfill_attempts": {
+    "324": 1
+  }
 }

@@ -1,0 +1,312 @@
+{
+  "episode": 331,
+  "date": "2026-02-18",
+  "url": "https://www.hedgefundtips.com/hedge-fund-tips-with-tom-hayes-videocast-episode-331/",
+  "title_nl": "Grote rotatie naar value en grondstoffen; Cooper Standard, PayPal en Baxter in focus",
+  "summary_nl": [
+    "Tom ziet een meerjarige rotatie van Amerikaanse large-cap groei en AI naar small-cap value, internationale markten, opkomende markten en grondstoffen.",
+    "Cooper Standard steeg 30% na recordresultaten, en Tom noemt een herfinanciering van de schulden als volgende katalysator.",
+    "PayPal en Baxter daalden op zwakke vooruitzichten; Tom ziet tijdelijke problemen onder nieuwe leiding en kocht bij op de zwakte.",
+    "Tom blijft uit software en de grote AI-bedrijven (Magnificent 7), omdat hij geen houdbare moat kan beoordelen en later een betere instapkans verwacht.",
+    "Hij verwacht een volatiel jaar rond de tussentijdse verkiezingen en een portefeuille die defensiever is dan normaal."
+  ],
+  "tickers": [
+    {
+      "ticker": "CPS",
+      "sentiment": "positive",
+      "note_nl": "Recordjaar, sterke vooruitzichten voor 2026 en een mogelijke herfinanciering als katalysator.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "PYPL",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet de reset onder de nieuwe CEO als kitchen-sinking en kocht bij op de zwakte.",
+      "theme": "value"
+    },
+    {
+      "ticker": "BAX",
+      "sentiment": "positive",
+      "note_nl": "Problemen zijn volgens Tom tijdelijk onder nieuw management; hij houdt de positie vast.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "VFC",
+      "sentiment": "positive",
+      "note_nl": "Turnaround-voorbeeld met schuldaflossing, groeiende merken en herstellende marges.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "BABA",
+      "sentiment": "positive",
+      "note_nl": "Sjabloon voor PayPal; Tom zou liquiditeit leveren als de koers naar $250-300 gaat.",
+      "theme": "China"
+    },
+    {
+      "ticker": "AAP",
+      "sentiment": "positive",
+      "note_nl": "Winst na winkelsluitingen en de CEO levert wat hij beloofde.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "GNRC",
+      "sentiment": "positive",
+      "note_nl": "Datacenter-back-upgeneratoren zijn volgens Tom een gratis optie.",
+      "theme": "value"
+    },
+    {
+      "ticker": "CCI",
+      "sentiment": "positive",
+      "note_nl": "Tom geeft de voorkeur aan Crown Castle boven American Tower; profiteert van dalende rentes.",
+      "theme": "rates"
+    },
+    {
+      "ticker": "PFE",
+      "sentiment": "positive",
+      "note_nl": "Doet het goed, met meer te komen nu dividendbetalers terug in de gunst komen.",
+      "theme": "dividend"
+    },
+    {
+      "ticker": "NOV",
+      "sentiment": "positive",
+      "note_nl": "Profiteert van investeringen in Venezolaanse olie en gas en de energie-rotatie.",
+      "theme": "energy"
+    },
+    {
+      "ticker": "CRK",
+      "sentiment": "positive",
+      "note_nl": "Een van Toms namen voor blootstelling aan grondstoffen.",
+      "theme": "energy"
+    },
+    {
+      "ticker": "EL",
+      "sentiment": "positive",
+      "note_nl": "Luxemerken kunnen Chinese consumenten terugwinnen rond Chinees Nieuwjaar."
+    },
+    {
+      "ticker": "GOOS",
+      "sentiment": "positive",
+      "note_nl": "Luxemerken kunnen Chinese consumenten terugwinnen rond Chinees Nieuwjaar."
+    },
+    {
+      "ticker": "TATE.L",
+      "sentiment": "neutral",
+      "note_nl": "Waarschijnlijk prima, maar toename van het aantal aandelen stoort Tom."
+    },
+    {
+      "ticker": "SG",
+      "sentiment": "neutral",
+      "note_nl": "Geen langetermijnschuld, maar vrije kasstroom is nog niet positief; Tom wacht."
+    },
+    {
+      "ticker": "UNH",
+      "sentiment": "neutral",
+      "note_nl": "Tom bezit het liever dan Molina en zou eventueel bijkopen bij een dip onder $250."
+    },
+    {
+      "ticker": "MNDY",
+      "sentiment": "negative",
+      "note_nl": "Tom investeert niet in software; kan wel hard stuiteren maar het bedrijf kan toch verdwijnen.",
+      "theme": "software"
+    },
+    {
+      "ticker": "DDOG",
+      "sentiment": "negative",
+      "note_nl": "Software: Tom heeft geen voorsprong en kan inbreuk op de moat niet uitsluiten.",
+      "theme": "software"
+    },
+    {
+      "ticker": "CSGP",
+      "sentiment": "negative",
+      "note_nl": "Goed bedrijf voor een goede prijs, maar Tom moet zeker zijn dat het niet wordt ontweken.",
+      "theme": "software"
+    },
+    {
+      "ticker": "MORN",
+      "sentiment": "negative",
+      "note_nl": "Gezond op zichzelf, maar Tom kreeg geen hoge overtuiging over de toekomst.",
+      "theme": "software"
+    },
+    {
+      "ticker": "FDS",
+      "sentiment": "negative",
+      "note_nl": "Gezond op zichzelf, maar Tom kreeg geen hoge overtuiging over de toekomst.",
+      "theme": "software"
+    },
+    {
+      "ticker": "TDOC",
+      "sentiment": "negative",
+      "note_nl": "Elke groep bouwt een eigen versie en het aantal aandelen steeg sterk.",
+      "theme": "software"
+    },
+    {
+      "ticker": "CRM",
+      "sentiment": "negative",
+      "note_nl": "Genoemd als voor de hand liggende softwarenaam waarin Tom niet investeert.",
+      "theme": "software"
+    },
+    {
+      "ticker": "ADBE",
+      "sentiment": "negative",
+      "note_nl": "Genoemd als voor de hand liggende softwarenaam waarin Tom niet investeert.",
+      "theme": "software"
+    },
+    {
+      "ticker": "NOW",
+      "sentiment": "negative",
+      "note_nl": "Genoemd als voor de hand liggende softwarenaam waarin Tom niet investeert.",
+      "theme": "software"
+    },
+    {
+      "ticker": "SAP.DE",
+      "sentiment": "negative",
+      "note_nl": "Genoemd als voor de hand liggende softwarenaam waarin Tom niet investeert.",
+      "theme": "software"
+    },
+    {
+      "ticker": "MRVL",
+      "sentiment": "negative",
+      "note_nl": "Goed bedrijf, maar na de rally te duur en voldoet niet aan zijn drempel.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "JD",
+      "sentiment": "negative",
+      "note_nl": "Tom past; hij wil het beste bedrijf in de meest ontwrichte sector."
+    },
+    {
+      "ticker": "PDD",
+      "sentiment": "negative",
+      "note_nl": "Tom past; hij wil het beste bedrijf in de meest ontwrichte sector."
+    },
+    {
+      "ticker": "ONON",
+      "sentiment": "negative",
+      "note_nl": "Tom ziet een mode-hype; koers is 3-4x gestegen vanaf de bodem."
+    },
+    {
+      "ticker": "LAND",
+      "sentiment": "negative",
+      "note_nl": "Daling van kasstroom en omzet; herstel duurt volgens Tom langer dan men denkt."
+    },
+    {
+      "ticker": "OGN",
+      "sentiment": "negative",
+      "note_nl": "Bedrijf zonder groei met hoge schuld; volgens Tom een klassieke waardeval.",
+      "theme": "value trap"
+    },
+    {
+      "ticker": "KSPI",
+      "sentiment": "negative",
+      "note_nl": "Korting komt door geopolitieke risico's; alleen klein te dimensioneren."
+    },
+    {
+      "ticker": "SPSY",
+      "sentiment": "negative",
+      "note_nl": "Past: dunne kas, schuld die vervalt en geen ontwrichting."
+    },
+    {
+      "ticker": "OPRA",
+      "sentiment": "negative",
+      "note_nl": "Past: webbrowser met dalende marges."
+    },
+    {
+      "ticker": "AMSC",
+      "sentiment": "negative",
+      "note_nl": "Past: 25x gestegen vanaf de bodem."
+    },
+    {
+      "ticker": "NUTX",
+      "sentiment": "negative",
+      "note_nl": "Past: 35x gestegen, te laat."
+    },
+    {
+      "ticker": "CRCL",
+      "sentiment": "negative",
+      "note_nl": "Past: een gok op de toekomst van stablecoins."
+    },
+    {
+      "ticker": "MTN",
+      "sentiment": "neutral",
+      "note_nl": "Past: geen bedrijf van Toms soort, al ziet hij het als goed beheerd met ~6% rendement."
+    },
+    {
+      "ticker": "MOH",
+      "sentiment": "negative",
+      "note_nl": "Tom geeft voor Medicaid de voorkeur aan UnitedHealth of Humana."
+    },
+    {
+      "ticker": "XRX",
+      "sentiment": "negative",
+      "note_nl": "Goedkoop met een reden, geen katalysator en lijkt op Kodak."
+    },
+    {
+      "ticker": "AMT",
+      "sentiment": "neutral",
+      "note_nl": "Tom kiest Crown Castle boven American Tower."
+    },
+    {
+      "ticker": "TLT",
+      "sentiment": "neutral",
+      "note_nl": "Tom kan CCI of TLT bezitten, maar geeft de voorkeur aan CCI."
+    }
+  ],
+  "sectors": [
+    {
+      "sector": "energy",
+      "sentiment": "positive",
+      "horizon": "multiple years",
+      "note_nl": "Energie zit in een rotatie-bullmarkt die volgens Tom meerdere jaren kan duren."
+    },
+    {
+      "sector": "materials",
+      "sentiment": "positive",
+      "note_nl": "Materialen behoren tot de reële-economiesectoren die de markt leiden."
+    },
+    {
+      "sector": "consumer staples",
+      "sentiment": "positive",
+      "note_nl": "Beste start van een jaar sinds 1992; dividendbetalers komen terug in de gunst."
+    },
+    {
+      "sector": "industrials",
+      "sentiment": "positive",
+      "note_nl": "Industrie behoort tot de leidende reële-economiesectoren."
+    },
+    {
+      "sector": "software",
+      "sentiment": "negative",
+      "note_nl": "Tom doet niet mee: verwacht een felle opleving maar kan de moat niet beoordelen."
+    },
+    {
+      "sector": "technology",
+      "sentiment": "negative",
+      "horizon": "this fall",
+      "note_nl": "Grote AI-bedrijven blijven achter; Tom verwacht in het najaar een betere instapkans."
+    },
+    {
+      "sector": "communication services",
+      "sentiment": "negative",
+      "note_nl": "Communicatiediensten blijven achter bij de markt."
+    },
+    {
+      "sector": "consumer discretionary",
+      "sentiment": "positive",
+      "note_nl": "Tom noemt steun van renteverlagingen, hogere belastingteruggaven en groeiende instroom in fondsen."
+    },
+    {
+      "sector": "autos",
+      "sentiment": "positive",
+      "note_nl": "Hogere incentives en betere betaalbaarheid; gemiddelde voertuigleeftijd is een record."
+    },
+    {
+      "sector": "real estate",
+      "sentiment": "positive",
+      "note_nl": "REITs komen terug in de gunst met de renteverlagingscyclus."
+    },
+    {
+      "sector": "insurance",
+      "sentiment": "negative",
+      "note_nl": "AI-verstoring verspreidt zich volgens Hartnett naar verzekeringsmakelaars."
+    }
+  ]
+}

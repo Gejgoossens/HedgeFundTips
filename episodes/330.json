@@ -1,0 +1,210 @@
+{
+  "episode": 330,
+  "date": "2026-02-14",
+  "url": "https://www.hedgefundtips.com/hedge-fund-tips-with-tom-hayes-videocast-episode-330/",
+  "title_nl": "Main Street boven Wall Street: rotatie, Europa-onrust en PayPal als hoofdidee",
+  "summary_nl": [
+    "Tom ziet een rotatie van drukbezette AI- en softwaretrades naar Main Street-bedrijven, met equal-weight indexen die de S&P 500 met 4,2% verslaan.",
+    "De uitverkoop van de week komt volgens hem door het Europese debat over eurobonds en een mogelijk einde van de Fed-dollarsteun, niet door software.",
+    "Hij verwacht dat de 10-jaarsrente dit jaar onder 4% zakt, dat de Fed in juni weer gaat verlagen en dat de S&P 500 rond april of mei piekt voordat hij verzwakt richting de verkiezingen.",
+    "Hij mijdt software en gehypete AI-namen en verwacht dit jaar meer pijn, terwijl hij positief is over small caps, midcaps en internationale markten.",
+    "PayPal is zijn grootste positie en het belangrijkste idee van de week: inkoop van eigen aandelen kan volgens hem alleen al een verdrievoudiging opleveren."
+  ],
+  "tickers": [
+    {
+      "ticker": "PYPL",
+      "sentiment": "positive",
+      "note_nl": "Grootste positie; inkoop van eigen aandelen kan volgens Tom op zichzelf tot een verdrievoudiging leiden.",
+      "theme": "buybacks"
+    },
+    {
+      "ticker": "EL",
+      "sentiment": "positive",
+      "note_nl": "Verkoop na de cijfers is volgens Tom een verwachtingsprobleem; het herstel zit in een vroeg stadium.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "GOOS",
+      "sentiment": "positive",
+      "note_nl": "Hefboomspel op de luxecyclus en Chinees consumentenherstel; Tom noemt het een 'show me'-verhaal.",
+      "theme": "luxury"
+    },
+    {
+      "ticker": "BAX",
+      "sentiment": "positive",
+      "note_nl": "Kernthese blijft intact ondanks tegenvallende winstverwachting; Tom overweegt bij te kopen en schrijft later een uitgebreide analyse.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "QXO",
+      "sentiment": "positive",
+      "note_nl": "Overname van Kodiak Building Partners voor $2,25 miljard; de portefeuille profiteert.",
+      "theme": "M&A"
+    },
+    {
+      "ticker": "GXO",
+      "sentiment": "positive",
+      "note_nl": "Tom verwacht een aandeelkoers boven de $100 en vindt dat het bedrijf niet te koop moet zijn."
+    },
+    {
+      "ticker": "CPS",
+      "sentiment": "positive",
+      "note_nl": "Betaalbaarheid van auto's stuwt volumes; het aandeel staat nu rond $35 na een instap net boven $5."
+    },
+    {
+      "ticker": "PZZA",
+      "sentiment": "positive",
+      "note_nl": "Tom maakt zich geen zorgen over de schuldenlast; niets loopt af voor 2029.",
+      "theme": "debt"
+    },
+    {
+      "ticker": "BA",
+      "sentiment": "positive",
+      "note_nl": "Hogere 737-productie en mogelijke Indiase bestelling; er is nog opwaarts potentieel, maar het rendement neemt af richting $300."
+    },
+    {
+      "ticker": "CRK",
+      "sentiment": "positive",
+      "note_nl": "Aardgasspel dat profiteert van de stijgende elektriciteitsvraag; de portefeuille staat al ongeveer 2,5x in de plus.",
+      "theme": "natural gas"
+    },
+    {
+      "ticker": "BABA",
+      "sentiment": "positive",
+      "note_nl": "Momentum in Chinese AI en verwacht aanzienlijk herstel van het Chinese consumentenvertrouwen."
+    },
+    {
+      "ticker": "PFE",
+      "sentiment": "positive",
+      "note_nl": "Tom verwacht dat het aandeel hoger klimt; de portefeuille heeft een grote, deels synthetische positie."
+    },
+    {
+      "ticker": "DIS",
+      "sentiment": "positive",
+      "note_nl": "Tom verwacht dat de CEO-overgang soepel verloopt."
+    },
+    {
+      "ticker": "DEO",
+      "sentiment": "positive",
+      "note_nl": "Tom blijft het aandeel leuk vinden na een stijging van ongeveer $10."
+    },
+    {
+      "ticker": "HRL",
+      "sentiment": "positive",
+      "note_nl": "Een van de grootste profiteurs van voorraadkopen tijdens de winterstorm; Tom waarschuwt dat staples even op adem kunnen moeten komen.",
+      "theme": "staples"
+    },
+    {
+      "ticker": "VFC",
+      "sentiment": "positive",
+      "note_nl": "Een van de consumer discretionary-namen die volgens Tom flink kunnen stijgen als het sentiment herstelt."
+    },
+    {
+      "ticker": "NOV",
+      "sentiment": "positive",
+      "note_nl": "Zou moeten profiteren van de Amerikaanse investeringsimpuls in Venezuela.",
+      "theme": "oilfield services"
+    },
+    {
+      "ticker": "SWK",
+      "sentiment": "positive",
+      "note_nl": "Tom bezit het aandeel vanwege meer bouwactiviteit."
+    },
+    {
+      "ticker": "NOMD",
+      "sentiment": "neutral",
+      "note_nl": "Defensieve voedingsnaam; Tom ziet een goede trade maar geen grote positie."
+    },
+    {
+      "ticker": "MGPI",
+      "sentiment": "neutral",
+      "note_nl": "Waardering rond 11x winst; Tom vindt het wel aardig en vindt dat het meer onderzoek verdient."
+    },
+    {
+      "ticker": "WPP.L",
+      "sentiment": "neutral",
+      "note_nl": "Cyclisch aandeel met zeer lage waardering dat kan opveren; Tom zei schoorvoetend ja."
+    },
+    {
+      "ticker": "SNAP",
+      "sentiment": "negative",
+      "note_nl": "Pass: Tom is tegen de verwatering en de hoge beloning in aandelen."
+    },
+    {
+      "ticker": "TLT",
+      "sentiment": "positive",
+      "note_nl": "Tom verwacht dat deze lange-obligatie-ETF veel hoger gaat."
+    },
+    {
+      "ticker": "XLK",
+      "sentiment": "negative",
+      "note_nl": "De shortpositie in deze techsector-ETF staat op een record, wat Tom als teken van oververhitting ziet."
+    },
+    {
+      "ticker": "^GSPC",
+      "sentiment": "neutral",
+      "note_nl": "Basisscenario: verder omhoog tot april of mei, daarna zwakker richting de verkiezingen en herstel aan het jaareinde."
+    }
+  ],
+  "sectors": [
+    {
+      "sector": "software",
+      "sentiment": "negative",
+      "horizon": "2026",
+      "note_nl": "Tom mijdt software omdat de moat moeilijk te beoordelen is; hij verwacht dit jaar meer pijn."
+    },
+    {
+      "sector": "technology",
+      "sentiment": "negative",
+      "horizon": "2026",
+      "note_nl": "Overbezette AI- en megacap-tech krijgt volgens Tom dit jaar meer pijn; later wil hij mogelijk weer kopen."
+    },
+    {
+      "sector": "consumer staples",
+      "sentiment": "positive",
+      "note_nl": "Sterkste start sinds 1997 en houdt zich volgens Tom goed in zwakke periodes, al is een adempauze mogelijk."
+    },
+    {
+      "sector": "healthcare",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet healthcare als plek om koper te zijn en verwacht dat het standhoudt in zwakkere periodes."
+    },
+    {
+      "sector": "real estate",
+      "sentiment": "positive",
+      "note_nl": "De vastgoedindex breekt uit een neerwaartse trend; REITs doen het goed in verruimingscycli."
+    },
+    {
+      "sector": "consumer discretionary",
+      "sentiment": "positive",
+      "horizon": "12 to 18 months",
+      "note_nl": "Tom verwacht dat namen stijgen naarmate het consumentenvertrouwen herstelt."
+    },
+    {
+      "sector": "gold",
+      "sentiment": "negative",
+      "horizon": "second half of 2026",
+      "note_nl": "Tom is sceptisch over goud en zilver door extreem retail-optiegedrag."
+    },
+    {
+      "sector": "energy",
+      "sentiment": "neutral",
+      "note_nl": "Energiefondsen zagen recordinstroom, dus een pullback ligt voor de hand; ruwe olie begint wel te stijgen."
+    },
+    {
+      "sector": "oil & gas",
+      "sentiment": "positive",
+      "note_nl": "Aardgas en oliedienstverleners profiteren van de vraag naar elektriciteit en Venezuela."
+    },
+    {
+      "sector": "materials",
+      "sentiment": "positive",
+      "note_nl": "Koper is sterk, wat Tom ziet als teken van economische gezondheid en herstel in China."
+    },
+    {
+      "sector": "autos",
+      "sentiment": "positive",
+      "note_nl": "Betaalbaarheid is volgens Tom de belangrijkste voorspeller van autovolumes."
+    }
+  ]
+}

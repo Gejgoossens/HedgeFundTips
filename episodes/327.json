@@ -1,0 +1,288 @@
+{
+  "episode": 327,
+  "date": "2026-01-24",
+  "url": "https://www.hedgefundtips.com/hedge-fund-tips-with-tom-hayes-videocast-episode-327/",
+  "title_nl": "2026 als verkiezingsjaar: kiezen tussen aandelen, weg van de Magnificent 7",
+  "summary_nl": [
+    "Tom verwacht dat de grote indices in 2026 als tussentijds verkiezingsjaar weinig stijgen, terwijl individuele aandelen sterk uiteenlopen.",
+    "Hij is terughoudend over de Magnificent 7 omdat de investeringen meer dan 60% van de operationele kasstroom opslokken en de winstgroei afneemt.",
+    "Hij verkocht de helft van Intel na de stijging naar $55 en kocht veel PayPal bij, dat nu de grootste positie is.",
+    "Tom is positief over cyclische sectoren, industrie, energie en financials, en over small caps en internationale aandelen ten opzichte van Amerikaanse techgiganten.",
+    "Hij zou huizengerelateerde bedrijven kopen maar geen huizenbouwers, en noemt energie ondergewaardeerd met het laagste gewicht in de S&P 500 sinds 2020."
+  ],
+  "tickers": [
+    {
+      "ticker": "PYPL",
+      "sentiment": "positive",
+      "note_nl": "Grootste positie na flinke aankopen; Tom verwacht minstens een verdubbeling.",
+      "theme": "value"
+    },
+    {
+      "ticker": "CRK",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet Comstock als zuiverste hefboom op een aardgas-supercyclus door LNG-export en AI-stroomvraag.",
+      "theme": "energy"
+    },
+    {
+      "ticker": "NOV",
+      "sentiment": "positive",
+      "note_nl": "Tom noemt het een vergeten energieaandeel met herstel door offshore boren en lage waardering.",
+      "theme": "energy"
+    },
+    {
+      "ticker": "CPS",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet een herfinanciering als volgende katalysator die nog niet is ingeprijsd.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "SWK",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet mogelijk een verdubbeling over drie tot vier jaar door lagere kosten en een herstel van de woningmarkt.",
+      "theme": "housing"
+    },
+    {
+      "ticker": "BABA",
+      "sentiment": "positive",
+      "note_nl": "Tom noemt katalysatoren zoals de chipeenheid T-Head, de Qwen-app en Chinese binnenlandse vraag.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "QXO",
+      "sentiment": "positive",
+      "note_nl": "Tom vindt het positief dat Brad Jacobs aandelen uitgaf toen de koers hoog was.",
+      "theme": "housing"
+    },
+    {
+      "ticker": "VFC",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet het als vroeg in de groei, met herstel van het merk Vans en CEO Bracken Darrell.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "XRAY",
+      "sentiment": "positive",
+      "note_nl": "Nieuwste positie, gestart eind december rond $11,37, binnen een overwogen zorgsector.",
+      "theme": "healthcare"
+    },
+    {
+      "ticker": "BA",
+      "sentiment": "positive",
+      "note_nl": "Tom kocht bij $135 en ziet de intrinsieke waarde nog niet bereikt; hij rekende op $300.",
+      "theme": "value"
+    },
+    {
+      "ticker": "DEO",
+      "sentiment": "positive",
+      "note_nl": "Tom noemt de koersdaling van circa 50% en de bekende overvloed aan sterke drank typisch voor een bodem.",
+      "theme": "consumer"
+    },
+    {
+      "ticker": "EL",
+      "sentiment": "neutral",
+      "note_nl": "Genoemd als keuze van Tom bij Schwab Network, zonder verdere details."
+    },
+    {
+      "ticker": "PZZA",
+      "sentiment": "positive",
+      "note_nl": "Tom noemt Papa John's een mogelijke profiteur van een tariefdividend van $2.000.",
+      "theme": "small cap"
+    },
+    {
+      "ticker": "GOOS",
+      "sentiment": "neutral",
+      "note_nl": "Genoemd als onderdeel van de small-capblootstelling van de portefeuille.",
+      "theme": "small cap"
+    },
+    {
+      "ticker": "AAP",
+      "sentiment": "positive",
+      "note_nl": "Tom zegt dat Advance Auto Parts weer gevraagd begint te worden.",
+      "theme": "small cap"
+    },
+    {
+      "ticker": "HRL",
+      "sentiment": "positive",
+      "note_nl": "Tom noemt defensieve aandelen als Hormel die weer in trek raken en later dit jaar van pas komen.",
+      "theme": "defensive"
+    },
+    {
+      "ticker": "BAX",
+      "sentiment": "positive",
+      "note_nl": "Tom noemt Baxter een defensief aandeel dat weer gevraagd begint te worden.",
+      "theme": "defensive"
+    },
+    {
+      "ticker": "PFE",
+      "sentiment": "positive",
+      "note_nl": "Pfizer begint te bewegen met farma en zorg; Tom verwacht dat zorg het goed doet in een verkiezingsjaar.",
+      "theme": "healthcare"
+    },
+    {
+      "ticker": "APA",
+      "sentiment": "neutral",
+      "note_nl": "Tom denkt dat Apache de komende jaren hoger kan, maar geeft de voorkeur aan Comstock en wacht op een terugval."
+    },
+    {
+      "ticker": "SLB",
+      "sentiment": "neutral",
+      "note_nl": "Tom noemt Schlumberger als kwaliteitskeuze als een al herstelde olieservicenaam gewenst is."
+    },
+    {
+      "ticker": "HAL",
+      "sentiment": "neutral",
+      "note_nl": "Halliburton wordt genoemd in de olieservicegroep, waarin Tom NOV de voorkeur geeft."
+    },
+    {
+      "ticker": "INTC",
+      "sentiment": "neutral",
+      "note_nl": "Tom verkocht de helft na de stijging naar $55; de rest ziet hij als gratis geld met kans op meer.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "ALB",
+      "sentiment": "neutral",
+      "note_nl": "Tom verkocht een groot deel rond $165-178; het kan nog wat stijgen, maar minder snel."
+    },
+    {
+      "ticker": "LMT",
+      "sentiment": "neutral",
+      "note_nl": "Tom jaagt de stijging van circa 30% niet na en verwacht een adempauze.",
+      "theme": "defense"
+    },
+    {
+      "ticker": "CRM",
+      "sentiment": "negative",
+      "note_nl": "Tom past; hij ziet AI als risico voor de bedrijfsmoat en verwacht geen verdubbeling in drie jaar.",
+      "theme": "software"
+    },
+    {
+      "ticker": "ADBE",
+      "sentiment": "negative",
+      "note_nl": "Tom past; een verdubbeling bij herstel is mogelijk, maar geen verdrievoudiging.",
+      "theme": "software"
+    },
+    {
+      "ticker": "RNG",
+      "sentiment": "neutral",
+      "note_nl": "Tom past; de koers prijst geen groei in, maar hij heeft moeite met de moat.",
+      "theme": "software"
+    },
+    {
+      "ticker": "GPN",
+      "sentiment": "negative",
+      "note_nl": "Tom past vanwege hoge schulden en geen duidelijke moat; hij verkiest PayPal.",
+      "theme": "payments"
+    },
+    {
+      "ticker": "FISV",
+      "sentiment": "negative",
+      "note_nl": "Tom past; hetzelfde verhaal als Global Payments, hij verkiest PayPal.",
+      "theme": "payments"
+    },
+    {
+      "ticker": "FOUR",
+      "sentiment": "negative",
+      "note_nl": "Tom past omdat Shift4 het aantal aandelen in vier jaar verdubbelde.",
+      "theme": "payments"
+    },
+    {
+      "ticker": "BE",
+      "sentiment": "negative",
+      "note_nl": "Tom past; hij koopt geen aandelen die 14 keer gestegen zijn en vindt de waardering extreem.",
+      "theme": "AI"
+    },
+    {
+      "ticker": "TDW",
+      "sentiment": "negative",
+      "note_nl": "Tom past; Tidewater is 10 keer gestegen en hij verkiest NOV.",
+      "theme": "energy"
+    },
+    {
+      "ticker": "HPK",
+      "sentiment": "negative",
+      "note_nl": "Tom past vanwege hoge schulden; hooguit een optie van 1-2% van de portefeuille.",
+      "theme": "energy"
+    },
+    {
+      "ticker": "NCLH",
+      "sentiment": "negative",
+      "note_nl": "Tom past; hoge schulden en meer aandelen beperken volgens hem de opwaartse ruimte tot circa $30-35.",
+      "theme": "consumer"
+    },
+    {
+      "ticker": "KHC",
+      "sentiment": "neutral",
+      "note_nl": "Tom past, maar zou kopen als hij moest kiezen; lage waardering en hoog dividend, wel veel schuld.",
+      "theme": "dividend"
+    },
+    {
+      "ticker": "MAT",
+      "sentiment": "neutral",
+      "note_nl": "Tom past; Mattel is prima maar een stijging naar circa $30 maakt geen verschil."
+    },
+    {
+      "ticker": "UPBD",
+      "sentiment": "negative",
+      "note_nl": "Tom past vanwege vlakke omzet, dalende vrije kasstroom en schuld."
+    },
+    {
+      "ticker": "WU",
+      "sentiment": "negative",
+      "note_nl": "Tom past; Western Union is op kwaliteit een harde pass."
+    }
+  ],
+  "sectors": [
+    {
+      "sector": "industrials",
+      "sentiment": "positive",
+      "horizon": "2 years",
+      "note_nl": "Tom verwacht dat aanhoudend herstel van de industriële PMI's cyclische aandelen en industrie bevoordeelt."
+    },
+    {
+      "sector": "energy",
+      "sentiment": "positive",
+      "note_nl": "Energie heeft het laagste gewicht in de S&P 500 sinds 2020 en Tom ziet kansen in aardgas en olieservice."
+    },
+    {
+      "sector": "financials",
+      "sentiment": "positive",
+      "horizon": "2 years",
+      "note_nl": "Tom noemt financials als begunstigde van de verwachte versnelling van de industrie."
+    },
+    {
+      "sector": "technology",
+      "sentiment": "negative",
+      "horizon": "2026",
+      "note_nl": "Tom mijdt de Magnificent 7 als AI-kostenposten en kiest cyclische aandelen boven tech."
+    },
+    {
+      "sector": "software",
+      "sentiment": "negative",
+      "note_nl": "Tom mijdt software vanwege het risico dat AI de moat van bedrijven aantast."
+    },
+    {
+      "sector": "healthcare",
+      "sentiment": "positive",
+      "horizon": "2026",
+      "note_nl": "Tom verwacht dat zorg het in een verkiezingsjaar beter doet dan de markt, met circa 9% gemiddeld rendement."
+    },
+    {
+      "sector": "real estate",
+      "sentiment": "neutral",
+      "note_nl": "Tom zou huisvestingsgerelateerde namen kopen maar geen huizenbouwers, vanwege groeiend aanbod."
+    },
+    {
+      "sector": "defense",
+      "sentiment": "neutral",
+      "horizon": "short term",
+      "note_nl": "Tom jaagt defensie niet na en verwacht een adempauze zodra de angst afneemt."
+    },
+    {
+      "sector": "consumer staples",
+      "sentiment": "positive",
+      "horizon": "2026",
+      "note_nl": "Tom ziet defensieve aandelen die niemand wil weer in trek raken."
+    }
+  ]
+}
