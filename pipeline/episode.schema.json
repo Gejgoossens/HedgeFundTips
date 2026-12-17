@@ -10,6 +10,7 @@
     "episode": { "type": "integer", "minimum": 1 },
     "date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
     "url": { "type": "string", "pattern": "^https?://" },
+    "video_url": { "type": "string", "pattern": "^https://www\\.youtube\\.com/watch\\?v=[A-Za-z0-9_-]{11}$" },
     "title_nl": { "type": "string", "minLength": 1, "maxLength": 120 },
     "summary_nl": {
       "type": "array",
@@ -27,7 +28,10 @@
           "ticker": { "type": "string", "pattern": "^[A-Z0-9^][A-Z0-9.\\-=^]*$" },
           "sentiment": { "$ref": "#/$defs/sentiment" },
           "note_nl": { "type": "string", "minLength": 1 },
-          "theme": { "type": "string", "minLength": 1 }
+          "theme": { "type": "string", "minLength": 1 },
+          "detail_nl": { "type": "string", "minLength": 1 },
+          "quote": { "type": "string", "minLength": 1, "maxLength": 300 },
+          "timestamp": { "type": "string", "pattern": "^(\\d{1,2}:)?\\d{1,2}:\\d{2}$" }
         }
       }
     },

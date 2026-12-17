@@ -2,11 +2,13 @@
   "episode": 101,
   "date": "2026-12-04",
   "url": "https://example.com/demo-episode-101/",
+  "video_url": "https://www.youtube.com/watch?v=AAAAAAAAAAA",
   "title_nl": "Voorbeeldaflevering over chips",
   "summary_nl": ["Punt een.", "Punt twee.", "Punt drie."],
   "tickers": [
-    { "ticker": "DEMO", "sentiment": "positive", "note_nl": "Blijft positief.", "theme": "value" },
-    { "ticker": "test.as", "sentiment": "negative", "note_nl": "Voorzichtig." }
+    { "ticker": "DEMO", "sentiment": "positive", "note_nl": "Blijft positief.", "theme": "value",
+      "detail_nl": "Tom houdt het als waarde-idee.", "quote": "Still likes it.", "timestamp": "12:34" },
+    { "ticker": "test.as", "sentiment": "negative", "note_nl": "Voorzichtig.", "quote": " " }
   ],
   "sectors": [
     { "sector": "semiconductors", "sentiment": "neutral", "horizon": "2027", "note_nl": "Afwachten." }

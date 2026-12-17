@@ -18,6 +18,8 @@ class _TextExtractor(HTMLParser):
         self.body_parts = []
         self.articles_seen = 0
         self.content_found = False
+        self.content_embeds = []  # frame URLs inside the content block
+        self.article_embeds = []  # frame URLs inside the first <article>
 
     def _in(self, index):
         return any(entry[index] for entry in self.stack)
@@ -34,6 +36,13 @@ class _TextExtractor(HTMLParser):
             self._add("\n")
         if tag not in _VOID:
             self.stack.append((tag, is_content, tag in _SKIP, is_first_article))
+        attributes = dict(attrs)
+        url = attributes.get("src") or attributes.get("data-src")
+        if url and tag in ("iframe", "embed"):
+            if is_content or self._in(1):
+                self.content_embeds.append(url)
+            if is_first_article or self._in(3):
+                self.article_embeds.append(url)
 
     def handle_endtag(self, tag):
         for i in range(len(self.stack) - 1, -1, -1):
@@ -70,6 +79,14 @@ def post_notes(html):
     parser.feed(html)
     content = _clean("".join(parser.content_parts)) or _clean("".join(parser.article_parts))
     return content[:MAX_CHARS], parser.content_found
+
+
+def post_embeds(html):
+    """Embedded frames (iframe/embed) of the post block only, the same block as post_notes. Only an embed counts as
+    the episode's video (#40): a plain link, in the post or elsewhere on the page, may be another episode or clip."""
+    parser = _TextExtractor()
+    parser.feed(html)
+    return parser.content_embeds or parser.article_embeds
 
 
 def extract_notes(html):

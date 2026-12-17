@@ -12,6 +12,12 @@ It knows nothing about the owner's portfolio (ADR 0004).
   - `store.py` writes `episodes/<n>.json` and `index.json` (`sha` = SHA-256 of the file bytes) and validates.
   - `run.py` ties it together: `python -m hft.run <data-dir>`, or `--validate <data-dir>`.
   - `backfill.py` does older episodes by number (#3): `python -m hft.backfill [--start N] [--limit N] <data-dir>`.
+  - `transcript.py` takes the YouTube video embedded in the post (never a plain link) and fetches its English transcript (#40) with
+    `youtube-transcript-api`. Best effort: YouTube often blocks cloud runners, and then only the notes are used
+    (the log says "no transcript for video ..."). If that happens every time, the library supports a proxy.
+  - `refresh.py` adds per-ticker detail to published episodes that have none (#38), taking over only the detail
+    fields and `video_url` from a new summary (sentiments and notes stay as published); up to 3 tries each:
+    `python -m hft.refresh [--limit N] <data-dir>`. The Backfill workflow runs it after the backfill, 5 per run.
 - `.github/workflows/episodes.yml` runs it daily and on demand, then commits to `data` as `data: episode <n>`.
 - `.github/workflows/backfill.yml` runs the backfill every 6 hours and on demand (inputs `start`, `limit`).
 

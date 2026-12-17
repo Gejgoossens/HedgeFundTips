@@ -27,6 +27,7 @@ internal fun EpisodeDto.toRows(sha: String): EpisodeRows {
             titleNl = titleNl,
             summaryNlJson = EpisodeJson.encodeToString(summarySerializer, summaryNl),
             sha = sha,
+            videoUrl = videoUrl?.takeIf { it.startsWith("https://www.youtube.com/") },
         ),
         tickers = tickers.mapIndexed { i, t ->
             EpisodeTickerEntity(
@@ -36,6 +37,9 @@ internal fun EpisodeDto.toRows(sha: String): EpisodeRows {
                 sentiment = Sentiment.parse(t.sentiment).name,
                 noteNl = t.noteNl,
                 theme = t.theme,
+                detailNl = t.detailNl?.takeIf { it.isNotBlank() },
+                quote = t.quote?.takeIf { it.isNotBlank() },
+                timestamp = t.timestamp?.takeIf { it.isNotBlank() },
             )
         },
         sectors = sectors.mapIndexed { i, s ->
@@ -58,9 +62,18 @@ internal fun EpisodeWithDetails.toDomain() = Episode(
     titleNl = episode.titleNl,
     summaryNl = EpisodeJson.decodeFromString(summarySerializer, episode.summaryNlJson),
     tickers = tickers.sortedBy { it.position }.map {
-        TickerMention(it.ticker, Sentiment.parse(it.sentiment), it.noteNl, it.theme)
+        TickerMention(
+            ticker = it.ticker,
+            sentiment = Sentiment.parse(it.sentiment),
+            noteNl = it.noteNl,
+            theme = it.theme,
+            detailNl = it.detailNl,
+            quote = it.quote,
+            timestamp = it.timestamp,
+        )
     },
     sectors = sectors.sortedBy { it.position }.map {
         SectorSignal(it.sector, Sentiment.parse(it.sentiment), it.noteNl, it.horizon)
     },
+    videoUrl = episode.videoUrl,
 )

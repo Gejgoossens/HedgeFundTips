@@ -35,6 +35,9 @@ import app.hedgefundtips.ui.episodes.EpisodeScreen
 import app.hedgefundtips.ui.episodes.EpisodeViewModel
 import app.hedgefundtips.ui.episodes.EpisodesScreen
 import app.hedgefundtips.ui.episodes.EpisodesViewModel
+import app.hedgefundtips.ui.episodes.MentionActions
+import app.hedgefundtips.ui.episodes.MentionScreen
+import app.hedgefundtips.ui.episodes.MentionViewModel
 import app.hedgefundtips.ui.portfolio.PortfolioScreen
 import app.hedgefundtips.ui.portfolio.PortfolioViewModel
 import app.hedgefundtips.ui.portfolio.PositionImportViewModel
@@ -125,6 +128,20 @@ fun HftApp(navController: NavHostController = rememberNavController()) {
                     state = state,
                     onBack = { if (!navController.popBackStack()) navController.navigate(TodayRoute) },
                     onOpenLink = { uriHandler.openWebLink(it) },
+                    onOpenMention = { number, ticker -> navController.navigate(MentionRoute(number, ticker)) },
+                )
+            }
+            composable<MentionRoute> {
+                val viewModel: MentionViewModel = hiltViewModel()
+                val state by viewModel.state.collectAsState()
+                val uriHandler = LocalUriHandler.current
+                MentionScreen(
+                    state = state,
+                    actions = MentionActions(
+                        onBack = { navController.popBackStack() },
+                        onOpenEpisode = { navController.navigate(EpisodeRoute(it)) },
+                        onOpenLink = { uriHandler.openWebLink(it) },
+                    ),
                 )
             }
             composable<StockRoute> {
@@ -139,6 +156,7 @@ fun HftApp(navController: NavHostController = rememberNavController()) {
                         onEdit = { navController.navigate(EditPositionRoute(viewModel.ticker)) },
                         onDelete = { viewModel.delete { navController.popBackStack() } },
                         onOpenEpisode = { navController.navigate(EpisodeRoute(it)) },
+                        onOpenMention = { number, ticker -> navController.navigate(MentionRoute(number, ticker)) },
                         onOpenLink = { uriHandler.openWebLink(it) },
                     ),
                 )

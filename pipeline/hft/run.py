@@ -11,9 +11,10 @@ import sys
 import urllib.request
 
 from .feed import FEED_URL, parse_feed
-from .notes import extract_text, post_notes
+from .notes import extract_text, post_embeds, post_notes
 from .store import DataDir, episode_errors
 from .summarize import SummaryError, claude_cli, summarize
+from .transcript import transcript_for, video_id, youtube_snippets
 
 MIN_NOTES_CHARS = 20
 # Keeps one run well inside the job timeout.
@@ -31,16 +32,19 @@ def http_get(url, timeout=60):
 
 
 def notes_for(item, get):
-    """(show notes, is_post): notes from the episode page, or the feed's own description if the page can't be read
-    or has little text. is_post is True only when the page was read and has a post block: only then is
-    "no notes" final. A failed fetch or a page without a post block (error or bot-check page) is retried."""
-    notes, is_post = "", False
+    """(show notes, is_post, video id): notes from the episode page, or the feed's own description if the page can't
+    be read or has little text. is_post is True only when the page was read and has a post block: only then is
+    "no notes" final. A failed fetch or a page without a post block (error or bot-check page) is retried.
+    The video id is the YouTube video embedded in the post (#40), or None."""
+    notes, is_post, page = "", False, ""
     try:
         if item.url:
-            notes, is_post = post_notes(get(item.url))
+            page = get(item.url)
+            notes, is_post = post_notes(page)
     except FETCH_ERRORS as e:
         print(f"  page for episode {item.episode} not readable ({e}); using the feed text")
-    return (notes if len(notes) > 200 else extract_text(item.description) or notes), is_post
+    vid = next(filter(None, map(video_id, post_embeds(page))), None)
+    return (notes if len(notes) > 200 else extract_text(item.description) or notes), is_post, vid
 
 
 def pending_items(items, index, limit):
@@ -57,7 +61,16 @@ def pending_items(items, index, limit):
     return [i for i in new if i.episode >= index["daily_from"]][-limit:]
 
 
-def process(items, data_dir, get=http_get, run=claude_cli, log=print, limit=MAX_PER_RUN, select=pending_items):
+def process(
+    items,
+    data_dir,
+    get=http_get,
+    run=claude_cli,
+    log=print,
+    limit=MAX_PER_RUN,
+    select=pending_items,
+    captions=youtube_snippets,
+):
     """Publishes the items `select` picks (default: new feed episodes, see pending_items).
     Returns (published numbers, {number: reason}). The backfill passes its own, already chosen items."""
     store = DataDir(data_dir)
@@ -70,7 +83,7 @@ def process(items, data_dir, get=http_get, run=claude_cli, log=print, limit=MAX_
     for item in pending:
         log(f"episode {item.episode}: {item.title}")
         try:
-            notes, is_post = notes_for(item, get)
+            notes, is_post, vid = notes_for(item, get)
             if len(notes) < MIN_NOTES_CHARS:
                 # Nothing to summarise: never let the model fill the gap under Tom's name.
                 if is_post:
@@ -78,7 +91,8 @@ def process(items, data_dir, get=http_get, run=claude_cli, log=print, limit=MAX_
                     index["skipped"] = sorted(set(index.get("skipped", [])) | {item.episode})
                     store.save_index(index)
                 raise SummaryError(f"no usable show notes ({len(notes)} characters)")
-            data = summarize(item, notes, run=run)
+            transcript = transcript_for(vid, fetch=captions, log=log)
+            data = summarize(item, notes, run=run, transcript=transcript, vid=vid)
         except (SummaryError, ValueError, subprocess.SubprocessError, *FETCH_ERRORS) as e:
             failed[item.episode] = str(e)
             log(f"  failed: {e}")

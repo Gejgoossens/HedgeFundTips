@@ -8,7 +8,7 @@ from hft.feed import FeedItem, episode_number, parse_feed
 from hft.notes import extract_notes
 from hft.run import process
 from hft.store import DataDir, episode_errors
-from hft.summarize import SummaryError, build_prompt, parse_reply
+from hft.summarize import SummaryError, build_prompt, drop_unsourced, parse_reply
 
 FIXTURES = Path(__file__).parent / "fixtures"
 
@@ -88,6 +88,56 @@ class ReplyTest(unittest.TestCase):
     def test_no_json_is_an_error(self):
         with self.assertRaises(SummaryError):
             parse_reply("Sorry, I can't.")
+
+
+class SourcedDetailTest(unittest.TestCase):
+    NOTES = "PYPL: \u201cWe're buying all we can\u201d at these levels.\n12:34 Semiconductors\n1:02:03 Wrap-up"
+
+    def test_schema_accepts_the_detail_fields(self):
+        data = valid_episode()
+        data["tickers"][0].update(detail_nl="Meer context.", quote="Keeps it.", timestamp="1:02:03")
+        self.assertEqual([], episode_errors(data, 102))
+        data["tickers"][0]["timestamp"] = "around 12 minutes"
+        self.assertTrue(episode_errors(data, 102))
+
+    def test_quote_copied_from_the_notes_is_kept(self):
+        entry = {"quote": "we\u2019re   buying ALL we can", "timestamp": "12:34"}
+        drop_unsourced(entry, self.NOTES)
+        self.assertEqual({"quote": "we\u2019re   buying ALL we can", "timestamp": "12:34"}, entry)
+
+    def test_made_up_quote_and_timestamp_are_dropped(self):
+        entry = {"quote": "Buy PayPal now.", "timestamp": "2:34", "detail_nl": "Blijft."}
+        drop_unsourced(entry, self.NOTES)
+        self.assertEqual({"detail_nl": "Blijft."}, entry)
+
+    def test_quote_from_the_transcript_sets_the_time_of_its_paragraph(self):
+        transcript = "[0:00] Hello there.\n[0:31] Now PayPal. It is the cheapest\n[1:02] stock I own, by far."
+        entry = {"quote": "It is the cheapest stock I own", "timestamp": "0:00"}
+        drop_unsourced(entry, "notes", transcript)
+        self.assertEqual({"quote": "It is the cheapest stock I own", "timestamp": "0:31"}, entry)
+
+    def test_with_a_transcript_only_a_verified_quote_gives_the_time(self):
+        transcript = "[0:00] Hello there.\n[0:31] Now PayPal."
+        no_quote, made_up = {"timestamp": "0:31"}, {"timestamp": "0:31", "quote": "PayPal is my favourite stock"}
+        drop_unsourced(no_quote, self.NOTES, transcript)
+        drop_unsourced(made_up, self.NOTES, transcript)
+        self.assertEqual(({}, {}), (no_quote, made_up))
+
+    def test_too_long_quote_is_dropped_not_the_episode(self):
+        long_quote = "PayPal is cheap. " * 20
+        entry = {"quote": long_quote.strip()}
+        drop_unsourced(entry, long_quote, f"[0:31] {long_quote}")
+        self.assertEqual({}, entry)
+
+    def test_too_short_quote_is_dropped(self):
+        entry = {"quote": "PYPL:"}
+        drop_unsourced(entry, self.NOTES)
+        self.assertEqual({}, entry)
+
+    def test_part_of_a_longer_time_is_not_a_timestamp(self):
+        entry = {"timestamp": "2:03"}
+        drop_unsourced(entry, self.NOTES)
+        self.assertEqual({}, entry)
 
 
 class ProcessTest(unittest.TestCase):

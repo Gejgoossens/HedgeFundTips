@@ -17,6 +17,8 @@ data class EpisodeEntity(
     val summaryNlJson: String,
     /** Content hash from index.json; a different hash means the file changed. */
     val sha: String,
+    /** The episode on YouTube (#40), added in database version 5. */
+    val videoUrl: String? = null,
 )
 
 @Entity(tableName = "episode_tickers", indices = [Index("episodeNumber"), Index("ticker")])
@@ -29,6 +31,10 @@ data class EpisodeTickerEntity(
     val sentiment: String,
     val noteNl: String,
     val theme: String?,
+    /** Optional detail (#38), added in database version 5. */
+    val detailNl: String? = null,
+    val quote: String? = null,
+    val timestamp: String? = null,
 )
 
 @Entity(tableName = "episode_sectors", indices = [Index("episodeNumber")])
