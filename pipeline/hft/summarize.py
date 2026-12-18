@@ -17,6 +17,16 @@ class SummaryError(Exception):
     pass
 
 
+# A summary point about the sources ("the show notes contain no details") instead of the episode (#41).
+_ABOUT_SOURCES = re.compile(r"show\s*-?\s*notes|transcript", re.IGNORECASE)
+
+
+def about_sources(data):
+    """The title or summary points that talk about the sources rather than about what Tom said."""
+    texts = [data.get("title_nl")] + list(data.get("summary_nl") or [])
+    return [t for t in texts if isinstance(t, str) and _ABOUT_SOURCES.search(t)]
+
+
 def build_prompt(item, notes, transcript=""):
     rules = (PIPELINE_DIR / "prompt.md").read_text(encoding="utf-8")
     prompt = (
@@ -70,6 +80,10 @@ def summarize(item, notes, run=claude_cli, transcript="", vid=None):
     if not isinstance(data, dict):
         raise SummaryError("Claude's reply is not a JSON object")
     data["episode"], data["date"], data["url"] = item.episode, item.date, item.url
+    meta = about_sources(data)
+    if meta:
+        # Too little to go on (blocked transcript, post without notes): better no episode today than this (#41).
+        raise SummaryError(f"summary describes the sources instead of the episode: {meta[0][:120]!r}")
     data.pop("video_url", None)
     if vid:
         data["video_url"] = video_url(vid)

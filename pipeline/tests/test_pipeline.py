@@ -6,7 +6,7 @@ from pathlib import Path
 
 from hft.feed import FeedItem, episode_number, parse_feed
 from hft.notes import extract_notes
-from hft.run import process
+from hft.run import article_urls, process, redo
 from hft.store import DataDir, episode_errors
 from hft.summarize import SummaryError, build_prompt, drop_unsourced, parse_reply
 
@@ -334,3 +334,92 @@ class ProcessTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class LinkedArticleTest(unittest.TestCase):
+    """#41: an episode post that only has the video and a link to Tom's article for that week."""
+
+    POST = (
+        "<html><body><div class='entry-content'><iframe src='https://www.youtube.com/embed/AAAAAAAAAAA'></iframe>"
+        "<p><a href='https://www.hedgefundtips.com/ready-set-demo/'>Ready, Set, Demo</a></p>"
+        "<p><a href='/category/videocast-weekly-recap/'>Recap</a> <a href='https://example.com/x/'>x</a>"
+        " <a href='https://www.hedgefundtips.com/hedge-fund-tips-with-tom-hayes-podcast-episode-101/'>pod</a></p>"
+        "</div></body></html>"
+    )
+    ARTICLE = "<html><body><div class='entry-content'><p>DEMO: Tom likes DEMO for its margins.</p></div></body></html>"
+
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.data = Path(self.tmp.name)
+        self.items = [i for i in parse_feed(fixture("feed.xml")) if i.episode == 101]
+        self.fetched, self.prompts = [], []
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def get(self, url):
+        self.fetched.append(url)
+        return self.ARTICLE if "ready-set-demo" in url else self.POST
+
+    def claude(self, prompt):
+        self.prompts.append(prompt)
+        return json.dumps(valid_episode(101))
+
+    def test_only_articles_on_the_site_count(self):
+        links = ["/ready-set-demo", "https://hedgefundtips.com/ready-set-demo/", "https://www.hedgefundtips.com/tag/x/",
+                 "https://evil.example/www.hedgefundtips.com/a/", "https://www.hedgefundtips.com/b/",
+                 "https://www.hedgefundtips.com/c/", "mailto:tom@example.com"]
+        self.assertEqual(["https://www.hedgefundtips.com/ready-set-demo/", "https://www.hedgefundtips.com/b/"],
+                         article_urls(links))
+
+    def test_linked_article_text_goes_to_claude(self):
+        published, failed = process(self.items, self.data, get=self.get, run=self.claude, log=lambda _: None,
+                                    captions=lambda vid: [])
+        self.assertEqual(([101], {}), (published, failed))
+        self.assertIn("Tom likes DEMO for its margins.", self.prompts[0])
+        self.assertIn("Article by Tom Hayes linked from the episode post", self.prompts[0])
+        self.assertNotIn("https://example.com/x/", self.fetched)
+        self.assertFalse(any("podcast-episode" in url or "/category/" in url for url in self.fetched))
+
+    def test_unreadable_article_still_summarises_the_notes(self):
+        def get(url):
+            if "ready-set-demo" in url:
+                raise OSError("404")
+            return self.POST
+
+        published, _ = process(self.items, self.data, get=get, run=self.claude, log=lambda _: None)
+        self.assertEqual([101], published)
+        self.assertIn("<show_notes>\nFull notes for 101 from the feed.\n</show_notes>", self.prompts[0])
+
+    def test_summary_about_the_sources_is_not_published(self):
+        def claude_meta(prompt):
+            data = valid_episode(101)
+            data["summary_nl"][-1] = "De show notes bevatten verder geen details over aandelen."
+            return json.dumps(data)
+
+        published, failed = process(self.items, self.data, get=self.get, run=claude_meta, log=lambda _: None)
+        self.assertEqual([], published)
+        self.assertIn("sources", failed[101])
+        self.assertFalse(DataDir(self.data).episode_path(101).exists())
+
+    def test_redo_replaces_a_published_episode(self):
+        process(self.items, self.data, get=self.get, run=self.claude, log=lambda _: None)
+
+        def claude_new(prompt):
+            data = valid_episode(101)
+            data["title_nl"] = "Opnieuw samengevat"
+            return json.dumps(data)
+
+        published, failed = redo(101, self.data, get=self.get, run=claude_new, log=lambda _: None)
+        self.assertEqual(([101], {}), (published, failed))
+        store = DataDir(self.data)
+        self.assertEqual("Opnieuw samengevat", json.loads(store.episode_path(101).read_text())["title_nl"])
+        self.assertEqual([], store.validate_all())
+
+    def test_failed_redo_keeps_the_published_episode(self):
+        process(self.items, self.data, get=self.get, run=self.claude, log=lambda _: None)
+        before = DataDir(self.data).episode_path(101).read_bytes()
+        published, failed = redo(101, self.data, get=self.get, run=lambda _: "{}", log=lambda _: None)
+        self.assertEqual([], published)
+        self.assertEqual([101], list(failed))
+        self.assertEqual(before, DataDir(self.data).episode_path(101).read_bytes())

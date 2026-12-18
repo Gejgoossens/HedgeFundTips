@@ -116,7 +116,13 @@ fun HftApp(navController: NavHostController = rememberNavController()) {
             composable<EpisodesRoute> {
                 val viewModel: EpisodesViewModel = hiltViewModel()
                 val rows by viewModel.rows.collectAsState()
-                EpisodesScreen(rows, onOpenEpisode = { navController.navigate(EpisodeRoute(it)) })
+                val refreshing by viewModel.refreshing.collectAsState()
+                EpisodesScreen(
+                    rows,
+                    onOpenEpisode = { navController.navigate(EpisodeRoute(it)) },
+                    refreshing = refreshing,
+                    onRefresh = viewModel::refresh,
+                )
             }
             composable<EpisodeRoute>(
                 deepLinks = listOf(navDeepLink<EpisodeRoute>(basePath = EPISODE_DEEP_LINK_BASE)),

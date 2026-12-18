@@ -14,8 +14,10 @@ import androidx.compose.foundation.layout.safeDrawing
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
+import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
+import androidx.compose.material3.pulltorefresh.PullToRefreshBox
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -39,12 +41,26 @@ internal val episodeDateFormat: DateTimeFormatter = DateTimeFormatter.ofLocalize
 /** Bottom space so the last item scrolls clear of the floating navigation. */
 private val NavigationClearance = 112.dp
 
-/** The episode archive, newest first. [rows] is null while loading. */
+/** The episode archive, newest first. [rows] is null while loading. Pull down to sync episodes now. */
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun EpisodesScreen(rows: List<EpisodeRow>?, onOpenEpisode: (Int) -> Unit, modifier: Modifier = Modifier) {
+fun EpisodesScreen(
+    rows: List<EpisodeRow>?,
+    onOpenEpisode: (Int) -> Unit,
+    modifier: Modifier = Modifier,
+    refreshing: Boolean = false,
+    onRefresh: () -> Unit = {},
+) {
+    PullToRefreshBox(isRefreshing = refreshing, onRefresh = onRefresh, modifier = modifier.fillMaxSize()) {
+        EpisodeList(rows, onOpenEpisode)
+    }
+}
+
+@Composable
+private fun EpisodeList(rows: List<EpisodeRow>?, onOpenEpisode: (Int) -> Unit) {
     val insets = WindowInsets.safeDrawing.asPaddingValues()
     LazyColumn(
-        modifier.fillMaxSize(),
+        Modifier.fillMaxSize(),
         contentPadding = PaddingValues(
             start = 16.dp,
             end = 16.dp,
