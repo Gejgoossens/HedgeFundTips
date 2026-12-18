@@ -15,13 +15,15 @@
       "ticker": "PYPL",
       "sentiment": "positive",
       "note_nl": "Tom ziet herstel van winstgroei en marges en verwacht minstens een verdubbeling over drie jaar.",
-      "theme": "value"
+      "theme": "value",
+      "detail_nl": "Tom noemde een gemengde instapkoers van ongeveer $49 bij een koers van circa $58, ver onder de piek van $300. Omzet, winst en vrije kasstroom ($6 tot 6,5 miljard) zijn op recordniveau en de winstgroei keert terug naar dubbele cijfers. Stripe en Advent boden $60,50 per share, wat de raad weigerde. Tom ziet een verdubbeling of meer in drie jaar en een koers boven $100 binnen één tot vier jaar."
     },
     {
       "ticker": "VFC",
       "sentiment": "positive",
       "note_nl": "Tom koopt bij op elke terugval naar de $10-tientallen en ziet $40-45, gesteund door CEO Bracken Darrell.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "De koers verdubbelde naar ongeveer $20 vanaf ongeveer $12. Tom ziet $40 tot $45 en koopt met nieuw geld bij op elke daling naar de tientallen. De these rust op CEO Bracken Darrell, die Supreme en Dickies verkocht, schuld aflostte en 75% van de portefeuille weer naar groei bracht. Vans zou een bodem vormen."
     },
     {
       "ticker": "GXO",
@@ -33,13 +35,15 @@
       "ticker": "CPS",
       "sentiment": "positive",
       "note_nl": "Tom ziet veel opwaarts potentieel door kostenverlaging en herstel van autoverkopen.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "Tom begon in mei 2022 te kopen rond $7 en kocht bij op $5 en $3. Na $600 miljoen kostenbesparing schat hij $10 tot 12 winst per aandeel bij 17 miljoen auto-verkopen per jaar. Bij ongeveer $17 tot 18 ziet hij $100 bij een multiple van 10 en $200 bij 20. Zelfs $50 zou ongeveer een verdrievoudiging zijn."
     },
     {
       "ticker": "QXO",
       "sentiment": "positive",
       "note_nl": "Tom noemt het een grote positie en verwacht een viervoudiging tot vijfvoudiging over drie tot zes jaar.",
-      "theme": "housing"
+      "theme": "housing",
+      "detail_nl": "Brad Jacobs investeerde ongeveer $1 miljard eigen geld. Bij een herstel van de woningmarkt werkt operationele hefboom door. Tom verkiest QXO boven huizenbouwers: een verdubbeling bij een bouwer kan een vijfvoudiging bij QXO betekenen."
     },
     {
       "ticker": "CRK",
@@ -122,7 +126,8 @@
       "ticker": "NVDA",
       "sentiment": "negative",
       "note_nl": "Tom ziet een kortetermijn-opruiming: handelaren kunnen tot jaareinde kopen, beleggers wachten tot 2027.",
-      "theme": "AI"
+      "theme": "AI",
+      "detail_nl": "Tom noemde de week een kortetermijn-opruiming en een 'sell the rumor, buy the news'-situatie. Volgens hem wordt CUDA doorbroken door AI, waardoor Nvidia meer een commodity-speler wordt. Hij is tegen een staatsbelang in het bedrijf."
     },
     {
       "ticker": "INTC",
@@ -256,5 +261,6 @@
       "sentiment": "neutral",
       "note_nl": "Tom zegt dat GLP-1-aandelen rust nodig hebben en mogelijk verder kunnen dalen."
     }
-  ]
+  ],
+  "video_url": "https://www.youtube.com/watch?v=3bheUVZfk48"
 }

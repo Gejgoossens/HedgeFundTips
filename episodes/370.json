@@ -15,53 +15,62 @@
       "ticker": "NVDA",
       "sentiment": "negative",
       "note_nl": "Tom heeft geen positie, blijft aan de zijlijn tot er duidelijkheid is over de leiding en ziet een bounce als kans om te verkopen.",
-      "theme": "AI"
+      "theme": "AI",
+      "detail_nl": "Tom heeft geen positie en is niet short. Een bounce naar het jaareinde is mogelijk, maar zelfs een stijging naar circa $175 zou hij verkopen aan anderen. Hij begint pas te kijken rond $80-$100 (misschien $120), met een daling van ongeveer 60% zoals in 2022 als mogelijkheid. Hij wacht op een externe CEO die de vendor financing kan beoordelen."
     },
     {
       "ticker": "XRAY",
       "sentiment": "positive",
       "note_nl": "Grote positie en klassieke turnaround; Tom koopt bij op zwakte en ziet 12 tot 24 maanden geduld.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "Het aandeel daalt mee met small caps als de rente stijgt. Er is circa $2B schuld zonder grote aflossing tot 2030. Tom noemt heropende distributieovereenkomsten, de groei van Wellspect en de dividendverlaging. Een verkoop van Wellspect ($1,3-$1,5B) zou circa 75% van de schuld kunnen aflossen; hij ziet 12 tot 24 maanden geduld."
     },
     {
       "ticker": "BABA",
       "sentiment": "positive",
       "note_nl": "Tom noemt de cijfers geweldig en kocht deze week fors bij, ook via long-dated call spreads.",
-      "theme": "AI cloud"
+      "theme": "AI cloud",
+      "detail_nl": "De omzet lag 10% boven de verwachting, met AI-cloud en compute +53% en externe klantomzet +64% naar $7B. De cloud-EBITDA steeg 121%. Het management bevestigde het doel van $100B externe cloudomzet in 2030. Tom kocht aandelen en langlopende call spreads."
     },
     {
       "ticker": "AAP",
       "sentiment": "positive",
       "note_nl": "Tom ziet het margeherstel doorzetten en verwacht dat het aandeel naar $100 en hoger gaat.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "De winst per aandeel kan volgens Tom richting circa $7 gaan bij 7% marge op $9B omzet. Het aandeel staat rond $45 (12,7x verwachte winst) na een bodem van $28. De vrije kasstroom werd verhoogd naar $150M."
     },
     {
       "ticker": "SWK",
       "sentiment": "positive",
       "note_nl": "Sterke kwartaalcijfers en hogere verwachtingen; een adempauze zou Tom niet verbazen, maar hij ziet nog rugwind van de woningmarkt.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "Organische groei was +4% en de winst per aandeel $1,64 (+14,7%). De winstverwachting voor het jaar steeg naar $5,95-$6,25. Het aandeel staat op 17x verwachte winst. De portefeuille houdt nog 100% van de aandelen."
     },
     {
       "ticker": "CPS",
       "sentiment": "positive",
       "note_nl": "Tom koopt en ziet piekwinst van $12–$14 per aandeel, wat bij 10x bijna een vervijfvoudiging zou zijn.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "Tom noemt zijn eigen berekening conservatief. Bij 10x die winst zou het bijna een vervijfvoudiging zijn. Het aandeel is volgens hem minder risicovol dan bij zijn eerdere instap."
     },
     {
       "ticker": "QXO",
       "sentiment": "positive",
-      "note_nl": "Tom noemt het een cadeautje en kocht de hele dag bij; het bedrijf wint marktaandeel in een zwakke woningmarkt."
+      "note_nl": "Tom noemt het een cadeautje en kocht de hele dag bij; het bedrijf wint marktaandeel in een zwakke woningmarkt.",
+      "detail_nl": "Het bedrijf wint marktaandeel in een zwakke woningmarkt. Brad Jacobs zei dat QXO 'nowhere near done' is en al AI-bots gebruikt voor bestellingen."
     },
     {
       "ticker": "CRK",
       "sentiment": "positive",
       "note_nl": "Tom zet voor het eerst in jaren nieuw geld in, onder meer vanwege reserves, LNG-export en stroomvraag van datacenters.",
-      "theme": "energy"
+      "theme": "energy",
+      "detail_nl": "Zijn oorspronkelijke instap lag in de vijftig. Hij noemt 30 jaar reserves, een afgeloste balans, recordexport van Amerikaans LNG en groeiend stroomverbruik van datacenters. De downgrade van Morgan Stanley vindt hij irrelevant."
     },
     {
       "ticker": "DIS",
       "sentiment": "positive",
-      "note_nl": "Tom maakt zich geen zorgen over één kwartaal en ziet zwakte als koopkans; streaming genereert nu positieve free cash flow."
+      "note_nl": "Tom maakt zich geen zorgen over één kwartaal en ziet zwakte als koopkans; streaming genereert nu positieve free cash flow.",
+      "detail_nl": "De nieuwe CEO investeert in parken en cruises, streaming genereert positieve free cashflow en ESPN is uitverkocht aan adverteerders. Het aandeel breekt uit een cup-and-handle met een doel van circa $140."
     },
     {
       "ticker": "PYPL",
@@ -78,7 +87,8 @@
       "ticker": "GXO",
       "sentiment": "positive",
       "note_nl": "Tom vindt het met circa $55 nog te goedkoop en noemt het zijn humanoïde-robotspel.",
-      "theme": "robotics"
+      "theme": "robotics",
+      "detail_nl": "De leiding mikt op circa $7 winst per aandeel in 2030; Tom komt uit op $7,30. Bij 15x is dat circa $100, bij 18-20x $130-$140."
     },
     {
       "ticker": "ETSY",

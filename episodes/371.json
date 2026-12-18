@@ -15,19 +15,22 @@
       "ticker": "PYPL",
       "sentiment": "positive",
       "note_nl": "Grootste positie van Tom, met circa 15% vrije kasstroomrendement en terugkoop van 13-15% van de aandelen per jaar.",
-      "theme": "value"
+      "theme": "value",
+      "detail_nl": "PayPal is Toms grootste positie. Hij noemt een vrije kasstroomrendement van ongeveer 15% op 6 tot 6,5 miljard dollar per jaar, waarbij jaarlijks 13 tot 15% van de aandelen wordt ingekocht. Vergeleken met Stripe is PayPal met 7,3 keer de vrije kasstroom veel lager gewaardeerd dan Stripe met 62,5 keer. Hij ziet op normale basis over meerdere jaren 100 dollar of meer en noemt PayPal zijn keuze om door 2027 aan te houden."
     },
     {
       "ticker": "BABA",
       "sentiment": "positive",
       "note_nl": "Volgens Tom de goedkoopste AI-speler wereldwijd en zijn enige AI-kostenpost; hij kocht vorige week bij.",
-      "theme": "AI"
+      "theme": "AI",
+      "detail_nl": "Tom noemt Alibaba de enige AI-kostenpost in zijn portefeuille en de goedkoopste AI-speler wereldwijd. Het bedrijf is volgens hem marktleider in Chinese e-commerce en cloud (38,1% aandeel), met cloudgroei van 53% en een waardering van ongeveer 13 keer de winst van volgend jaar. Hij kocht vorige week bij en zette opnieuw opties in, bovenop de volledige aandelenpositie met een basis van ongeveer 82 dollar. Als risico noemt hij nieuwe exportbeperkingen die de cloudgroei in 2027 drukken."
     },
     {
       "ticker": "XRAY",
       "sentiment": "positive",
       "note_nl": "Tom kocht vorige week alle aandelen die hij kon krijgen; de waarde van Wellspect lijkt bijna de hele beurswaarde te dekken.",
-      "theme": "value"
+      "theme": "value",
+      "detail_nl": "Tom kocht vorige week alle aandelen die hij kon krijgen en wil dat de koers laag blijft voor nieuw geld. De beurswaarde is ongeveer 1,7 miljard dollar, terwijl de Wellspect-eenheid ongeveer 1,3 tot 1,4 miljard waard zou zijn. Verkoop daarvan zou ongeveer 75% van de schuld aflossen, met een mogelijke herwaardering naar 40 tot 50 dollar."
     },
     {
       "ticker": "VFC",
@@ -120,7 +123,8 @@
       "ticker": "MU",
       "sentiment": "negative",
       "note_nl": "Tom noemt Micron het AI-aandeel om te mijden en zou de jaareindbounce niet najagen.",
-      "theme": "AI"
+      "theme": "AI",
+      "detail_nl": "Tom noemt Micron het AI-aandeel om te mijden na de uitverkoop. Hij verwacht dat de bounce aan het jaareinde wordt verkocht en zou die niet najagen. BNP verlaagde het advies en de groei van de NAND-contractprijzen werd verlaagd naar 0 tot -5%. Hij benadrukt dat het een cyclisch grondstoffenbedrijf is dat goedkoop kan lijken op piekwinsten."
     },
     {
       "ticker": "AMAT",
@@ -266,5 +270,6 @@
       "sentiment": "positive",
       "note_nl": "Datacenters tot 2028 verhogen de vraag naar stroom en gas, zoals bij Comstock."
     }
-  ]
+  ],
+  "video_url": "https://www.youtube.com/watch?v=vNUkX-_Ut5s"
 }

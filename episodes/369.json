@@ -15,25 +15,29 @@
       "ticker": "CPS",
       "sentiment": "positive",
       "note_nl": "Tom noemt de kwartaalmiss een kwestie van timing en koopt voor het eerst sinds lange tijd bij.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "Q3-omzet was $708,6M, maar de aangepaste EBITDA van $52,8M bleef onder de verwachte $71M door aan olie gekoppelde grondstofkosten. De jaarprognose voor EBITDA ging omlaag naar $235M-$245M. Tom noemt dit een kwestie van timing ('when, not if'). Hij ziet een winst per aandeel van meer dan $10 en zegt voor het eerst in lange tijd te kopen."
     },
     {
       "ticker": "PYPL",
       "sentiment": "positive",
       "note_nl": "Zijn grootste positie, waardering van circa 9x winst, hij ziet circa $120 en wil bijkopen bij een daling naar het midden van de $50.",
-      "theme": "value"
+      "theme": "value",
+      "detail_nl": "Tom noemt ongeveer $6 mld vrije kasstroom, circa 13% aan jaarlijkse inkoop van eigen aandelen en ongeveer $600M aan AI-kostenbesparing. Het aandeel handelt op ongeveer 9x winst. Hij wil bij een daling naar het midden van de $50 nieuw geld inzetten en ziet over een aantal jaren ongeveer $120."
     },
     {
       "ticker": "XRAY",
       "sentiment": "positive",
       "note_nl": "Tom koopt dagelijks bij en ziet de tegenwind grotendeels als tijdelijk.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "De omzet daalde 7% tot $836M en de jaarprognose voor winst per aandeel ging omlaag naar $1,20-$1,25. Tom ziet de tegenwind grotendeels als tijdelijk. Het aandeel handelt op 7,7x het midden van de prognose tegen ongeveer 15,5x voor Envista. Hij verwacht dat implantaten halverwege tot eind 2027 stabiliseren."
     },
     {
       "ticker": "VFC",
       "sentiment": "positive",
       "note_nl": "De turnaround werkt, maar Tom wacht na de forse stijging op een terugval naar de hoge $10.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "Het aandeel is ongeveer 80% gestegen in enkele weken, van circa $13 naar $22. The North Face, Timberland en Altra zijn sterk en Vans wint aan populariteit. Tom wacht op een daling naar de hoge $10 voordat hij instapt."
     },
     {
       "ticker": "GXO",
@@ -132,7 +136,8 @@
       "ticker": "NVDA",
       "sentiment": "negative",
       "note_nl": "Tom blijft aan de zijlijn na het vertrek van Huang en vindt kopen op $160 of $180 bij een bounce 'no bueno'; interessant pas rond $80-$100.",
-      "theme": "AI"
+      "theme": "AI",
+      "detail_nl": "Het aandeel daalde van $243 naar $166 (-33%). Tom wil een externe CEO die de financiering en de circulaire deals doorlicht; een interim-CEO met dezelfde CFO is volgens hem niet genoeg. Bij een kleine opleving zou hij de sterkte gebruiken om af te bouwen en kopen op $160 of $180 noemt hij 'no bueno'."
     },
     {
       "ticker": "INTC",
@@ -196,5 +201,6 @@
       "horizon": "6 months",
       "note_nl": "Tom verwacht dat discretionaire bestedingen ongeveer zes maanden sterk zullen zijn."
     }
-  ]
+  ],
+  "video_url": "https://www.youtube.com/watch?v=nZl5QvBXSDc"
 }
