@@ -15,25 +15,29 @@
       "ticker": "PYPL",
       "sentiment": "positive",
       "note_nl": "Tom noemt PayPal de grootste positie en ziet de intrinsieke waarde als ruim het dubbele van het huidige niveau.",
-      "theme": "value"
+      "theme": "value",
+      "detail_nl": "PayPal is de grootste positie in de portefeuille. Tom noemt een vrijekasstroomrendement van ongeveer 15% en wijst op groei bij Venmo, buy-now-pay-later (ongeveer 15%) en de advertentietak. De portefeuille kocht in ongeveer drie jaar ongeveer 27% van de positie terug en koopt nog ongeveer 15% bij. Hij schat de intrinsieke waarde op $120-$150 per aandeel."
     },
     {
       "ticker": "CRK",
       "sentiment": "positive",
       "note_nl": "Tom noemt Comstock de goedkoopste gasproducent en kocht deze week stevig bij.",
-      "theme": "natural gas"
+      "theme": "natural gas",
+      "detail_nl": "Comstock zit in de Haynesville-shale, dicht bij LNG-exportterminals, en profiteert volgens Tom van de vraag van datacenters. Jerry Jones bezit 71% van de aandelen. Het aandeel handelt ongeveer 75% onder Toms schatting van de reservewaarde. Hij mikt op een waardering van ongeveer $20 miljard, grofweg vijf keer de huidige waarde."
     },
     {
       "ticker": "QXO",
       "sentiment": "positive",
       "note_nl": "Tom kocht de hele week bij en ziet Brad Jacobs overnames doen in een zwakke huizenmarkt.",
-      "theme": "roll-up"
+      "theme": "roll-up",
+      "detail_nl": "Jacobs bouwde eerder United Rentals en XPO Logistics. De strategie is QXO-aandelen uitgeven tegen 18-20x EBITDA en bedrijven kopen tegen 8-12x. Tom leest de lagere kwartaalschatting van William Blair als teken dat Jacobs de zwakke huizenmarkt gebruikt voor kleine overnames. Jacobs heeft ongeveer $1 miljard eigen geld in het aandeel."
     },
     {
       "ticker": "XRAY",
       "sentiment": "positive",
       "note_nl": "Tom kocht flink bij; nieuwe CEO herstelt de distributieovereenkomsten en het aandeel staat op ongeveer 6x verwachte winst.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "Het bedrijf heeft ongeveer $2 miljard schuld zonder aflossingen voor 2029. De nieuwe CEO tekende de distributieovereenkomsten met grote tandheelkundige distributeurs opnieuw, met deze week een nieuwe afspraak in het Midwesten. Het effect duurt volgens het management 6-9 maanden. Het aandeel handelt op ongeveer 6x de verwachte winst."
     },
     {
       "ticker": "GXO",
@@ -45,13 +49,15 @@
       "ticker": "EL",
       "sentiment": "positive",
       "note_nl": "Na sterke kwartaalcijfers en herstel van de marges bespreekt Tom de turnaround uitgebreid.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "De organische omzet groeide 5,3% in het kwartaal, het vierde kwartaal op rij met groei. De bedrijfsmarge steeg met 320 basispunten naar 11,2% en de verwachting voor boekjaar 2027 werd verhoogd naar 12,7%-13,5%. Tom wijst op winst per aandeel van $7,24 bij de marges van 2022, tegenover $3,10-$3,35 in de huidige verwachting."
     },
     {
       "ticker": "GOOS",
       "sentiment": "positive",
       "note_nl": "Omzet groeide 10,3%, de CEO kocht aandelen en het aandeel staat op ongeveer 9x verwachte winst.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "De omzet groeide 10,3% naar $118 miljoen, boven de verwachte $108 miljoen. CEO Dani Reiss kocht 100.000 aandelen voor $10,62. Het aandeel staat ongeveer 90% onder het hoogste niveau ooit en handelt op ongeveer 9x de verwachte winst, tegenover 26x mediaan sinds de beursgang. Tom schat dat ongeveer 12% van de omzet aan Amerikaanse importheffingen is blootgesteld."
     },
     {
       "ticker": "DEO",
@@ -63,19 +69,22 @@
       "ticker": "CPS",
       "sentiment": "positive",
       "note_nl": "Geen schuldaflossingen tot 2030; Tom blijft bijkopen.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "Volgens Tom weerspiegelt de recente koersdaling marktruis en geen verandering in het bedrijf. Het bedrijf verdient meer omzet per hybride of elektrische auto dan per auto met verbrandingsmotor, wat volgens hem nog niet in de schattingen zit."
     },
     {
       "ticker": "HRL",
       "sentiment": "positive",
       "note_nl": "Insiders kopen en het dividendrendement is ongeveer 6,5% met 65 jaar opeenvolgende verhogingen.",
-      "theme": "dividend"
+      "theme": "dividend",
+      "detail_nl": "Bestuursvoorzitter William Nuland kocht deze week voor $21.000 aan aandelen. Het dividend is 65 jaar op rij verhoogd. Tom koppelt het aandeel aan het thema eiwitten en GLP-1."
     },
     {
       "ticker": "VFC",
       "sentiment": "positive",
       "note_nl": "Tom verwacht dat Vans als eerste herstelt; Timberland en The North Face herstellen al.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "Tom ziet Vans als eerste in de uitverkoop en dus als eerste eruit. Hij volgt merkpopulariteit via de uitverkochte tourdata van Olivia Rodrigo in Vans. VF werkt samen met DoorDash voor bezorging op dezelfde dag. Bij $60 binnen 12 maanden gaat hij met zijn dochters naar een concert van haar."
     },
     {
       "ticker": "NOV",
@@ -87,7 +96,8 @@
       "ticker": "BABA",
       "sentiment": "positive",
       "note_nl": "Tom noemt Alibaba de goedkoopste AI-speler ter wereld en kocht ook deze week bij.",
-      "theme": "AI"
+      "theme": "AI",
+      "detail_nl": "Alibaba heeft belangen in bijna alle grote Chinese AI-startups, waaronder ongeveer 33% van Moonshot AI, dat volgens berichten een beursgang in 2027 plant op $50 miljard. De portefeuille verdiende vorig jaar aan het aandeel en ongeveer 7x op call-spreads."
     },
     {
       "ticker": "WSO",
@@ -213,5 +223,6 @@
       "sentiment": "negative",
       "note_nl": "Tom laat private credit liggen vanwege ondoorzichtigheid."
     }
-  ]
+  ],
+  "video_url": "https://www.youtube.com/watch?v=JtleSJxX-Fo"
 }

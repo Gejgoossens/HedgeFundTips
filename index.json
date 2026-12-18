@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-18T05:15:40Z",
+  "updated": "2026-12-18T12:39:26Z",
   "episodes": [
+    {
+      "episode": 279,
+      "date": "2025-02-22",
+      "sha": "cb4307f62a89a422e3cb220cd1971a2e7d3b6129913ea310d696ed6196a618e1"
+    },
+    {
+      "episode": 280,
+      "date": "2025-03-01",
+      "sha": "813147ffd73986c32877e7f2ca6f2f50bed4958f51bc9f2f7a2be11f2d553ab4"
+    },
+    {
+      "episode": 282,
+      "date": "2025-03-15",
+      "sha": "405d4bcd0273eaa116223053e4920627dcb402611b76bf42ebea3db88a267f3d"
+    },
+    {
+      "episode": 283,
+      "date": "2025-03-22",
+      "sha": "20fe2ad5cf53778b18a5608be83af10fc0af12e1b5b2ab3a0fe306298d37ee9f"
+    },
+    {
+      "episode": 284,
+      "date": "2025-03-29",
+      "sha": "aac1c6311a7f0ebacf38a5ce061f75db9dd589e49d00b7551c4be29cd212bab8"
+    },
+    {
+      "episode": 285,
+      "date": "2025-04-05",
+      "sha": "60c302235bf711dda56c75ab3f1f4e0445076d20cffb4789d4d5b48d651d39bd"
+    },
     {
       "episode": 286,
       "date": "2025-04-12",
@@ -30,6 +60,11 @@
       "episode": 292,
       "date": "2025-05-22",
       "sha": "c3494e0bbc78f6692d3c0049def515d335733d883c3fdc37773138b135a2eae4"
+    },
+    {
+      "episode": 293,
+      "date": "2025-05-31",
+      "sha": "d534a420e079cc028429c45707545d0911abe1b7f386886b89dd393c3a105aec"
     },
     {
       "episode": 294,
@@ -384,27 +419,27 @@
     {
       "episode": 364,
       "date": "2026-10-09",
-      "sha": "67dc08561a8cbfdba64efd286665a3147e8819f4881ad2ad6076fe9b5157d98a"
+      "sha": "0e4a49ffa597b70e7f47168de2aee0a4650183d0d6f22427aaee4803ac97a5e4"
     },
     {
       "episode": 365,
       "date": "2026-10-18",
-      "sha": "084f305b526667d668ec6efeebb0f2cba0ba2139584aaccac3b9aeaa162357ac"
+      "sha": "f172445a6f8fc63354c9ae38fb10f5ec8066a9a4d473a124b5acc568c57f0525"
     },
     {
       "episode": 366,
       "date": "2026-10-23",
-      "sha": "38d26edfe2772977e3765cda68a0b6d033bbb676ed3efffbce6512a40c8d9223"
+      "sha": "c7fb66aacb05b5d23648b38302f2116c0da572e992efa858a96f92c7d098d030"
     },
     {
       "episode": 367,
       "date": "2026-10-30",
-      "sha": "abbf64522394560e924c8c5fa111cc27368493f3675e65aab72b93c57c118ea8"
+      "sha": "8b51bcfeac002c557b015cefde3c818cca05e75202fc2dd0f1431429188a41c5"
     },
     {
       "episode": 368,
       "date": "2026-11-05",
-      "sha": "c0d121767ac6ef5b910b2028a0009e352016a488cb20ec6bb1002ff779b28ed6"
+      "sha": "28a23b9d98bec49cf20753e6aea05be62cc1bbb7b225bf7ea4b6b749975cca8e"
     },
     {
       "episode": 369,
@@ -434,11 +469,16 @@
   ],
   "daily_from": 371,
   "backfill_attempts": {
-    "285": 1,
-    "287": 1,
-    "293": 1
+    "278": 1,
+    "281": 1,
+    "287": 2
   },
   "detail_refreshed": [
+    364,
+    365,
+    366,
+    367,
+    368,
     369,
     370,
     371,

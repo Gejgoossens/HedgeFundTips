@@ -15,90 +15,105 @@
       "ticker": "PYPL",
       "sentiment": "positive",
       "note_nl": "Staat weer op $57 zonder overname en voert de turnaround zelf uit, met meer geld dan schuld.",
-      "theme": "value"
+      "theme": "value",
+      "detail_nl": "PayPal is terug op $57 zonder dat er een overname is gekomen en blijft zijn omslag zelf uitvoeren. Volgens Toms schuldendashboard heeft PayPal een negatieve nettohefboom, dus meer cash dan schuld. Het is een van de gezondste balansen in de portefeuille."
     },
     {
       "ticker": "CRK",
       "sentiment": "positive",
       "note_nl": "Goedkoopste aardgasproducent van de VS; Tom noemt het een gasaandeel met een AI-calloptie en ziet 3 tot 5 jaar een koers van $40 tot $60.",
-      "theme": "natural gas"
+      "theme": "natural gas",
+      "detail_nl": "Tom noemt Comstock de goedkoopste aardgasproducent van de VS. Het bedrijf is $3,7-3,8 miljard waard tegenover een geschat reservewaarde van ongeveer $20 miljard, en hij mikt op $40-60 over 3-5 jaar. Het is een gasaandeel met een AI-calloptie, en de portefeuille koopt al sinds $12-14 deze week, wat hij nog vroeg noemt."
     },
     {
       "ticker": "BABA",
       "sentiment": "positive",
       "note_nl": "Volgens Tom het goedkoopste AI-aandeel ter wereld door belangen in Chinese AI-startups en CXMT; er is veel gekocht onder $110.",
-      "theme": "AI"
+      "theme": "AI",
+      "detail_nl": "Alibaba heeft aandelenbelangen in bijna alle grote Chinese AI-startups, waaronder circa 33% van Moonshot AI en een belang in CXMT. Tom schat $35-37 miljard aan AI-waarde die nog niet in de koers zit. De portefeuille kocht de afgelopen weken fors bij, telkens onder $110."
     },
     {
       "ticker": "QXO",
       "sentiment": "positive",
       "note_nl": "Brad Jacobs' bouwtoeleveranciersplatform; Tom vindt de angst voor verwatering overdreven en ziet een manier om het woningherstel te spelen.",
-      "theme": "housing"
+      "theme": "housing",
+      "detail_nl": "QXO bouwt onder Brad Jacobs een distributieplatform in bouwmaterialen, dakbedekking en isolatie. Het bedrijf heeft circa $4 miljard schuld, wat de koersdaling naar ongeveer $10 verklaart, maar Tom vindt de angst voor verwatering overdreven omdat Jacobs ongeveer $1 miljard eigen geld erin heeft. Er is geen belangrijke schuldaflossing tot 2031."
     },
     {
       "ticker": "XRAY",
       "sentiment": "positive",
       "note_nl": "Er is de afgelopen weken veel gekocht; schuld daalt en er is geen grote aflossing tot juni 2030.",
-      "theme": "healthcare"
+      "theme": "healthcare",
+      "detail_nl": "De portefeuille kocht de afgelopen twee weken fors bij in Dentsply Sirona. Het bedrijf heeft $922 miljoen liquiditeit, een dalende hefboom en geen grote aflossing tot juni 2030. Tom verwacht dat de winst in medtech dit kwartaal een dieptepunt bereikt en daarna tot 2027 weer versnelt."
     },
     {
       "ticker": "CCI",
       "sentiment": "positive",
       "note_nl": "Beste pure cell-towerbedrijf, profiteert van samenwerking met SpaceX en Starlink; rendement 5,3%.",
-      "theme": "dividend"
+      "theme": "dividend",
+      "detail_nl": "Crown Castle heeft 40.000 masten en profiteert volgens Tom doordat Starlink Mobile samenwerking met mastbedrijven nodig heeft voor signaal binnen gebouwen. Het aandeel steeg in een dag circa 20%, van ongeveer $65 naar $82 in anderhalve week, na de spectrumaankoop van Musk. Het bedrijf loste schuld af, verkocht de glasvezeltak en heeft een rendement van 5,3%."
     },
     {
       "ticker": "BA",
       "sentiment": "positive",
       "note_nl": "Sterke kwartaalcijfers, recordorderboek van $715 miljard en gewonnen defensiecontracten; aandeel ligt 19% onder de zomertop.",
-      "theme": "defense"
+      "theme": "defense",
+      "detail_nl": "Boeing haalde in Q2 een omzet van $24,6 miljard en leverde 171 vliegtuigen, het meeste sinds 2018. Het orderboek is een record van $715 miljard. Het aandeel staat 19% onder de zomerpiek door een vakbondsconflict (opgelost op 1 oktober) en een FAA-review van de 737 MAX 10 (afgerond zonder veiligheidsbezwaar). Boeing won ook het F/A-XX-programma van de Navy."
     },
     {
       "ticker": "SWK",
       "sentiment": "positive",
       "note_nl": "Cijfers boven verwachting, hogere winstverwachting voor het hele jaar en snelle schuldafbouw; dividend verhoogd naar $0,84.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "Stanley Black & Decker haalde in Q2 een omzet van $3,96 miljard en een aangepaste winst per aandeel van $1,57 tegenover $1,21 verwacht. De brutomarge steeg 620 basispunten naar 33,7% en de jaarverwachting ging omhoog naar $5,20-5,80 per aandeel. Het aandeel staat op $90, 70% boven het dieptepunt, en het dividend steeg naar $0,84, de 59e verhoging op rij."
     },
     {
       "ticker": "DEO",
       "sentiment": "positive",
       "note_nl": "Defensieve turnaround, nu rond $95; Tom mikt op boven $100.",
-      "theme": "defensive"
+      "theme": "defensive",
+      "detail_nl": "Diageo bodemde in april op $71, liep op naar $97, zakte terug naar $83 en staat nu weer rond $95. Tom mikt op boven $100. Het bedrijf lost schuld af en heeft $6 miljard liquiditeit."
     },
     {
       "ticker": "DIS",
       "sentiment": "positive",
       "note_nl": "Gestegen van $91 naar $111 door streamingplannen en uitverkochte parken.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "Disney bodemde dit jaar op $91 en steeg naar $111 dankzij de Super Bowl-streamingplannen op Disney+ en uitverkochte parken. De hefboom is 1,8x."
     },
     {
       "ticker": "EL",
       "sentiment": "positive",
       "note_nl": "Defensieve turnaround, nu rond $107; Tom verwacht snel nieuwe 52-wekenhoogtes.",
-      "theme": "defensive"
+      "theme": "defensive",
+      "detail_nl": "Estée Lauder bodemde dit jaar op $65, liep op naar $108, zakte naar $88 en staat nu weer rond $107. Tom verwacht binnenkort nieuwe 52-wekenhoogtes."
     },
     {
       "ticker": "GOOS",
       "sentiment": "positive",
       "note_nl": "Viel naar $7 door schuld- en tariefangst terwijl cashflow steeg; herstelt nu fors.",
-      "theme": "value"
+      "theme": "value",
+      "detail_nl": "Het aandeel zakte dit jaar naar $7 door angst voor schulden en tarieven, terwijl cashflow en omzet stegen. Tom noemt dit een voorbeeld van koers die afwijkt van waarde; het aandeel herstelt nu fors."
     },
     {
       "ticker": "CPS",
       "sentiment": "positive",
       "note_nl": "Eerste nieuwe aankoop sinds de lage tientallen; de schuld is geherfinancierd tot 2031 en de visie is ongewijzigd.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "De portefeuille deed de eerste nieuwe aankoop sinds het aandeel in de lage tienen stond, hoewel het door schuldzorgen nog laag staat. De schuld is al geherfinancierd tot 2031, contracten zijn aangepast voor inflatie en de hybride-inhoud per auto ligt hoger dan Toms oorspronkelijke model."
     },
     {
       "ticker": "HRL",
       "sentiment": "positive",
       "note_nl": "Herstelt mee met defensieve aandelen, nu rond $20; Tom verwacht binnen enkele maanden nieuwe 52-wekenhoogtes.",
-      "theme": "defensive"
+      "theme": "defensive",
+      "detail_nl": "Hormel liep van $19 naar $26, zakte naar $18 en staat nu rond $20. Tom verwacht binnen enkele maanden nieuwe 52-wekenhoogtes."
     },
     {
       "ticker": "NOV",
       "sentiment": "neutral",
-      "note_nl": "Op de kijklijst; bij een oplossing in Iran kan het aandeel naar $15 zakken, waar Tom zou bijkopen."
+      "note_nl": "Op de kijklijst; bij een oplossing in Iran kan het aandeel naar $15 zakken, waar Tom zou bijkopen.",
+      "detail_nl": "NOV liep van $11 naar $21 en staat nu op $18. Bij een oplossing in Iran kan het naar $15 zakken, waar Tom zou bijkopen vóór een grotere meerjarige beweging in de grondstoffencyclus."
     },
     {
       "ticker": "PFE",
@@ -309,5 +324,6 @@
       "sentiment": "neutral",
       "note_nl": "Woningverkopers geven op prijs toe: negatief voor huizenbouwers, positief voor bouwtoeleveranciers."
     }
-  ]
+  ],
+  "video_url": "https://www.youtube.com/watch?v=SpzMPwOsnu4"
 }

@@ -15,61 +15,71 @@
       "ticker": "CCI",
       "sentiment": "positive",
       "note_nl": "Torenbedrijf dat stijgt nadat SpaceX $8 miljard betaalde voor spectrum; Tom ziet dit als bevestiging dat masten nodig blijven.",
-      "theme": "dividend"
+      "theme": "dividend",
+      "detail_nl": "Crown Castle steeg ongeveer 16% op één dag nadat SpaceX $8 miljard bood voor landelijk 800MHz-spectrum. Tom wijst erop dat satellietsignaal ongeveer 10.000 keer zwakker is dan dat van een zendmast, en dat 90% van het mobiele gebruik binnen of in voertuigen plaatsvindt. De schuld is volledig vastrentend met een looptijd van circa 7 jaar, het dividendrendement is 5,24% en de aandelenkoers beweegt omgekeerd aan de 10-jaarsrente."
     },
     {
       "ticker": "CRK",
       "sentiment": "positive",
       "note_nl": "Aardgasproducent met AI als extra kans; ook zonder AI-vraag ziet Tom het aandeel als goedkoop.",
-      "theme": "natural gas"
+      "theme": "natural gas",
+      "detail_nl": "Tom noemt Comstock Resources een aardgasbedrijf met een AI-calloptie. Het aandeel handelt met circa 75% korting op bewezen en onbewezen reserves en ligt dicht bij 8 van de 12 LNG-exportterminals en bij de datacenterbouw in Oost-Texas. Hij ziet de neerwaartse kant beschermd met een verdubbeling tot verdrievoudiging in een slecht scenario, en 5 tot 10 keer in het AI-scenario."
     },
     {
       "ticker": "BABA",
       "sentiment": "positive",
       "note_nl": "Manier om AI-blootstelling te krijgen met beschermde neerwaartse kant; er is bijgekocht onder $110.",
-      "theme": "AI"
+      "theme": "AI",
+      "detail_nl": "Alibaba bezit een derde van Moonshot AI, een belang in CXMT en een derde van Ant Financial. Tom zegt dat de portefeuille bleef bijkopen onder $110 en hoopt op een kans onder $100. Hij wil geen andere Aziatische blootstelling dan Alibaba."
     },
     {
       "ticker": "XRAY",
       "sentiment": "positive",
       "note_nl": "Probleem met bankvoorwaarden is opgelost en de positie is groot geworden.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "Een zorg over een bankconvenant drukte het aandeel, maar die is opgelost doordat het bedrijf zijn kredietfaciliteit voor Q3 en Q4 heeft aangepast. Tom noemt dit een netto positief en de positie is groot geworden."
     },
     {
       "ticker": "CPS",
       "sentiment": "positive",
       "note_nl": "Nieuw geld erin voor het eerst sinds 2022; hybride auto's geven extra opwaarts potentieel.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "Tom kocht deze week nieuw bij, voor het eerst sinds de portefeuille het aandeel in 2022 voor $5 kocht. De schuld is geherfinancierd zonder zorgen tot 2030, ondanks een CCC-rating. Cooper Standard verdient circa 80% meer per auto op hybrides, en Tom verwacht dat hybrides stijgen van 14% van de Amerikaanse markt naar circa 34% eind van dit decennium."
     },
     {
       "ticker": "PYPL",
       "sentiment": "positive",
       "note_nl": "Grootste positie; turnaround gaat door en het bedrijf koopt veel eigen aandelen in.",
-      "theme": "value"
+      "theme": "value",
+      "detail_nl": "PayPal is de grootste positie en loopt richting $58. Het bedrijf koopt over drie jaar circa 45% van de eigen aandelen in. Tom speelt het stablecoin-thema liever via PayPal dan via een pure stablecoin-naam, en ziet een verdubbeling vanaf het huidige niveau, ook als hij het bij het rechte eind heeft niet nodig is."
     },
     {
       "ticker": "BAX",
       "sentiment": "positive",
       "note_nl": "Medtech-turnaround met nieuwe CEO, waardering van 11x winst en ruimte voor herwaardering.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "Baxter nam te veel over met Hill-Rom, schreef af en verkocht de trage nierdivisie. Nieuwe CEO Andrew Hitter past het kosten- en margeplan van Danaher toe. Het aandeel staat op 11x verwachte winst en Tom verwacht een herwaardering richting 16 tot 17x. De koers ging van $18 naar circa $25 en zijn doel is ruwweg een verdubbeling in drie tot vier jaar."
     },
     {
       "ticker": "PFE",
       "sentiment": "positive",
       "note_nl": "Angst voor patentafloop is volgens Tom overdreven; lage waardering en 6% dividend.",
-      "theme": "value"
+      "theme": "value",
+      "detail_nl": "Tom ziet in de overname van CGEN een groeiende kankertak en verwacht rond 2028 een maandelijkse orale GLP-1 van Metsera. Het aandeel handelt op 9x winst met een dividendrendement van 6%."
     },
     {
       "ticker": "VFC",
       "sentiment": "positive",
       "note_nl": "Turnaround onder CEO Bracken Darrell, met Vans dat terugkeert naar groei.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "VF Corp verkocht Supreme en Dickies om schulden af te lossen. Vans keert terug naar groei, geholpen door Olivia Rodrigo en een samenwerking met SZA. Het aandeel staat nu op $16 tot $17 en Tom ziet het in drie tot vier jaar op $50 of meer komen."
     },
     {
       "ticker": "DEO",
       "sentiment": "positive",
       "note_nl": "Defensieve aanvulling die ook werkt bij een recessie; sterke merken en veel vrije kasstroom.",
-      "theme": "defensive"
+      "theme": "defensive",
+      "detail_nl": "Diageo groeit in alle regio's behalve de VS en lost een tequila-specifiek probleem op. Het bedrijf genereert $3 miljard vrije kasstroom wereldwijd met merken als Crown Royal, Casamigos en Guinness."
     },
     {
       "ticker": "HRL",
@@ -87,7 +97,8 @@
       "ticker": "FMC",
       "sentiment": "neutral",
       "note_nl": "Kan failliet gaan door schulden, maar kan veel opleveren als het overleeft; behandel als optie met kleine positie.",
-      "theme": "speculative"
+      "theme": "speculative",
+      "detail_nl": "Tom zegt dat FMC failliet kan gaan door de schuldenlast en zwakke kasstroom, maar een vier- tot vijfvoudiger zou zijn bij overleving. Hij zou het als een optie zonder einddatum behandelen en bij een positie van 1 tot 2% uitgaan van nul."
     },
     {
       "ticker": "RMS.PA",
@@ -296,5 +307,6 @@
       "sentiment": "positive",
       "note_nl": "Crown Castle en torenbedrijven blijven volgens Tom essentieel voor draadloze netwerken."
     }
-  ]
+  ],
+  "video_url": "https://www.youtube.com/watch?v=7jeuL2Tb2N4"
 }

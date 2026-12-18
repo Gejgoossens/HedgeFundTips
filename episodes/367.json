@@ -15,37 +15,43 @@
       "ticker": "PYPL",
       "sentiment": "positive",
       "note_nl": "Grootste positie van Tom, met sterke Q3-cijfers, verhoogde verwachting en hoog vrije kasstroomrendement.",
-      "theme": "value"
+      "theme": "value",
+      "detail_nl": "De basis van de positie ligt rond $49, na bijkopen op de eerdere daling naar ongeveer $38. De winst per aandeel kwam uit op $1.45 tegen $1.31 verwacht, en de verwachting voor de vrije kasstroom ging naar $6,5 miljard. Tom noemt een vrije-kasstroomrendement van circa 14% en zegt dat de inkoop van eigen aandelen op zichzelf al op een verdubbeling over enkele jaren wijst."
     },
     {
       "ticker": "ETSY",
       "sentiment": "positive",
       "note_nl": "Sterke Q3 en verhoogde verwachting; Tom denkt dat het herstel nog een lange weg te gaan heeft.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "De brutowaarde van verkopen groeide 8,8% naar $2,65 miljard, de snelste groei sinds Q4 2021, en de omzet kwam boven de verwachting. Het aantal actieve kopers groeide voor het eerst in twee jaar weer. Het aandeel staat ongeveer 70% onder de piek van 2021 op 13,3x de verwachte winst."
     },
     {
       "ticker": "VFC",
       "sentiment": "positive",
       "note_nl": "CEO ziet versnelling; Tom verwacht effect van Vans in het kerstkwartaal.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "Volgens de CEO kwam de omzet ongeveer 1% boven de verwachting en de winst $50 miljoen. Tom verwacht dat Vans profiteert van de aandacht rond Olivia Rodrigo in het kerstkwartaal en zegt dat schoeisel even impopulair is als bij de piek van 2000. Uitgebreidere dekking volgt waarschijnlijk volgende week."
     },
     {
       "ticker": "CRK",
       "sentiment": "positive",
       "note_nl": "Reserves ruim boven de koers; Tom ziet op termijn $50+ en een indirecte manier om AI-stroomvraag te spelen.",
-      "theme": "energy"
+      "theme": "energy",
+      "detail_nl": "Tom ziet op termijn $50+ en noemt schuld en de small-capstatus als reden van de achterblijvende koers. Hij zou de andere kant kiezen dan hedgefondsen die op lagere gasprijzen wedden bij een warme El Niño-winter. De overname van Range Resources ziet hij als een doorkijkje."
     },
     {
       "ticker": "BABA",
       "sentiment": "positive",
       "note_nl": "Tom blijft kopen; cloudgroei versnelt naar 45% en hij ziet alles onder $110 als aantrekkelijk.",
-      "theme": "China"
+      "theme": "China",
+      "detail_nl": "De groei van Ali Cloud versnelde van 18% via 26% en 34% naar 38%, en 45% in Q1 van dit jaar. Een getoonde grafiek schat een cloud-omzet van $100 miljard in 2030 met $18 miljard vrije kasstroom. Tom waardeert dat het management aandelen inkocht op $60-70 en niet op de toppen."
     },
     {
       "ticker": "PZZA",
       "sentiment": "positive",
       "note_nl": "Volgens Tom geprijsd alsof het doodgaat, maar het gaat niet dood; verwacht herstel naar ongeveer $36 met geduld.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "Tom verwacht een herstel van de midden-tienen naar ongeveer $36, gevolgd door een afwachtend jaar in de jaren dertig. CEO Todd Penegor draaide eerder Wendy's om. Het kost volgens Tom nog even tijd."
     },
     {
       "ticker": "CPS",
@@ -134,13 +140,15 @@
       "ticker": "MU",
       "sentiment": "negative",
       "note_nl": "Tom noemt Micron een grondstofbedrijf dat prijzen volgt; insider-verkopen en grote buyback na een 10x-stijging vindt hij slechte kapitaalallocatie.",
-      "theme": "semiconductors"
+      "theme": "semiconductors",
+      "detail_nl": "Volgens Tom nodigt terughoudendheid in capaciteit Chinese, Japanse en Koreaanse producenten uit om marktaandeel te pakken. Insiderverkopen en een grote inkoop van eigen aandelen na een 10x stijging ziet hij als slechte kapitaalallocatie. Hij geeft SanDisk en Micron wel krediet voor hun terughoudendheid in deze cyclus."
     },
     {
       "ticker": "INTC",
       "sentiment": "negative",
       "note_nl": "Tom verkocht op $96-97; het aandeel viel naar ongeveer $70 en hij verwacht waarschijnlijk veel lager.",
-      "theme": "semiconductors"
+      "theme": "semiconductors",
+      "detail_nl": "Tom rekende de oude bedrijfsactiviteiten door op $45 en zei eerder in de podcast dat het $60 zou worden voor $200. Dat ging sneller dan verwacht. De daling kwam door een pc-slump en een leveringsprobleem."
     },
     {
       "ticker": "GOOGL",
@@ -164,7 +172,8 @@
       "ticker": "NFLX",
       "sentiment": "negative",
       "note_nl": "Voorlopig een pass: laag vrije kasstroomrendement en zwakke content; interessanter in de $40's.",
-      "theme": "software-like"
+      "theme": "software-like",
+      "detail_nl": "Tom mijdt in het algemeen softwareachtige bedrijven en vergelijkt het rendement van 4,5% met ongeveer 14% bij PayPal. Hij zou opnieuw kijken in de midden-$50 en is meer geïnteresseerd in de $40."
     },
     {
       "ticker": "HOOD",
@@ -252,5 +261,6 @@
       "horizon": "short term",
       "note_nl": "GM en Ford bevestigden verwachtingen en een oud wagenpark ondersteunt vraag naar reparatie en vervanging."
     }
-  ]
+  ],
+  "video_url": "https://www.youtube.com/watch?v=4jn9OnvKehw"
 }

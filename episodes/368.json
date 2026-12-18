@@ -15,37 +15,43 @@
       "ticker": "VFC",
       "sentiment": "positive",
       "note_nl": "Tom noemt VF Corp een turnaround onder CEO Bracken Darrell en ziet op termijn een koers van $40-$50.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "Tom wijst op kwartaalcijfers boven verwachting: aangepaste winst per aandeel $0,70 (+42,9%) en een bevestigde jaarverwachting. Drie van de vier merken groeien, en Vans moet volgens hem mogelijk in Q4 positief worden. Hij ziet winst van ruim $2 binnen bereik bij 13,5x verwachte winst, een pad naar een aandeel van $40-$50 in drie tot vijf jaar."
     },
     {
       "ticker": "PYPL",
       "sentiment": "positive",
       "note_nl": "Zijn grootste positie; hij verwacht een herwaardering bij een koers-winstverhouding van 9,4 tegen een gemiddelde van 17.",
-      "theme": "value"
+      "theme": "value",
+      "detail_nl": "Tom noemt een beat-and-raise, circa $6 miljard vrije kasstroom en terugkoop van ongeveer 13% van de aandelen per jaar. Venmo groeit 14%, buy now pay later circa 20% en Braintree 10%. Het aandeel handelt op 9,4x tegen een historisch gemiddelde van 17x, en circa $600 miljoen aan kosten verdwijnt door AI."
     },
     {
       "ticker": "XRAY",
       "sentiment": "positive",
       "note_nl": "Tom blijft kopen vóór de cijfers volgende week en noemt de doorkijk van Henry Schein per saldo positief.",
-      "theme": "healthcare"
+      "theme": "healthcare",
+      "detail_nl": "Henry Schein dient als indicatie: Amerikaanse tandheelkundige verkopen groeiden 8,6% op volume zonder teken van destocking. Tegenover de zwakkere digitale apparatuur en Amerikaanse implantaten staat steady Europese implantaten. Het aandeel staat op circa 6x winst."
     },
     {
       "ticker": "BAX",
       "sentiment": "positive",
       "note_nl": "Hij geeft Baxter de voorkeur boven Integra na sterke cijfers en een verhoogde jaarverwachting.",
-      "theme": "healthcare"
+      "theme": "healthcare",
+      "detail_nl": "Q3 organische omzet groeide 5% en de aangepaste winst per aandeel was $0,58 tegen $0,52 verwacht. Vrije kasstroom was $448 miljoen en de jaarverwachting is voor het tweede kwartaal op rij verhoogd."
     },
     {
       "ticker": "EL",
       "sentiment": "positive",
       "note_nl": "Tom houdt van het rapport en ziet nog ruimte voor winst nu het bedrijf het herstel voorbij is.",
-      "theme": "consumer"
+      "theme": "consumer",
+      "detail_nl": "Omzet +6,7%, aangepaste winst per aandeel +125% en China +15,4%. De verwachting voor operationele kasstroom is verhoogd naar $1,4-1,5 miljard."
     },
     {
       "ticker": "CRK",
       "sentiment": "positive",
       "note_nl": "Aardgas voor de AI-uitbouw; een koude dag deze winter kan de koers sterk omhoog brengen.",
-      "theme": "natural gas"
+      "theme": "natural gas",
+      "detail_nl": "Jerry Jones bezit 71% en de marktwaarde is circa $4 miljard. Tom neemt de andere kant van de warme-winterverwachting in: een koude dag kan het aandeel sterk omhoog brengen."
     },
     {
       "ticker": "CPS",
@@ -55,12 +61,14 @@
     {
       "ticker": "CCI",
       "sentiment": "positive",
-      "note_nl": "Zijn 'tolpoort'-keuze voor de telecomplannen van SpaceX; hij verwacht dat de koers op termijn hoger gaat."
+      "note_nl": "Zijn 'tolpoort'-keuze voor de telecomplannen van SpaceX; hij verwacht dat de koers op termijn hoger gaat.",
+      "detail_nl": "SpaceX heeft volgens Tom nog torens nodig in stedelijke en voorstedelijke gebieden. Crown Castle heeft circa 40.000 torens en het aandeel steeg ongeveer 25%; Tom verwacht dat het op termijn hoger gaat."
     },
     {
       "ticker": "PZZA",
       "sentiment": "neutral",
-      "note_nl": "Tom kocht een paar aandelen en noemt het voorlopig een puinhoop door de schuldenpositie, maar wedt niet tegen CEO Todd Penegor."
+      "note_nl": "Tom kocht een paar aandelen en noemt het voorlopig een puinhoop door de schuldenpositie, maar wedt niet tegen CEO Todd Penegor.",
+      "detail_nl": "Hij wil niet tegen CEO Todd Penegor wedden en zegt dat het bedrijf elke vier tot vijf jaar een slechte periode heeft, gevolgd door sterke operationele hefboom. Het is de enige positie die nog niet is gestegen."
     },
     {
       "ticker": "QXO",
@@ -71,7 +79,8 @@
     {
       "ticker": "BABA",
       "sentiment": "positive",
-      "note_nl": "Tom blijft kopen en wijst op Apple Intelligence in China en de grote instroom in Chinese aandelen."
+      "note_nl": "Tom blijft kopen en wijst op Apple Intelligence in China en de grote instroom in Chinese aandelen.",
+      "detail_nl": "Hij wijst op Apple Intelligence in China in december met steun van Alibaba, de grootste instroom in China sinds april 2025 en een Hongkong-grafiek die tegen steun aanligt en klaar lijkt voor een opleving."
     },
     {
       "ticker": "GXO",
@@ -218,5 +227,6 @@
       "horizon": "short term",
       "note_nl": "Dalende 10-jaarsrentes helpen volgens Tom huizengerelateerde namen en small caps."
     }
-  ]
+  ],
+  "video_url": "https://www.youtube.com/watch?v=lOkgISdoiy4"
 }
