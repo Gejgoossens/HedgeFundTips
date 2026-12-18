@@ -17,8 +17,9 @@ class SummaryError(Exception):
     pass
 
 
-# A summary point about the sources ("the show notes contain no details") instead of the episode (#41).
-_ABOUT_SOURCES = re.compile(r"show\s*-?\s*notes|transcript", re.IGNORECASE)
+# A summary point about the sources ("the show notes contain no details") instead of the episode (#41). Only "show
+# notes": Tom himself never talks about them, while "transcript" can be real content (an earnings call transcript).
+_ABOUT_SOURCES = re.compile(r"show\s*-?\s*notes", re.IGNORECASE)
 
 
 def about_sources(data):

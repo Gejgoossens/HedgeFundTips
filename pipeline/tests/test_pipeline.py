@@ -8,7 +8,7 @@ from hft.feed import FeedItem, episode_number, parse_feed
 from hft.notes import extract_notes
 from hft.run import article_urls, process, redo
 from hft.store import DataDir, episode_errors
-from hft.summarize import SummaryError, build_prompt, drop_unsourced, parse_reply
+from hft.summarize import SummaryError, about_sources, build_prompt, drop_unsourced, parse_reply
 
 FIXTURES = Path(__file__).parent / "fixtures"
 
@@ -332,9 +332,6 @@ class ProcessTest(unittest.TestCase):
         self.assertEqual(["101.json: sha does not match index.json"], DataDir(self.data).validate_all())
 
 
-if __name__ == "__main__":
-    unittest.main()
-
 
 class LinkedArticleTest(unittest.TestCase):
     """#41: an episode post that only has the video and a link to Tom's article for that week."""
@@ -416,6 +413,16 @@ class LinkedArticleTest(unittest.TestCase):
         self.assertEqual("Opnieuw samengevat", json.loads(store.episode_path(101).read_text())["title_nl"])
         self.assertEqual([], store.validate_all())
 
+    def test_summary_may_mention_an_earnings_call_transcript(self):
+        self.assertEqual([], about_sources({"title_nl": "x", "summary_nl": ["Tom las het transcript van de call."]}))
+
+    def test_redo_without_notes_does_not_mark_the_episode_skipped(self):
+        process(self.items, self.data, get=self.get, run=self.claude, log=lambda _: None)
+        empty_post = "<html><body><article><h1></h1></article></body></html>"
+        published, failed = redo(101, self.data, get=lambda _: empty_post, run=self.claude, log=lambda _: None)
+        self.assertEqual(([], [101]), (published, list(failed)))
+        self.assertNotIn(101, DataDir(self.data).load_index().get("skipped", []))
+
     def test_failed_redo_keeps_the_published_episode(self):
         process(self.items, self.data, get=self.get, run=self.claude, log=lambda _: None)
         before = DataDir(self.data).episode_path(101).read_bytes()
@@ -423,3 +430,7 @@ class LinkedArticleTest(unittest.TestCase):
         self.assertEqual([], published)
         self.assertEqual([101], list(failed))
         self.assertEqual(before, DataDir(self.data).episode_path(101).read_bytes())
+
+
+if __name__ == "__main__":
+    unittest.main()

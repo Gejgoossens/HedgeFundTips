@@ -131,7 +131,8 @@ def process(
             notes, is_post, vid = notes_for(item, get, log)
             if len(notes) < MIN_NOTES_CHARS:
                 # Nothing to summarise: never let the model fill the gap under Tom's name.
-                if is_post:
+                published_before = any(e["episode"] == item.episode for e in index["episodes"])
+                if is_post and not published_before:  # a redo never marks a published episode as skipped
                     # The post is there and has no notes: that won't change, so stop retrying it every day.
                     index["skipped"] = sorted(set(index.get("skipped", [])) | {item.episode})
                     store.save_index(index)
