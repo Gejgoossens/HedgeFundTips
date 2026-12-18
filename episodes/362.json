@@ -15,31 +15,36 @@
       "ticker": "QXO",
       "sentiment": "positive",
       "note_nl": "Tom ziet na de TopBuild-overname een fase van verwerken en groeien, met een nieuwe COO voor de integratie.",
-      "theme": "rollup"
+      "theme": "rollup",
+      "detail_nl": "QXO sloot de overname van TopBuild op 1 juli af en kreeg met Ken West een nieuwe president en COO voor de integratie. Het management mikt op $4 miljard aangepaste EBITDA in 2030 door eigen verbeteringen alleen, en $5,5 miljard met kleinere overnames. Tom noemt de huidige fase rusten, verwerken en laten groeien na $30 miljard aan deals in 14 maanden. Het aandeel beweegt omgekeerd aan de 10-jaarsrente, dus minder spanning in het Midden-Oosten zou helpen."
     },
     {
       "ticker": "GXO",
       "sentiment": "positive",
       "note_nl": "Sterkste commerciële kwartaal in drie jaar; Tom verwacht veel van de investor day op 16 november.",
-      "theme": "restocking"
+      "theme": "restocking",
+      "detail_nl": "GXO tekende in het tweede kwartaal $410 miljoen aan nieuwe business, het sterkste commerciële kwartaal in drie jaar. Het aandeel handelt op 13,9 keer de verwachte winst tegenover een gemiddelde van 20,2 sinds de afsplitsing. Tom verwacht dat de investeerdersdag op 16 november een margeplan laat zien richting een EBIT-marge van meer dan 6%, tegenover 3,5% tot 4% nu."
     },
     {
       "ticker": "PYPL",
       "sentiment": "positive",
       "note_nl": "Tom vindt dat Meta PayPal zou kunnen overnemen en ziet de waardering als laag.",
-      "theme": "value"
+      "theme": "value",
+      "detail_nl": "Tom schat het vrije-kasstroomrendement van PayPal op ongeveer 7%, tegenover circa 2,2% tot 2,4% bij Meta. Hij ziet het nieuwe agentic-commerce-partnerschap met Meta als een stap in die richting. Het is zijn eigen rekenmodel en geen bevestigde deal."
     },
     {
       "ticker": "EL",
       "sentiment": "positive",
       "note_nl": "Herstel onder nieuwe CEO; Tom verwacht nog eens ongeveer 50 punten stijging in de komende jaren.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "Het aandeel piekte rond $350, zakte naar ongeveer $50 en staat nu rond $100 onder een nieuwe CEO. De digitale verkoop groeit 34%, de vrije kasstroom is verdubbeld en de marges zijn 320 basispunten hoger. Tom verwacht in de komende jaren nog een beweging van ongeveer 50 punten."
     },
     {
       "ticker": "HRL",
       "sentiment": "positive",
       "note_nl": "Volgens Tom het beste eiwit- en GLP-1-aandeel in food, met 65 jaar dividendgroei en lage waardering.",
-      "theme": "dividend"
+      "theme": "dividend",
+      "detail_nl": "Hormel verhoogde 65 jaar op rij het dividend en handelt rond 13 keer winst, circa 50% onder de hoogtepunten. Tom verwacht dat de eiwitvoorsprong iets afneemt zodra GLP-3-middelen op de markt komen."
     },
     {
       "ticker": "CRK",
@@ -237,5 +242,6 @@
       "sentiment": "positive",
       "note_nl": "Verschuiving naar hybrides is gunstig voor leveranciers."
     }
-  ]
+  ],
+  "video_url": "https://www.youtube.com/watch?v=8w4H2iA8asU"
 }

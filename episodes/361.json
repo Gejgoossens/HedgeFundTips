@@ -15,55 +15,64 @@
       "ticker": "TLT",
       "sentiment": "positive",
       "note_nl": "Tom is positief over het lange eind van de rente: 10-jaarsrente van 4,95% via TLT.",
-      "theme": "obligaties"
+      "theme": "obligaties",
+      "detail_nl": "Tom zegt dat de 10-jaarsrente van 4,95% via TLT een door de overheid gedekt rendement vastlegt, tegenover een winstrendement van 5% op aandelen. Commerciële hedgers zijn het langst op de 10-jaars sinds 2018, en fondsbeheerders zijn netto 48% ondergewogen in obligaties. Volgens hem dalen de rentes in beide scenario's: de Fed geeft toe of veroorzaakt een recessie."
     },
     {
       "ticker": "XRAY",
       "sentiment": "positive",
       "note_nl": "Tom ziet de downgrade van Dentsply Sirona als een kans; hij vindt het aandeel laag gewaardeerd met herstellende cashflow.",
-      "theme": "value"
+      "theme": "value",
+      "detail_nl": "Tom ziet de downgrade van Dentsply Sirona als een kans. Het bedrijf verwacht $1,50 winst per aandeel volgend jaar, wat hij te voorzichtig vindt; bij $9 tot $10 is dat ongeveer 6 keer de winst. De vrije kasstroom is positief, er zijn inkoopprogramma's gestart en Europa loopt goed."
     },
     {
       "ticker": "CRK",
       "sentiment": "positive",
       "note_nl": "Tom is positief over Comstock Resources vanwege lage kosten, grote gasreserves en de SOCAR-samenwerking.",
-      "theme": "energy"
+      "theme": "energy",
+      "detail_nl": "Comstock staat rond $12 na een hoogtepunt van $31. Tom wijst op de laagste kosten van $0,77 per Mcfe, ongeveer 50% onder concurrenten. Het SOCAR-partnerschap van $1,65B verlaagt de nettoschuld van $3,1B naar $1,5B."
     },
     {
       "ticker": "PZZA",
       "sentiment": "positive",
       "note_nl": "Tom is positief over Papa John's door het herstel in Europa, nieuw management en de herstelde distributieafspraken.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "Tom vindt het bod van $47 per aandeel van Irth Capital van minder dan een jaar geleden te laag. Europa loopt goed na de terugkeer naar lokale reclame en de VS volgt dat draaiboek. Bezorging via derden groeit met meer dan 8% en er is een bezorgdeal met Walmart."
     },
     {
       "ticker": "CPS",
       "sentiment": "positive",
       "note_nl": "Tom is positief over Cooper Standard: het aandeel daalde door schuldzorgen, terwijl de herfinanciering klaar is en de autoverkopen herstellen.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "Tom verwacht 17 tot 18 miljoen auto-verkopen aan het einde van deze cyclus en ziet dan $8 tot $10+ winst per aandeel. Een 10x-multiple geeft volgens hem een koers van $80 tot $100."
     },
     {
       "ticker": "QXO",
       "sentiment": "positive",
       "note_nl": "Tom wil niet wedden tegen Brad Jacobs en kocht de hele dag aandelen QXO.",
-      "theme": "acquisitions"
+      "theme": "acquisitions",
+      "detail_nl": "Het draaiboek is aandelen uitgeven tegen 20x EBITDA, bedrijven kopen tegen 10x en met technologie de EBITDA verdubbelen. Tom ziet rentes als kortetermijnwind tegen, maar een neergaande cyclus betekent meer overnames."
     },
     {
       "ticker": "BABA",
       "sentiment": "positive",
       "note_nl": "Tom noemt Alibaba het goedkoopste AI-aandeel ter wereld en een kans op herstel in China.",
-      "theme": "AI"
+      "theme": "AI",
+      "detail_nl": "De koers ging van de lage $50 naar $190, daarna onder $100, terug naar $120 en nu $108. Tom ziet dit als de laatste stop voordat zwakke houders afhaken. Alibaba bezit ongeveer een derde van MiniMax en is ook een optie op herstel in China."
     },
     {
       "ticker": "NOV",
       "sentiment": "positive",
       "note_nl": "Tom ziet herstel zoals in 2003-2004, met hogere orders, betere marges en terugkoop van aandelen.",
-      "theme": "energy"
+      "theme": "energy",
+      "detail_nl": "Nieuwe orders in energieapparatuur stegen 13% op jaarbasis en de EBITDA-marge nam met 180 basispunten toe. Het bedrijf gaf $127M terug via inkoop en dividend. De omzetverwachting is vlak tot +2%."
     },
     {
       "ticker": "PYPL",
       "sentiment": "positive",
       "note_nl": "Tom wijst op recordcashflow, flinke aandeleninkoop en aantrekkende marges bij PayPal.",
-      "theme": "value"
+      "theme": "value",
+      "detail_nl": "Tom stelt dat alleen de inkoop over vier jaar een verdubbeling oplevert, ook zonder groei. Het management wil zelfstandig doorgaan en houdt opties open bij overnamegeruchten. Het bezwaar over Apple Pay vindt hij al bekend."
     },
     {
       "ticker": "DEO",
@@ -167,7 +176,8 @@
       "ticker": "SMH",
       "sentiment": "negative",
       "note_nl": "Tom zou nu geen halfgeleiders kopen en denkt dat de pijn net begonnen is.",
-      "theme": "semiconductors"
+      "theme": "semiconductors",
+      "detail_nl": "De halfgeleider-ETF piekte op 671 en staat op 560, ongeveer 12% onder de top. Tom staat een dead-cat bounce van 15% toe, maar zegt dat de risk-reward er niet is."
     },
     {
       "ticker": "MU",
@@ -242,5 +252,6 @@
       "sentiment": "positive",
       "note_nl": "Tom is positief over energiebedrijven die hij heeft genoemd, zoals Comstock Resources en National Oilwell Varco."
     }
-  ]
+  ],
+  "video_url": "https://www.youtube.com/watch?v=8KZ2W3mit5M"
 }

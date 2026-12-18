@@ -15,61 +15,71 @@
       "ticker": "DIS",
       "sentiment": "positive",
       "note_nl": "Sterke kwartaalcijfers, recordresultaat bij Experiences en lage waardering ten opzichte van het verleden.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "Winst per aandeel (aangepast) steeg met 28% tot $2,06, tegenover $1,86 verwacht. Experiences haalde $9,97 miljard omzet en streaming verdubbelde de operationele winst tot $712 miljoen. De buyback gaat naar minimaal $9 miljard. Tom noemt ongeveer 14x verwachte winst tegenover een vijfjaarsgemiddelde van 26x."
     },
     {
       "ticker": "PYPL",
       "sentiment": "positive",
       "note_nl": "Mislukt Stripe-bod is volgens Tom goed nieuws; hij koopt bij onder de gemiddelde instapkoers van ongeveer $49.",
-      "theme": "value"
+      "theme": "value",
+      "detail_nl": "Een deal in de $60 of $70 had het opwaartse potentieel van aandeelhouders begrensd. PayPal koopt jaarlijks ongeveer 15% van de aandelen terug en de marges herstellen. Een opsplitsing in drie delen kan een Venmo-afsplitsing mogelijk maken. De portefeuillebasis ligt rond $49; hij wil bijkopen daaronder."
     },
     {
       "ticker": "ETSY",
       "sentiment": "positive",
       "note_nl": "Sterke cijfers en terugkoop van aandelen; na de sterke stijging kan een adempauze komen.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "Marketplace GMS was $2,58 miljard (+7,5%) met een aangepaste EBITDA-marge van 29,2%. Etsy kocht 3,9 miljoen aandelen terug voor $250 miljoen. De guide voor Q3 ligt boven de consensus. Het aandeel is bijna verdubbeld vanaf de bodem."
     },
     {
       "ticker": "PFE",
       "sentiment": "positive",
       "note_nl": "Zeer impopulair, ongeveer 6% dividend bij een waardering van 9x winst.",
-      "theme": "dividend"
+      "theme": "dividend",
+      "detail_nl": "Tom noemt het aandeel zo impopulair dat je het niet kwijt kunt. De Seagen-overname moet ongeveer $10 miljard per jaar opleveren en er is $7,2 miljard aan kosten uit. De maandelijkse GLP-1 van Metsera wordt verwacht in 2027 tot 2028. Hij krijgt 6% betaald om te wachten."
     },
     {
       "ticker": "XRAY",
       "sentiment": "positive",
       "note_nl": "Waardering van ongeveer 7x winst, na een daling van 80%; hij ziet kans op een verdubbeling of meer.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "CEO Dan Scavilla heeft kosten verlaagd en de distributie met Henry Schein, Patterson en Benco hersteld, wat zes tot negen maanden duurt om op gang te komen. Tandartsbezoeken liggen nog onder het niveau van voor COVID, terwijl Europa uit de dip is."
     },
     {
       "ticker": "BAX",
       "sentiment": "positive",
       "note_nl": "Daling van 80% vanaf de top; hij ziet een verdubbeling in drie jaar.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "CEO Andrew Hider verkocht niet-kernactiviteiten, verlaagde de schuld en bracht organische groei terug. De genormaliseerde winst per aandeel is ongeveer $3,50. De Novum IQ-pomp is uitgesteld naar 2027."
     },
     {
       "ticker": "SWK",
       "sentiment": "positive",
       "note_nl": "Ongeveer 4% dividend, kosten omlaag en volgens Tom meer dan 50% opwaarts potentieel.",
-      "theme": "dividend"
+      "theme": "dividend",
+      "detail_nl": "Het bedrijf keert al 148 jaar dividend uit, waarvan 58 jaar op rij verhoogd. Er is $2 miljard aan kosten uit en de brutomarge is terug op ongeveer 33%, met 35% als doel volgend jaar. Het aandeel staat rond $96."
     },
     {
       "ticker": "PZZA",
       "sentiment": "positive",
       "note_nl": "Turnaround onder de nieuwe CEO; Tom koopt voorzichtig bij.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "CEO Todd Penegor doet wat hij zei, inclusief het herfranchisen van 28 winkels om de marges te verhogen. Tom vergelijkt de stemming met die rond Wendy's voor de turnaround daar."
     },
     {
       "ticker": "VFC",
       "sentiment": "positive",
       "note_nl": "Heeft de voorkeur boven Deckers; Tom ziet een multibagger als het bedrijf herstelt.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "Grotendeels ongecorreleerde merken (Timberland, Altra, Eastpak, JanSport), met Vans dat terugkomt. Bracken Darrell weet hoe je een turnaround uitvoert."
     },
     {
       "ticker": "DEO",
       "sentiment": "positive",
       "note_nl": "De sector is volgens Tom te hard gedaald; Diageo genereert nog veel vrije kasstroom.",
-      "theme": "value"
+      "theme": "value",
+      "detail_nl": "De zwakte bij Brown-Forman is een Amerikaans fenomeen. Diageo's andere regio's groeien met dubbele cijfers en alcoholvrije Guinness is ongeveer 40% hoger. Het bedrijf genereert circa $3,2 miljard vrije kasstroom per jaar."
     },
     {
       "ticker": "CPS",
@@ -456,5 +466,6 @@
       "sentiment": "neutral",
       "note_nl": "Kosten en tarieven blijven aandachtspunten."
     }
-  ]
+  ],
+  "video_url": "https://www.youtube.com/watch?v=Ar6J-Y42_88"
 }

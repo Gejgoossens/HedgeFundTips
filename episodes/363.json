@@ -15,37 +15,43 @@
       "ticker": "DEO",
       "sentiment": "positive",
       "note_nl": "Tom ziet herstelpotentieel bij Diageo met een lage waardering en groei bij Guinness en kant-en-klare cocktails.",
-      "theme": "value"
+      "theme": "value",
+      "detail_nl": "Diageo sloot boekjaar 2026 af met organische omzet -2,0%, het gunstige einde van de prognose. De organische bedrijfswinst steeg 2% en de vrije kasstroom 17% tot $3,2 miljard. Tom noemt Noord-Amerika het grote probleem en ziet de zorgen over GLP-1 en 'nuchtere Gen Z' als overdreven. Het aandeel staat 60% onder de piek van 2022 en handelt op 12,6x verwachte winst tegenover een 25-jaargemiddelde van 18x."
     },
     {
       "ticker": "HRL",
       "sentiment": "positive",
       "note_nl": "Hormel is volgens Tom gezonder dan de koersdaling doet denken, met een hoog dividendrendement en lage waardering.",
-      "theme": "dividend"
+      "theme": "dividend",
+      "detail_nl": "Hormel daalde 10% na de cijfers over het derde kwartaal, maar de aangepaste winst per aandeel van $0,37 was beter dan verwacht. Tom wijst op de omschakeling naar producten met hogere marge en op 12 kwartalen op rij groei bij food service. Het aandeel staat 60% onder de piek van 2022, handelt op 12,9x verwachte winst en geeft 5,9% dividendrendement."
     },
     {
       "ticker": "PYPL",
       "sentiment": "positive",
       "note_nl": "Tom noemt PayPal sterk gegroeid in vrije kasstroom en winst, terwijl de koers 80% onder de top staat.",
-      "theme": "value"
+      "theme": "value",
+      "detail_nl": "PayPal staat 80% onder de hoogtepunten van 2021, terwijl vrije kasstroom, omzet en winst per aandeel ongeveer 50% hoger zijn. De vrije kasstroom is meer dan $6 miljard per jaar en ongeveer 30% van de aandelen is ingekocht. Tom noemt het bericht over een mislukte Stripe-deal geen probleem en ziet de advertentietak als extra kans van $1,5 tot $2 miljard vrije kasstroom."
     },
     {
       "ticker": "DIS",
       "sentiment": "positive",
       "note_nl": "Disney groeit in vrijwel alle divisies en wordt tegen een lage koers-winstverhouding verhandeld.",
-      "theme": "value"
+      "theme": "value",
+      "detail_nl": "Disney handelt op 13,9x winst tegenover een 5-jaargemiddelde boven 20x. Streaming heeft 195 miljoen abonnees en $700 miljoen bedrijfswinst. Tom wijst op groei bij parken, cruises en hotels en op ongeveer $10 miljard vrije kasstroom per jaar. Hij noemt een historisch patroon van ongeveer 8 jaar zijwaarts en daarna ongeveer 5 jaar stijging."
     },
     {
       "ticker": "GXO",
       "sentiment": "positive",
       "note_nl": "Tom ziet GXO als AI-profiteur die in 3 tot 5 jaar meer dan kan verdubbelen.",
-      "theme": "AI"
+      "theme": "AI",
+      "detail_nl": "GXO gebruikt AI en robots in magazijnen, waaronder 46 humanoïde robots. Het aandeel staat ongeveer 50% onder de piek. Tom verwacht dat het in 3 tot 5 jaar meer dan kan verdubbelen. De investeerdersdag op 16 november noemt hij als volgende katalysator."
     },
     {
       "ticker": "CRK",
       "sentiment": "positive",
       "note_nl": "Comstock is een gasproducent met lage kosten en profiteert van de vraag van datacenters; Tom ziet een mogelijke verviervoudiging in 3 tot 5 jaar.",
-      "theme": "energy"
+      "theme": "energy",
+      "detail_nl": "Tom verwacht dat de vraag van datacenters tot 2030 met 170% groeit, waarbij aardgas 69% levert. Jerry Jones bezit 71% van het aandeel. Tom verwacht dat het aandeel in 3 tot 5 jaar ongeveer 4x kan stijgen."
     },
     {
       "ticker": "EL",
@@ -69,13 +75,15 @@
       "ticker": "PZZA",
       "sentiment": "positive",
       "note_nl": "Tom ziet een bekend herstelpatroon en de portefeuille koopt voorzichtig bij op zwakte.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "Tom noemt de cyclus 'the same as it's ever been': het aandeel piekte en daalde ongeveer 3 jaar in 2001, 2008, 2017 en 2022 en herstelde telkens. Een nieuwe marketingmedewerker van Wendy's wijst hij aan als pluspunt."
     },
     {
       "ticker": "CPS",
       "sentiment": "positive",
       "note_nl": "Cooper Standard profiteert van hybride auto's en Chinese EV-export; de portefeuille overweegt nieuw geld.",
-      "theme": "autos"
+      "theme": "autos",
+      "detail_nl": "Cooper Standard profiteert volgens Tom van meer hybride auto's en van hogere Chinese EV-export. Er is geen herfinanciering nodig tot 2030."
     },
     {
       "ticker": "NOV",
@@ -240,5 +248,6 @@
       "sentiment": "negative",
       "note_nl": "Tom is voorzichtig over verzekeringstussenpersonen vanwege AI-disintermediatie en zachtere premies."
     }
-  ]
+  ],
+  "video_url": "https://www.youtube.com/watch?v=G_pjVeBFU58"
 }

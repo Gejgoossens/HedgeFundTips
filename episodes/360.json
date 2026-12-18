@@ -21,49 +21,57 @@
       "ticker": "AAP",
       "sentiment": "positive",
       "note_nl": "Tom kocht deze week bij; verbeterde marges en toeleveringsketen, hoge short interest.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "Q2 vergelijkbare omzet kwam uit op -0,5% tegen +1,4% verwacht, door een DIY-klant die onder brandstofdruk reparaties uitstelde. De Pro-tak bleef positief. De aangepaste operationele marge was 5,6%, de hefboom 2,1x en de korte positie 16,6%. Bij een marge van 7% ziet Tom meer dan $7 winst per aandeel."
     },
     {
       "ticker": "PZZA",
       "sentiment": "positive",
       "note_nl": "Tom ziet Q2 als dieptepunt, maar de turnaround duurt langer dan gewenst.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "De omzet staat dicht bij het coronarecord en het aantal aandelen is gedaald van circa 36 naar 32 miljoen. Tom ziet de dividendstop als herallocatie van $61 miljoen per jaar, niet als noodgeval. Er is $500 miljoen liquiditeit en geen grote looptijden tot 2029. Hij geeft toe dat de turnaround langer duurt dan hij wil."
     },
     {
       "ticker": "PYPL",
       "sentiment": "positive",
       "note_nl": "Record vrije kasstroom en grote inkoop eigen aandelen; Tom ziet $120-150 in twee tot drie jaar.",
-      "theme": "value"
+      "theme": "value",
+      "detail_nl": "Het aantal aandelen is circa 850 miljoen tegen 1,2 miljard eerder en het vrije-kasstroomrendement is ongeveer 15%. Tom heeft een portefeuillebasis van circa $49 en koopt mee met het bedrijf eronder. Hij ziet $120-150 over twee tot drie jaar."
     },
     {
       "ticker": "BABA",
       "sentiment": "positive",
       "note_nl": "Tom noemt het de goedkoopste AI-aandelen ter wereld, mede door het belang in Moonshot AI.",
-      "theme": "AI"
+      "theme": "AI",
+      "detail_nl": "Alibaba heeft circa 40% van de Chinese cloud en e-commerce en 13 kwartalen op rij driecijferige AI-omzetgroei. Het bezit circa 36% van Moonshot AI, dat Tom mogelijk rond $100 miljard ziet noteren. Het aandeel staat rond $110; hij ziet $250-300+ na een shakeout."
     },
     {
       "ticker": "CRK",
       "sentiment": "positive",
       "note_nl": "Goedkope gasproducent die volgens Tom ongeveer 4x waard is en profiteert van datacenters.",
-      "theme": "gas"
+      "theme": "gas",
+      "detail_nl": "PV-10 is circa $5 miljard tegen een waardering van circa $4 miljard, plus circa 30 jaar onontwikkelde reserves. Het is de goedkoopste Haynesville-producent in de datacentercorridor. Tom verwacht dat CRK over vijf jaar beter presteert dan duur gewaardeerde AI-namen."
     },
     {
       "ticker": "CPS",
       "sentiment": "positive",
       "note_nl": "Kostenbesparing en meer content per hybride auto; Tom ziet op termijn $10+ winst per aandeel.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "Tom ziet $400-500 miljoen kostenbesparing en bij 17 miljoen SAAR meer dan $10 winst per aandeel. Er zijn geen echte looptijden tot 2030. Hij kocht rond $5; het aandeel schoot door naar $47 en staat nu rond $25. Het kan volgens hem $20 raken voor $100."
     },
     {
       "ticker": "BAX",
       "sentiment": "positive",
       "note_nl": "Genormaliseerde winst van circa $3,50 ondersteunt een koers van $50; tijdelijke tegenvallers.",
-      "theme": "healthcare"
+      "theme": "healthcare",
+      "detail_nl": "Tom noemt de Novum IQ-pomp en de orkaanschade tijdelijk. Hij verwacht een deel te verkopen aan laatkomers rond $50 en de rest aan te houden voor hogere koersen."
     },
     {
       "ticker": "QXO",
       "sentiment": "positive",
       "note_nl": "Tom verwacht een verdrievoudiging of meer van deze roll-up van Brad Jacobs.",
-      "theme": "rollup"
+      "theme": "rollup",
+      "detail_nl": "Het aandeel beweegt met rentes en hypotheekrentes. Tom verwacht een verdrievoudiging of meer."
     },
     {
       "ticker": "DIS",
@@ -417,5 +425,6 @@
       "sentiment": "positive",
       "note_nl": "Tom ziet herstel in olieservice en gas voor datacenters; hij gokt op $60 olie vóór $130."
     }
-  ]
+  ],
+  "video_url": "https://www.youtube.com/watch?v=CU0nsanZuAs"
 }
