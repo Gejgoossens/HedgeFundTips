@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T12:39:26Z",
+  "updated": "2026-12-18T13:13:34Z",
   "episodes": [
     {
       "episode": 279,
@@ -465,6 +465,11 @@
       "episode": 373,
       "date": "2026-12-11",
       "sha": "b72fff202af29bac03127ab44f082c85f50752d9401bf8e587f5a5410f16be0a"
+    },
+    {
+      "episode": 374,
+      "date": "2026-12-18",
+      "sha": "b7e66948121c21d62c9907ffab6e2bda77660660eb71c1ec2197086a19bc6967"
     }
   ],
   "daily_from": 371,
