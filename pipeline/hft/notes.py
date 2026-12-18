@@ -20,6 +20,8 @@ class _TextExtractor(HTMLParser):
         self.content_found = False
         self.content_embeds = []  # frame URLs inside the content block
         self.article_embeds = []  # frame URLs inside the first <article>
+        self.content_links = []  # link URLs inside the content block
+        self.article_links = []  # link URLs inside the first <article>
 
     def _in(self, index):
         return any(entry[index] for entry in self.stack)
@@ -43,6 +45,12 @@ class _TextExtractor(HTMLParser):
                 self.content_embeds.append(url)
             if is_first_article or self._in(3):
                 self.article_embeds.append(url)
+        href = attributes.get("href")
+        if href and tag == "a":
+            if self._in(1):
+                self.content_links.append(href)
+            if self._in(3):
+                self.article_links.append(href)
 
     def handle_endtag(self, tag):
         for i in range(len(self.stack) - 1, -1, -1):
@@ -70,7 +78,7 @@ def _clean(text):
     return "\n".join(line for line in lines if line)
 
 
-def post_notes(html):
+def post_notes(html, limit=MAX_CHARS):
     """(notes, found): the post content only, capped at MAX_CHARS: the entry-content block, or else the first
     <article>. found tells whether the page had such a block at all (a challenge or error page has none).
     Notes are empty when not found: the rest of a page (sidebars, teasers of other episodes) must never be
@@ -78,7 +86,7 @@ def post_notes(html):
     parser = _TextExtractor()
     parser.feed(html)
     content = _clean("".join(parser.content_parts)) or _clean("".join(parser.article_parts))
-    return content[:MAX_CHARS], parser.content_found
+    return content[:limit], parser.content_found
 
 
 def post_embeds(html):
@@ -87,6 +95,13 @@ def post_embeds(html):
     parser = _TextExtractor()
     parser.feed(html)
     return parser.content_embeds or parser.article_embeds
+
+
+def post_links(html):
+    """Link URLs (<a href>) of the post block only, the same block as post_notes, in page order."""
+    parser = _TextExtractor()
+    parser.feed(html)
+    return parser.content_links or parser.article_links
 
 
 def extract_notes(html):
