@@ -15,40 +15,47 @@
       "ticker": "DEO",
       "sentiment": "positive",
       "note_nl": "Tom noemt Diageo de defensieve kant van zijn barbell: ongeveer 50% onder de top van 2021 met circa $3 miljard vrije kasstroom.",
-      "theme": "value"
+      "theme": "value",
+      "detail_nl": "Diageo staat ongeveer 50% onder de hoogtepunten van 2021 maar genereert nog circa $3 miljard vrije kasstroom. De ROIC voor boekjaar 2026 is ongeveer 13,4%. Het grootste probleem is Amerikaanse tequila, dat nieuwe CEO Dave Lewis volgens Tom met kostendiscipline en merkbeheer aanpakt. Guinness en ingeblikte cocktails groeien bijna overal dubbelcijferig."
     },
     {
       "ticker": "DIS",
       "sentiment": "positive",
       "note_nl": "Tom ziet Disney als de offensieve kant van de barbell; streaming genereert vrije kasstroom en de parken presteren goed.",
-      "theme": "consumer"
+      "theme": "consumer",
+      "detail_nl": "De nieuwe CEO komt uit Experiences, historisch de divisie met het hoogste rendement op kapitaal. Streaming is vrije-kasstroom-positief en groeiend, ESPN is van afgeschreven naar waardevol gegaan en de parken blijven leveren. Tom bezocht in de zomer een drukke Euro Disney en ziet een recordzomer aan de box office."
     },
     {
       "ticker": "CPS",
       "sentiment": "positive",
-      "note_nl": "Tijdelijke stijging van inputkosten drukte Q2, maar de jaarverwachting bleef staan en de onderkant werd verhoogd; nieuwe orders groeien sterk."
+      "note_nl": "Tijdelijke stijging van inputkosten drukte Q2, maar de jaarverwachting bleef staan en de onderkant werd verhoogd; nieuwe orders groeien sterk.",
+      "detail_nl": "Omzet in Q2 was circa $721 miljoen (+2,2%), maar de aangepaste EBITDA daalde ongeveer 14% tot $53,9 miljoen door tijdelijk hogere olieafhankelijke inputkosten. Meer dan 70% van de blootstelling zit in indexcontracten die elk kwartaal resetten. De jaarguidance bleef rond $280 miljoen en de ondergrens ging naar $265 miljoen. Nieuwe orders bedroegen $118 miljoen in Q2 en Tom blijft mikken op $10+ winst per aandeel."
     },
     {
       "ticker": "BAX",
       "sentiment": "positive",
-      "note_nl": "Baxter versloeg de verwachtingen en verhoogde de jaarguidance; Tom verwacht wat te verkopen rond $50 en de rest aan te houden."
+      "note_nl": "Baxter versloeg de verwachtingen en verhoogde de jaarguidance; Tom verwacht wat te verkopen rond $50 en de rest aan te houden.",
+      "detail_nl": "De omzet in Q2 steeg ongeveer 5% en de aangepaste winst per aandeel was $0,56 tegenover $0,37 verwacht. De vrije kasstroom steeg ongeveer 135% tot circa $181 miljoen. De guidance voor aangepaste winst per aandeel ging naar $1,95-$2,15. Tom verwacht een deel te verkopen aan laatkomers rond $50 en de rest aan te houden voor hogere koersen."
     },
     {
       "ticker": "XRAY",
       "sentiment": "positive",
       "note_nl": "Tom kocht flink bij nadat het management met een aandeleninkoop liet zien wat het de aandelen waard vindt.",
-      "theme": "buyback"
+      "theme": "buyback",
+      "detail_nl": "Dentsply Sirona kocht in Q2 voor circa $12 miljoen eigen aandelen terug tegen iets boven $10, met teruggekregen tariefheffingen. Tom ziet dat als een duidelijk signaal over wat het management het aandeel waard vindt. Hij voegde deze week meer toe aan de positie."
     },
     {
       "ticker": "GXO",
       "sentiment": "positive",
-      "note_nl": "Tom heeft hier te weinig van in de portefeuille en wil meer aanhouden; GXO bouwt mee aan de logistiek voor AI-datacenters."
+      "note_nl": "Tom heeft hier te weinig van in de portefeuille en wil meer aanhouden; GXO bouwt mee aan de logistiek voor AI-datacenters.",
+      "detail_nl": "CEO Patrick Kelleher bouwt de logistieke basis voor AI-datacenters uit en zet zelf sterk in op AI. Het GXIQ-hulpmiddel gaf in één pilot ongeveer 50% meer productiviteit en er lopen 45 pilots met humanoïde robots. Het terugverdienpad is ongeveer twee jaar."
     },
     {
       "ticker": "BABA",
       "sentiment": "positive",
       "note_nl": "Tom kocht bij onder $100 voor nieuwe klantrekeningen en ziet het aandeel als nog erg goedkoop; hij kiest Alibaba boven Tencent.",
-      "theme": "value"
+      "theme": "value",
+      "detail_nl": "Alibaba houdt aandelenbelangen in veel Chinese AI-startups, verkregen in ruil voor rekenkracht, en werkt volgens Tom als een AI-ETF die nog niet in de koers zit. In de AMA zei hij Alibaba te verkiezen boven Tencent op de huidige niveaus."
     },
     {
       "ticker": "CRK",
@@ -101,7 +108,8 @@
       "ticker": "INTC",
       "sentiment": "negative",
       "note_nl": "Intel geeft voor ongeveer $20 miljard nieuwe aandelen uit, wat bestaande aandeelhouders verwatert; Tom verwacht een lagere koers en zou ook dan waarschijnlijk niet kopen.",
-      "theme": "AI"
+      "theme": "AI",
+      "detail_nl": "Intel kon bij ongeveer $19 niet weggegeven worden en verkoopt nu voor circa $20 miljard aan nieuwe aandelen rond $100. Dat verwatert bestaande aandeelhouders met ongeveer 20%."
     },
     {
       "ticker": "AMD",
@@ -155,7 +163,8 @@
       "ticker": "NVDA",
       "sentiment": "negative",
       "note_nl": "Tom vergelijkt het financieringsplatform van ongeveer $500 miljard met hypotheekfinanciering uit 2007-08, met GPU's als afschrijvende onderpand.",
-      "theme": "AI"
+      "theme": "AI",
+      "detail_nl": "Nvidia's financieringsplatform met Apollo, BlackRock, Blackstone, Brookfield, Goldman Sachs en KKR is volgens Tom een securitisatie die afhangt van ratingbureaus die verouderende GPU's als beleggingswaardig onderpand zien. Hij noemt het geen short maar wel het kredietsignaal om te volgen."
     },
     {
       "ticker": "SIGA",
@@ -216,5 +225,6 @@
       "sentiment": "positive",
       "note_nl": "Tom geeft de voorkeur aan National Oilwell Varco boven meer speculatieve namen in oliediensten."
     }
-  ]
+  ],
+  "video_url": "https://www.youtube.com/watch?v=NmgTsdFLGhw"
 }

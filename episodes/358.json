@@ -15,67 +15,78 @@
       "ticker": "PYPL",
       "sentiment": "positive",
       "note_nl": "Grootste positie; Tom wil dat het bestuur biedingen onder $80 afwijst en ziet $120-150 over twee tot drie jaar.",
-      "theme": "value"
+      "theme": "value",
+      "detail_nl": "Tom noemt PayPal een beter bedrijf dan de $300-aandelenkoers van vroeger, met circa $6 mrd vrije kasstroom en Venmo en BNPL die elk ongeveer 20% groeien. Het bestuur wees het bod van Stripe/Advent van $60,50 af en Tom vindt dat terecht. Hij koopt mee met de inkoop van eigen aandelen onder zijn kostprijs van circa $49 en ziet $120-150 binnen twee tot drie jaar."
     },
     {
       "ticker": "BABA",
       "sentiment": "positive",
       "note_nl": "Tom noemt het de goedkoopste AI-aandeel ter wereld bij circa $110, met een doel van $250-300.",
-      "theme": "AI"
+      "theme": "AI",
+      "detail_nl": "Tom kocht boven $100 en middelde omlaag naar een kostprijs van $82, met een dieptepunt van $58. Met call spreads behaalde hij meer dan 7 keer zijn inleg. Hij houdt het aandeel nog steeds, met circa 40% marktaandeel in Chinese cloud en AI-omzet die 12 kwartalen op rij driecijferig groeide, en koopt nog bij."
     },
     {
       "ticker": "CPS",
       "sentiment": "positive",
       "note_nl": "Cyclisch herstel van autotoeleverancier; bij het volgende cyclustop modelleert Tom meer dan $10 winst per aandeel.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "Tom bouwde de positie vanaf 2022 op terwijl het aandeel van $146 naar $7 zakte, met aankopen op $7, $5 en $3. Sindsdien is meer dan $400 mln aan kosten bespaard. Bij de volgende cyclustop over twee tot drie jaar modelleert hij meer dan $10 winst per aandeel, wat een aandeel van $100-200 kan opleveren."
     },
     {
       "ticker": "XRAY",
       "sentiment": "positive",
       "note_nl": "Nieuwe CEO snijdt kosten en herstelt distributie; kandidaat voor een meervoudig rendement over drie tot vijf jaar.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "Tom heeft een kostprijs van circa $11,22 op een aandeel dat ongeveer 90% onder de top staat. De nieuwe CEO Dan Scavilla snijdt kosten, koopt aandelen in en herstelt de distributie via grote dealers. Tom ziet een multibagger-kandidaat op drie tot vijf jaar."
     },
     {
       "ticker": "DEO",
       "sentiment": "positive",
       "note_nl": "Hij vindt de GLP-1-zorgen overdreven en wijst op $3,2 miljard vrije kasstroom.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "De aandelenkoers halveerde door overvolle kanalen na COVID. CEO Dave Lewis snijdt kosten, alle regio's buiten de VS groeien dubbelcijferig en Guinness Zero groeit circa 40%. Het bedrijf heeft $3,2 mrd vrije kasstroom per jaar. Volgens Tom is de GLP-1-vrees overdreven: de impact op alcoholgebruik is circa 2%."
     },
     {
       "ticker": "VFC",
       "sentiment": "positive",
       "note_nl": "Nieuwe CEO Bracken Darrell, balans opgeschoond en 70% van de portefeuille groeit weer.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "Tom ziet VF Corp als een aandeel dat als Nike handelt maar meerdere merken heeft (Timberland, The North Face, Vans). CEO Bracken Darrell volgde bij Logitech hetzelfde recept. Supreme en Dickies zijn verkocht om het solvabiliteitsrisico weg te nemen en 70% van de portefeuille groeit weer."
     },
     {
       "ticker": "CRK",
       "sentiment": "positive",
       "note_nl": "Goedkoopste gasproducent van de VS en zijn voorkeursroute naar AI via stroom voor datacenters.",
-      "theme": "AI"
+      "theme": "AI",
+      "detail_nl": "Jerry Jones bezit 71% van het aandeel. Met een beurswaarde van circa $4 mrd noteert het op ongeveer een derde van de waarde van de reserves. Het bedrijf is de goedkoopste producent van de VS en ligt dicht bij Dallas, Houston en de Golf."
     },
     {
       "ticker": "GXO",
       "sentiment": "positive",
       "note_nl": "Zit in de portefeuille; AI-gedreven magazijnautomatisering met 20.000 robots.",
-      "theme": "AI"
+      "theme": "AI",
+      "detail_nl": "Het bedrijf van Brad Jacobs draait al 20.000 robots in zijn magazijnen en de marges stijgen naarmate automatisering opschaalt. Tom ziet logistiek als een onderschat gebied vergeleken met de voor de hand liggende AI-infrastructuurnamen."
     },
     {
       "ticker": "RRC",
       "sentiment": "positive",
       "note_nl": "Handelt nu op $30-35 en Tom heeft nog steeds een doel van $60.",
-      "theme": "value"
+      "theme": "value",
+      "detail_nl": "Tom kocht rond $11 en middelde na de COVID-crash omlaag naar een kostprijs van $4,10. Het aandeel staat nu op $30-35 en hij richt nog op $60. Het dient als reden voor zijn 8-12 posities in plaats van concentratie op één idee."
     },
     {
       "ticker": "EL",
       "sentiment": "positive",
       "note_nl": "Cijfers boven verwachting; Tom ziet de herwaardering nog in een vroeg stadium.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "De brutomarge steeg met 360 basispunten naar 75,5% en de aangepaste bedrijfswinst steeg 95%. De omzet in China steeg 12% en de operationele kasstroom steeg 39% naar $1,77 mrd. Het management verhoogde de verwachting voor de operationele marge naar 12,7-13,5%."
     },
     {
       "ticker": "HRL",
       "sentiment": "positive",
       "note_nl": "Zwak kwartaal, maar Tom verwacht koper te zijn en noemt het onderliggende bedrijf intact.",
-      "theme": "dividend"
+      "theme": "dividend",
+      "detail_nl": "Hormel heeft 65 jaar op rij het dividend verhoogd, noteert op circa 13 keer winst en staat ongeveer 50% onder de top. Tom bekijkt deze week de CEO-wissel en noemt het onderliggende bedrijf intact."
     },
     {
       "ticker": "QXO",
@@ -87,7 +98,8 @@
       "ticker": "PFE",
       "sentiment": "positive",
       "note_nl": "mRNA-platform als calloptie, 9x verwachte winst en 6,3% dividend.",
-      "theme": "dividend"
+      "theme": "dividend",
+      "detail_nl": "Tom noemt het mRNA-platform een calloptie op de toekomst. Het aandeel breekt uit boven zijn bandbreedte van het midden van de $30 en noteert op circa 9 keer de verwachte winst. Het dividend van 6,3% wordt al 86 jaar betaald en is de laatste 16 jaar verhoogd."
     },
     {
       "ticker": "AAP",
@@ -263,5 +275,6 @@
       "sentiment": "positive",
       "note_nl": "Betere betaalbaarheid van woningen is een steun voor gerelateerde namen."
     }
-  ]
+  ],
+  "video_url": "https://www.youtube.com/watch?v=JcxJeUsKsIE"
 }

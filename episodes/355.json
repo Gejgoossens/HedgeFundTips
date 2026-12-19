@@ -15,34 +15,40 @@
       "ticker": "VFC",
       "sentiment": "positive",
       "note_nl": "Tom vindt de koersdaling na de cijfers overdreven; omzet en vooruitzichten verbeterd en de portefeuille kocht bij.",
-      "theme": "value"
+      "theme": "value",
+      "detail_nl": "De omzet over het eerste fiscale kwartaal kwam uit op $1,67 miljard, boven de $1,64 miljard die de markt verwachtte. De jaaromzetgids werd verhoogd naar +2% of beter. Het aandeel daalde tot 19% door een wissel van CFO en een daling van Vans met 9%. Tom ziet de CFO-wissel als waarschijnlijk positief en vindt de Vans-verwachting conservatief. De portefeuille kocht extra aandelen."
     },
     {
       "ticker": "SWK",
       "sentiment": "positive",
-      "note_nl": "Winst per aandeel ruim boven verwachting, vooruitzichten verhoogd; Tom ziet de woningbouwsteun van JPMorgan als rugwind."
+      "note_nl": "Winst per aandeel ruim boven verwachting, vooruitzichten verhoogd; Tom ziet de woningbouwsteun van JPMorgan als rugwind.",
+      "detail_nl": "De aangepaste winst per aandeel was $1,57 tegenover $1,21 verwacht, met een brutomarge van 33,7%. De vrije kasstroom was $698 miljoen. De winstgids werd verhoogd naar $5,20 tot $5,80. Het aandeel staat zo'n 50% boven de dieptepunten."
     },
     {
       "ticker": "DIS",
       "sentiment": "positive",
-      "note_nl": "Omzet +7%, winst per aandeel +28% en streaming levert nu winst op; vooruitzichten verhoogd."
+      "note_nl": "Omzet +7%, winst per aandeel +28% en streaming levert nu winst op; vooruitzichten verhoogd.",
+      "detail_nl": "Streaming-omzet steeg 11%, Experiences 10% en de vrije kasstroom 63%. Streaming maakt nu positief bedrijfsresultaat, zoals Tom had gezegd. Toy Story 5 haalde meer dan $1 miljard aan de wereldwijde kassa. Het bezoek aan Euro Disney was voor Tom een positieve check."
     },
     {
       "ticker": "QXO",
       "sentiment": "positive",
-      "note_nl": "De portefeuille koopt bij op de zwakte; Morgan Stanley noemt een koersdoel van $35."
+      "note_nl": "De portefeuille koopt bij op de zwakte; Morgan Stanley noemt een koersdoel van $35.",
+      "detail_nl": "Het aandeel zakte naar $13 en Morgan Stanley publiceerde een koersdoel van $35. Tom zegt dat het niet vreemd zou zijn als Morgan Stanley bij de volgende financiering of transactie betrokken is. De woningbouwsteun van JPMorgan helpt ook."
     },
     {
       "ticker": "CPS",
       "sentiment": "positive",
       "note_nl": "Sterke autoverkopen en hybrides; Tom ziet geen verandering in de these.",
-      "theme": "autos"
+      "theme": "autos",
+      "detail_nl": "Cooper Standard verdient meer per hybride voertuig. Bij 17 miljoen verkochte voertuigen ziet Tom $8 tot $9 winst per aandeel, tegenover $7,20 toen het aandeel $146 was. Rond 15,9 miljoen (SAAR) ziet hij het dieptepunt."
     },
     {
       "ticker": "BABA",
       "sentiment": "positive",
       "note_nl": "Nieuw AI-model met aantrekkelijke prijs; Tom verwacht dat het aandeel blijft herstellen.",
-      "theme": "AI"
+      "theme": "AI",
+      "detail_nl": "Alibaba lanceerde een nieuw vlaggenschip AI-model. Kimi van Moonshot draait op een Alibaba-cluster van 20.000 Nvidia-chips en het door Alibaba gesteunde VAST overweegt een beursgang in Hongkong, wat Tom extra niet-ingeprijsde waarde noemt."
     },
     {
       "ticker": "CCI",
@@ -91,7 +97,8 @@
       "ticker": "PYPL",
       "sentiment": "positive",
       "note_nl": "Kernpositie; na ruim 50% stijging in een maand deels ingeprijsd, de portefeuille koopt nu niet bij.",
-      "theme": "value"
+      "theme": "value",
+      "detail_nl": "Het aandeel steeg ongeveer 50% in een maand, met een overnamebod op de achtergrond. Tom vindt de stijging deels ingeprijsd en let op de uitvoering door CEO Enrique Lores. De portefeuille kocht fors in de lage $40."
     },
     {
       "ticker": "PZZA",
@@ -378,5 +385,6 @@
       "sentiment": "neutral",
       "note_nl": "Tom verwacht dat de uiteindelijke AI-winnaar nog niet op de huidige lijst staat."
     }
-  ]
+  ],
+  "video_url": "https://www.youtube.com/watch?v=boT5QTs1IEo"
 }

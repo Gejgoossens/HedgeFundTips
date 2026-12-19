@@ -15,73 +15,85 @@
       "ticker": "XRAY",
       "sentiment": "positive",
       "note_nl": "Tom ziet het als zijn keuze voor de komende vijf jaar; sterke winstverbetering en lage waardering, al is er risico.",
-      "theme": "value"
+      "theme": "value",
+      "detail_nl": "Tom noemt Dentsply Sirona zijn keuze voor het beste aandeel voor de komende vijf jaar. De omzet van circa $899M kwam boven de verwachting, en de VS-omzet (32% van het totaal) daalt nog maar verwacht wordt dat die in Q4 positief wordt. Het aandeel staat op circa 7,5x verwachte winst tegenover een langjarig gemiddelde van 18x. Volgens Tom is alleen 'saaie, consistente, gewone uitvoering' nodig."
     },
     {
       "ticker": "PYPL",
       "sentiment": "positive",
       "note_nl": "Recordkasstroom en terugkoop van aandelen; Tom verwacht dat het bestuur wacht op een veel hoger bod van Stripe en Advent.",
-      "theme": "value"
+      "theme": "value",
+      "detail_nl": "Tom heeft een portefeuillebasis van circa $49, opgebouwd na de koersdaling van $60 naar $39 bij een CEO-wissel. Het bedrijf genereert circa $6B vrije kasstroom en koopt jaarlijks circa 15% van de aandelen terug. Hij verwacht dat het bestuur uitkijkt naar een veel hoger bod na de hernieuwde interesse van Stripe en Advent, en noemt $100+ over drie tot vijf jaar als doel. Hij zegt bij te kopen onder de basis van circa $49 naast de eigen terugkoop van het bedrijf."
     },
     {
       "ticker": "EL",
       "sentiment": "positive",
       "note_nl": "Resultaten waren sterk en het aandeel steeg ongeveer 17%; Tom ziet over drie tot vijf jaar een verdubbeling.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "Het aandeel daalde van $350 naar $50, waarna het management $1B aan kosten schrapte en de distributie verlegde naar Amazon, Sephora en TikTok Shop. De cijfers van deze week waren sterk: omzet +6%, aangepaste winst per aandeel $0,39 tegenover $0,32 verwacht, en China +12%. Het aandeel steeg circa 17%. Tom noemt make-up een defensieve noodzaak."
     },
     {
       "ticker": "CRK",
       "sentiment": "positive",
       "note_nl": "Goedkoopste producent in Haynesville en profiteert van stroomvraag van datacenters; Tom koopt bij zwakte.",
-      "theme": "AI power"
+      "theme": "AI power",
+      "detail_nl": "Goldman Sachs verwacht 165% groei in stroomvraag van datacenters tot 2030, waarvan 60% op aardgas. Comstock is de goedkoopste producent in de Haynesville Shale, heeft een beurswaarde onder $4B en wordt voor circa 71% bezeten door Jerry Jones. Tom zegt elk aandeel te nemen dat hij kan krijgen en ziet $50-60+ over drie tot vijf jaar."
     },
     {
       "ticker": "GXO",
       "sentiment": "positive",
       "note_nl": "Automatisering verbetert de marges; Tom verwacht minstens een verdubbeling in drie tot vijf jaar.",
-      "theme": "automation"
+      "theme": "automation",
+      "detail_nl": "40% van de magazijnomzet is al geautomatiseerd en de EBIT-marge steeg van 4% naar 6%. Het aandeel staat op circa 15x winst tegenover circa 24x voor moederbedrijf XPO. Tom verwacht minstens een verdubbeling over drie tot vijf jaar, met meer details op de investeerdersdag in november."
     },
     {
       "ticker": "BAX",
       "sentiment": "positive",
       "note_nl": "Turnaround met nieuw leiderschap; kortetermijnproblemen ziet Tom als tijdelijk.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "De genormaliseerde winst per aandeel van circa $3,50 ondersteunt volgens Tom een koers van $50. Een orkaanverstoring en een tijdelijk teruggetrokken infuuspomp noemt hij tijdelijk. Een nieuwe CFO maakt het turnaround-team volgens hem compleet."
     },
     {
       "ticker": "PFE",
       "sentiment": "positive",
       "note_nl": "Lage waardering, kostenbesparingen en een hogere omzetverwachting voor dit jaar.",
-      "theme": "value"
+      "theme": "value",
+      "detail_nl": "Pfizer staat in de midden-$30 tegen een lage waardering. De winst per aandeel van $0,77 versloeg de verwachting van $0,68 en de omzetverwachting voor het jaar ging met $500M omhoog. Tom noemt bovendien $2,5B extra besparingen in 2027-2029 en dat de CEO circa $1M aan aandelen kocht."
     },
     {
       "ticker": "VFC",
       "sentiment": "positive",
       "note_nl": "Tom heeft deze week bijgekocht; de Vans-turnaround vordert, al duurt het herstel van de groothandel langer.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "De turnaround staat onder leiding van CEO Bracken Darrell. De gemiddelde wederverkoopprijs van Vans steeg volgens StockX van $102 naar $180, en North Face, Timberland en Altra groeien goed. De groothandel van Vans herstelt trager dan Tom zou willen."
     },
     {
       "ticker": "DEO",
       "sentiment": "positive",
       "note_nl": "Alle regio's groeien behalve Amerikaanse tequila, dat de nieuwe CEO aanpakt.",
-      "theme": "defensive"
+      "theme": "defensive",
+      "detail_nl": "Alle regio's groeien behalve Amerikaanse tequila, dat de nieuwe CEO Dave Lewis aanpakt. Ingeblikte cocktails en Guinness groeien snel, en $3,2B vrije kasstroom ondersteunt de turnaround."
     },
     {
       "ticker": "HRL",
       "sentiment": "positive",
       "note_nl": "Defensief aandeel met lage waardering en al meer dan 65 jaar een hoger dividend.",
-      "theme": "dividend"
+      "theme": "dividend",
+      "detail_nl": "Het aandeel staat op circa 13x winst na een daling van circa 50%, en het dividend is al meer dan 65 jaar achter elkaar verhoogd. Tom verwacht steun van GLP-1-gedreven eiwitvraag."
     },
     {
       "ticker": "BABA",
       "sentiment": "positive",
       "note_nl": "Meerdere katalysatoren die volgens Tom nog niet in de koers zitten.",
-      "theme": "China"
+      "theme": "China",
+      "detail_nl": "Genoemd worden drie miljard downloads van de AI-modellen, een uitgebreid Apple-partnerschap, een gamingverkoop van naar verluidt meer dan $2B en een geplande beursgang van LimX Dynamics in Hongkong. Tom vindt dat hier nog weinig van in de koers zit."
     },
     {
       "ticker": "GOOS",
       "sentiment": "positive",
       "note_nl": "Ruim onder de intrinsieke waarde; Tom ziet China weer aantrekken.",
-      "theme": "China"
+      "theme": "China",
+      "detail_nl": "Het aantal aandelen daalt en het bedrijf breidt uit met lagere prijspunten zoals t-shirts, petten en regenkleding. Tom ziet China, de sleutelmarkt, beginnen te keren."
     },
     {
       "ticker": "CPS",
@@ -135,7 +147,8 @@
     {
       "ticker": "TSLA",
       "sentiment": "negative",
-      "note_nl": "Tom wedt nooit tegen Musk, maar zou het aandeel niet bezitten."
+      "note_nl": "Tom wedt nooit tegen Musk, maar zou het aandeel niet bezitten.",
+      "quote": "I’ll never bet against Musk, but I wouldn’t own it."
     },
     {
       "ticker": "FLUT",
@@ -210,5 +223,6 @@
       "sentiment": "positive",
       "note_nl": "Productie- en voorraadcycli trekken aan, wat de industriële namen helpt."
     }
-  ]
+  ],
+  "video_url": "https://www.youtube.com/watch?v=wIl6jxZot7s"
 }

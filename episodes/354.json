@@ -15,31 +15,36 @@
       "ticker": "PYPL",
       "sentiment": "positive",
       "note_nl": "Tom noemt het bod van $60,50 van Stripe en Advent onvoldoende; hij ziet liever dat het bestuur het plan uitvoert met een koers boven $100 over drie tot vijf jaar.",
-      "theme": "value"
+      "theme": "value",
+      "detail_nl": "Stripe en Advent boden $60,50 per aandeel ($53,4 miljard), wat Tom onvoldoende noemt. Volgens hem zou een bod met een 8 als eerste cijfer moeten beginnen, en het beste scenario is afwijzen en doorgaan met het bedrijf, met een koers boven $100 over drie tot vijf jaar. De portefeuille heeft een instapkoers in de lage $49, na aankopen rond $39-40. Het bedrijf noteert onder 10 keer de winst en de jaarprognose is verhoogd naar een winst per aandeel van $5,38."
     },
     {
       "ticker": "DEO",
       "sentiment": "positive",
       "note_nl": "Herstelverhaal onder Dave Lewis met kostenbesparingen en een waardering van ongeveer 12x winst, de laagste sinds de financiële crisis.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "Dave Lewis snijdt ongeveer $650 miljoen aan kosten. Diageo heeft ongeveer $3 miljard vrije kasstroom tegen circa 12 keer de winst, de laagste waardering sinds de financiële crisis. Alle regio's groeien met dubbele cijfers behalve de VS, waar het tequilaprobleem wordt opgelost."
     },
     {
       "ticker": "AAP",
       "sentiment": "positive",
       "note_nl": "Saaie turnaround met een doel van 7% operationele marge in 2028; Tom verwacht dat het aandeel de komende jaren sterk stijgt.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "Advance Auto Parts heeft ongeveer 4.000 winkels en de gemiddelde auto op de weg is 14,5 jaar oud. CEO Shane O'Kelly verkocht de Canadese tak en loste schulden af. Bij 7% marge (2018-2022) stond het aandeel op $180-220, tegen nu ongeveer $60; Tom verwacht dat het de komende jaren sterk stijgt."
     },
     {
       "ticker": "BAX",
       "sentiment": "positive",
       "note_nl": "Herstelverhaal bij $22-23 met genormaliseerde winst van $3,50 per aandeel en een pad naar $50 over 36 maanden.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "Gezondheidszorg ten opzichte van de S&P 500 staat op het laagste punt in 25 jaar. Nieuwe CEO Andrew Hider werkte 10 jaar bij Danaher. Tom ziet $50 over de komende 36 maanden."
     },
     {
       "ticker": "XRAY",
       "sentiment": "positive",
       "note_nl": "Tandheelkundeleverancier, 80% gedaald; nieuwe CEO herstelde de distributie en Tom ziet over drie tot vijf jaar mogelijk een multi-bagger.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "Het aandeel is 80% gedaald na een mislukte overname en een directe-verkoopstrategie die distributeurs afsneed. Nieuwe CEO Dan Scavilla herstelde de distributieovereenkomsten met Patterson, Schein en Atlanta Dental, verlaagde het dividend en verhoogde R&D. De marktwaarde is ongeveer $2,7 miljard."
     },
     {
       "ticker": "VFC",
@@ -61,7 +66,8 @@
     {
       "ticker": "BA",
       "sentiment": "positive",
-      "note_nl": "Meer leveringen van de 737, stabiele 787-productie en een positieve vrije kasstroom van $631 miljoen."
+      "note_nl": "Meer leveringen van de 737, stabiele 787-productie en een positieve vrije kasstroom van $631 miljoen.",
+      "detail_nl": "In Q2 leverde Boeing 129 stuks van de 737 (+24%), op koers voor 500 dit jaar. De 787-productie is gestabiliseerd op acht per maand en de FAA hervatte de luchtwaardigheidscertificaten voor alle 737 MAX en 787 toestellen."
     },
     {
       "ticker": "HRL",
@@ -217,5 +223,6 @@
       "sentiment": "neutral",
       "note_nl": "Olie blijft rustig omdat China niet koopt, maar een scenario waarin olie uit de hand loopt is mogelijk."
     }
-  ]
+  ],
+  "video_url": "https://www.youtube.com/watch?v=_AFM410JEuI"
 }
