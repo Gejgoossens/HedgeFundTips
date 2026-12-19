@@ -15,47 +15,55 @@
       "ticker": "BABA",
       "sentiment": "positive",
       "note_nl": "Tom koopt al weken onder $100 en ziet Alibaba als kernprofiteur van goedkopere AI-tokens; catalysator is de Trump-Xi-ontmoeting.",
-      "theme": "AI"
+      "theme": "AI",
+      "detail_nl": "Tom noemt Alibaba de belangrijkste winnaar van goedkopere tokens. Hij citeert een notitie van Morgan Stanley van 8 juli: cloud +45% op jaarbasis, omzet groep +9%, koersdoel $180. Alibaba bezit volgens hem een deel van bijna elk Chinees AI-bedrijf, met winsten die nog niet in de koers zitten. Tom koopt al enkele weken, vanaf onder de $100, en vindt het rond $109 nog steeds aantrekkelijk. Als katalysator noemt hij de Trump-Xi-ontmoeting rond 24 september."
     },
     {
       "ticker": "CRK",
       "sentiment": "positive",
       "note_nl": "Aardgasbelegging; hij voegt regelmatig toe aan de kernpositie en vindt de blootstelling nog te laag.",
-      "theme": "natural gas"
+      "theme": "natural gas",
+      "detail_nl": "Tom verwijst naar een rapport dat aardgas tegen 2030 olie voorbijgaat als belangrijkste Amerikaanse energiebron. Hij vindt dat de portefeuille nog te weinig aardgasbelang heeft en koopt regelmatig bij op de kernpositie. Deze week kocht hij opnieuw, voor nieuwer geld dat niet op $8-9 per aandeel is ingestapt."
     },
     {
       "ticker": "QXO",
       "sentiment": "positive",
-      "note_nl": "Tom koopt deze week en vertrouwt op Brad Jacobs."
+      "note_nl": "Tom koopt deze week en vertrouwt op Brad Jacobs.",
+      "quote": "You just got to trust Brad Jacobs. The guy’s a winner."
     },
     {
       "ticker": "CPS",
       "sentiment": "positive",
       "note_nl": "Sterke Amerikaanse autoverkopen en meer hybrides zouden Cooper Standard veel winst moeten opleveren tot het jaareinde.",
-      "theme": "autos"
+      "theme": "autos",
+      "detail_nl": "De Amerikaanse autoverkopen in juni stegen met 2,8% ten opzichte van mei, naar een jaartempo van 16,5 miljoen tegenover 16,1 miljoen verwacht. Als dat aanhoudt, verwacht Tom dat Cooper Standard tot het einde van het jaar veel geld verdient. De mix verschuift naar hybrides, die meer content per voertuig opleveren voor Cooper Standard."
     },
     {
       "ticker": "GOOS",
       "sentiment": "positive",
       "note_nl": "Sterke kwartaalcijfers en een waardering van 12x verwachte winst tegenover 20x gemiddeld; Tom is geduldig.",
-      "theme": "value"
+      "theme": "value",
+      "detail_nl": "Canada Goose boekte in Q4 van FY26 een omzetgroei van 17,9% naar $453 miljoen en over het hele jaar $1,53 miljard (+13%). De directe verkoop aan consumenten is 76% van de omzet. De aangepaste EBIT-marge zou in FY27 uitkomen op 11-12%, met volgens Tom een pad richting het midden van de tien procent. Het aandeel staat op 12x verwachte winst tegenover een vijfjaarsgemiddelde van 20x."
     },
     {
       "ticker": "PYPL",
       "sentiment": "positive",
       "note_nl": "Tom houdt van PayPal als manier om in te spelen op koopjes in financials.",
-      "theme": "value"
+      "theme": "value",
+      "detail_nl": "Tom ziet koopjes in financials ten opzichte van de S&P 500 en noemt een betaalverwerker als PayPal, waar hij dol op is, de manier om dat te spelen. Hij ziet de PayPal-knop bij steeds meer kassa's, online en in winkels. Ook noemt hij de rol van PayPal in de Europese betaalstandaarden als momentum."
     },
     {
       "ticker": "DEO",
       "sentiment": "positive",
       "note_nl": "Tom noemt Diageo een grote leider in alcoholvrij bier via Guinness Zero.",
-      "theme": "consumer staples"
+      "theme": "consumer staples",
+      "detail_nl": "Tom is het eens dat sterke drankaandelen geprijsd zijn voor een groot tabaksmoment. Tabak maakte dat jaren geleden door, en sommige grote tabaksaandelen werden de beste van de afgelopen 20 jaar. Hij noemt Diageo een grote leider in alcoholvrij bier met Guinness Zero, een 'monster grower'."
     },
     {
       "ticker": "AAP",
       "sentiment": "positive",
-      "note_nl": "Portefeuillepositie; hij ziet meer opwaarts potentieel dan bij LKQ."
+      "note_nl": "Portefeuillepositie; hij ziet meer opwaarts potentieel dan bij LKQ.",
+      "detail_nl": "Op een AMA-vraag over LKQ zei Tom dat hij het bedrijf niet haat, maar te weinig opwaarts potentieel ziet ten opzichte van het risico. Hij ziet meer opwaarts potentieel in Advance Auto Parts aan de retailkant. Verdere details over AAP gaf hij niet."
     },
     {
       "ticker": "LKQ",
@@ -111,7 +119,8 @@
       "ticker": "MU",
       "sentiment": "negative",
       "note_nl": "Tom wijst op veel verkopen door insiders en ziet 6x winst als piekwinst.",
-      "theme": "memory"
+      "theme": "memory",
+      "detail_nl": "Micron piekte op $1.254 en staat nu op $1.024, ongeveer 20% lager en circa 11% lager deze maand. Tom wijst op zware verkopen door insiders, onder meer ongeveer $43 miljoen door de chief people officer en CEO-verkopen van circa $13,5 en $32 miljoen. Op 6x winst is Micron volgens hem op piekwinst en kan het na normalisatie veel duurder lijken."
     },
     {
       "ticker": "SNDK",
@@ -122,22 +131,26 @@
     {
       "ticker": "INTC",
       "sentiment": "negative",
-      "note_nl": "Tom verkocht op $96-97 en verwacht eerst $60 voordat het $200 bereikt, als dat ooit gebeurt."
+      "note_nl": "Tom verkocht op $96-97 en verwacht eerst $60 voordat het $200 bereikt, als dat ooit gebeurt.",
+      "detail_nl": "Tom verkocht Intel op $96-97 na een vervijfvoudiging. Daarna liep het aandeel op tot $142, en staat nu rond $113, circa 25% onder die top. Hij verwacht dat het eerst terug naar $60 gaat voordat het $200 bereikt, als dat al gebeurt, en noemt $200 nog vele jaren weg."
     },
     {
       "ticker": "WHR",
       "sentiment": "neutral",
-      "note_nl": "Tom past; hij koopt pas als de CEO wordt vervangen en verwacht herstel bij een herstel van de woningmarkt."
+      "note_nl": "Tom past; hij koopt pas als de CEO wordt vervangen en verwacht herstel bij een herstel van de woningmarkt.",
+      "detail_nl": "Tom koopt Whirlpool pas wanneer de CEO wordt vervangen, al is het dan misschien te laat. De omzet is ongeveer 30% lager, er zijn aandelen uitgegeven en er is geen fundamenteel teken van herstel. Hij verwacht wel dat het aandeel omhoogschiet bij een herstel van de woningmarkt in de komende 6 tot 12 maanden."
     },
     {
       "ticker": "RBLX",
       "sentiment": "negative",
-      "note_nl": "Tom is er niet dol op vanwege hoge aandelencompensatie, maar wil het nog bestuderen."
+      "note_nl": "Tom is er niet dol op vanwege hoge aandelencompensatie, maar wil het nog bestuderen.",
+      "detail_nl": "Roblox had recordomzet en recordvrijecashflow, maar ook $1,1 miljard aan aandelencompensatie vorig jaar bij een waarde van ongeveer $39 miljard en circa 6x omzet, met een stijgend aantal aandelen. Tom zegt dat er mogelijk een kans ligt, maar dat hij het nog verder moet bestuderen."
     },
     {
       "ticker": "SFM",
       "sentiment": "negative",
-      "note_nl": "Tom past en doet niet aan supermarkten; verwacht nog 50% daling."
+      "note_nl": "Tom past en doet niet aan supermarkten; verwacht nog 50% daling.",
+      "detail_nl": "Tom noemt supermarkten een slechte business en laat Sprouts Farmers Market liggen. Hij verwacht dat het aandeel na een daling van 50% nog eens 50% kan zakken."
     },
     {
       "ticker": "AMD",
@@ -422,5 +435,6 @@
       "sentiment": "positive",
       "note_nl": "Sterke Amerikaanse autoverkopen ondersteunen Cooper Standard."
     }
-  ]
+  ],
+  "video_url": "https://www.youtube.com/watch?v=SIvEM-lvjzk"
 }

@@ -15,31 +15,36 @@
       "ticker": "CCI",
       "sentiment": "positive",
       "note_nl": "Enige pure-play Amerikaanse toren-REIT, dividendrendement circa 5,6%, verhoogde verwachtingen en steeds moeilijker te negeren.",
-      "theme": "dividend"
+      "theme": "dividend",
+      "detail_nl": "Crown Castle rondde de verkoop van de small cell- en glasvezeltak van $8,5 miljard twee maanden eerder af, waarmee $7 miljard+ schuld werd afgelost en $1 miljard aan aandelen werd teruggekocht. De hefboom is 6,3x en volledig vast rentend. Het dividend is $1,0625 per kwartaal en de richtlijn is verhoogd. Tom vindt het steeds moeilijker te negeren naarmate de rente daalt."
     },
     {
       "ticker": "PYPL",
       "sentiment": "positive",
       "note_nl": "Tom vindt het bod van Stripe/Advent van $60,50 te laag en zou bij geen deal meer bijkopen in de hoge $40.",
-      "theme": "value"
+      "theme": "value",
+      "detail_nl": "De board noemde het bod van $60,50 van Stripe/Advent onvoldoende en voert volgens Tom een proces via Goldman en Evercore. Hij denkt dat Stripe niet onder $80 tot $100 kan kopen. Zijn scenario A is geen deal met de koers terug naar de hoge $40, waar hij bijkoopt; scenario B is een deal van $75 tot $90; scenario C een te laag bod met rechtszaken."
     },
     {
       "ticker": "BABA",
       "sentiment": "positive",
       "note_nl": "Volgens Tom de goedkoopste AI-aandelen wereldwijd, met groei bij Alibaba Cloud van circa 40%.",
-      "theme": "AI"
+      "theme": "AI",
+      "detail_nl": "Alibaba bezit ongeveer 36% van Moonshot, ~17% van MiniMax en 100% van Qwen. Alibaba Cloud groeit ongeveer 40%, en Tom zegt dat dit een monsterkwartaal kan worden. Hij kocht fors bij toen de koers onder $100 zakte."
     },
     {
       "ticker": "QXO",
       "sentiment": "positive",
       "note_nl": "Een gok op Brad Jacobs; Tom heeft geen twijfels en koopt bij.",
-      "theme": "Brad Jacobs"
+      "theme": "Brad Jacobs",
+      "detail_nl": "Tom verwacht dat de TopBuild-deal goed uitpakt, met technologie die de EBITDA moet verdubbelen. Het management zegt voorlopig geen nieuwe aandelen uit te geven. Tom koopt bij met elke dollar die binnenkomt."
     },
     {
       "ticker": "CRK",
       "sentiment": "positive",
       "note_nl": "Tom vindt het aantrekkelijk op deze koersen door een verwacht aardgastekort door AI.",
-      "theme": "natural gas"
+      "theme": "natural gas",
+      "detail_nl": "Tom verwacht dat AI een ongekend tekort aan aardgas veroorzaakt en noemt Comstock de enige naam die ertoe doet. Nieuw geld kan nu instappen, terwijl eerdere beleggers niet bij $89 konden kopen."
     },
     {
       "ticker": "CPS",
@@ -256,5 +261,6 @@
       "sentiment": "positive",
       "note_nl": "Consumentenvertrouwen trekt aan, wat zijn inzet op discretionaire en basisconsumptie ondersteunt."
     }
-  ]
+  ],
+  "video_url": "https://www.youtube.com/watch?v=xxTfAAdUO3I"
 }

@@ -15,37 +15,43 @@
       "ticker": "DIS",
       "sentiment": "positive",
       "note_nl": "Tom bespreekt sterke Q2-cijfers, de laagste relatieve waardering in bijna dertig jaar (13x winst) en prefereert Disney boven Netflix.",
-      "theme": "value"
+      "theme": "value",
+      "detail_nl": "Tom besprak Disney's Q2 onder nieuwe CEO Josh D'Amaro: omzet +7% tot $25,2 mld en winst per aandeel +8% tot $1,57, beide boven verwachting. Experiences haalde recordomzet en streaming-winst steeg 88%. Tegen 13x verwachte winst, tegenover 26x historisch gemiddelde, noemde hij de relatieve waardering de goedkoopste in bijna dertig jaar. Hij verkiest Disney boven Netflix."
     },
     {
       "ticker": "BABA",
       "sentiment": "positive",
       "note_nl": "De portefeuille kocht Alibaba de afgelopen twee weken; de visie is ongewijzigd, met grootschalige inkoop van eigen aandelen.",
-      "theme": "China"
+      "theme": "China",
+      "detail_nl": "Tom zei dat de portefeuille Alibaba de afgelopen twee weken kocht en dat de these gelijk blijft. Het bedrijf kocht in acht handelsdagen 17,45 mln aandelen in. Hij verwacht dat de rotatie naar opkomende markten ook China omvat, na een periode waarin Chinese aandelen het meest sinds 2001 achterbleven."
     },
     {
       "ticker": "BAX",
       "sentiment": "positive",
       "note_nl": "Baxter begint te bewegen nu gezondheidszorg omhoog roteert; de portefeuille bouwde posities op.",
-      "theme": "healthcare"
+      "theme": "healthcare",
+      "detail_nl": "Tom noemde Baxter als een aandeel dat begint te bewegen nu gezondheidszorg stijgt. De prestatie van de sector ten opzichte van de S&P 500 staat op een 26-jaarslaagterecord. De portefeuille bouwde Baxter-aandelen op terwijl anderen verkochten."
     },
     {
       "ticker": "DEO",
       "sentiment": "positive",
       "note_nl": "Diageo steeg ongeveer 4%; Tom zegt dat het aandeel kan verdubbelen als de VS weer goed gaat.",
-      "theme": "staples"
+      "theme": "staples",
+      "detail_nl": "Diageo stijgt in elke regio behalve de VS. Tom zei dat het aandeel verdubbelt als de VS wordt hersteld. De portefeuille bouwde aandelen op terwijl anderen verkochten."
     },
     {
       "ticker": "CPS",
       "sentiment": "positive",
       "note_nl": "Na ~40% terugval ziet Tom consolidatie na een stijging van ~600%; volumes zijn de drijfveer, niet olie.",
-      "theme": "value"
+      "theme": "value",
+      "detail_nl": "Tom beschreef de terugval van ongeveer 40% vanaf een piek na cijfers als consolidatie na een winst van circa 600% sinds hij het aandeel bespreekt. Volgens hem drijven volumes het aandeel, niet olie. Hij verwacht aan de top van de volgende cyclus $8 tot $10+ winst per aandeel."
     },
     {
       "ticker": "CCI",
       "sentiment": "positive",
       "note_nl": "De portefeuille kocht bij; Tom ziet Starlink als koppenjagerij en torens als duopolie met een sterke gracht.",
-      "theme": "dividend"
+      "theme": "dividend",
+      "detail_nl": "Tom zei dat de portefeuille aandelen bijkocht. Over Starlink zei hij dat het op termijn kan tellen, maar dat torens een duopolistische gracht hebben met jaren aan contracten. Het bedrijf is nu een zuivere kasstroommachine na de verkoop van de kapitaalintensieve glasvezeltak."
     },
     {
       "ticker": "PYPL",
@@ -107,7 +113,8 @@
       "ticker": "CRWV",
       "sentiment": "negative",
       "note_nl": "Tom noemt CoreWeave een doorverkoper van Nvidia-GPU's in een commoditybedrijf en raadt af het achterna te lopen.",
-      "theme": "AI"
+      "theme": "AI",
+      "detail_nl": "Tom beschreef CoreWeave als doorverkoper van Nvidia-GPU's en zei dat het aandeel instort. Metas plan om rekenkracht te verkopen kan neoclouds raken, en de CDS van CoreWeave steeg naar een hoogtepunt van twee maanden."
     },
     {
       "ticker": "NBIS",
@@ -267,5 +274,6 @@
       "horizon": "short term",
       "note_nl": "Kleine bedrijven en cyclische aandelen profiteren van aantrekkende maakindustrie en brede rotatie."
     }
-  ]
+  ],
+  "video_url": "https://www.youtube.com/watch?v=i_wqkCMGZq8"
 }

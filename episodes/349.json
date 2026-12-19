@@ -15,37 +15,43 @@
       "ticker": "BABA",
       "sentiment": "positive",
       "note_nl": "Tom noemt Alibaba een calloptie op de toekomst van AI en vindt dat recente zwakte een kans was.",
-      "theme": "AI"
+      "theme": "AI",
+      "detail_nl": "Tom zegt dat de these niet is veranderd en dat de recente zwakte een koopmoment was. Alibaba heeft 38% marktaandeel in cloud in China, al twaalf kwartalen drie cijfers groei in AI-omzet, heropende inkoop van eigen aandelen en netto kas van $38 miljard. Hij verwacht $300 over de komende jaren, na een stijging van ongeveer $54 naar $190. De portefeuille houdt nog zeer beperkte opties."
     },
     {
       "ticker": "GXO",
       "sentiment": "positive",
       "note_nl": "Tom vindt de koersdaling door het logistieke aanbod van Amazon overdreven, mede door lange contracten en hoge retentie.",
-      "theme": "logistics"
+      "theme": "logistics",
+      "detail_nl": "GXO daalde tot 18% door het uitgebreide logistieke aanbod van Amazon. Tom wijst op contracten van gemiddeld ongeveer 5 jaar met meer dan 95% behoud, GXO Direct als enige overlap met minder dan 6% van de omzet, en slechts circa 30% van de markt die is uitbesteed. Het eerste kwartaal was sterk en de verwachtingen zijn verhoogd. Een investeerdersdag volgt na de Q3-cijfers."
     },
     {
       "ticker": "QXO",
       "sentiment": "positive",
       "note_nl": "Tom vindt de zorgen over prijs en verwatering rond de TopBuild-deal overdreven.",
-      "theme": "housing"
+      "theme": "housing",
+      "detail_nl": "De omzet in het eerste kwartaal lag 9% onder die van Beacon een jaar eerder, wat Tom ziet als normaal bij een bodem in de woningmarkt. De overname van TopBuild wordt in Q3 2026 verwacht af te ronden. Hij ziet het risico rond Brad Jacobs als kleiner dan men denkt."
     },
     {
       "ticker": "PYPL",
       "sentiment": "positive",
       "note_nl": "Tom zegt dat omzet, vrije kasstroom en marges verbeteren en dat niemand het advertentiebedrijf in modellen heeft.",
-      "theme": "value"
+      "theme": "value",
+      "detail_nl": "Volgens Tom groeien omzet en vrije kasstroom en keren de marges omhoog. Het advertentiebedrijf heeft de verwachte $1 tot 1,5 miljard aan vrije kasstroom nog niet toegevoegd en volgens hem zit dat in geen enkel model."
     },
     {
       "ticker": "CRK",
       "sentiment": "positive",
       "note_nl": "Tom noemt Comstock de producent met de laagste kosten en zegt dat de portefeuille de hele week heeft bijgekocht.",
-      "theme": "natural gas"
+      "theme": "natural gas",
+      "detail_nl": "Tom noemt Comstock de producent met de laagste kosten en zegt dat aardgas de AI-uitbouw helpt voeden, die volgens hem ongeveer in het vijfde inning zit."
     },
     {
       "ticker": "CPS",
       "sentiment": "positive",
       "note_nl": "Tom zegt dat hoge autoverkopen en de opmars van hybrides goed zijn voor Cooper Standard.",
-      "theme": "autos"
+      "theme": "autos",
+      "detail_nl": "Hij noemt een prognose van meer dan 16,2 miljoen auto's per jaar in de VS. Het bedrijf verdient meer per hybride of elektrische auto dan per verbrandingsmotor, en betere betaalbaarheid helpt."
     },
     {
       "ticker": "DEO",
@@ -251,5 +257,6 @@
       "sentiment": "positive",
       "note_nl": "Tom ziet aardgas als brandstof voor de AI-uitbouw."
     }
-  ]
+  ],
+  "video_url": "https://www.youtube.com/watch?v=Cl-YqEDJBWs"
 }

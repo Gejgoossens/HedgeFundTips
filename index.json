@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T05:02:36Z",
+  "updated": "2026-12-19T11:57:49Z",
   "episodes": [
     {
       "episode": 270,
@@ -399,27 +399,27 @@
     {
       "episode": 349,
       "date": "2026-06-27",
-      "sha": "a1dbf1d37659a4b33887b9b1fca0b671629408273e071379d8170ffac9016102"
+      "sha": "56ee3f66837fbb230dc59cb8fb0702362b83877e3c09ce14cd1c53d355464e8c"
     },
     {
       "episode": 350,
       "date": "2026-07-04",
-      "sha": "ad71de7518f1a66f4e9b161dddd1a6eb9b69123f7098a62ecd663213055369fc"
+      "sha": "ade87d347cfe1f2f328281c88943a4df01ee247650e970e4be40df3110656270"
     },
     {
       "episode": 351,
       "date": "2026-07-11",
-      "sha": "e65b234e29e1852a348be468320844ccca98a218d976c8dd82d894aef326d33d"
+      "sha": "25009b6aacf03c542455fc4b0f2dd10160b262b68ec3767b40972c30c799e5f6"
     },
     {
       "episode": 352,
       "date": "2026-07-18",
-      "sha": "93c9a9f667d1f1b70e4405ca1034b0121f9543bc4d94d106d9f8815d491584f7"
+      "sha": "a9fc780b4fec2965023f586739ea84660ad0d99214af6e4bc0213aea751114ef"
     },
     {
       "episode": 353,
       "date": "2026-07-25",
-      "sha": "84e55c997ef938cb0f1953d5f7c5ff81e19a32984e2145adf2294e74ba3e2e94"
+      "sha": "f9f3592b0ff084a8693729398da92a2be51efcb6336d9e7f64e5c4e6cfd3f356"
     },
     {
       "episode": 354,
@@ -529,6 +529,11 @@
   ],
   "daily_from": 371,
   "detail_refreshed": [
+    349,
+    350,
+    351,
+    352,
+    353,
     354,
     355,
     356,

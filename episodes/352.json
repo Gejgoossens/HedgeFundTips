@@ -15,48 +15,56 @@
       "ticker": "PYPL",
       "sentiment": "positive",
       "note_nl": "Tom noemt het bod van ~$60,50 beledigend; het bedrijf is volgens hem veel meer waard en hij wacht af hoe het verloopt.",
-      "theme": "value"
+      "theme": "value",
+      "detail_nl": "Tom noemt het gemelde bod van ~$60,50 per aandeel 'absoluut beledigend' en vindt dat het bestuur alles onder een 'eight handle' moet afwijzen. Zelfs $80–100 zou nog ~$50–70 aan opwaarts potentieel weggeven. Het bod komt neer op een FCF-rendement van ~12% tegen 17% toen de portefeuille kocht. PayPal is de grootste positie en zijn plan verandert niet: 'see how it plays out'."
     },
     {
       "ticker": "XRAY",
       "sentiment": "positive",
       "note_nl": "Nieuwe CEO herstelde distributierelaties en bespaarde kosten; Tom ziet $40–60 over drie tot vijf jaar.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "De portefeuille heeft een gemiddelde kostprijs van $11,22. Nieuwe CEO Dan Scavilla herstelde de relaties met distributeurs en haalde enkele honderden miljoenen aan kosten eruit. Het dividend van ~7% is geschrapt om ~$125 mln per jaar naar R&D en inkoop van eigen aandelen te leiden. Tom zegt dat het een paar jaar duurt."
     },
     {
       "ticker": "CRK",
       "sentiment": "positive",
       "note_nl": "Zwakke Q1 door weer, maar productie groeit en er zijn twee katalysatoren; de portefeuille kocht bij op zwakte.",
-      "theme": "energy"
+      "theme": "energy",
+      "detail_nl": "Q1 was weergerelateerd zwak, met bijna alle putten pas eind maart online. Het management verwacht 13–15% hogere productie op kwartaalbasis. Tom noemt als katalysatoren de Texaanse gascentrale-hub (Western Haynesville) en de Sixth Street-investering van $600 mln in Pinnacle Gas Services. Hij verwacht meer leveringsovereenkomsten: 'a matter of when, not if'."
     },
     {
       "ticker": "BABA",
       "sentiment": "positive",
       "note_nl": "Tom noemt het de goedkoopste AI-aandelenkeuze ter wereld en ziet $250–300 als de aandacht terugkeert.",
-      "theme": "AI"
+      "theme": "AI",
+      "detail_nl": "Cloud- en AI-omzet groeit al 13 kwartalen op rij met driecijferige percentages. Alibaba heeft grote belangen in Aziatische AI-bedrijven die naar de beurs gaan. Tom ziet $250–300 wanneer de aandacht terugkeert."
     },
     {
       "ticker": "VFC",
       "sentiment": "positive",
       "note_nl": "CEO Bracken Darrell zet een turnaround neer; Tom ziet $50–60 over een paar jaar en verkiest het boven Nike.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "Supreme en Dickies zijn verkocht om schulden af te lossen, North Face en Timberland doen het goed en Altra groeit ~50%. De portefeuille heeft een kostprijs van $12–13. Tom verkiest het boven Nike."
     },
     {
       "ticker": "CPS",
       "sentiment": "positive",
-      "note_nl": "Tom ziet tot $10 winst per aandeel en een koers van $100 op termijn door vervangingsvraag en operationele hefboom."
+      "note_nl": "Tom ziet tot $10 winst per aandeel en een koers van $100 op termijn door vervangingsvraag en operationele hefboom.",
+      "detail_nl": "De gemiddelde auto is 14,5 jaar oud, wat vervangingsvraag en operationele hefboom moet geven. Chinese autoexport en EV-verkoop zijn rugwind. De portefeuille kocht ~4% van het bedrijf op $5; de koers is nu ~$30."
     },
     {
       "ticker": "DIS",
       "sentiment": "positive",
       "note_nl": "Nieuwe CEO investeert in cruises en parken; streaming is cashflowpositief en Tom ziet verdubbeling tot verdrievoudiging mogelijk.",
-      "theme": "consumer"
+      "theme": "consumer",
+      "detail_nl": "De cruisevloot leverde vorig boekjaar $3B op, met vijf extra schepen in een uitbreiding van $60B. Streaming is kasstroompositief. Tom zegt dat Disney kan verdrievoudigen op streaming."
     },
     {
       "ticker": "DEO",
       "sentiment": "positive",
       "note_nl": "Ongeveer $3 mld vrije kasstroom en groei buiten de VS; volgens Tom de laatste die overeind blijft in alcohol.",
-      "theme": "consumer"
+      "theme": "consumer",
+      "detail_nl": "Diageo heeft ~$3B aan FCF. Afrika groeit +16%; in de VS speelt een overschot aan tequila. Volgens Tom is het bij bearishheid op alcohol 'the last man standing'."
     },
     {
       "ticker": "ETSY",
@@ -263,5 +271,6 @@
       "sentiment": "positive",
       "note_nl": "Sterke EV-verkopen en Chinese autoexport zijn rugwind, bijvoorbeeld voor Cooper Standard."
     }
-  ]
+  ],
+  "video_url": "https://www.youtube.com/watch?v=cD5QqGkJQF4"
 }
