@@ -15,37 +15,43 @@
       "ticker": "PZZA",
       "sentiment": "positive",
       "note_nl": "Tom kocht wat bij na een stijging van circa 20% vanaf de dieptepunten en ziet nieuw management en refranchising als hefboom.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "CEO Todd Penegor bracht Wendy's van nummer drie naar nummer twee en haalde de digitale baas van Domino's binnen. Herfranchising en het sluiten van verliesgevende winkels moeten de marges verbeteren, en er zijn jarenlang geen grote aflossingen. Tom vindt dat management en bestuur niet moeten verkopen aan het bod van Irth Capital en ziet een verdubbeling over drie jaar, misschien meer."
     },
     {
       "ticker": "CPS",
       "sentiment": "positive",
       "note_nl": "Tom houdt het aandeel sinds 2022; herfinanciering haalt solvabiliteitsrisico weg en hij ziet veel winstpotentieel.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "Het aandeel liep op tot $45, zakte naar $27 en staat rond $31. Het management heeft alle schuld geherfinancierd, wat volgens Tom het solvabiliteitsrisico wegneemt. Hij ziet bij de volgende dip over drie jaar $10 tot $12 winst per aandeel, wat bij 10x ongeveer $100 en bij 20x ongeveer $200 zou betekenen."
     },
     {
       "ticker": "VFC",
       "sentiment": "positive",
       "note_nl": "Tom ziet nieuw management en groei in de merken en noemt $50+ binnen twee tot drie jaar.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "Darrell volgt het draaiboek van Logitech, verkocht Supreme en Dickies voor ongeveer $2 miljard en loste schuld af. Ongeveer 75% van de portefeuille groeit weer en Vans knapt op. Tom verwacht dat VF weer merken gaat overnemen zodra Vans groeit."
     },
     {
       "ticker": "AAP",
       "sentiment": "positive",
       "note_nl": "Tom ziet een mogelijke verdubbeling binnen twee tot drie jaar na sluiting van verliesgevende winkels.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "Shane O'Kelly sloot verliesgevende winkels, loste schuld af en breidt weer uit in regio's waar Advance nummer één of twee is. Tom wijst op recordaantallen voertuigen op de weg met een gemiddelde leeftijd van 14,5 jaar."
     },
     {
       "ticker": "NOV",
       "sentiment": "positive",
       "note_nl": "Tom ziet een meerjarige cyclus waarvan de opwaartse kant nog niet begonnen is.",
-      "theme": "energy cycle"
+      "theme": "energy cycle",
+      "detail_nl": "De orders van $520 miljoen (+19%) waren de sterkste Q1-instroom sinds 2019, met een orderboek van $4,23 miljard. De omzet was in lijn met de eerdere mededeling en de aangepaste winst per aandeel viel 4 cent tegen. Tom zou bijkopen bij een dip rond $4, maar zegt niet zijn adem in te houden."
     },
     {
       "ticker": "BABA",
       "sentiment": "positive",
       "note_nl": "Tom kocht bij met nieuw geld en ziet groeiend marktaandeel in cloud in China.",
-      "theme": "China"
+      "theme": "China",
+      "detail_nl": "Volgens Gartner steeg het Chinese cloudaandeel van 30,1% naar 32,8%, de topplek. Tom noemt het logistieke REIT-plan en Qwen AI in auto's als positief, en een Trump–Xi-ontmoeting voedt hoop op een dooi voor Chinese aandelen."
     },
     {
       "ticker": "CRK",
@@ -57,7 +63,8 @@
       "ticker": "PYPL",
       "sentiment": "positive",
       "note_nl": "Venmo wordt een aparte eenheid en Tom geeft de voorkeur aan PayPal boven andere betaalbedrijven.",
-      "theme": "value"
+      "theme": "value",
+      "detail_nl": "Het apart zetten van Venmo gaf het aandeel een impuls en geeft volgens Tom meer opties en volledige waardering. Hij ziet ruimte voor het groeitempo van ongeveer 20% om door te zetten, en PayPal verlaagt het aantal aandelen."
     },
     {
       "ticker": "HRL",
@@ -73,17 +80,20 @@
     {
       "ticker": "SWK",
       "sentiment": "positive",
-      "note_nl": "Omzet en bevestigde outlook waren goed; Tom verwacht dat de opwaartse trend hervat wordt."
+      "note_nl": "Omzet en bevestigde outlook waren goed; Tom verwacht dat de opwaartse trend hervat wordt.",
+      "detail_nl": "De prognose werd bevestigd, het bestuur keurde een dividend van $0,83 en een terugkoop van $500 miljoen goed. Het aandeel daalde op een dag die gevoelig was voor schuld."
     },
     {
       "ticker": "ETSY",
       "sentiment": "positive",
-      "note_nl": "Kwartaalcijfers verbeteren en Tom geeft de nieuwe CEO krediet."
+      "note_nl": "Kwartaalcijfers verbeteren en Tom geeft de nieuwe CEO krediet.",
+      "detail_nl": "De aangepaste EBITDA was $185 miljoen met een marge van 29,3%, tegen $177 miljoen en 28% verwacht. Tom was sceptisch over de nieuwe CEO en gaf haar tijd."
     },
     {
       "ticker": "GNRC",
       "sentiment": "positive",
-      "note_nl": "Hogere omzetverwachting door datacenter-orderboek; sommige tranches staan 2x tot 3x hoger."
+      "note_nl": "Hogere omzetverwachting door datacenter-orderboek; sommige tranches staan 2x tot 3x hoger.",
+      "detail_nl": "Het aandeel sprong omhoog; volgens Tom staan sommige tranches op 2x, 2,5x en 3x."
     },
     {
       "ticker": "BA",
@@ -139,7 +149,8 @@
       "ticker": "INTC",
       "sentiment": "neutral",
       "note_nl": "Tom verkocht de hele positie rond $96-$97 en verwacht dat veel perfecte uitvoering al is ingeprijsd.",
-      "theme": "exit"
+      "theme": "exit",
+      "detail_nl": "Hij had bij de start in september 2024 een exit rond $100 gesteld. Tom denkt dat het aandeel hoger kan gaan, mogelijk tot $120 of $130, maar dat veel perfecte uitvoering al is ingeprijsd. Bij $60 zou hij het 'mogelijk' opnieuw bekijken."
     },
     {
       "ticker": "KGS",
@@ -271,5 +282,6 @@
       "sentiment": "negative",
       "note_nl": "Over private credit zegt Tom dat de waarderingen 'make believe' zijn en dat herfinanciering het probleem 3 tot 5 jaar uitstelt."
     }
-  ]
+  ],
+  "video_url": "https://www.youtube.com/watch?v=d-T5NT04xN8"
 }

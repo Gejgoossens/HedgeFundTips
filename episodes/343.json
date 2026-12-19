@@ -15,19 +15,23 @@
       "ticker": "PYPL",
       "sentiment": "positive",
       "note_nl": "Tom is positief na sterke Q1-cijfers en een zelffinancierde inkoop van ongeveer 15% van de aandelen per jaar; hij koopt mee met het bedrijf.",
-      "theme": "value"
+      "theme": "value",
+      "detail_nl": "PayPal versloeg onder nieuwe CEO Enrique Lores de verwachtingen op omzet, winst per aandeel, betaalvolume en transactiemarge. De koers daalde doordat houders die op een splitsing rekenden vertrokken. Tom rekent op ongeveer $6 miljard vrije kasstroom per jaar bij een beurswaarde van circa $40 miljard, waarmee zo'n 15% van de aandelen per jaar wordt ingekocht. Hij noemt het goedkoop onder $100, redelijk tussen $100 en $150 en een uitbarsting tussen $150 en $200.",
+      "quote": "In the short term, the market is a voting machine based on emotions. In the long term, it is a weighing machine driven by fundamentals."
     },
     {
       "ticker": "XRAY",
       "sentiment": "positive",
       "note_nl": "Tom kocht deze week bij tegen $10-11 en noemt de turnaround verbeterend, met Q1-omzet boven de verwachting.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "De koers ging van $62 naar ongeveer $10, een daling van circa 85%, wat Tom zijn voorkeurszone noemt. Q1-omzet van $880 miljoen kwam boven de verwachting van $842 miljoen. Het bedrijf haalt $120 miljoen aan besparingen, heeft nieuwe distributieovereenkomsten en wil in de tweede helft van 2026 opportunistisch inkopen. Tom ziet de jaarverwachting voor winst per aandeel als een lage lat."
     },
     {
       "ticker": "BABA",
       "sentiment": "positive",
       "note_nl": "Tom kocht nieuwe ADR's in de $120s en noemt Alibaba de goedkoopste AI-speler ter wereld; hij verwacht steun van de Trump-Xi-top.",
-      "theme": "AI"
+      "theme": "AI",
+      "detail_nl": "Alibaba's omzet uit AI-modellen en -toepassingen groeide voor het elfde kwartaal op rij met driecijferige percentages. Cloudomzet steeg 38%. Het grootste deel van de positie zit in Hongkong-aandelen (9988); de nieuwe ADR-aankoop was de eerste sinds de $60s anderhalf jaar geleden. Tom verwacht dat de Trump-Xi-top helpt."
     },
     {
       "ticker": "9988.HK",
@@ -117,7 +121,8 @@
     {
       "ticker": "INTC",
       "sentiment": "negative",
-      "note_nl": "Tom stapte uit net onder $100 en ziet het aandeel mogelijk terug naar $60 gaan voordat het hoger gaat."
+      "note_nl": "Tom stapte uit net onder $100 en ziet het aandeel mogelijk terug naar $60 gaan voordat het hoger gaat.",
+      "detail_nl": "Intel daalde 10-11% op dinsdag. Tom denkt dat het aandeel naar $60 kan zakken voordat het naar $200 gaat, mogelijk met als aanleiding dat de overheid haar belang verkoopt. Zelfs op $60 zou de portefeuille volgens hem waarschijnlijk niet instappen."
     },
     {
       "ticker": "QCOM",
@@ -193,7 +198,8 @@
       "ticker": "^GSPC",
       "sentiment": "neutral",
       "note_nl": "Tom verwacht een eindstand rond 7.700 en denkt dat de markt eerst terugvalt voordat hij hoger gaat.",
-      "theme": "index"
+      "theme": "index",
+      "detail_nl": "Zijn basisscenario is een piek rond eind april of begin mei, zwakte richting de verkiezingen en een jaareinde rond 7.700. Hij verwacht een daling van 8-10% naar de trend of een zijwaartse beweging, gevolgd door herstel na de verkiezingen."
     }
   ],
   "sectors": [
@@ -240,5 +246,6 @@
       "sentiment": "neutral",
       "note_nl": "Tom noemt de hypotheekcyclus een thema, maar passeerde Rocket vanwege schuld."
     }
-  ]
+  ],
+  "video_url": "https://www.youtube.com/watch?v=r6mTvIoa_Q0"
 }

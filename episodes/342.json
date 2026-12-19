@@ -15,36 +15,42 @@
       "ticker": "PYPL",
       "sentiment": "positive",
       "note_nl": "Q1 beter dan verwacht, groot terugkoop- en kostenbesparingsplan; Tom blijft bijkopen.",
-      "theme": "value"
+      "theme": "value",
+      "detail_nl": "PayPal gaf een richtlijn van minimaal $6 mld vrije kasstroom en $6 mld aan terugkoop, plus een kostenbesparing van $1,5 mld. Tom ziet een FCF-rendement van 17% en zijn portefeuillebasis is gedaald tot ongeveer $51. Teleurstelling: er is nog geen herstelplan van de CEO, dat komt op een investor day over een paar maanden."
     },
     {
       "ticker": "SWK",
       "sentiment": "positive",
       "note_nl": "Herstructurering afgerond; Tom ziet veel operationele hefboom zodra de huizenmarkt aantrekt.",
-      "theme": "housing"
+      "theme": "housing",
+      "detail_nl": "Het kostenprogramma leverde $2,1 mld aan besparingen op en de verkoop van CAM aan Howmet bracht $1,57 mld netto op. Er is een nieuwe terugkoop van $500 mln en het dividendrendement is 4,3%. De aandelen staan op 12x verwachte winst tegenover een 20-jaarsgemiddelde van 18x."
     },
     {
       "ticker": "ETSY",
       "sentiment": "positive",
-      "note_nl": "Omzet en dienstenomzet groeiden sterker dan verwacht, terugkoopprogramma gaat door."
+      "note_nl": "Omzet en dienstenomzet groeiden sterker dan verwacht, terugkoopprogramma gaat door.",
+      "detail_nl": "De omzet van de marktplaats groeide 6,3% en de services-omzet 10,5%. De terugkopen gaan door en de richtlijn is sterk."
     },
     {
       "ticker": "DEO",
       "sentiment": "positive",
       "note_nl": "Cijfers boven verwachting; Tom noemt het een defensief aandeel om rustig mee te slapen.",
-      "theme": "defensive"
+      "theme": "defensive",
+      "detail_nl": "Johnnie Walker en Guinness doen het goed, alleen Amerikaanse tequila blijft achter. Nieuwe CEO Dave Lewis haalt $300 mln aan kosten weg en mikt op meer dan $3 mld vrije kasstroom dit jaar."
     },
     {
       "ticker": "BABA",
       "sentiment": "positive",
       "note_nl": "Aandeel stijgt na bounce van China-index; Tom bezit nog alle aandelen.",
-      "theme": "AI"
+      "theme": "AI",
+      "detail_nl": "De Golden Dragon-index veerde op bij het 61,8% Fibonacci-niveau. Morgan Stanley ziet Alibaba als waarschijnlijke AI-winnaar in China. Tom heeft een portefeuillebasis van ongeveer $82 en bezit nog al zijn aandelen."
     },
     {
       "ticker": "CPS",
       "sentiment": "positive",
       "note_nl": "Q1 beter dan verwacht; Tom ziet bij herstel van volumes een winst per aandeel van $10 of meer.",
-      "theme": "autos"
+      "theme": "autos",
+      "detail_nl": "Guidance is bevestigd en nieuwe orders blijven binnenkomen. Tom verwacht een autocyclus met 17 tot 17,5 miljoen voertuigen en een piek van ongeveer 18 miljoen, wat het bedrijf ruim boven $10 EPS brengt."
     },
     {
       "ticker": "XRAY",
@@ -61,7 +67,8 @@
     {
       "ticker": "GXO",
       "sentiment": "positive",
-      "note_nl": "Tom ziet de intrede van Amazon in logistiek als non-issue voor GXO."
+      "note_nl": "Tom ziet de intrede van Amazon in logistiek als non-issue voor GXO.",
+      "detail_nl": "Zo'n 70 tot 80% van de omzet komt uit Europa, waar de logistiek van Amazon anders is dan in de VS. Het management ziet Amazon niet als directe concurrent."
     },
     {
       "ticker": "DIS",
@@ -96,7 +103,8 @@
       "ticker": "CRK",
       "sentiment": "positive",
       "note_nl": "Aardgas is zwak, maar Tom ziet het als een 3-5 jaars investering met groot potentieel.",
-      "theme": "energy"
+      "theme": "energy",
+      "detail_nl": "Tom noemt het een spel van 3 tot 5 jaar en een aandeel van $60. Het stijgt niet zolang de gasprijs op korte termijn zwak is."
     },
     {
       "ticker": "NOV",
@@ -172,7 +180,8 @@
       "ticker": "MU",
       "sentiment": "negative",
       "note_nl": "Lage koers-winstverhouding van ongeveer 3 is misleidend omdat het piekwinst weerspiegelt.",
-      "theme": "semiconductors"
+      "theme": "semiconductors",
+      "detail_nl": "Tom beschrijft geheugen als cyclisch: tekort, capaciteitsopbouw en een jaar later een inzinking, met voorbeelden terug tot 1989."
     },
     {
       "ticker": "SOXX",
@@ -184,12 +193,14 @@
       "ticker": "INTC",
       "sentiment": "negative",
       "note_nl": "Tom nam 100% van de winst; volgens hem is al meer ingeprijsd dan het de komende jaren kan leveren.",
-      "theme": "semiconductors"
+      "theme": "semiconductors",
+      "detail_nl": "Tranches onder $20 waren tot 5x gestegen. Volgens Tom is er al jarenlange perfecte uitvoering ingeprijsd. Het kan nog een aandeel van $250 worden, maar zijn inschatting is eerst $60."
     },
     {
       "ticker": "GNRC",
       "sentiment": "negative",
-      "note_nl": "Volledig verkocht; veel van de woningmarktwind is volgens Tom al ingeprijsd."
+      "note_nl": "Volledig verkocht; veel van de woningmarktwind is volgens Tom al ingeprijsd.",
+      "detail_nl": "Tranches waren tot 2,5x gestegen. Tom besprak het aandeel eerst in de $90 en nu staat het op ongeveer $260."
     },
     {
       "ticker": "AMZN",
@@ -219,13 +230,15 @@
       "ticker": "BLDR",
       "sentiment": "negative",
       "note_nl": "Te direct afhankelijk van de woningmarktomslag; Tom ziet duidelijk neerwaarts risico.",
-      "theme": "housing"
+      "theme": "housing",
+      "detail_nl": "Als de keer 12 maanden langer duurt, kan het $40 worden in plaats van $80; bij perfecte timing van $80 naar $160. Tom ziet een betekenisvol neerwaarts risico."
     },
     {
       "ticker": "WHR",
       "sentiment": "negative",
       "note_nl": "Nog steeds geen turnaround; Tom zegt: nog niet.",
-      "theme": "housing"
+      "theme": "housing",
+      "detail_nl": "Tom wordt er al twee jaar wekelijks naar gevraagd. Het wordt interessanter na nog eens ongeveer 15% daling en kan een groot succes worden als de woningmarkt keert, maar hij ziet nog geen herstel."
     },
     {
       "ticker": "SHOP",
@@ -296,5 +309,6 @@
       "sentiment": "positive",
       "note_nl": "Winstverwachtingen voor industrie zijn de afgelopen 60 dagen omhoog bijgesteld."
     }
-  ]
+  ],
+  "video_url": "https://www.youtube.com/watch?v=hBdXnWaZx8E"
 }

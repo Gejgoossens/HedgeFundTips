@@ -15,64 +15,75 @@
       "ticker": "PYPL",
       "sentiment": "positive",
       "note_nl": "Tom kocht het afgelopen maand elk mogelijk aandeel en ziet stijgende vrije kasstroom en terugkopen van ongeveer 15% van de aandelen.",
-      "theme": "value"
+      "theme": "value",
+      "detail_nl": "Tom kocht het afgelopen maand elk aandeel dat hij kon en bracht de kostprijs van de portefeuille omlaag naar net boven $52, met het aandeel rond $50. De portefeuille heeft ook een groot aantal aandelen via langer lopende opties. Zijn argumenten zijn stijgende vrije kasstroom, herstellende marges en een inkoop van ongeveer 15% van de eigen aandelen. Hij noemt het aandeel nog een koop in de buurt van $150."
     },
     {
       "ticker": "DEO",
       "sentiment": "positive",
       "note_nl": "Tom voegde deze week aandelen toe na de 'kitchen sink'-update van nieuwe CEO Dave Lewis; het aandeel staat op ongeveer 12x verwachte winst.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "Het dividend ging omlaag naar $0,50 van $1,03 en de omzetverwachting voor het jaar is nu -2% organisch. Het aandeel staat 60% onder de top van 2022 en handelt tegen ongeveer 12x verwachte winst, het goedkoopst sinds de financiële crisis. Het bezuinigingsprogramma van $625M loopt voor op schema en het volledige plan volgt in het derde kwartaal. Tom kocht deze week extra aandelen."
     },
     {
       "ticker": "HRL",
       "sentiment": "positive",
       "note_nl": "Tom voegde deze week aandelen toe en ziet een margeomslag met een dividendrendement van ongeveer 5,6%.",
-      "theme": "dividend"
+      "theme": "dividend",
+      "detail_nl": "De organische omzet steeg 2% en de winst per aandeel lag 2 cent boven de verwachting, terwijl de marge onder druk stond door rundvlees, varkensvlees en vracht. Het dividend rendeert ongeveer 5,6% en de jaarverwachting bleef gehandhaafd. Tom ziet een margekeerpunt en denkt dat het aandeel over tien jaar waarschijnlijk verdrievoudigt met een rendement op kostprijs van 10-11%."
     },
     {
       "ticker": "BABA",
       "sentiment": "positive",
       "note_nl": "Tom noemt het de goedkoopste AI-aandeel ter wereld en verwacht nieuwe hoogtepunten, waarschijnlijk $200 voor het einde van het jaar.",
-      "theme": "emerging markets"
+      "theme": "emerging markets",
+      "detail_nl": "Hij noemt het een grote vrije-kasstroomgenerator en de belangrijkste cloud- en AI-aanbieder van China, met AI-omzet die al zeven tot acht kwartalen met driecijferige percentages groeit. De portefeuille bezit nog alle aandelen en nam opnieuw opties en spreads rond de hoge $110. Hij verwacht waarschijnlijk $200 voor het einde van het jaar."
     },
     {
       "ticker": "CPS",
       "sentiment": "positive",
       "note_nl": "Al ongeveer 6x de instapkoers van de portefeuille; Tom verwacht dat het nog verdrievoudigt.",
-      "theme": "value"
+      "theme": "value",
+      "detail_nl": "Tom noemt het bedrijf een wapenleverancier voor de race naar de bodem in de autosector en kiest dit boven Ford. Over grafiekpatronen zegt hij zich niet te bekommeren."
     },
     {
       "ticker": "CRK",
       "sentiment": "positive",
       "note_nl": "Tom verwacht dat het aandeel over enkele jaren nog verdrievoudigt; geen nieuwe update, vasthouden.",
-      "theme": "energy"
+      "theme": "energy",
+      "detail_nl": "Er is geen nieuwe update: aanhouden en verkopen rond $50-60, mogelijk meer als het bedrijf goed uitvoert. Hij ziet een pad naar $100, maar dat is niet het basisscenario."
     },
     {
       "ticker": "INTC",
       "sentiment": "positive",
       "note_nl": "Niemand wilde het op $18–19, nu wil iedereen het op ongeveer $65; Tom verwacht meer kopers boven $100.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "Hij wees op de grootste wekelijkse winst sinds 2000, het koersdoel van $92 van Northland en Google die Intel inschakelt voor AI-infrastructuur. Tom zegt dat hij rond $19-20 al hard pleitte voor het aandeel."
     },
     {
       "ticker": "VFC",
       "sentiment": "positive",
       "note_nl": "Na een upgrade van Seaport Research verwacht Tom dat het aandeel nog verdubbelt; hij verkiest het boven Nike.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "Seaport wees op groeiende zoekinteresse in Vans. Tom verkiest VFC boven Nike omdat het geen pure speler is."
     },
     {
       "ticker": "NKE",
       "sentiment": "neutral",
-      "note_nl": "Tom ziet Nike als turnaround met een cultuurprobleem en geeft de voorkeur aan VF Corp."
+      "note_nl": "Tom ziet Nike als turnaround met een cultuurprobleem en geeft de voorkeur aan VF Corp.",
+      "detail_nl": "Hij zegt 'Nike is Nike', maar benadrukt dat het bedrijf een cultureel probleem moet oplossen en geeft de voorkeur aan VFC."
     },
     {
       "ticker": "NVO",
       "sentiment": "neutral",
-      "note_nl": "Tom is er niet tegen, maar ziet margedruk door GLP-1-prijsconcurrentie en geen beste besteding van kapitaal."
+      "note_nl": "Tom is er niet tegen, maar ziet margedruk door GLP-1-prijsconcurrentie en geen beste besteding van kapitaal.",
+      "detail_nl": "Hij zegt dat een belegging van vijf jaar prima moet zijn, maar verwacht dat de marges blijven krimpen. Daarom is het volgens hem niet het beste gebruik van kapitaal."
     },
     {
       "ticker": "MGPI",
       "sentiment": "neutral",
-      "note_nl": "Waarschijnlijk prima met goede vrije kasstroom, maar het aantal aandelen steeg 25% en er is verwateringsrisico."
+      "note_nl": "Waarschijnlijk prima met goede vrije kasstroom, maar het aantal aandelen steeg 25% en er is verwateringsrisico.",
+      "detail_nl": "Debiteuren vergroten het verwateringsrisico en Tom zou er niet alles op inzetten."
     },
     {
       "ticker": "IGV",
@@ -83,17 +94,20 @@
     {
       "ticker": "VITL",
       "sentiment": "negative",
-      "note_nl": "Geen teken van een omslag, met stijgend aantal aandelen en negatieve vrije kasstroom; Tom passeert."
+      "note_nl": "Geen teken van een omslag, met stijgend aantal aandelen en negatieve vrije kasstroom; Tom passeert.",
+      "detail_nl": "Tom ziet geen herstel bij Vital Farms en laat het aandeel daarom links liggen."
     },
     {
       "ticker": "NCMI",
       "sentiment": "negative",
-      "note_nl": "Omzet nog minder dan de helft van het niveau van voor COVID; Tom noemt het 'toast' en passeert."
+      "note_nl": "Omzet nog minder dan de helft van het niveau van voor COVID; Tom noemt het 'toast' en passeert.",
+      "detail_nl": "Het aantal aandelen steeg van ongeveer 8 miljoen naar 90 miljoen. Tom noemt het bedrijf 'toast'."
     },
     {
       "ticker": "WHR",
       "sentiment": "negative",
-      "note_nl": "Geen teken van een omslag; Tom ziet betere manieren om op huizen te spelen, zoals GXO en QXO."
+      "note_nl": "Geen teken van een omslag; Tom ziet betere manieren om op huizen te spelen, zoals GXO en QXO.",
+      "detail_nl": "De omzet daalt sterk en het aantal aandelen steeg licht. Tom vindt het een aardig gehefeld huizenidee, maar noemt GXO en QXO betere alternatieven."
     },
     {
       "ticker": "GXO",
@@ -109,7 +123,8 @@
       "ticker": "CAG",
       "sentiment": "neutral",
       "note_nl": "Tom noemt het dividendrendement van ongeveer 9,8% als illustratie van het concept; het dividend kan wel worden verlaagd.",
-      "theme": "dividend"
+      "theme": "dividend",
+      "detail_nl": "Als het dividend niet wordt verlaagd en met 5% per jaar groeit, verdubbelt de uitkering ongeveer elke 14 jaar. Tom noemt dit een beter alternatief voor cash, niet het beste gebruik van kapitaal, en zegt dat hij het concept toelicht en niet de namen aanbeveelt."
     },
     {
       "ticker": "CPB",
@@ -195,7 +210,8 @@
     {
       "ticker": "^GSPC",
       "sentiment": "positive",
-      "note_nl": "Tom verwacht een rally naar ongeveer 7.100–7.300 in de komende weken, mogelijk met een overshoot, daarna zwakte in zomer en herfst."
+      "note_nl": "Tom verwacht een rally naar ongeveer 7.100–7.300 in de komende weken, mogelijk met een overshoot, daarna zwakte in zomer en herfst.",
+      "detail_nl": "De winstverwachtingen zijn $322 voor 2026 en $374 voor 2027. Bij een stijging naar ongeveer 7.200-7.300 zou Tom één of twee posities verkopen om winst te nemen. Midterm-jaren waren historisch sterk tot mei, zwak tot oktober en sterk tot het einde van het jaar."
     }
   ],
   "sectors": [
@@ -238,5 +254,6 @@
       "sentiment": "neutral",
       "note_nl": "Tom wijst op de afwijking tussen energie en technologie, hetzelfde patroon als in 2000; olie is lager."
     }
-  ]
+  ],
+  "video_url": "https://www.youtube.com/watch?v=YjNWsOdSQlI"
 }

@@ -15,61 +15,71 @@
       "ticker": "INTC",
       "sentiment": "positive",
       "note_nl": "Tom heeft veel aandelen vanaf lage koersen en wil geen winst nemen; ziet $100, maar consolidatie is mogelijk.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "Tom heeft veel aandelen Intel gekocht in de lage jaren twintig en hoge tienen en ziet de koers nu boven $80. Hij noemt het aandeel te hoog gewaardeerd voor wat er geleverd is, maar goedkoop voor wat nog komt. Hij wijst op groeiende orders, onder meer van Tesla voor 14A, en op bruto marges van 36-39% die volgens hem boven 50% kunnen komen. Hij sluit consolidatie op korte termijn niet uit."
     },
     {
       "ticker": "QXO",
       "sentiment": "positive",
       "note_nl": "Tom houdt vast na de overname van Top Build van circa $17 miljard; $19–20 is volgens hem een betere instap.",
-      "theme": "roll-up"
+      "theme": "roll-up",
+      "detail_nl": "De overname van Top Build brengt QXO op ongeveer $18 miljard omzet en $2 miljard EBITDA, een stap richting de doelen van Brad Jacobs. Tom noemt de deal niet verwaterend, omdat QXO kapitaal ophaalt tegen ongeveer 20x EBITDA en koopt tegen ongeveer 15x. Bijkopen vindt hij prima, met $19-20 als betere instap."
     },
     {
       "ticker": "BA",
       "sentiment": "positive",
       "note_nl": "Sterke cijfers over Q1 en een grote orderportefeuille; hij ziet een mogelijke Chinese order als volgende stap omhoog.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "Boeing leverde 143 vliegtuigen in Q1 en verwacht dit jaar $1-3 miljard positieve vrije kasstroom. Tom noemt de top Trump-Xi op 14-15 mei en een gemelde Chinese order als katalysator. Boven $300 zou hij kunnen verkopen aan late kopers, maar hij kan ook langer vasthouden."
     },
     {
       "ticker": "VFC",
       "sentiment": "positive",
       "note_nl": "Turnaround onder Bracken Darrell met minder schuld en groeimerken; Tom verkiest het boven Nike.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "Tom kwam binnen rond $13 en de koers staat nu boven $20. Darrell loste $2 miljard schuld af door de verkoop van Supreme en Dickies. Vans is nog de rem, maar volgens Tom draait het. Hij verwacht op termijn 55% brutomarge en een koers boven $50, en verkiest VF boven Nike."
     },
     {
       "ticker": "PZZA",
       "sentiment": "positive",
       "note_nl": "Turnaround onder CEO Todd Penegor; Tom vindt het bod van $47 veel te laag.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "CEO Todd Penegor voerde eerder de turnaround van Wendy's door. Herfranchising en sluiting van verliesgevende winkels verbeteren de marge. Het bod van Irth Capital van $47 vindt Tom veel te laag."
     },
     {
       "ticker": "CPS",
       "sentiment": "positive",
       "note_nl": "Autoleverancier met volumes op een dieptepunt van 40 jaar; Tom ziet circa $6 winst per aandeel tegen 2028.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "Tom kocht in mei 2022 rond $5; de koers piekte rond $45 en staat nu rond $30. Autovolumes zitten op een dieptepunt van 40 jaar en de gemiddelde auto is 14,5 jaar oud. Hij verwacht ook een terugbetaling van tarieven."
     },
     {
       "ticker": "PYPL",
       "sentiment": "positive",
       "note_nl": "Een van de grootste comebacks met recordomzet en recordkasstroom en grote inkoop van eigen aandelen.",
-      "theme": "value"
+      "theme": "value",
+      "detail_nl": "PayPal en Venmo zijn de twee grootste betaalapps in de VS met 439 miljoen gebruikers. Het bedrijf koopt jaarlijks ongeveer 10-15% van zichzelf terug. Over de class action zegt Tom dat die een afrondingsfout is."
     },
     {
       "ticker": "DIS",
       "sentiment": "positive",
       "note_nl": "Prijszettingsmacht in de pretparken en recordkasstroom tegen een lage historische waardering.",
-      "theme": "value"
+      "theme": "value",
+      "detail_nl": "Dagkaartjes kosten voor het eerst boven $200 in beide Amerikaanse resorts. De vrije kasstroom was vorig jaar een record van $10,8 miljard. Tom waardeert de belevingen op ongeveer $80 per aandeel."
     },
     {
       "ticker": "CRK",
       "sentiment": "positive",
       "note_nl": "Joint venture met NextEra voor stroom aan datacenters; Tom wacht op betere instapkoersen na de stijging.",
-      "theme": "energy"
+      "theme": "energy",
+      "detail_nl": "Het bedrijf heeft een joint venture met NextEra voor een datacenter-energieproject van 5 GW en $16 miljard. Tom zou hier wat bijkopen, maar wacht ook op betere instapkoersen."
     },
     {
       "ticker": "BABA",
       "sentiment": "positive",
       "note_nl": "Nieuw klantgeld ging erin rond $110–120; Tom ziet het als toll taker van Chinese online retail en houder van AI-belangen.",
-      "theme": "China"
+      "theme": "China",
+      "detail_nl": "Nieuw klantgeld ging in rond de hoge $110 tot $120. Online retailverkopen in China stegen 8% in maart. Tom ziet China tech op het punt van een uitbraak."
     },
     {
       "ticker": "BAX",
@@ -257,5 +267,6 @@
       "sentiment": "neutral",
       "note_nl": "Geen duidelijke uitspraak; alleen Boeing is besproken als vliegtuigbouwer."
     }
-  ]
+  ],
+  "video_url": "https://www.youtube.com/watch?v=3upgTI0fhWM"
 }
