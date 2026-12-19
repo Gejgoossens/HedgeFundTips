@@ -15,37 +15,43 @@
       "ticker": "PYPL",
       "sentiment": "positive",
       "note_nl": "Tom is enthousiast over de advertentietak en ziet de waardering kunnen stijgen van ~8x naar 18-20x; hij blijft kopen bij dalingen.",
-      "theme": "value"
+      "theme": "value",
+      "detail_nl": "Tom besteedde anderhalve dag aan de advertentiebusiness en is enthousiaster dan voorheen. Hij verwacht dat betalingsverwerking de komende tien jaar ~10% per jaar groeit en dat advertenties $1–1,5 miljard aan vrije kasstroom met ~75% marge toevoegen. Hij ziet de multiple stijgen van ~8x naar een genormaliseerde 18–20x. Hij blijft kopen op dagen dat de koers daalt."
     },
     {
       "ticker": "AAP",
       "sentiment": "positive",
       "note_nl": "Turnaround met sterkste vergelijkbare omzet in vijf jaar; Tom ziet een mogelijke verdrievoudiging in drie tot vijf jaar.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "Het aandeel staat meer dan 70% onder het hoogtepunt van 2022 na het sluiten van verliesgevende winkels, de verkoop van de Canadese tak en schuldafbouw. De vergelijkbare omzet in Q1 steeg 3,5%, het sterkste in vijf jaar. Tom ziet een verdrievoudiging in drie tot vijf jaar, met een oplossing van de Iran-situatie als kortetermijncatalysator."
     },
     {
       "ticker": "EL",
       "sentiment": "positive",
       "note_nl": "Overstap naar directe verkoop aan consumenten; hefboomplay op herstel in China en een zwakkere dollar.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "Het aandeel staat ~60–70% onder het hoogtepunt van 2022. Ongeveer 70% van de omzet komt van buiten de VS en ~20% uit China. De organische onlineverkoop groeit met dubbele cijfers, met het eerste jaar van positieve organische groei en margeverbetering in vier jaar."
     },
     {
       "ticker": "BAX",
       "sentiment": "positive",
       "note_nl": "Eerste schone kwartaal onder nieuwe CEO; Tom ziet 2027 als eerste echt normale jaar.",
-      "theme": "healthcare"
+      "theme": "healthcare",
+      "detail_nl": "Q1 versloeg de verwachtingen op omzet ($2,7 mld tegen $2,62 mld) en winst per aandeel ($0,36 tegen $0,31), en de jaarguidance bleef staan. De bekende risico's zitten al in de guidance. Het aandeel staat ~75% onder het record. Tom ziet 2027 als eerste echt normale jaar."
     },
     {
       "ticker": "PFE",
       "sentiment": "positive",
       "note_nl": "Kwartaalcijfers boven verwachting, latere generieke concurrentie voor Vyndamax en een pijplijn in obesitas met maandelijkse dosering.",
-      "theme": "healthcare"
+      "theme": "healthcare",
+      "detail_nl": "De Q1-omzet was $14,5 mld tegen $13,8 mld verwacht. Nieuwe en overgenomen producten leverden $3,1 mld (+22% operationeel). Schikkingen schuiven de Amerikaanse generieke concurrentie voor Vyndamax naar 1 juni 2031. Tom ziet maandelijkse dosering in obesitas als het belangrijkste verschil, want niemand anders heeft die."
     },
     {
       "ticker": "CRK",
       "sentiment": "positive",
       "note_nl": "De portefeuille koopt bij zwakte bij; Tom rekent op $50-60 als uitstapniveau en kijkt naar langetermijnwaarde.",
-      "theme": "energy"
+      "theme": "energy",
+      "detail_nl": "De portefeuille heeft bijgekocht op zwakte, behalve rekeningen met een instapkoers rond $8. Tom rekende op $50–60, waar hij van plan is uit te stappen, en kijkt naar waarde op lange termijn in plaats van korte schommelingen. Hij koppelde het aan de AI-stroomboom die aardgas nieuw leven inblaast."
     },
     {
       "ticker": "VFC",
@@ -161,7 +167,8 @@
       "ticker": "INTC",
       "sentiment": "neutral",
       "note_nl": "Tom verkocht rond $96-97 en denkt dat $60 waarschijnlijker is dan $200.",
-      "theme": "AI"
+      "theme": "AI",
+      "detail_nl": "Tom kocht twee jaar geleden voor $19–21, toen de liquidatiewaarde ~$22 was. Hij verkocht rond $96–97, bijna een vijfvoudiging. Het aandeel kwam daarna op $131 en staat nu rond $105. Zijn inschatting is waarschijnlijk $60 voordat het $200 wordt."
     },
     {
       "ticker": "GOOGL",
@@ -259,5 +266,6 @@
       "horizon": "short term",
       "note_nl": "Tom verwacht dat Main Street-turnarounds sterk herstellen als de Iran-situatie oplost."
     }
-  ]
+  ],
+  "video_url": "https://www.youtube.com/watch?v=Q1E36YWYLEA"
 }

@@ -15,7 +15,8 @@
       "ticker": "BABA",
       "sentiment": "positive",
       "note_nl": "Tom noemt Alibaba de goedkoopste AI-speler ter wereld en kocht deze week bij in de lage $120.",
-      "theme": "AI"
+      "theme": "AI",
+      "detail_nl": "Tom noemt Alibaba de goedkoopste AI-aandelenkeuze en een manier om te spelen op opkomende markten. De kwartaalcijfers zagen er zwak uit, maar hij ziet een bewuste investeringsronde in snelle bezorging. De externe cloudomzet groeide 40% en het bedrijf heeft ongeveer $38 miljard netto cash. Hij kocht deze week bij in de lage $120 en zijn oorspronkelijke gemiddelde instapprijs was $82."
     },
     {
       "ticker": "KWEB",
@@ -26,54 +27,63 @@
       "ticker": "EL",
       "sentiment": "positive",
       "note_nl": "Defensieve turnaround met eerste margeverbetering en organische groei in vier jaar, plus 1,75% dividend.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "Tom noemt Estée Lauder een herstelverhaal in defensieve schoonheidsproducten, ongeveer 80% onder de pieken van de coronatijd. De omzet steeg 4,6%, het bedrijfsresultaat 38% en de verwachtingen werden over de hele linie verhoogd. Het bedrijf verkoopt niet-kernmerken en keert 1,75% dividend uit."
     },
     {
       "ticker": "CCI",
       "sentiment": "positive",
       "note_nl": "Defensieve turnaround als pure tower-speler met ongeveer 5% dividend; Tom zegt dat hij vroeg is.",
-      "theme": "dividend"
+      "theme": "dividend",
+      "detail_nl": "Crown Castle verkocht het kapitaalintensieve small-cellbedrijf en gebruikt de opbrengst om schulden af te lossen. Er blijven ongeveer 40.000 masten over. Tom noemt de vraag naar mobiele data, die tot 2030 met ongeveer 15% per jaar groeit, de reden. Hij zegt dat hij er vroeg bij is."
     },
     {
       "ticker": "VFC",
       "sentiment": "positive",
       "note_nl": "Tom kocht de dip na de cijfers en wil meer bijkopen als de markt dat toelaat.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "De omzet over het vierde kwartaal steeg 8% en de brutomarge 2,4 procentpunt. De vrije kasstroom over boekjaar 2026 was $405 miljoen en de schuldafbouw loopt ongeveer een jaar voor op schema. Het aandeel daalde ongeveer 3% na een in lijn liggende vooruitblik en Tom kocht die ochtend bij."
     },
     {
       "ticker": "AAP",
       "sentiment": "positive",
       "note_nl": "Bedrijf leverde sterke cijfers en voert uit wat het beloofde; Tom ziet het als vroeg stadium.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "Tom verwachtte zwakke cijfers na de resultaten van concurrenten, maar de vergelijkbare omzet steeg 3,5% en de marge verbeterde met 4,1 procentpunt. De vooruitblik werd bevestigd. Hij zegt dat het nog vroeg is en kondigt uitgebreidere dekking aan."
     },
     {
       "ticker": "PYPL",
       "sentiment": "positive",
       "note_nl": "Tom noemt PayPal 'waarschijnlijk onze volgende Intel' en vindt dat beleggers het vertrouwen op het verkeerde moment verliezen.",
-      "theme": "value"
+      "theme": "value",
+      "detail_nl": "Tom zegt dat beleggers het vertrouwen precies op het verkeerde moment verliezen en vergelijkt de situatie met Intel: twee jaar weinig beweging voor een snelle stijging. PayPal valt in de softwarecategorie die hij normaal vermijdt. Een gemelde aankoop in de handelsgegevens van de president heeft niets met zijn visie te maken."
     },
     {
       "ticker": "PZZA",
       "sentiment": "neutral",
-      "note_nl": "Tom ziet liever geen verkoop tegen $47 en wil dat het management blijft uitvoeren."
+      "note_nl": "Tom ziet liever geen verkoop tegen $47 en wil dat het management blijft uitvoeren.",
+      "detail_nl": "Een franchisenemer met ongeveer 10% van de winkels sloot zich aan bij het overnamebod van Irth van $47, dat in onderzoek is. Tom heeft liever geen verkoop en vindt dat het management moet blijven uitvoeren. Bij een verkoop wil hij het geld herbeleggen in een andere sterk gedaalde restaurantaandeel."
     },
     {
       "ticker": "GOOS",
       "sentiment": "positive",
       "note_nl": "Tom blijft bijkopen; de markt beloont het aandeel nog niet.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "De omzet steeg 17,9% en de directe verkoop aan consumenten 15,2%. De winst per aandeel was $0,37 tegenover $0,33. De CEO richt zich op winstgevendheid. Tom zegt dat de markt het aandeel nog niet beloont en dat hij blijft profiteren."
     },
     {
       "ticker": "QXO",
       "sentiment": "positive",
       "note_nl": "Tom gebruikte de zwakte in de woningmarkt om bij te kopen.",
-      "theme": "housing"
+      "theme": "housing",
+      "detail_nl": "Tom zegt dat de huizenmarkt 'in de goot' zit en gebruikte de zwakte om bij te kopen. Hij ziet 47% meer verkopers dan kopers, drie maanden op rij stijgende lopende woningverkopen en mogelijk later dit jaar rugwind van lagere rente."
     },
     {
       "ticker": "DEO",
       "sentiment": "positive",
       "note_nl": "Nieuwe CEO Dave Lewis snijdt in management en lagen; Tom ziet dit terug in de vrije kasstroom van ongeveer $3 mld.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "CEO Dave Lewis, een herstelspecialist van Unilever en Tesco, snijdt in topfuncties en overbodige managementlagen. Tom ziet dat terug in de verwachte vrije kasstroom van ongeveer $3 miljard dit jaar."
     },
     {
       "ticker": "XRAY",
@@ -89,17 +99,20 @@
     {
       "ticker": "INTC",
       "sentiment": "negative",
-      "note_nl": "Tom denkt dat Intel rond $60 te koop kan zijn, na de run naar ongeveer $105."
+      "note_nl": "Tom denkt dat Intel rond $60 te koop kan zijn, na de run naar ongeveer $105.",
+      "detail_nl": "Intel schommelt rond $105 na de run. Tom schat dat het aandeel de komende maanden rond $60 te koop kan zijn en vraagt zich af of je dat dan zou willen."
     },
     {
       "ticker": "CRWV",
       "sentiment": "negative",
-      "note_nl": "Tom zegt dat CoreWeave altijd een harde pass is geweest: vooral een doorverkoper van Nvidia-GPU's."
+      "note_nl": "Tom zegt dat CoreWeave altijd een harde pass is geweest: vooral een doorverkoper van Nvidia-GPU's.",
+      "detail_nl": "Tom ziet CoreWeave in feite als wederverkoper van Nvidia-GPU's uit de trainingsfase van AI. Het gemelde project van Blackstone en Google rond TPU's en inference vindt hij wel interessant."
     },
     {
       "ticker": "META",
       "sentiment": "negative",
-      "note_nl": "Tom zou op $600 niet kopen: geen terugkoop van aandelen en banen worden geschrapt om capex te financieren."
+      "note_nl": "Tom zou op $600 niet kopen: geen terugkoop van aandelen en banen worden geschrapt om capex te financieren.",
+      "detail_nl": "Op de vraag over kopen op $600 antwoordde Tom nee. Het bedrijf deed vorig kwartaal geen buybacks en schrapt ongeveer 8.000 banen, wat Tom leest als een zoektocht naar geld voor investeringen."
     },
     {
       "ticker": "NVDA",
@@ -258,5 +271,6 @@
       "sentiment": "neutral",
       "note_nl": "Breedon (bouwmaterialen) staat op de lijst om verder te onderzoeken."
     }
-  ]
+  ],
+  "video_url": "https://www.youtube.com/watch?v=OXyZouzRY-c"
 }

@@ -15,43 +15,50 @@
       "ticker": "CPS",
       "sentiment": "positive",
       "note_nl": "Tom verwacht dubbelcijferige EBITDA-marges en ziet een mogelijke twintigvoudiger vanaf circa $5, wat hij de uitzondering noemt.",
-      "theme": "value"
+      "theme": "value",
+      "detail_nl": "Cooper Standard rapporteerde een Q1-omzet van $686 miljoen en een aangepaste EBITDA van $51 miljoen, beide boven de verwachtingen. Het bedrijf is op weg naar een EBITDA-marge van dubbele cijfers en een vierde jaar op rij met positieve vrije kasstroom. Bij een piekcyclus van 17,5 miljoen SAAR ziet Tom ongeveer $10 winst per aandeel bij een multiple van 10x tot 20x. Hij noemt dit de uitzondering, niet de regel."
     },
     {
       "ticker": "AAP",
       "sentiment": "positive",
       "note_nl": "Herstel onder de nieuwe CEO; Tom ziet op lange termijn een koers van $150.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "Advance Auto Parts had Q1 vergelijkbare omzet van +3,5%, de sterkste in vijf jaar, en de aangepaste operationele marge steeg met 410 basispunten naar 3,8%. Het distributienetwerk is gehalveerd naar 16 centra. Bij een marge van 7% op $9 miljard omzet ziet Tom meer dan $6 winst per aandeel en een aandeel boven $150. De stijging van 20% ziet hij als de 'voting machine'."
     },
     {
       "ticker": "XRAY",
       "sentiment": "positive",
       "note_nl": "Tom ziet $40-60 aan waarde tegenover een koers van circa $10 en heeft zijn positie fors vergroot.",
-      "theme": "value"
+      "theme": "value",
+      "detail_nl": "Tom ziet ongeveer $40-60 aan waarde tegenover een koers van circa $10, een grote veiligheidsmarge. Hij ziet het bedrijf op het dieptepunt van de cyclus en kijkt naar een verdrievoudiging tot verviervoudiging in de komende jaren. Een nieuw verlengd distributiecontract met Nashville Dental ondersteunt het herstel."
     },
     {
       "ticker": "PYPL",
       "sentiment": "positive",
       "note_nl": "Goed bedrijf voor een goede prijs met terugkoop van circa 15% van de aandelen; Tom verwacht een verdrievoudiging, misschien meer.",
-      "theme": "value"
+      "theme": "value",
+      "detail_nl": "Tom verwacht een verdrievoudiging, misschien een verviervoudiging, maar geen 10-voudige winnaar. De marges versnellen met recordomzet en recordvrije kasstroom, en het bedrijf koopt ongeveer 15% van de aandelen terug. De koppeling met Tencent's WeChat Pay kan volgens hem groter zijn dan mensen denken."
     },
     {
       "ticker": "HRL",
       "sentiment": "positive",
       "note_nl": "Cijfers beter dan verwacht; Tom noemt de stijging van 9-10% het begin van het herstel.",
-      "theme": "dividend"
+      "theme": "dividend",
+      "detail_nl": "Hormel meldde een omzetgroei van 2,4% en $97 miljoen vrije kasstroom. De prognose werd bevestigd, met een neiging naar de bovenkant van de bandbreedte, wat Tom leest als voorzichtigheid van het management. Het aandeel steeg 9-10% op de dag. Tom verkiest Hormel boven Campbell."
     },
     {
       "ticker": "BABA",
       "sentiment": "positive",
       "note_nl": "Tom noemt het de goedkoopste AI-aandelenkans ter wereld, met versnellende cloudgroei.",
-      "theme": "AI"
+      "theme": "AI",
+      "detail_nl": "De externe omzetgroei van Cloud Intelligence versnelde naar 40% in het laatste kwartaal van boekjaar 2026. AI-producten vormen 30% daarvan en groeien al 12 kwartalen op rij met driecijferige percentages. Tom wijst ook op een stijgende renminbi, de lage beleidsrente en een herstellende Chinese vastgoedsector."
     },
     {
       "ticker": "CRK",
       "sentiment": "positive",
       "note_nl": "Reserves zijn volgens Tom veel meer waard dan de koers; hij heeft extra gekocht.",
-      "theme": "value"
+      "theme": "value",
+      "detail_nl": "Tom zegt dat bewezen en onbewezen reserves aanzienlijk meer waard zijn dan de beurskoers en dat Comstock de beste waarde per dollar aan reserves in de sector biedt. Hij waardeert olie en gas op reserves ten opzichte van de prijs, niet op kasstroom."
     },
     {
       "ticker": "QXO",
@@ -61,7 +68,8 @@
     {
       "ticker": "BA",
       "sentiment": "neutral",
-      "note_nl": "Hogere 737 MAX-productie goedgekeurd; Tom wil zien wat er gebeurt als de koers terug is op $300."
+      "note_nl": "Hogere 737 MAX-productie goedgekeurd; Tom wil zien wat er gebeurt als de koers terug is op $300.",
+      "detail_nl": "De FAA keurde een verhoging van de 737 MAX-productie goed en de CEO noemde de deal voor 200 vliegtuigen met China een eerste tranche. Een bestuurder kocht voor $300.000 aan aandelen."
     },
     {
       "ticker": "NOV",
@@ -133,7 +141,8 @@
       "ticker": "INTC",
       "sentiment": "negative",
       "note_nl": "Tom nam winst bij circa $97 en ziet een terugval naar $60 voordat het $200 bereikt.",
-      "theme": "semiconductors"
+      "theme": "semiconductors",
+      "detail_nl": "Een grafiek toont Intel op ongeveer 100x winst, tegenover circa 50x op de piek van de dotcombubbel. Het aandeel kwam sindsdien op $130 en staat nu op ongeveer $114."
     },
     {
       "ticker": "AMD",
@@ -269,5 +278,6 @@
       "sentiment": "negative",
       "note_nl": "Tom doet niet aan individuele biotech en maakt hierop geen uitzonderingen."
     }
-  ]
+  ],
+  "video_url": "https://www.youtube.com/watch?v=4pUevgMW6Ug"
 }

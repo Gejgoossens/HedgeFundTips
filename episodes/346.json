@@ -15,31 +15,36 @@
       "ticker": "PYPL",
       "sentiment": "positive",
       "note_nl": "Tom verwacht dat het aandeel minstens $150 wordt en koopt bij op rode dagen.",
-      "theme": "value"
+      "theme": "value",
+      "detail_nl": "Tom vergelijkt de koers van nu (~$42) met de piek van $308: de omzet is ~$33 mld tegenover ~$21 mld, de vrije kasstroom ~$5,5 mld tegenover ~$4,8 mld en het aantal aandelen daalde van ~1,1 mld naar ~880 mln. De marges bereikten in 2024 een dieptepunt en zijn weer omhoog. Hij koopt bij op elke rode dag en voert liever de turnaround uit dan onderin te verkopen."
     },
     {
       "ticker": "PZZA",
       "sentiment": "positive",
       "note_nl": "Tom verwacht lelijke kwartaalcijfers in deze fase van de turnaround en blijft liever doorgaan dan het bod van $47 te accepteren.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "De koers is ~75% lager bij een vrijwel gelijke omzet. De vergelijkbare omzet in Noord-Amerika daalde in Q1 met 6,4% tegenover −4,6% verwacht. Tom noemt als katalysatoren Pan Pizza, nieuwe producten, kostenbesparingen van $90 mln tot FY28 en de sluiting van 300 zwakke winkels. Hij kiest liever voor uitvoering dan voor het bod van Irth van $47."
     },
     {
       "ticker": "VFC",
       "sentiment": "positive",
       "note_nl": "De turnaround verschuift van kosten- en balansherstel naar groei; Tom ziet mogelijk meer opwaarts potentieel bij Vans.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "De operationele marge steeg met 220 bps naar 7% en de nettoschuld excl. leases daalde van $5,8 mld naar $2,7 mld na de verkoop van Supreme en Dickies. De omzet groeide in FY26 met 4%, de eerste groei in drie jaar. Tom ziet mogelijk opwaarts potentieel bij Vans en verwacht het omslagpunt eerder dan de markt."
     },
     {
       "ticker": "AAP",
       "sentiment": "positive",
       "note_nl": "Tom ziet een turnaround met het doel van 7% operationele marge in FY28 en noemt een verdrievoudiging mogelijk.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "De gemiddelde Amerikaanse auto is 14 tot 14,5 jaar oud. Het management mikt op 7% operationele marge in FY28; toen de marge daar voor het laatst was, stond de koers op $150-160 tegenover ~$50-60 nu. Het bedrijf verkocht de Canadese tak, sloot verliesgevende winkels en opent dit jaar 35 winkels."
     },
     {
       "ticker": "BABA",
       "sentiment": "positive",
       "note_nl": "Tom noemt Alibaba de goedkoopste manier om wereldwijd op AI te spelen, met verborgen waarde in aandelenbelangen.",
-      "theme": "AI"
+      "theme": "AI",
+      "detail_nl": "Tom ziet verborgen waarde in belangen in bijna elke Chinese AI-startup, waarvan de waardestijging via de winst kan lopen. Hij noemt de Chinese e-commercereuzen een generatiekans en wijst op KWEB ten opzichte van QQQ. Sinds januari is $218 mld uit China gestroomd, maar recente data laten geld terugkeren."
     },
     {
       "ticker": "KWEB",
@@ -57,37 +62,43 @@
       "ticker": "DEO",
       "sentiment": "positive",
       "note_nl": "Defensief aandeel met ongeveer $3 miljard vrije kasstroom, lage waardering en een nieuwe CEO die kosten snijdt.",
-      "theme": "defensive"
+      "theme": "defensive",
+      "detail_nl": "Diageo heeft ~$3 mld vrije kasstroom, meer dan $20 mld omzet en een multiple van ~12x, met een koers meer dan 50% onder de piek van 2022. Afrika groeide 16%, de Amerika's daalden 9%. CEO Dave Lewis snijdt in de kosten en het bedrijf verlaagt de schuld."
     },
     {
       "ticker": "EL",
       "sentiment": "positive",
       "note_nl": "Tom ziet een nog vroeg cyclisch herstel, met ongeveer 70% van de omzet buiten de VS.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "De vrije kasstroom had vorig jaar een dieptepunt bij een koers van $47 en trekt weer aan door de overstap naar DTC, Amazon en TikTok Shop. Ongeveer 70% van de omzet komt uit het buitenland, dus het is een spel op herstel in China en een zwakke dollar."
     },
     {
       "ticker": "BAX",
       "sentiment": "positive",
       "note_nl": "Koers zit al een jaar vast terwijl omzet en kasstroom herstellen; Tom koopt bij.",
-      "theme": "healthcare"
+      "theme": "healthcare",
+      "detail_nl": "De vrije kasstroom herstelt sinds het dieptepunt in Q1 vorig jaar en de kosten dalen. Tom wijst op een vergelijkbare situatie in 2015, toen de koers van $30 naar $83 ging. Gezondheidszorg is al vier jaar uit de gratie, wat hij een generatiekans noemt."
     },
     {
       "ticker": "XRAY",
       "sentiment": "positive",
       "note_nl": "Tom ziet herstel onder de nieuwe CEO die distributieafspraken herstelde en geld naar R&D stuurt.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "Nieuwe CEO Dan Scavilla herstelde vijf distributieovereenkomsten, verlaagde het dividend en stuurt ~$122 mln extra vrije kasstroom naar R&D, daarna naar inkoop van eigen aandelen en schuldafbouw. De omzet is $3,7 mld tegenover $4 mld op het hoogtepunt."
     },
     {
       "ticker": "SWK",
       "sentiment": "positive",
       "note_nl": "Marges herstellen en Tom ziet ongeveer $10 winst per aandeel in deze cyclus, nog voor het woningherstel.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "De koers staat iets minder dan tweederde onder de piek van $189. De brutomarge had in 2023 een dieptepunt van 24% en is nu ~30,6% op weg naar 35%. Tom zegt dat het huizenherstel nog niet is begonnen."
     },
     {
       "ticker": "ETSY",
       "sentiment": "positive",
       "note_nl": "Bijna recordkasstroom en veel inkoop van eigen aandelen; Tom verwacht een herwaardering richting waarde.",
-      "theme": "value"
+      "theme": "value",
+      "detail_nl": "De koers is ~$67 na $300 in 2022. De vrije kasstroom is ~$711 mln, de omzet op recordniveau en de waardering ~8,9x vrije kasstroom, met flinke inkoop van eigen aandelen."
     },
     {
       "ticker": "QXO",
@@ -99,36 +110,42 @@
       "ticker": "CCI",
       "sentiment": "positive",
       "note_nl": "Zuivere torenbedrijf met recordkasstroom; Tom verwacht dat het aandeel stijgt als de oorlog eindigt.",
-      "theme": "dividend"
+      "theme": "dividend",
+      "detail_nl": "Na de verkoop van de small-cell-glasvezel is het een pure torenbedrijf met recordhoge vrije kasstroom die naar schuldafbouw en daarna inkoop gaat. De koers staat ~50% onder het hoogtepunt van 2022 en is rentegevoelig."
     },
     {
       "ticker": "HRL",
       "sentiment": "positive",
       "note_nl": "Kasstroom herstelt en het dividendrendement is ongeveer 6%, maar Tom verwacht pas beweging na de oorlog.",
-      "theme": "dividend"
+      "theme": "dividend",
+      "detail_nl": "De kasstroom had een dieptepunt in Q3 2025. De koers is ~50% lager met een dividendrendement van ~6% (65 jaar verhogingen). Het laatste kwartaal was volgens Tom uitstekend."
     },
     {
       "ticker": "DIS",
       "sentiment": "neutral",
-      "note_nl": "Tom noemt het aandeel 'dead money' totdat de ommekeer komt, ondanks herstelde kasstroom."
+      "note_nl": "Tom noemt het aandeel 'dead money' totdat de ommekeer komt, ondanks herstelde kasstroom.",
+      "detail_nl": "De koers hangt rond $100 na een run naar $123. Onder de nieuwe CEO is de omzet recordhoog en herstelde de vrije kasstroom naar ~$7 mld, met ~$10 mld verwacht."
     },
     {
       "ticker": "GOOS",
       "sentiment": "positive",
       "note_nl": "Recordomzet en hersteld kasstroom, maar de markt wil het aandeel nog niet.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "De koers daalde van $72 naar ~$10 (~85%) terwijl de omzet een record is en de vrije kasstroom volledig is hersteld."
     },
     {
       "ticker": "NOV",
       "sentiment": "positive",
       "note_nl": "Tom ziet een vroege seculiere olieservicecase en verwacht een instapkans rond $16 bij een Iran-deal.",
-      "theme": "energy"
+      "theme": "energy",
+      "detail_nl": "De koers steeg van $12 naar $20+ doordat de kasstroom positief werd en de inkoop van eigen aandelen toenam. Tom ziet het als begin van een langetermijn-verhaal in olieservice."
     },
     {
       "ticker": "PFE",
       "sentiment": "positive",
       "note_nl": "Tom vindt de angst voor patentverlies overdreven, met herstellende kasstroom en een lage waardering.",
-      "theme": "dividend"
+      "theme": "dividend",
+      "detail_nl": "De kosten zijn verlaagd, de kasstroom hersteld van de dieptepunten van 2024 en de marges versnellen weer. Een lage multiple en een dividend betalen tijdens het wachten."
     },
     {
       "ticker": "GXO",
@@ -145,13 +162,15 @@
       "ticker": "AVGO",
       "sentiment": "negative",
       "note_nl": "Tom ziet de gemiste guidance als eerste scheur in de oververhitte AI-aandelen.",
-      "theme": "AI"
+      "theme": "AI",
+      "detail_nl": "Broadcom daalde ~12% na beurs nadat het een AI-omzet van $16 mld voor fiscaal Q3 gaf tegenover $17,2 mld verwacht. De koers stond dit jaar nog 38% hoger. Tom wijst ook op de rol van Broadcom bij de financiering van Anthropic-chips."
     },
     {
       "ticker": "INTC",
       "sentiment": "neutral",
       "note_nl": "Tom nam winst bij $96-97 en verwacht eerst $60 voordat het aandeel mogelijk $200 haalt.",
-      "theme": "AI"
+      "theme": "AI",
+      "detail_nl": "De koers piekte op $131 en staat weer rond $100. Tom nam winst bij $96-97, bijna een vijfvoudiger, en zegt dat de portefeuille vooraf is betaald voor wat de komende drie jaar komt."
     },
     {
       "ticker": "GOOGL",
@@ -270,5 +289,6 @@
       "sentiment": "neutral",
       "note_nl": "Insiders in energie kopen niet na de recente stijging; Tom verwacht dalende oliekoersen bij een Iran-deal."
     }
-  ]
+  ],
+  "video_url": "https://www.youtube.com/watch?v=deG0EWABiDM"
 }

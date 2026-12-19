@@ -15,37 +15,44 @@
       "ticker": "PYPL",
       "sentiment": "positive",
       "note_nl": "Ruim 80% onder het hoogtepunt van 2021 met recordomzet, ttegen ongeveer 8x winst en grote inkoop van eigen aandelen; verborgen advertentiebedrijf.",
-      "theme": "value"
+      "theme": "value",
+      "detail_nl": "PayPal staat ongeveer 80% onder de hoogtes van 2021, met record omzet, bijna-record vrije kasstroom en een recordlage aandelenaantal. Jaarlijks wordt ongeveer 15% van de aandelen ingekocht (circa $6 miljard) tegen ongeveer 8x winst. Tom ziet een advertentiebedrijf als verborgen waarde en noemt koersen van $75 en daarna $100+ als herwaardering. Hij is koper bij dalingen door downgrades en zou uit PayPal, Etsy en VFC PayPal kiezen."
     },
     {
       "ticker": "BABA",
       "sentiment": "positive",
       "note_nl": "Tom koopt bij met nieuw geld en noemt het de goedkoopste AI-speler ter wereld; verwacht wel een schudbeurt.",
-      "theme": "AI"
+      "theme": "AI",
+      "detail_nl": "Alibaba daalde na de plaatsing op de Pentagon-lijst, maar Tom ziet vooral gebaar-politiek vóór het bezoek van Xi in september. Hij vergelijkt de beweging met 2018-2019 en verwacht eerst een shakeout onder ongeveer $110 voor de volgende stijging. Hij noemt het de goedkoopste AI-speler ter wereld. De portefeuille kan de weinige Amerikaanse aandelen naar de Hongkongse lijn (9988) verplaatsen."
     },
     {
       "ticker": "ETSY",
       "sentiment": "positive",
       "note_nl": "Ongeveer 11x winst met groeiende omzet en kasstroom en inkoop van eigen aandelen; hoe hoger de koers, hoe minder positief.",
-      "theme": "value"
+      "theme": "value",
+      "detail_nl": "Etsy is ongeveer 11x winst, al circa 50% van de bodem af, en koopt eigen aandelen in. Tom controleert eerst de solvabiliteit en vindt geen balansprobleem. De nieuwe CEO leidde Depop en hij noemt haar een groei-operator. Agentic shopping ziet hij als hulp.",
+      "quote": "the higher it goes, the less bullish I’ll get."
     },
     {
       "ticker": "XRAY",
       "sentiment": "positive",
       "note_nl": "Nieuwe CEO, dividendverlaging geeft kasstroom en bestuurders kochten aandelen; Tom ziet een mogelijke vier- tot vijfvoudiger.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "Dentsply Sirona staat ongeveer 80% lager dan in 2021 na een dure overname. De schuld is circa $2 miljard, zonder aflossingen tot 2030, en het geschrapte dividend maakt ongeveer $125 miljoen per jaar vrij. Directeuren kochten voor circa $0,5 miljoen aan aandelen. Tom ziet een mogelijke vier- tot vijfvoudiger, maar zegt dat de timing buiten zijn controle ligt."
     },
     {
       "ticker": "VFC",
       "sentiment": "positive",
       "note_nl": "CEO Bracken Darrell voert een turnaround uit, schuld is verlaagd en drie van vier merken groeien.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "VF Corp verkocht Supreme en Dickies, haalde $2,1 miljard op en bracht de schuldgraad van ongeveer 5x naar 3x. Drie van de vier merken groeien en Vans zou een bodem vormen. Darrell kocht voor enkele miljoenen aan aandelen rond $13; de koers is ongeveer $18. Tom ziet op drie tot vijf jaar $50-60+."
     },
     {
       "ticker": "BAX",
       "sentiment": "positive",
       "note_nl": "Saaie ziekenhuisproducten tegen ongeveer 9x winst, de laagste waardering in 20 jaar; zijn favoriete medische-hulpmiddelennaam.",
-      "theme": "value"
+      "theme": "value",
+      "detail_nl": "Baxter levert ziekenhuisbasisproducten en heeft een nieuwe CEO met Danaher-achtergrond. De nierdivisie is verkocht, de balans afgebouwd en de marges stijgen. Met genormaliseerde winst van $3-3,50 en 18x ziet Tom $55-60 over twee tot drie jaar."
     },
     {
       "ticker": "HRL",
@@ -309,5 +316,6 @@
       "sentiment": "neutral",
       "note_nl": "Aardgas is uit de gratie terwijl Tom de vraag onbeperkt acht."
     }
-  ]
+  ],
+  "video_url": "https://www.youtube.com/watch?v=bmZyzl6ir3M"
 }
