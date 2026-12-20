@@ -15,31 +15,36 @@
       "ticker": "CPS",
       "sentiment": "positive",
       "note_nl": "Recordjaar, sterke vooruitzichten voor 2026 en een mogelijke herfinanciering als katalysator.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "Cooper Standard steeg naar circa $45 na een recordjaar, met een EBITDA van $209,7 miljoen (+16%) en nieuwe orders van $297,9 miljoen. De guidance voor 2026 is een EBITDA van $260-300 miljoen. Tom noemt een globale herfinanciering de katalysator, die ongeveer $34 miljoen per jaar kan besparen. Hij rekent op circa $10 winst per aandeel op termijn en noemt een terugkeer naar de piek van $146 uit 2018 steeds conservatiever."
     },
     {
       "ticker": "PYPL",
       "sentiment": "positive",
       "note_nl": "Tom ziet de reset onder de nieuwe CEO als kitchen-sinking en kocht bij op de zwakte.",
-      "theme": "value"
+      "theme": "value",
+      "detail_nl": "PayPal daalde na een CEO-wissel van Alex Chriss naar Enrique Lores en zwakke guidance, wat Tom als kitchen-sinking ziet. Het bedrijf genereerde $6 miljard vrije kasstroom en kocht 10% van zichzelf in. Tom kocht de afgelopen twee weken bij, waardoor zijn gemiddelde aankoopprijs daalde van ruim $59 naar circa $53, en voegde opties toe. Hij verwacht te blijven bijkopen terwijl het bedrijf eigen aandelen inkoopt."
     },
     {
       "ticker": "BAX",
       "sentiment": "positive",
       "note_nl": "Problemen zijn volgens Tom tijdelijk onder nieuw management; hij houdt de positie vast.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "Baxter miste de winstverwachting (EPS $0,44 tegen $0,52) en gaf een zwakke guidance voor 2026. Tom erkent dat de uitvoering slecht was en dat het herstel langer duurt dan verwacht. Hij vergelijkt de uitverkoop met 2003, gevolgd door recordhoogtes in 2008, en verwacht nieuwe toppen binnen drie tot vijf jaar. Hij heeft zijn gemiddelde aankoopprijs verlaagd en houdt de positie vast."
     },
     {
       "ticker": "VFC",
       "sentiment": "positive",
       "note_nl": "Turnaround-voorbeeld met schuldaflossing, groeiende merken en herstellende marges.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "Tom presenteerde VF Corp aan studenten als turnaround. De verkoop van Supreme en Dickies financierde ongeveer $2 miljard schuldaflossing. Meer dan 75% van de portefeuille groeit weer, tegen 10% anderhalf jaar geleden. Zijn berekening geeft bijna $2 genormaliseerde winst per aandeel, wat een mogelijke verdubbeling impliceert."
     },
     {
       "ticker": "BABA",
       "sentiment": "positive",
       "note_nl": "Sjabloon voor PayPal; Tom zou liquiditeit leveren als de koers naar $250-300 gaat.",
-      "theme": "China"
+      "theme": "China",
+      "detail_nl": "Tom kocht Alibaba tussen $100 en $60 af, met een gemiddelde prijs van circa $80, en call spreads leverden ongeveer 7x op terwijl hij alle aandelen hield. Hij noemt een AI-modelupdate en een geplande reis van Trump naar China in april als katalysatoren. Hij verwacht te verkopen als de koers in de hoge $200 tot lage $300 komt."
     },
     {
       "ticker": "AAP",
@@ -308,5 +313,6 @@
       "sentiment": "negative",
       "note_nl": "AI-verstoring verspreidt zich volgens Hartnett naar verzekeringsmakelaars."
     }
-  ]
+  ],
+  "video_url": "https://www.youtube.com/watch?v=pQxIuGNx94s"
 }

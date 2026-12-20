@@ -15,37 +15,43 @@
       "ticker": "PYPL",
       "sentiment": "positive",
       "note_nl": "Topidee van de week: Tom ziet terugkoop van aandelen en de advertentietak als drijfveren, en heeft geen overnemer nodig.",
-      "theme": "value"
+      "theme": "value",
+      "detail_nl": "Tom noemt PayPal het meest onbegrepen aandeel in de markt, met ongeveer $6 miljard vrije kasstroom bij een waarde van ongeveer $45 miljard. Door in drie tot vijf jaar ongeveer 75% van de aandelen terug te kopen wordt het volgens hem een vijfvoudiger, zonder groei of hogere waardering. De advertentietak kan in drie tot vier jaar $1,5 tot $2 miljard extra vrije kasstroom opleveren. Zijn portefeuille heeft een basis van circa $53 en hij ziet $70-80 later, tegenover $40-45 nu."
     },
     {
       "ticker": "XRAY",
       "sentiment": "positive",
       "note_nl": "Nieuwe CEO heeft ongeveer 300 miljoen aan kosten geschrapt; koers ongeveer 7 keer winst met circa 5% dividendrendement.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "Het aandeel daalde van circa $60 naar $10 en Tom begon te kopen op $11. Nieuwe CEO Dan Scavilla heeft ongeveer $300 miljoen aan kosten geschrapt. Tom ziet de kasstroom stijgen van ongeveer $281 miljoen naar $400 miljoen."
     },
     {
       "ticker": "EL",
       "sentiment": "positive",
       "note_nl": "Tom ziet het als een defensief aandeel met nieuwe CEO, kostenbesparingen en herstel in China, en verwacht een veel hogere koers.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "Het aandeel daalde van $350 naar $50; Tom begon ruim onder $100 te kopen en het staat nu op circa $114. Er is $1 miljard aan kosten bespaard en circa 20% van de omzet komt uit China. Hij verwacht dat het aandeel 'een stuk hoger' gaat."
     },
     {
       "ticker": "AAP",
       "sentiment": "positive",
       "note_nl": "Tom steunt een bewezen operator die distributiecentra en winkels heeft afgebouwd en de marge ziet stijgen.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "CEO Shane O'Kelly voegde distributiecentra samen van 38 naar 16 en sloot meer dan 700 winkels. De aangepaste operationele marge steeg met 213 basispunten naar 2,5%. De richtlijn voor 2026 komt neer op 4,15%, en de consensus ligt volgens Tom nog te laag."
     },
     {
       "ticker": "ETSY",
       "sentiment": "positive",
       "note_nl": "Recordomzet, verkoop van Depop en grote aandeleninkoop; vrije kasstroomrendement circa 12%.",
-      "theme": "buyback"
+      "theme": "buyback",
+      "detail_nl": "Depop wordt voor $1,2 miljard cash aan eBay verkocht. De omzet in Q4 was een record van $881,6 miljoen en de vrije kasstroom over het jaar was $639 miljoen (circa 12% rendement). Het aantal aandelen is in twee jaar met 19% gedaald."
     },
     {
       "ticker": "DEO",
       "sentiment": "positive",
       "note_nl": "Koers ongeveer 50% onder het hoogtepunt met ruim 4% dividend; Tom ziet de nieuwe CEO als een reset met lage lat.",
-      "theme": "dividend"
+      "theme": "dividend",
+      "detail_nl": "Het aandeel staat ongeveer 50% onder het hoogtepunt van de coronaperiode, met meer dan 4% dividendrendement en $2,7 miljard vrije kasstroom. De portefeuille kocht bij na de verlaagde richtlijn en het dividend."
     },
     {
       "ticker": "HRL",
@@ -57,25 +63,29 @@
       "ticker": "CPS",
       "sentiment": "positive",
       "note_nl": "Herfinanciering verlaagt de rentelasten met ongeveer 13 miljoen per jaar; Tom ziet niets om zich zorgen over te maken.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "Tom waardeert dit op $15-18 per aandeel bij een multiple van 20x. Het aandeel daalde omdat de markt meer besparing hoopte, maar hij ziet de komende jaren niets om zich zorgen over te maken."
     },
     {
       "ticker": "CRK",
       "sentiment": "positive",
       "note_nl": "Achterdeurtje naar de AI-trade via aardgas; Tom houdt aan en koopt op dit niveau niet bij.",
-      "theme": "energy"
+      "theme": "energy",
+      "detail_nl": "Tom koopt op de huidige niveaus niet bij en houdt het aandeel richting $50-70. Hij schrijft de recente volatiliteit in gas vooral toe aan het weer."
     },
     {
       "ticker": "NOV",
       "sentiment": "positive",
       "note_nl": "Energieaandeel dat profiteert van datacenters en mogelijk hogere olieproductie in Venezuela; Tom neemt geen winst.",
-      "theme": "energy"
+      "theme": "energy",
+      "detail_nl": "Tom ziet voordeel in de mogelijke stijging van de Venezolaanse olieproductie met 30-40% dit jaar. Hij zit 'nergens in de buurt' van winst nemen en verkiest het boven Tidewater."
     },
     {
       "ticker": "BABA",
       "sentiment": "positive",
       "note_nl": "Tom noemt het nog steeds de goedkoopste AI-speler ter wereld.",
-      "theme": "AI"
+      "theme": "AI",
+      "detail_nl": "Qwen 3.5 is gelanceerd, met 130 miljoen nieuwe AI-shoppers in de campagne rond Chinees Nieuwjaar. Tom kijkt naar Alibaba voor nieuwe klanten."
     },
     {
       "ticker": "GXO",
@@ -87,7 +97,8 @@
       "ticker": "INTC",
       "sentiment": "positive",
       "note_nl": "Tom verwacht een hogere koers naarmate de fabrieken opschalen en er deals met grote klanten komen.",
-      "theme": "AI"
+      "theme": "AI",
+      "detail_nl": "Hij verwacht dat het aandeel hoger gaat naarmate de fabrieken opschalen en deals met grote klanten volgen. Meta's AMD-deal noemt hij goed voor AMD en op termijn beter voor Intel."
     },
     {
       "ticker": "PZZA",
@@ -302,5 +313,6 @@
       "horizon": "three to five years",
       "note_nl": "Tom is sceptisch over private credit en private equity door het ontbreken van mark-to-market; nu vals alarm."
     }
-  ]
+  ],
+  "video_url": "https://www.youtube.com/watch?v=uyFqbk-BzlI"
 }

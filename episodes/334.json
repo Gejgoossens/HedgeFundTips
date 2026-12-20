@@ -15,7 +15,8 @@
       "ticker": "XRAY",
       "sentiment": "positive",
       "note_nl": "Na sterke Q4 ziet Tom ruimte voor een hogere waardering bij bescheiden uitvoering; 53% korting op Envista.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "Na de Q4-cijfers steeg het aandeel 15%, met een omzet van $961M tegen $926M verwacht. De VS (32% van de omzet) is de focus, met meer R&D, een nieuw commercieel team en een nieuw kostenprogramma van $120M. Het dividend is geschrapt voor schuldaflossing en inkoop van eigen aandelen. Tegen 8,9x winst versus 18,8x voor Envista ziet Tom ruimte voor multipleverruiming."
     },
     {
       "ticker": "ENVA",
@@ -26,25 +27,29 @@
       "ticker": "PFE",
       "sentiment": "positive",
       "note_nl": "Sterke Q4, bemoedigende obesitasdata van Metsera en kostenbesparingen; Tom zegt dat het aandeel 'just getting started' is.",
-      "theme": "dividend"
+      "theme": "dividend",
+      "detail_nl": "De omzet steeg 9% exclusief COVID-producten en lag boven de consensus van $16,9B. De Fase 2b-data van PF-3944 (Metsera) lieten tot 12,3% gewichtsverlies na 28 weken zien. Pfizer plant meer dan 20 obesitasstudies in 2026. Het dividendrendement is 6,4%. Tom leest de grafiek als 'just getting started'."
     },
     {
       "ticker": "PZZA",
       "sentiment": "positive",
       "note_nl": "Tom wees het bod van $47 af en vindt alles onder $74 onacceptabel; bij een daling zou hij bijkopen.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "Irth Capital, dat zo'n 10% bezit, bood $47 per aandeel; Tom wees dit publiekelijk af op X. Bij afwijzing verwacht hij dat het aandeel terug kan naar de lage of hoge $30, waar hij bij zou kopen. Een verkoop op $65-70 zou nog steeds een verdubbeling zijn."
     },
     {
       "ticker": "PYPL",
       "sentiment": "positive",
       "note_nl": "Nieuwe CEO werkt aan kosten en inkoop eigen aandelen; advertentiebedrijf en PYUSD zijn volgens Tom niet ingeprijsd.",
-      "theme": "value"
+      "theme": "value",
+      "detail_nl": "Nieuwe CEO Enrique Lores startte op 1 maart en pakt kosten en aandelencompensatie aan. Tom noemt ongeveer $6B vrije kasstroom, met zo'n 15% van de aandelen die ingekocht wordt. De advertentietak kan in drie tot vijf jaar $1,5-2B extra FCF opleveren. De portefeuillebasis daalde naar het midden van de $52."
     },
     {
       "ticker": "BABA",
       "sentiment": "positive",
       "note_nl": "Tom verwacht op termijn een stijging naar $200+ en is niet bezorgd over de consolidatie.",
-      "theme": "value"
+      "theme": "value",
+      "detail_nl": "Tom verwacht op termijn een beweging terug naar $200+. De gemiddelde instapkoers is ongeveer $82, dus hij maakt zich geen zorgen over circa $135. Alibaba rapporteert op de 19e."
     },
     {
       "ticker": "AAP",
@@ -56,13 +61,15 @@
       "ticker": "GXO",
       "sentiment": "positive",
       "note_nl": "Verdubbeld vanaf de bodem; Tom verwacht $100+ en noemt het nog vroeg.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "Het management wees een overnamebod van $60 af. Tom stapte in met de verwachting van $100+. Hij prijst CEO Patrick Kelleher en noemt het nog 'early days'."
     },
     {
       "ticker": "CPS",
       "sentiment": "positive",
       "note_nl": "Herfinanciering afgerond; Tom ziet $80-100+ en blijft positief na de recente daling.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "Tom's instapkoers is net boven $5, dus de positie staat nog zo'n 600% hoger. De herfinanciering is afgerond met een S&P-upgrade, en er hoeft tot begin jaren 2030 niets meer herfinancierd te worden. Hij ziet $80-100+ vooruit."
     },
     {
       "ticker": "CRK",
@@ -74,7 +81,8 @@
       "ticker": "BA",
       "sentiment": "positive",
       "note_nl": "Duopolie en een verwachte Chinese order van ongeveer 500 vliegtuigen; Tom noemt het nog vroeg.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "Een Chinese order voor circa 500 vliegtuigen wordt volgende maand verwacht rond een Trump-Xi-top. Tom kocht deels op $140-150 en noemt een beweging richting $300 mogelijk."
     },
     {
       "ticker": "BAX",
@@ -125,7 +133,8 @@
       "ticker": "INTC",
       "sentiment": "positive",
       "note_nl": "Meer dan verdubbeld; Tom verkocht de helft en gelooft in $100+ door geavanceerde chipproductie.",
-      "theme": "AI"
+      "theme": "AI",
+      "detail_nl": "Tom verkocht de helft van de positie, zodat de rest met 'house money' wordt gehouden. Hij gelooft dat Lip-Bu Tan de geavanceerde productie gaat uitvoeren en ziet $100+ en verder."
     },
     {
       "ticker": "NOV",
@@ -213,7 +222,8 @@
       "ticker": "KMX",
       "sentiment": "negative",
       "note_nl": "Te veel schulden en laag rendement op kapitaal; Tom zegt nee.",
-      "theme": "value"
+      "theme": "value",
+      "detail_nl": "Tom ziet te veel hefboom en een laag rendement op kapitaal, met nieuwe-auto-incentives als rentes dalen als tegenwind. Hij kan het wel zien werken als renteafhankelijke turnaround."
     },
     {
       "ticker": "GEO",
@@ -266,5 +276,6 @@
       "sentiment": "positive",
       "note_nl": "Dalende rente zou de woningmarkt in het voorjaar helpen; Tom speelt dit via toeleveranciers."
     }
-  ]
+  ],
+  "video_url": "https://www.youtube.com/watch?v=70GtTCI19rI"
 }

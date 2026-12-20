@@ -15,43 +15,50 @@
       "ticker": "SWK",
       "sentiment": "positive",
       "note_nl": "Tom ziet het herstel van de huizenmarkt en het afgeronde herstructureringsplan als een gunstige uitgangspositie.",
-      "theme": "housing"
+      "theme": "housing",
+      "detail_nl": "Tom noemt het bedrijf een van zijn favoriete 'pick-and-shovel'-spelers voor het herstel van de huizenmarkt. Q4 sloot de herstructurering grotendeels af, met cumulatieve besparingen van $2,1 miljard en een brutomarge van 33,3% (doel 35% eind FY26). De netto schuldgraad daalde in twee jaar van 5,9x naar 3,4x en de verkoop van CAM aan Howmet moet die richting 2x brengen. Het dividendrendement is 4% en de koers staat nog ruim 60% onder eerdere pieken."
     },
     {
       "ticker": "GNRC",
       "sentiment": "positive",
       "note_nl": "Tom ziet Generac als profiteur van de bouw van datacenters tegen een redelijke waardering.",
-      "theme": "AI"
+      "theme": "AI",
+      "detail_nl": "Tom ziet Generac als 'AI-profiteur, niet AI-kostenpost'. De orderportefeuille voor grote generatoren is $400 miljoen, vooral van colocators en ontwikkelaars, en pilots met twee hyperscalers lopen eind Q1 af. Hij noemt de datacenterblootstelling een 'free flyer' en ziet de investeerdersdag van 25 maart als katalysator."
     },
     {
       "ticker": "AAP",
       "sentiment": "positive",
       "note_nl": "Tom ziet een turnaround met terugkerende marges onder de nieuwe CEO.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "Een nieuwe CEO sloot verliesgevende winkels, sneed kosten en consolideert het hub-and-spoke-model. Er openen ongeveer 100 nieuwe winkels per jaar en de vergelijkbare omzet stijgt voor het eerst in jaren. Tom ziet marges terugkeren naar het niveau van vijf jaar geleden, wat de koers in drie tot vijf jaar naar $130 tot $150 kan brengen."
     },
     {
       "ticker": "PZZA",
       "sentiment": "positive",
       "note_nl": "Tom zegt dat de portefeuille deze week heeft bijgekocht en kondigt een uitgebreide update aan.",
-      "theme": "consumer"
+      "theme": "consumer",
+      "detail_nl": "Tom zegt dat de portefeuille deze week wat Papa John's kocht en dat er de komende weken een volledige thesis-update komt. Hij proefde de nieuwe pan pizza en noemde de marinara 'fenomenaal'. Hij rekent het aandeel tot de consumentennamen die kunnen stijgen zodra het sentiment draait."
     },
     {
       "ticker": "PYPL",
       "sentiment": "positive",
       "note_nl": "Tom ziet het aandeel in drie tot vijf jaar verdubbelen door inkoop van eigen aandelen en uitvoering.",
-      "theme": "value"
+      "theme": "value",
+      "detail_nl": "RBC verhoogde het aandeel met een koersdoel van $59, wat Tom ziet als bevestiging van zijn scenario's. Hij verwacht een verdubbeling in drie tot vijf jaar dankzij inkoop van eigen aandelen en uitvoering, met extra potentieel door de advertentietak."
     },
     {
       "ticker": "VFC",
       "sentiment": "positive",
       "note_nl": "Tom gebruikt VF Corp als casus voor zijn raamwerk; de schuld is verlaagd en de nieuwe CEO is een turnaround-specialist.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "The North Face doet het goed en Vans begint te keren. De verkoop van Supreme en Dickies leverde $2 miljard op en haalt volgens Tom het solvabiliteitsrisico weg. Nieuwe CEO Bracken Darrell is een turnaround-specialist. De portefeuillekostprijs is ongeveer $14,45."
     },
     {
       "ticker": "BABA",
       "sentiment": "neutral",
       "note_nl": "Tom wacht op de cijfers en de top tussen Xi en Trump, maar houdt het aandeel en ziet het als enige Chinese aandeel dat hij wil bezitten.",
-      "theme": "China"
+      "theme": "China",
+      "detail_nl": "De portefeuille houdt alle aandelen aan en Tom wil de positie opnieuw bekijken na de cijfers en de Xi-Trump-ontmoeting. Hij noemt het het enige Chinese aandeel dat hij wil bezitten en ziet het voor de komende twee tot drie jaar als zinvol bezit."
     },
     {
       "ticker": "HRL",
@@ -63,7 +70,8 @@
       "ticker": "XRAY",
       "sentiment": "positive",
       "note_nl": "Tom ziet een turnaround met een nieuwe CEO, een dividendrendement van 5% en positieve free cash flow.",
-      "theme": "dividend"
+      "theme": "dividend",
+      "detail_nl": "Tom zegt dat het bedrijf 'naar de houtschuur is gebracht'. Een nieuwe CEO past de principes toe die volgens Tom een viervoudiger bij Globus Medical opleverden. Het dividendrendement is 5%, de vrije kasstroom is positief en Stifel verhoogde het koersdoel naar $14."
     },
     {
       "ticker": "PFE",
@@ -75,7 +83,8 @@
       "ticker": "CPS",
       "sentiment": "positive",
       "note_nl": "Tom ziet de koersdaling als kortetermijnoverreactie en verwacht dat de herfinanciering doorgaat.",
-      "theme": "value"
+      "theme": "value",
+      "detail_nl": "Volgens Tom komt de daling na goede cijfers door vrees dat de herfinanciering niet doorgaat door zorgen over private credit. Hij verwacht dat het lukt en dat de koers op termijn hoger gaat. De portefeuille heeft nog een grote positie (koers rond $40 ten tijde van zijn presentatie)."
     },
     {
       "ticker": "CRK",
@@ -255,5 +264,6 @@
       "sentiment": "negative",
       "note_nl": "Tom noemt private credit op termijn een groot probleem."
     }
-  ]
+  ],
+  "video_url": "https://www.youtube.com/watch?v=UGpRj0Ph41Q"
 }

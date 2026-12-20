@@ -15,25 +15,29 @@
       "ticker": "PYPL",
       "sentiment": "positive",
       "note_nl": "Grootste positie; inkoop van eigen aandelen kan volgens Tom op zichzelf tot een verdrievoudiging leiden.",
-      "theme": "buybacks"
+      "theme": "buybacks",
+      "detail_nl": "Het aantal aandelen is al ongeveer 25% gedaald (van circa 1,25 mld naar 950 mln). Met ongeveer $6 mld vrije kasstroom en 15% tot 20% van de aandelen die jaarlijks worden ingekocht, ziet Tom na ongeveer twee jaar 50% ingekocht en na drie jaar 67%. De bonus van CEO Enrique Lores is gekoppeld aan koersen van ongeveer $80, $100 en $125. Tom's instapkoers is ongeveer $55 en hij hoopt op $53."
     },
     {
       "ticker": "EL",
       "sentiment": "positive",
       "note_nl": "Verkoop na de cijfers is volgens Tom een verwachtingsprobleem; het herstel zit in een vroeg stadium.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "De organische groei versnelde met 3,8% en in China steeg die met 13%. De aangepaste operationele marge steeg met 290 bps naar 14,4%. Tom ziet een prille turnaround en heeft een zeer lage instapkoers."
     },
     {
       "ticker": "GOOS",
       "sentiment": "positive",
       "note_nl": "Hefboomspel op de luxecyclus en Chinees consumentenherstel; Tom noemt het een 'show me'-verhaal.",
-      "theme": "luxury"
+      "theme": "luxury",
+      "detail_nl": "De omzet in Q3 steeg met 14,2% naar een record van C$694,5 mln. De marge stond onder druk door een voorziening voor oninbare vorderingen van $15 mln. Het management verwacht vanaf boekjaar 2027 forse margeverbetering. CEO Dani Reiss bezit meer dan 20% van de aandelen."
     },
     {
       "ticker": "BAX",
       "sentiment": "positive",
       "note_nl": "Kernthese blijft intact ondanks tegenvallende winstverwachting; Tom overweegt bij te kopen en schrijft later een uitgebreide analyse.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "De leveringsstop van de Novum IQ-pomp loopt door tot en met boekjaar 2026 en de IV-oplossingen blijven zwak. De vrije kasstroom was $438 mln in boekjaar 2025, een stijging van 17,4%. Tom is tevreden op deze niveaus, wil mogelijk de komende dagen bijkopen en plant over ongeveer twee weken een uitgebreid stuk."
     },
     {
       "ticker": "QXO",
@@ -44,34 +48,40 @@
     {
       "ticker": "GXO",
       "sentiment": "positive",
-      "note_nl": "Tom verwacht een aandeelkoers boven de $100 en vindt dat het bedrijf niet te koop moet zijn."
+      "note_nl": "Tom verwacht een aandeelkoers boven de $100 en vindt dat het bedrijf niet te koop moet zijn.",
+      "detail_nl": "Tom zegt dat hij bezwaar maakte toen het bestuur een overnamebod van $60 overwoog, omdat dat minstens $40 aan opwaarts potentieel weggeeft. Hij noemt GXO ook onder de bedrijven met grote buitenlandse winsten die profiteren van internationale outperformance."
     },
     {
       "ticker": "CPS",
       "sentiment": "positive",
-      "note_nl": "Betaalbaarheid van auto's stuwt volumes; het aandeel staat nu rond $35 na een instap net boven $5."
+      "note_nl": "Betaalbaarheid van auto's stuwt volumes; het aandeel staat nu rond $35 na een instap net boven $5.",
+      "detail_nl": "Tom kocht voor het eerst iets boven $5 in mei 2022; de koers staat nu rond $35. Hij noemt reshoring uit Mexico en inhaalproductie bij Ford in H1 2026 als steun."
     },
     {
       "ticker": "PZZA",
       "sentiment": "positive",
       "note_nl": "Tom maakt zich geen zorgen over de schuldenlast; niets loopt af voor 2029.",
-      "theme": "debt"
+      "theme": "debt",
+      "detail_nl": "Niets van de schuld vervalt voor 2029. De operationele kasstroom is $160 mln en de hefboom ligt ongeveer twee turns lager dan nodig. Tom zegt dat het bedrijf het wel redt."
     },
     {
       "ticker": "BA",
       "sentiment": "positive",
-      "note_nl": "Hogere 737-productie en mogelijke Indiase bestelling; er is nog opwaarts potentieel, maar het rendement neemt af richting $300."
+      "note_nl": "Hogere 737-productie en mogelijke Indiase bestelling; er is nog opwaarts potentieel, maar het rendement neemt af richting $300.",
+      "detail_nl": "Tom zegt dat nog niet alles is ingeprijsd, maar dat de rendementen afnemen als de koers $300 nadert."
     },
     {
       "ticker": "CRK",
       "sentiment": "positive",
       "note_nl": "Aardgasspel dat profiteert van de stijgende elektriciteitsvraag; de portefeuille staat al ongeveer 2,5x in de plus.",
-      "theme": "natural gas"
+      "theme": "natural gas",
+      "detail_nl": "De portefeuille staat al ongeveer 2,5x in de plus op Comstock en Tom zegt dat het nog maar net begint."
     },
     {
       "ticker": "BABA",
       "sentiment": "positive",
-      "note_nl": "Momentum in Chinese AI en verwacht aanzienlijk herstel van het Chinese consumentenvertrouwen."
+      "note_nl": "Momentum in Chinese AI en verwacht aanzienlijk herstel van het Chinese consumentenvertrouwen.",
+      "detail_nl": "Alibaba's Qwen haalde 120 mln bestellingen in zes dagen. Goldman Sachs, JPMorgan en Morgan Stanley verhogen hun oordeel over Chinese AI-aandelen."
     },
     {
       "ticker": "PFE",
@@ -206,5 +216,6 @@
       "sentiment": "positive",
       "note_nl": "Betaalbaarheid is volgens Tom de belangrijkste voorspeller van autovolumes."
     }
-  ]
+  ],
+  "video_url": "https://www.youtube.com/watch?v=QvBrryFHB4c"
 }
