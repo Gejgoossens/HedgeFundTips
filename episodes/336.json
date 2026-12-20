@@ -15,49 +15,57 @@
       "ticker": "BABA",
       "sentiment": "positive",
       "note_nl": "Tom noemt Alibaba de goedkoopste AI-aandeel ter wereld, met sterke cloudgroei en positieve vrije kasstroom.",
-      "theme": "AI"
+      "theme": "AI",
+      "detail_nl": "Tom noemt Alibaba zijn belangrijkste China-positie, met driecijferige AI-omzetgroei in tien kwartalen op rij. De cloudomzet steeg 36% tot $6,19 miljard en de vrije kasstroom werd positief, met $42,5 miljard netto cash. De portefeuille kocht rond $125 bij met nieuw geld, bij een instapprijs van circa $82. Als katalysator noemt hij de top tussen Trump en Xi op 14-15 mei."
     },
     {
       "ticker": "VFC",
       "sentiment": "positive",
       "note_nl": "Tom ziet een herstelverhaal onder CEO Bracken Darrell en een mogelijke verdubbeling of verdrievoudiging in drie tot vijf jaar.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "Tom wijst op CEO Bracken Darrell, die eerder Logitech omdraaide. Volgens hem is 75% van de portefeuille weer in groei, zijn Supreme en Dickies verkocht om schulden af te lossen en is $300 miljoen aan kosten verdwenen. Hij verwacht geen herhaling van Logitech, maar wel een verdubbeling of verdrievoudiging in drie tot vijf jaar."
     },
     {
       "ticker": "DIS",
       "sentiment": "positive",
       "note_nl": "Tom ziet beschermd neerwaarts risico en flinke opwaartse kansen, met de parkenactiviteiten als belangrijkste waarde.",
-      "theme": "value"
+      "theme": "value",
+      "detail_nl": "Volgens Tom is de Experiences-tak met $10 miljard EBIT alleen al ongeveer $80 per aandeel waard. ESPN, films en Disney+ zijn dan vrijwel gratis. Het bedrijf mikt voor FY26 op $10 miljard vrije kasstroom en een terugkoop van $7 miljard."
     },
     {
       "ticker": "PYPL",
       "sentiment": "positive",
       "note_nl": "Tom noemt PayPal een manier om verwaarloosde financials en software tegelijk te bezitten, met een waardering van ongeveer 8x winst.",
-      "theme": "value"
+      "theme": "value",
+      "detail_nl": "PayPal wordt volgens Tom verhandeld tegen ongeveer 8 keer winst, met circa 17% vrije-kasstroomrendement en ongeveer 15% van de aandelen die worden teruggekocht. Hij noemt het de enige betalingsmaatschappij die hij leuk vindt en geeft de voorkeur boven Global Payments. De advertentietak kan volgens hem $1,5 tot $2 miljard aan vrije kasstroom toevoegen."
     },
     {
       "ticker": "PZZA",
       "sentiment": "positive",
       "note_nl": "Tom ziet een turnaround onder de nieuwe CEO en wijst op een dividendrendement van 5,2%.",
-      "theme": "dividend"
+      "theme": "dividend",
+      "detail_nl": "CEO Todd Penegor draaide eerder Wendy's om en haalde een digitaal manager van Domino's binnen. Papa John's is nummer 1 of 2 in 11 van de 15 grootste markten en heeft een dividendrendement van 5,2%. Irth Capital bezit ongeveer 10% van de aandelen."
     },
     {
       "ticker": "CPS",
       "sentiment": "positive",
       "note_nl": "Tom noemt de Stifel-upgrade als bewijs van nieuwe orders en marktaandeelwinst, met ruimte voor overnames.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "Hogere olieprijzen verhogen de inputkosten, maar contracten hebben prijsclausules, dus de netto blootstelling is volgens Tom verwaarloosbaar. Een kwartaal vertraging kan Q2 2026 nog drukken, daarna volgt herstel. Met positieve vrije kasstroom ziet hij ruimte voor overnames."
     },
     {
       "ticker": "DEO",
       "sentiment": "positive",
       "note_nl": "Tom wijst op de koersdaling van ongeveer 50%, een waardering van circa 11x winst en een nieuwe CEO die het bedrijf moet herstellen.",
-      "theme": "value"
+      "theme": "value",
+      "detail_nl": "Het aandeel is ongeveer 50% gedaald terwijl de omzet dicht bij het record ligt, bij ongeveer 11 keer winst en circa $2,5 miljard vrije kasstroom. Diageo verkocht zijn cricketploeg voor $1,8 miljard. Tom denkt dat de portefeuille de afgelopen dagen heeft bijgekocht."
     },
     {
       "ticker": "INTC",
       "sentiment": "positive",
       "note_nl": "Tom vindt dat Lip-Bu Tan goed uitvoert en dat de nieuwe processor laat zien dat Intel grote volumes kan leveren.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "Een nieuwe processor voor bedrijven toont volgens Tom dat Intel grote volumes kan leveren op het nieuwe productieproces. Een tekort aan CPU's duwt pc-makers naar prijsverhogingen van 10-15%, waarna het aandeel 7,3% steeg. De portefeuille houdt nog de helft van de oorspronkelijke positie."
     },
     {
       "ticker": "AAP",
@@ -250,5 +258,6 @@
       "sentiment": "neutral",
       "note_nl": "Goud is teruggevallen van circa $5.500 naar circa $4.100, wat volgens Tom elke cyclus gebeurt."
     }
-  ]
+  ],
+  "video_url": "https://www.youtube.com/watch?v=IRdojFvCnC4"
 }

@@ -15,25 +15,29 @@
       "ticker": "QXO",
       "sentiment": "positive",
       "note_nl": "Uitgelichte naam: overnamestrategie van Brad Jacobs in een gefragmenteerde markt, nu met de Kodiak-overname.",
-      "theme": "housing"
+      "theme": "housing",
+      "detail_nl": "QXO is een rollup van Brad Jacobs in de gefragmenteerde bouwproductendistributie van $800B. Het doel is $50B omzet binnen tien jaar, tegen ongeveer $10B nu. De overname van Kodiak Building Partners ($2,25B) werd op 1 april afgerond, tegen 10,7x de verwachte EBITDA van 2025, en verruimt de markt tot ongeveer $200B. Tom ziet de druk van hoge rentes op huizen als ruis en de Amerikaanse woningmarkt in een cyclisch dal."
     },
     {
       "ticker": "GXO",
       "sentiment": "positive",
       "note_nl": "Recordomzet en winst; Tom vindt de koersverwachting van het bedrijf conservatief en verwacht ongeveer 20% winstgroei.",
-      "theme": "logistics"
+      "theme": "logistics",
+      "detail_nl": "GXO had in 2025 een recordomzet van $13,1B (+12%) en een recorde-EBITDA van $881M. Voor 2026 is al $774M aan extra omzet binnen. De guidance van 4-5% organische groei gaat uit van gelijkblijvende klantvolumes, wat Tom conservatief vindt. Hij verwacht ongeveer 20% EPS-groei en een record vrije kasstroom van $333M."
     },
     {
       "ticker": "INTC",
       "sentiment": "positive",
       "note_nl": "Favoriete turnaround onder CEO Lip-Bu Tan; Tom verkoopt de resterende positie niet en verwacht ongeveer 100 dollar.",
-      "theme": "AI"
+      "theme": "AI",
+      "detail_nl": "Intel is volgens Tom een bedrijf dat in de aanval is, met een samenwerking met SpaceX en Tesla en een deal van $14,2B voor het belang van Apollo in de Ierse joint venture. De koers is ongeveer $60 en Tom kocht rond $18. Hij verwacht ongeveer $100 en maakt zich geen zorgen over terugvallen zolang Tan aan het roer staat."
     },
     {
       "ticker": "BABA",
       "sentiment": "positive",
       "note_nl": "Een van de goedkoopste tech- en cloudnamen; Tom kocht bij in de $120s en verwacht profijt van Chinese consumptie.",
-      "theme": "AI"
+      "theme": "AI",
+      "detail_nl": "Alibaba is volgens Tom de tolpoort op de Chinese consumptie-impuls, tegen geen speculatieve prijs. Het bedrijf opende een datacenter met 10.000 eigen chips en plant een afsplitsing van de halfgeleiderdivisie. Tom kocht veel in de $120's, na eerder kopen in de $80's en $60's, en verkiest Alibaba boven Sea Ltd."
     },
     {
       "ticker": "AAP",
@@ -51,7 +55,8 @@
       "ticker": "CRK",
       "sentiment": "positive",
       "note_nl": "Profiteert van de snel stijgende vraag naar stroom voor datacenters; lange termijn $50-60.",
-      "theme": "energy"
+      "theme": "energy",
+      "detail_nl": "Tom wijst op prognoses van datacenter-stroomvraag die parabolisch gaan. Wie bij $8-9 instapte zag een run naar $28 en een terugval naar $17. Tom ziet op de lange termijn $50-60."
     },
     {
       "ticker": "XRAY",
@@ -69,7 +74,8 @@
       "ticker": "BA",
       "sentiment": "positive",
       "note_nl": "Kan richting weerstand bewegen op een mogelijk China-akkoord, maar het kan ook sell-the-news worden.",
-      "theme": "China"
+      "theme": "China",
+      "detail_nl": "Met een zeer lage instap denkt Tom dat Boeing richting of door de weerstand kan bewegen, vooral in afwachting van de China-deal. Hij houdt van het lange-termijnverhaal, maar weegt het rendement af tegen de looptijd en noemt de kans op sell-the-news."
     },
     {
       "ticker": "DIS",
@@ -121,7 +127,8 @@
       "ticker": "RRC",
       "sentiment": "positive",
       "note_nl": "Voorbeeld van geduld: gekocht rond $11, nu $40-42 tegen een intrinsieke waarde van ongeveer $60.",
-      "theme": "energy"
+      "theme": "energy",
+      "detail_nl": "Tom kocht rond 2018 voor ongeveer $11 na een daling van circa 90%, zag het naar $18 gaan en in COVID naar ongeveer $1 zakken, waar hij kocht wat hij kon. Nu staat het op $40-42 tegen een intrinsieke waarde van circa $60, waarbij onderweg wat is verkocht."
     },
     {
       "ticker": "BSX",
@@ -239,5 +246,6 @@
       "sentiment": "positive",
       "note_nl": "Consumentenvertrouwen herstelt, belastingteruggaven liggen 14% hoger en het bestand geeft ruimte om uit te geven."
     }
-  ]
+  ],
+  "video_url": "https://www.youtube.com/watch?v=estsyBs0DB8"
 }

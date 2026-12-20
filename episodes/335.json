@@ -15,106 +15,124 @@
       "ticker": "NOV",
       "sentiment": "positive",
       "note_nl": "Tom ziet NOV als 'pick-and-shovel'-spel op energie, met nieuwe Venezuela-orders, maar verwacht eerst een adempauze.",
-      "theme": "energy"
+      "theme": "energy",
+      "detail_nl": "Tom noemt olieveldservices en leveranciers duurzamere winnaars bij de wederopbouw van beschadigde energie-infrastructuur in het Midden-Oosten. NOV heeft recent nieuwe Venezuela-orders binnengehaald die meer bedragen dan alles wat het daar de afgelopen jaren bij elkaar verdiende. Het bedrijf verlaagde kosten, geeft meer dan 50% van de vrije kasstroom terug via inkoop en dividend en heeft $1,55 mld aan cash. Het aandeel staat bijna op het dubbele van de dieptepunten van medio 2025; Tom ziet nog 'early innings'."
     },
     {
       "ticker": "CRK",
       "sentiment": "positive",
       "note_nl": "Goedkoopste producent met een sterke locatie; Tom ziet de koers op termijn ver boven $50, na een adempauze.",
-      "theme": "energy"
+      "theme": "energy",
+      "detail_nl": "Jerry Jones bezit 71% van het aandelenkapitaal na een investering van $1,1 mld. Tom noemt Comstock de producent met de laagste kosten, een goede locatie en sterke uitvoering. Zijn instap lag tussen $8 en $9 en hij ziet het aandeel op termijn boven $50 komen, al verwacht hij de komende maanden een adempauze."
     },
     {
       "ticker": "BABA",
       "sentiment": "positive",
       "note_nl": "Tom gebruikte de cijfers als koopmoment en noemt het het goedkoopste AI-aandeel ter wereld, met consolidatie als verwachting.",
-      "theme": "AI"
+      "theme": "AI",
+      "detail_nl": "De cloudomzet groeide 36% en de AI-omzet groeide voor het tiende kwartaal op rij met driecijferige percentages. De totale omzet viel tegen en de nettowinst daalde 66% door investeringen, wat het bedrijf had aangekondigd. Alibaba mikt op $100 mld per jaar aan cloud- en AI-omzet binnen vijf jaar en verhoogde AI-prijzen met tot 34%. Na de parabolische beweging verwacht Tom consolidatie voor de volgende stijging; de call spreads werden vorig jaar met 7x winst gesloten en de aandelen bleven behouden."
     },
     {
       "ticker": "VFC",
       "sentiment": "positive",
       "note_nl": "Volgens Tom een koopje: kosten eruit, schuld afgelost en Vans begint te draaien; hij ziet een verdrievoudiging in drie tot vijf jaar.",
-      "theme": "value"
+      "theme": "value",
+      "detail_nl": "CEO Bracken Darrell haalde ongeveer $300 mln aan kosten weg, verkocht Supreme en Dickies en loste schuld af. 75% van de portefeuille groeit nu tegen 10% anderhalf jaar geleden, en Vans begint te keren. Tom denkt dat het aandeel in drie tot vijf jaar kan verdrievoudigen."
     },
     {
       "ticker": "DIS",
       "sentiment": "positive",
       "note_nl": "Tom waardeert alleen de parken (Experiences) al op ongeveer $80 per aandeel, met streaming en ESPN als bonus.",
-      "theme": "value"
+      "theme": "value",
+      "detail_nl": "Nieuwe CEO Josh D'Amaro leidde de Experiences-divisie. Het aandeel staat 50% onder het hoogtepunt van 2021 bij $94 mld omzet en $10 mld vrije kasstroom. Tom waardeert Experiences op circa $10 mld EBIT, ofwel $80 per aandeel, waarbij streaming, film en sport als gratis meekomen. Disney kocht vorig jaar voor $7 mld eigen aandelen in."
     },
     {
       "ticker": "XRAY",
       "sentiment": "positive",
       "note_nl": "Ondanks $2,5 miljard schuld ziet Tom een goed bedrijf tegen een lage prijs, met hervatting van inkoop binnen vier kwartalen.",
-      "theme": "value"
+      "theme": "value",
+      "detail_nl": "Tom erkent het risico van $2,5 mld schuld, maar verwacht dat de vrije kasstroom normaliseert op circa $400 mln. De nieuwe CEO heeft de integratie eerder gedaan en Tom verwacht dat inkoop binnen vier kwartalen hervat. Met het aandeel ongeveer 80% lager is het slechte nieuws volgens hem bekend."
     },
     {
       "ticker": "PYPL",
       "sentiment": "positive",
       "note_nl": "Tom noemt het zijn financials-spel met recordlage waardering en verwacht dat CEO Lores het HP-draaiboek volgt.",
-      "theme": "value"
+      "theme": "value",
+      "detail_nl": "De koers-omzetverhouding staat op een recordlaag 1,3x, de k/w op 8,6x en de vrije kasstroom op circa $6 mld. Tom ziet CEO Enrique Lores het HP-draaiboek toepassen: aandelen inkopen, kosten snijden en focussen op de belangrijke merken."
     },
     {
       "ticker": "PZZA",
       "sentiment": "neutral",
-      "note_nl": "Tom noemt het bod van $47 onaanvaardbaar en wil de koers naar $80-$100 zien gaan; bij $28 zou hij kopen als hij cash heeft."
+      "note_nl": "Tom noemt het bod van $47 onaanvaardbaar en wil de koers naar $80-$100 zien gaan; bij $28 zou hij kopen als hij cash heeft.",
+      "detail_nl": "Tom noemde het bod van vorige week van $47 een non-starter. Hij weet niet of het aandeel eerst naar $28 gaat, maar zou daar kopen als hij cash heeft. Een overname rond $75-$80 vindt hij te vroeg en te laag, al zou het rendement nog acceptabel zijn."
     },
     {
       "ticker": "GXO",
       "sentiment": "positive",
       "note_nl": "De recente daling is volgens Tom ruis; hij ziet de komende jaren een bedrijf met sterke operationele hefboom.",
-      "theme": "logistics"
+      "theme": "logistics",
+      "detail_nl": "Het bedrijf presteert volgens Tom op alle fronten en de Amerikaanse markt heeft 'blue skies' nu overtollige logistieke capaciteit grotendeels is opgenomen. Het verhuren van grote magazijnen bereikte het dieptepunt in Q4 2024 en herstelt."
     },
     {
       "ticker": "QXO",
       "sentiment": "positive",
       "note_nl": "Tom verwacht dat Brad Jacobs aandeelhouders de komende jaren veel geld laat verdienen.",
-      "theme": "rollup"
+      "theme": "rollup",
+      "detail_nl": "Volgens Tom hoeven aandeelhouders alleen achterover te leunen terwijl Jacobs geld voor hen verdient, zoals bij United Rentals, XPO en GXO. Hij verwacht de komende jaren 'a ton of money'."
     },
     {
       "ticker": "SWK",
       "sentiment": "positive",
       "note_nl": "Tom ziet de daling als angst voor kosten en gedwongen verkopen en verwacht grote operationele hefboom bij herstel van de woningmarkt.",
-      "theme": "housing"
+      "theme": "housing",
+      "detail_nl": "Tom vergelijkt de daling met 1999-2001 en 2010-2011, toen terugvallen voorafgingen aan meerjarige stijgingen. Met lagere kosten verwacht hij 'massive' operationele hefboom bij herstel van de woningmarkt. In zijn voorbeeld kan een koper rond $70 die een dip naar $60 uitzit ongeveer drie jaar later op $150 uitkomen."
     },
     {
       "ticker": "CPS",
       "sentiment": "positive",
       "note_nl": "Schuld geherfinancierd en kosten eruit; bij verdere daling wil Tom nieuwe rekeningen erin zetten.",
-      "theme": "value"
+      "theme": "value",
+      "detail_nl": "De schuld is geherfinancierd zonder aflossingen tot ruim na 2030 en de kosten zijn eruit, waardoor het bedrijf ook bij gelijke volumes winst maakt. Volumes zijn de wisselfactor. Bij een verdere terugval verwacht Tom nieuwe rekeningen erin te stoppen."
     },
     {
       "ticker": "BAX",
       "sentiment": "positive",
       "note_nl": "Tom verwacht dat CEO Hider het Danaher-draaiboek toepast en noemt $60 over drie tot vijf jaar als voorbeeld.",
-      "theme": "healthcare"
+      "theme": "healthcare",
+      "detail_nl": "De gezondheidszorg werd deze week geraakt door angst over overheidsuitgaven, maar volgens Tom worden mensen nog steeds ziek en blijven ziekenhuizen de merken van Baxter gebruiken. Zijn illustratie is een aandeel van $60 over drie tot vijf jaar, waarna beleggers wensen dat ze onder $20 hadden gekocht."
     },
     {
       "ticker": "BA",
       "sentiment": "positive",
-      "note_nl": "Tom wacht op een grote China-order en verwacht dat het aandeel rust neemt en dit jaar waarschijnlijk boven $300 komt."
+      "note_nl": "Tom wacht op een grote China-order en verwacht dat het aandeel rust neemt en dit jaar waarschijnlijk boven $300 komt.",
+      "detail_nl": "De order hangt samen met een Xi-Trump-ontmoeting die is uitgesteld. Tom verwacht dat het aandeel eerst rust en daarna waarschijnlijk boven $300 komt, waarna hij afweegt hoe lang hij het nog aanhoudt."
     },
     {
       "ticker": "AAP",
       "sentiment": "positive",
       "note_nl": "Het herstel begint net en lijkt volgens Tom op het patroon na de financiële crisis, met grote operationele hefboom.",
-      "theme": "cyclical"
+      "theme": "cyclical",
+      "detail_nl": "Tom verwacht een grote fake-out, een hertest die late kopers wegjaagt en daarna een meerjarige stijging. Hij noemt het zeer cyclisch met enorme operationele hefboom."
     },
     {
       "ticker": "INTC",
       "sentiment": "neutral",
-      "note_nl": "Na een sterke stijging neemt het aandeel rust; Tom nam winst op de helft van de positie."
+      "note_nl": "Na een sterke stijging neemt het aandeel rust; Tom nam winst op de helft van de positie.",
+      "detail_nl": "Tom nam winst op de helft van zijn positie en houdt de rest aan met het geld van het huis, samen met CEO Lip-Bu Tan."
     },
     {
       "ticker": "HRL",
       "sentiment": "neutral",
       "note_nl": "Tom doet voorlopig niets en incasseert ongeveer 6% dividend; hij verwacht dat het aandeel met de tijd hoger werkt.",
-      "theme": "dividend"
+      "theme": "dividend",
+      "detail_nl": "De kosten zijn eruit en het bedrijf is op maat gemaakt. Tom verwacht dat het aandeel op termijn hoger werkt. Consumentenstaples werden geraakt door het verhaal over hogere inputkosten door olie."
     },
     {
       "ticker": "DEO",
       "sentiment": "positive",
       "note_nl": "Tom noemt het best in class, met consumenten in opkomende markten die duurdere merken kopen.",
-      "theme": "consumer staples"
+      "theme": "consumer staples",
+      "detail_nl": "Als de oorlog doorgaat drinken mensen volgens Tom misschien meer, dus hij ziet het aandeel in beide scenario's werken. Hij vergelijkt de situatie met begin jaren 2000, toen het drie jaar op rij daalde voor het herstelde."
     },
     {
       "ticker": "EL",
@@ -230,5 +248,6 @@
       "horizon": "May",
       "note_nl": "Tom verwacht dat de woningmarkt lagere rentes krijgt, mogelijk pas in mei."
     }
-  ]
+  ],
+  "video_url": "https://www.youtube.com/watch?v=P4hbbrU-2HY"
 }

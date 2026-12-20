@@ -15,41 +15,48 @@
       "ticker": "PZZA",
       "sentiment": "positive",
       "note_nl": "Tom ziet een keerpunt in uitvoering en wil niet verkopen bij een tweede overnamebod van 47 dollar.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "Een tweede overnamebod van Irth Capital van $47 per aandeel volgt op het eerdere bod van $64 van Irth en Apollo. Tom noemt accepteren op dit niveau 'highway robbery' van de opwaartse kans en wil niet verkopen aan het begin van een turnaround. Het bedrijf sluit 300 slecht draaiende Noord-Amerikaanse locaties voor eind 2027 en verlaagt de kosten met meer dan $85 miljoen. Het dividendrendement is 5,7%."
     },
     {
       "ticker": "CCI",
       "sentiment": "positive",
       "note_nl": "Tom verwacht dat Crown Castle profiteert van dalende rentes; 2026 is het laagste punt voor organische groei.",
-      "theme": "dividend"
+      "theme": "dividend",
+      "detail_nl": "De verkoop van het small cell- en glasvezelbedrijf voor $8,5 miljard moet in de eerste helft van 2026 sluiten. De opbrengst lost $7 miljard schuld af en financiert $1 miljard aan inkoop van eigen aandelen. 2026 is volgens de cijfers het dieptepunt voor organische groei. Het dividend van $4,25 geeft een rendement van 5,3%."
     },
     {
       "ticker": "PFE",
       "sentiment": "positive",
       "note_nl": "Dividend van 6,3% bij ongeveer 9x verwachte winst, met kostenbesparingen en nieuwe deals.",
-      "theme": "dividend"
+      "theme": "dividend",
+      "detail_nl": "Het aandeel staat onder druk omdat vier medicijnen tussen 2026 en 2028 hun exclusiviteit verliezen. Tom wijst op $7 miljard aan kostenbesparingen, de Seagen-deal met vier kankermedicijnen en de Metsera-deal met een maandelijkse GLP-1. Hij noemt ongeveer $10 miljard vrije kasstroom en verwacht dat het dividend veilig blijft."
     },
     {
       "ticker": "VFC",
       "sentiment": "positive",
       "note_nl": "Tom verwacht een herstel van Vans onder CEO Bracken Darrell en ziet meer potentieel dan bij Nike.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "Skatersneakers zijn weer in de mode, wat volgens Tom voorafging aan de stijging van 2021. Hij vertrouwt op CEO Bracken Darrell. Tom ziet bij VF Corp een verdrievoudiging of verviervoudiging, tegen ongeveer 2,5x bij Nike in drie tot vijf jaar."
     },
     {
       "ticker": "DIS",
       "sentiment": "positive",
-      "note_nl": "Tom noemt Disney nu een parkenbedrijf dat media bezit en waardeert de focus op ervaringen."
+      "note_nl": "Tom noemt Disney nu een parkenbedrijf dat media bezit en waardeert de focus op ervaringen.",
+      "detail_nl": "Tom verwijst naar een Barron's-artikel dat zegt dat Disney als een cruisemaatschappij wordt gewaardeerd. Hij vindt de focus op beleving, met het hoogste rendement op kapitaal, aantrekkelijk. Volgens hem was het een mediabedrijf met parken en is het nu een parkenbedrijf met media."
     },
     {
       "ticker": "BABA",
       "sentiment": "positive",
       "note_nl": "Tom noemt Alibaba het goedkoopste AI-bedrijf ter wereld en voegde de positie toe voor nieuwe rekeningen.",
-      "theme": "AI"
+      "theme": "AI",
+      "detail_nl": "Tom kon de positie voor het eerst in jaren weer toevoegen voor nieuwe rekeningen. Het volgende katalysatormoment is de top tussen Trump en Xi in mei."
     },
     {
       "ticker": "QXO",
       "sentiment": "positive",
-      "note_nl": "Tom kocht extra bij de daling naar 18 dollar en verwacht herstel van de woningmarkt."
+      "note_nl": "Tom kocht extra bij de daling naar 18 dollar en verwacht herstel van de woningmarkt.",
+      "detail_nl": "QXO rondde de overname van Kodiak Building Partners af. Huizenaandelen daalden en Tom voegde toe in de zwakte. Hij verwacht herstel van de huizenmarkt als de rentes dalen."
     },
     {
       "ticker": "EL",
@@ -59,7 +66,8 @@
     {
       "ticker": "CRK",
       "sentiment": "positive",
-      "note_nl": "Aardgasproducent, los van het Iran-thema; Tom ziet een potentieel van 50 dollar."
+      "note_nl": "Aardgasproducent, los van het Iran-thema; Tom ziet een potentieel van 50 dollar.",
+      "detail_nl": "Het aandeel ging van $8 tot $9 naar ongeveer $27 en staat nu rond $20. Tom ziet $50."
     },
     {
       "ticker": "NOV",
@@ -120,22 +128,26 @@
     {
       "ticker": "KNSL",
       "sentiment": "negative",
-      "note_nl": "Goede cijfers, maar het aandeel is te hard gestegen en Tom wil niet de laatste houder zijn."
+      "note_nl": "Goede cijfers, maar het aandeel is te hard gestegen en Tom wil niet de laatste houder zijn.",
+      "detail_nl": "Het aandeel ging van $12 naar ongeveer $500 terwijl de vrije kasstroom twee jaar vlak was. Een terugval van 15% is volgens Tom niet genoeg. Hij wil niet de laatste houder zijn van een aandeel dat 40x is gestegen."
     },
     {
       "ticker": "MIDD",
       "sentiment": "negative",
-      "note_nl": "Tom is eruit: geen katalysator voor groei en het aandeel staat al 12 jaar stil."
+      "note_nl": "Tom is eruit: geen katalysator voor groei en het aandeel staat al 12 jaar stil.",
+      "detail_nl": "De omzet is 10 jaar vlak, het aantal aandelen krimpt en er is geen dividend. Tom koopt geen aandelen die goedkoop zijn om een reden."
     },
     {
       "ticker": "PTON",
       "sentiment": "negative",
-      "note_nl": "Dalende omzet en stijgend aantal aandelen; hooguit een korte bounce naar ongeveer 10 dollar."
+      "note_nl": "Dalende omzet en stijgend aantal aandelen; hooguit een korte bounce naar ongeveer 10 dollar.",
+      "detail_nl": "Het aandeel zou voor een trade kunnen stuiteren naar ongeveer $10."
     },
     {
       "ticker": "AS",
       "sentiment": "negative",
-      "note_nl": "Al verdrievoudigd en hoge aandelenvergoedingen; Tom wil een koers van 17 tot 20 dollar."
+      "note_nl": "Al verdrievoudigd en hoge aandelenvergoedingen; Tom wil een koers van 17 tot 20 dollar.",
+      "detail_nl": "Er is ongeveer $40 miljoen per jaar aan aandelencompensatie op een marktwaarde van ongeveer $20 miljard."
     },
     {
       "ticker": "ENOV",
@@ -193,5 +205,6 @@
       "sentiment": "positive",
       "note_nl": "Tom verwacht een herfinancieringsgolf en herstel van de woningmarkt wanneer de rentes dalen."
     }
-  ]
+  ],
+  "video_url": "https://www.youtube.com/watch?v=_4vBQpt1Vng"
 }
