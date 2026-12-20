@@ -15,13 +15,15 @@
       "ticker": "PYPL",
       "sentiment": "positive",
       "note_nl": "Tom heeft bijgekocht na de daling; ziet ~$6B vrije kasstroom, een grote buyback en een lage waardering.",
-      "theme": "value"
+      "theme": "value",
+      "detail_nl": "Na de Q4-cijfers en de CEO-wissel zakte PayPal fors, maar Tom ziet het als een omweg die een of twee kwartalen kost. Hij noemt ~$6 mld verwachte vrije kasstroom, ~$6 mld aan inkoop van eigen aandelen (~15% van de aandelen) en een netto kasoverschot. Hij ziet $50–60 en daarna een pad terug naar boven $100, en zou een overname onder $75–80 te laag vinden."
     },
     {
       "ticker": "VFC",
       "sentiment": "positive",
       "note_nl": "Meer dan 75% van het bedrijf groeit weer; Tom ziet een weg naar $50.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "Amerika groeide +6%, Vans digitaal groeide voor het eerst in 19 kwartalen en The North Face +8%. De doelen voor FY2028 (55% brutomarge, 10% operationele marge) noemt Tom haalbaar. Het aandeel is terug boven $20 vanaf ~$13."
     },
     {
       "ticker": "BABA",
@@ -199,7 +201,8 @@
       "ticker": "PLTR",
       "sentiment": "negative",
       "note_nl": "Sterke cijfers, maar bij ~100x vrije kasstroom ziet Tom weinig veiligheidsmarge.",
-      "theme": "valuation"
+      "theme": "valuation",
+      "detail_nl": "Tom erkent de resultaten (omzet +70%, aangepaste winst per aandeel +79%, gids 2026 van ~$7,2 mld). Bij ~100x vrije kasstroom en een forward multiple van 158x ziet hij weinig marge van veiligheid en vergelijkt het risico met Amazon in 2000. Hij noemt het een momentumtrade en hoopt dat het werkt."
     },
     {
       "ticker": "META",
@@ -360,5 +363,6 @@
       "horizon": "over time",
       "note_nl": "Na de uitverkoop eerst een bounce, daarna lagere prijzen op termijn."
     }
-  ]
+  ],
+  "video_url": "https://www.youtube.com/watch?v=8ukG__r8IIc"
 }

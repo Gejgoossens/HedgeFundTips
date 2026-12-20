@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T12:04:48Z",
+  "updated": "2026-12-20T17:18:12Z",
   "episodes": [
     {
       "episode": 270,
@@ -284,22 +284,22 @@
     {
       "episode": 326,
       "date": "2026-01-17",
-      "sha": "d6dc6dfe8ae2c6e1e191a9ec8ba713fb4ff5c3e0d3b7bca7d1c0dcd0be4a794c"
+      "sha": "0db25c1f4aa53c801eef6d36e70c257b09433a07ad9abcb60698d5341579e5b4"
     },
     {
       "episode": 327,
       "date": "2026-01-24",
-      "sha": "78271348089f68cb8770a866bd22aa706e53f126d8b72e02686fd1ab49510a5d"
+      "sha": "5496f1ecd7bfe20e2c44380a96cb28532116db94a85d95b9b46482c99282927d"
     },
     {
       "episode": 328,
       "date": "2026-01-31",
-      "sha": "5ae748346d99d653397574765325ad51db20ec0e669c5337c0a0a95a11bc17d9"
+      "sha": "0b7716e345a1a700295fb7feccd3d4320cef84bee9fd8cff5db17015a05eafcc"
     },
     {
       "episode": 329,
       "date": "2026-02-06",
-      "sha": "0ab8320442f751ca2c6fec632daff52353d6232bffb9714b44dc4c822ed287c6"
+      "sha": "b567acbc0577fa86823332de9abf4d4f59b1c014136980738bf71eb3ba948607"
     },
     {
       "episode": 330,
@@ -529,6 +529,10 @@
   ],
   "daily_from": 371,
   "detail_refreshed": [
+    326,
+    327,
+    328,
+    329,
     330,
     331,
     332,
@@ -573,5 +577,8 @@
     371,
     372,
     373
-  ]
+  ],
+  "refresh_attempts": {
+    "292": 1
+  }
 }

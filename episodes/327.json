@@ -15,67 +15,78 @@
       "ticker": "PYPL",
       "sentiment": "positive",
       "note_nl": "Grootste positie na flinke aankopen; Tom verwacht minstens een verdubbeling.",
-      "theme": "value"
+      "theme": "value",
+      "detail_nl": "Tom kocht deze week veel PayPal bij, waardoor zijn gemiddelde instapkoers over alle rekeningen in de lage $61 uitkomt. Hij ziet dezelfde situatie als bij Alibaba op $60: record vrije kasstroom en omzet, herstellende brutomarge, rendement op geïnvesteerd kapitaal weer in de dubbele cijfers en minder aandelen (van 1,2 miljard naar ongeveer 995 miljoen). Hij verwacht minstens een verdubbeling. Er loopt ook een optiepositie met langere looptijd."
     },
     {
       "ticker": "CRK",
       "sentiment": "positive",
       "note_nl": "Tom ziet Comstock als zuiverste hefboom op een aardgas-supercyclus door LNG-export en AI-stroomvraag.",
-      "theme": "energy"
+      "theme": "energy",
+      "detail_nl": "Tom begon in 2023 te kopen rond $8-9 en de koers staat nu in de midden-$20. Hij verwacht een supercyclus in aardgas door LNG-export en stroomvraag van AI-datacenters. De productiekosten in Q3 waren $0,77 per Mcfe, de netto schuldratio verbeterde naar 3,0x en er zijn geen aflossingen tot eind 2027."
     },
     {
       "ticker": "NOV",
       "sentiment": "positive",
       "note_nl": "Tom noemt het een vergeten energieaandeel met herstel door offshore boren en lage waardering.",
-      "theme": "energy"
+      "theme": "energy",
+      "detail_nl": "Tom heeft een gemiddelde instapkoers van $13,26. Hij noemt als steunpunten een herstel van offshore boren en internationale shale-olie. De orderportefeuille is $4,56 miljard en de vrije kasstroom was vorig jaar ongeveer $1 miljard, waarvan minstens 50% terugging naar aandeelhouders. Hij ziet Venezuela als 'free flyer'."
     },
     {
       "ticker": "CPS",
       "sentiment": "positive",
       "note_nl": "Tom ziet een herfinanciering als volgende katalysator die nog niet is ingeprijsd.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "Een gunstige herfinanciering in de komende een of twee kwartalen kan volgens Tom nog ongeveer $10 aan de koers toevoegen. Daarna volgt operationele hefboom via volumes, met een winst per aandeel van $4, $6, $8 en $10 in anderhalf tot twee jaar."
     },
     {
       "ticker": "SWK",
       "sentiment": "positive",
       "note_nl": "Tom ziet mogelijk een verdubbeling over drie tot vier jaar door lagere kosten en een herstel van de woningmarkt.",
-      "theme": "housing"
+      "theme": "housing",
+      "detail_nl": "Er zijn $2 miljard aan kosten geschrapt en de marges zijn terug op 33%, op weg naar 35%. Bij 35% verdiende het bedrijf meer dan $8 per aandeel en stond de koers op $150, tegen ongeveer $80 nu. Tom ziet een mogelijke verdubbeling in drie tot vier jaar."
     },
     {
       "ticker": "BABA",
       "sentiment": "positive",
       "note_nl": "Tom noemt katalysatoren zoals de chipeenheid T-Head, de Qwen-app en Chinese binnenlandse vraag.",
-      "theme": "AI"
+      "theme": "AI",
+      "detail_nl": "Tom noemt als katalysatoren de herstructurering van de chipdivisie T-Head voor een beursgang, de agentische AI-strategie van de Qwen-app, de Chinese focus op binnenlandse vraag en ongeveer $7 biljoen Chinese cash dat naar aandelen gaat. Hij zegt dat het aandeel op $60 niet weggegeven kon worden."
     },
     {
       "ticker": "QXO",
       "sentiment": "positive",
       "note_nl": "Tom vindt het positief dat Brad Jacobs aandelen uitgaf toen de koers hoog was.",
-      "theme": "housing"
+      "theme": "housing",
+      "detail_nl": "De koers daalde na een aandelenuitgifte, wat Tom prettig vindt omdat Jacobs aandelen uitgaf toen de koers hoog was. Hij wijst op Jacobs' staat van dienst en noemt QXO met Stanley Black & Decker en Generac als manieren om te spelen op herstel van de woningmarkt zonder huizenbouwers."
     },
     {
       "ticker": "VFC",
       "sentiment": "positive",
       "note_nl": "Tom ziet het als vroeg in de groei, met herstel van het merk Vans en CEO Bracken Darrell.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "Needham verhoogde het koersdoel naar $25 van $13, wat Tom ziet als opinie die de trend volgt. Hij wijst op het Logitech-herstel onder CEO Bracken Darrell ($1 miljoen werd $28 miljoen)."
     },
     {
       "ticker": "XRAY",
       "sentiment": "positive",
       "note_nl": "Nieuwste positie, gestart eind december rond $11,37, binnen een overwogen zorgsector.",
-      "theme": "healthcare"
+      "theme": "healthcare",
+      "detail_nl": "Het is een van drie zorgaandelen (met Baxter en Pfizer) waarin de portefeuille per jaareinde overwogen was, omdat de waarderingen van zorgaandelen relatief waren gedaald. Tom volgde het aandeel drie maanden voordat de katalysator kwam. De beurswaarde is ongeveer $2,5 miljard."
     },
     {
       "ticker": "BA",
       "sentiment": "positive",
       "note_nl": "Tom kocht bij $135 en ziet de intrinsieke waarde nog niet bereikt; hij rekende op $300.",
-      "theme": "value"
+      "theme": "value",
+      "detail_nl": "Tom kocht toen het aandeel op $135 niet weggegeven kon worden; nu staat het op ongeveer $250. Hij rekende op basis van vrije kasstroom en leveringen over vijf jaar op $300 en zegt dat de volledige intrinsieke waarde nog niet is bereikt."
     },
     {
       "ticker": "DEO",
       "sentiment": "positive",
       "note_nl": "Tom noemt de koersdaling van circa 50% en de bekende overvloed aan sterke drank typisch voor een bodem.",
-      "theme": "consumer"
+      "theme": "consumer",
+      "detail_nl": "De overvloed aan sterke drank is bekend, wat volgens Tom meestal een bodem kenmerkt. De open vraag is waar de heracceleratie vandaan komt. Hij wijst erop dat Guinness 0.0 bij Ocado beter verkocht dan gewone Guinness."
     },
     {
       "ticker": "EL",
@@ -137,12 +148,14 @@
       "ticker": "INTC",
       "sentiment": "neutral",
       "note_nl": "Tom verkocht de helft na de stijging naar $55; de rest ziet hij als gratis geld met kans op meer.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "Tom verkocht de helft in de laatste twee dagen toen de koers $55 bereikte, boven de ongeveer $45 die hij aan het oude CPU-bedrijf toekende. De resterende helft rijdt mee op de turnaround onder Lip-Bu Tan, die volgens hem ruim boven $100 kan uitkomen. Hij kan terugkopen als de koers in de $30 komt."
     },
     {
       "ticker": "ALB",
       "sentiment": "neutral",
-      "note_nl": "Tom verkocht een groot deel rond $165-178; het kan nog wat stijgen, maar minder snel."
+      "note_nl": "Tom verkocht een groot deel rond $165-178; het kan nog wat stijgen, maar minder snel.",
+      "detail_nl": "Tom kocht op $58-60 toen de markt een lithiumoverschot vreesde. Hij zegt dat het aandeel nog wat hoger kan, maar niet in hetzelfde tempo."
     },
     {
       "ticker": "LMT",
@@ -284,5 +297,6 @@
       "horizon": "2026",
       "note_nl": "Tom ziet defensieve aandelen die niemand wil weer in trek raken."
     }
-  ]
+  ],
+  "video_url": "https://www.youtube.com/watch?v=KYM5abzHcss"
 }

@@ -15,37 +15,43 @@
       "ticker": "PYPL",
       "sentiment": "positive",
       "note_nl": "Tom koopt zoveel mogelijk vóór de cijfers; hij ziet record-omzet, sterke vrije kasstroom en inkoop van eigen aandelen.",
-      "theme": "value"
+      "theme": "value",
+      "detail_nl": "Tom noemt recordomzet en recordvrijcashflow, aantrekkende brutomarges en een dalend aantal aandelen van 1,2 miljard naar ongeveer 930 miljoen. Met circa $6 miljard vrije kasstroom per jaar zou de huidige machtiging ongeveer 28% van de aandelen kunnen inkopen. Zijn basis ligt rond $60 of iets daaronder, en hij ziet een mogelijke verdubbeling of verdrievoudiging naar $120-150. PayPal is volgens hem zijn nieuwste grootste positie."
     },
     {
       "ticker": "INTC",
       "sentiment": "positive",
       "note_nl": "Tom nam ongeveer de helft winst en houdt de rest als low-risk optie op foundry en AI-chips.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "Tom begon te kopen op $18-19, onder de boekwaarde van circa $22. Hij nam ongeveer de helft van de positie af bij een koers tot $55, vóór de cijfers. De resterende positie ziet hij als een goedkope calloptie op de foundry- en AI-kansen onder CEO Lip-Bu Tan."
     },
     {
       "ticker": "BABA",
       "sentiment": "positive",
       "note_nl": "Een belangrijke manier om te spelen op opkomende markten; hij verwacht een koers boven $200.",
-      "theme": "emerging markets"
+      "theme": "emerging markets",
+      "detail_nl": "Tom noemt de geplande aparte beursgang van chipdivisie T-Head, een robovan-samenwerking met Zelos en blootstelling aan Moonshot AI. Zijn gemengde basis is circa $81 en de koers was circa $180. Hij ziet de Trump-Xi-ontmoeting in april als ijkpunt."
     },
     {
       "ticker": "BA",
       "sentiment": "positive",
       "note_nl": "Beste kwartaal sinds 2018, recordorderboek en verwachte positieve vrije kasstroom vanaf 2026.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "Q4-omzet was $23,95 miljard met 160 leveringen en een orderboek van $682 miljard. Tom verwacht $1-3 miljard positieve vrije kasstroom in 2026 en $10 miljard of meer in 2028. Hij waardeert CEO Kelly Ortberg en ziet Boeing als nationale kampioen in een duopolie."
     },
     {
       "ticker": "VFC",
       "sentiment": "positive",
       "note_nl": "Vans herstelt, The North Face compenseert; hij verwacht een 4-5x op zijn instapkoers.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "De wereldwijde digitale omzet groeide voor het eerst in vier jaar en The North Face compenseert de zwakte van Vans. Het aandeel steeg van $13 naar circa $20. Tom wedt op CEO Bracken Darrell."
     },
     {
       "ticker": "SWK",
       "sentiment": "positive",
       "note_nl": "Het zware herstelwerk is gedaan en operationele hefboom komt op gang; hij ziet meer dan verdubbeling.",
-      "theme": "turnaround"
+      "theme": "turnaround",
+      "detail_nl": "DeWalt toonde een boorrobot voor de bouw van datacenters. Tom zegt dat de operationele hefboom nu werkt. Advance Auto-CEO Shane O'Kelly kwam in de raad van bestuur."
     },
     {
       "ticker": "AAP",
@@ -266,5 +272,6 @@
       "sentiment": "neutral",
       "note_nl": "Geldmarktgeld kan richting dividendbetalers stromen als de rente daalt."
     }
-  ]
+  ],
+  "video_url": "https://www.youtube.com/watch?v=_ptogvDmaoY"
 }

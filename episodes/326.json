@@ -15,55 +15,65 @@
       "ticker": "XRAY",
       "sentiment": "positive",
       "note_nl": "Tom ziet een verdubbeling tot verdrievoudiging in drie tot vijf jaar bij een cyclisch dieptepunt.",
-      "theme": "value"
+      "theme": "value",
+      "detail_nl": "Tom noemt Dentsply Sirona de nieuwste positie in de portefeuille, gestart in december op een basis van ~$11,37. Het aandeel is 83% gedaald in een zeer cyclische markt die volgens hem op het dieptepunt zit. Nieuwe CEO Dan Scavilla heeft kosten verlaagd en de samenwerkingen met Patterson en Benco worden vernieuwd. Hij ziet een verdubbeling tot verdrievoudiging over drie tot vijf jaar."
     },
     {
       "ticker": "GXO",
       "sentiment": "positive",
-      "note_nl": "Turnaround met nieuwe CEO; Tom ziet een verdubbeling in drie tot vijf jaar."
+      "note_nl": "Turnaround met nieuwe CEO; Tom ziet een verdubbeling in drie tot vijf jaar.",
+      "detail_nl": "De omzet piekte in 2022 en bereikte in 2024 het dieptepunt, en herstelt nu, met stijgende marges, vrije kasstroom en ROIC. Nieuwe CEO Patrick Kelleher komt van DHL. Ongeveer 75% van de omzet komt uit het buitenland, wat een valutawind in de rug geeft. Tom ziet een verdubbeling, geen verdrievoudiging of verviervoudiging."
     },
     {
       "ticker": "NOV",
       "sentiment": "positive",
-      "note_nl": "Profiteert van Venezuela en meer boorvolume; Tom noemt een koers van 40 tot 50 dollar mogelijk."
+      "note_nl": "Profiteert van Venezuela en meer boorvolume; Tom noemt een koers van 40 tot 50 dollar mogelijk.",
+      "detail_nl": "Tom raadde het aandeel een jaar geleden aan bij ~$13; nu staat het op ~$17. NOV heeft ~$1 mld aan cash en ~$1 mld vrije kasstroom. Hij ziet rugwind door Venezuela en meer boorvolume, en verkiest kwaliteitsbedrijven in olieservice boven grote olieconcerns omdat die minder prijsgevoelig zijn."
     },
     {
       "ticker": "HRL",
       "sentiment": "positive",
       "note_nl": "Goedkoopste waardering in meer dan tien jaar, met ongeveer 5,2% dividendrendement.",
-      "theme": "dividend"
+      "theme": "dividend",
+      "detail_nl": "Hormel groeide in het vierde kwartaal organisch met 2% (vierde kwartaal op rij met groei). De bedrijfsprognose voor FY26 is omzet van $12,2 tot $12,5 mld en winst per aandeel van $1,43 tot $1,51. Tom noemt het aandeel een 'straw hat in winter' en wijst op 60 jaar op rij dividendverhogingen."
     },
     {
       "ticker": "DEO",
       "sentiment": "positive",
       "note_nl": "Sterk gedaald en goedkoop, met een turnaround onder nieuwe CEO Dave Lewis.",
-      "theme": "dividend"
+      "theme": "dividend",
+      "detail_nl": "De organische omzet was in het eerste fiscale kwartaal vlak, met Noord-Amerika -2,7% door zwakke Amerikaanse tequila, en de jaarprognose werd verlaagd. Daartegenover staan Europa +3,5%, Guinness dat marktaandeel wint, een kostenprogramma van $625 mln en ~$3 mld vrije kasstroom. Tom ziet dat consumenten 'beter drinken, niet meer'."
     },
     {
       "ticker": "QXO",
       "sentiment": "positive",
-      "note_nl": "Tom ziet de koers opnieuw verdubbelen, al kan het na de sterke stijging even consolideren."
+      "note_nl": "Tom ziet de koers opnieuw verdubbelen, al kan het na de sterke stijging even consolideren.",
+      "detail_nl": "Tom noemde het aandeel rond $11-12 en het staat nu op ~$25. Hij ziet een verdubbeling in de komende jaren, met een pad naar ~$50 mld omzet en een tekort van ~4 miljoen woningen. Na de meer dan verdubbeling kan het volgens hem een tijd consolideren."
     },
     {
       "ticker": "SWK",
       "sentiment": "positive",
-      "note_nl": "Herstellende marges en profiteert van lagere hypotheekrentes; Tom ziet een verdubbeling."
+      "note_nl": "Herstellende marges en profiteert van lagere hypotheekrentes; Tom ziet een verdubbeling.",
+      "detail_nl": "Het bedrijf haalde ~$2 mld aan kosten uit de organisatie en de marges zijn terug op ~33%, op weg naar 35%. Bij dat niveau verdiende het ~$8 per aandeel en stond het op ~$150 (nu ~$80). Tom ziet het als profiteur van dalende hypotheekrentes."
     },
     {
       "ticker": "INTC",
       "sentiment": "positive",
-      "note_nl": "Nu een weddenschap op geavanceerde chipproductie en de foundry onder CEO Lip-Bu Tan."
+      "note_nl": "Nu een weddenschap op geavanceerde chipproductie en de foundry onder CEO Lip-Bu Tan.",
+      "detail_nl": "Volgens Tom is het verouderde bedrijfsdeel ingeprijsd en is het aandeel nu een gok op geavanceerde chipproductie, de foundry en CEO Lip-Bu Tan. Hij haalt KeyBanc-analist John Vinh aan: serverchips bijna uitverkocht, 18A-yields boven 60% en Apple als foundryklant in 2027."
     },
     {
       "ticker": "BABA",
       "sentiment": "positive",
       "note_nl": "Al langer een positie; Qwen groeit snel en China remt prijsoorlogen.",
-      "theme": "emerging markets"
+      "theme": "emerging markets",
+      "detail_nl": "Alibaba steeg 5-6% op de dag van het Fed-nieuws. De Qwen-app passeerde 100 miljoen maandelijkse gebruikers. Tom ziet het Chinese beleid tegen prijsoorlogen als positief en zegt dat de blootstelling van hedgefunds aan China dicht bij een vijfjaarsdal ligt."
     },
     {
       "ticker": "PYPL",
       "sentiment": "positive",
-      "note_nl": "Betaalt mee aan Microsoft Copilot Checkout; de Honey-rechtszaak heeft volgens Tom geen impact."
+      "note_nl": "Betaalt mee aan Microsoft Copilot Checkout; de Honey-rechtszaak heeft volgens Tom geen impact.",
+      "detail_nl": "PayPal verzorgt Microsofts nieuwe Copilot Checkout. Tom zegt dat de rechtszaak over de Honey-extensie 'nul' effect heeft. Hij noemt ook dat een voorgestelde limiet van 10% op creditcardrentes fintechs kan helpen."
     },
     {
       "ticker": "CPS",
@@ -299,5 +309,6 @@
       "sentiment": "negative",
       "note_nl": "Tom heeft een contrair beeld: bij dalende rentes dalen huizenprijzen doordat veel eigenaren tegelijk verkopen."
     }
-  ]
+  ],
+  "video_url": "https://www.youtube.com/watch?v=v_pUN5JogyY"
 }
