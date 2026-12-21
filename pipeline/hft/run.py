@@ -30,6 +30,9 @@ SITE_HOST = "www.hedgefundtips.com"
 MAX_ARTICLES = 2
 ARTICLE_CHARS = 60_000
 _NOT_ARTICLES = ("/category/", "/tag/", "/author/", "/page/", "/feed", "/wp-", "videocast-episode", "podcast-episode")
+# Site pages the post block can link to (a footer inside it) that are not Tom's market notes.
+_SITE_PAGES = ("terms", "privacy", "disclaimer", "disclosure", "contact", "about", "subscribe", "login", "cart",
+               "checkout", "my-account", "membership", "cookie")
 USER_AGENT = "HedgeFundTips-pipeline (+https://github.com/Gejgoossens/HedgeFundTips)"
 
 
@@ -49,7 +52,10 @@ def article_urls(links, own_url=""):
         path = parts.path.rstrip("/")
         if parts.scheme not in ("http", "https") or parts.hostname not in (SITE_HOST, SITE_HOST[4:]):
             continue
+        slug = path.rsplit("/", 1)[-1].lower()
         if not path or path == own or any(part in path.lower() for part in _NOT_ARTICLES):
+            continue
+        if any(slug.startswith(page) for page in _SITE_PAGES):
             continue
         url = f"https://{SITE_HOST}{path}/"
         if url not in urls:
