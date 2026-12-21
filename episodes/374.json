@@ -2,13 +2,218 @@
   "episode": 374,
   "date": "2026-12-18",
   "url": "https://www.hedgefundtips.com/hedge-fund-tips-with-tom-hayes-videocast-episode-374/",
-  "title_nl": "Aflevering 374: de aandelenmarkt en de stemming na de herstelperiode",
+  "title_nl": "Retest van de lows, de rentecurve en kansen in GXO, QXO en turnarounds",
   "summary_nl": [
-    "De show notes verwijzen naar een artikel van Tom Hayes met de titel \"Ready, Set, Restock\" over de aandelenmarkt.",
-    "Het artikel gaat ook over de uitkomsten van een sentimentonderzoek.",
-    "De show notes bevatten verder geen details over aandelen, sectoren of Toms standpunten."
+    "Tom ziet december als een normale retest van de novemberlows en verwacht dat halfgeleiders en geheugen de markt ook weer omhoog trekken.",
+    "Hij verwacht een hevige tegentrendrally van drie tot vier weken in chips en geheugen binnen een neerwaartse trend, die hij zou gebruiken voor liquiditeit.",
+    "De 2-jaars/10-jaars rentecurve kwam binnen ongeveer 8 basispunten van inversie en is nu 18 tot 20 basispunten; Tom noemt dit het belangrijkste signaal voor de rally.",
+    "Voor 2027 verwacht Tom waarde boven groei, gelijk gewogen boven kapitaalgewogen, small boven large en internationaal boven de VS.",
+    "Het portfolio kocht volop in de novemberdip en Tom besprak onder meer GXO, QXO, Cooper Standard, Etsy, Boeing en Alibaba, met GXO en QXO uitgebreid."
   ],
-  "tickers": [],
-  "sectors": [],
-  "video_url": "https://www.youtube.com/watch?v=N_Vo12OaH8E"
+  "tickers": [
+    {
+      "ticker": "GXO",
+      "sentiment": "positive",
+      "note_nl": "Tom denkt dat het aandeel boven de $100 komt, timing onzeker.",
+      "theme": "logistiek",
+      "detail_nl": "Het derde kwartaal gaf $3,59 miljard omzet (+5,7%) met organische groei van 6,4% en een recordorderinstroom van $375 miljoen. Voor 2027 is al ruim $850 miljoen omzet getekend. Op het floor-scenario van de doelen voor 2030 komt Tom op ongeveer $7,30 winst per aandeel, goed voor $112 bij 15x of $146 bij 20x. Het aandeel staat op 15,3x de winst van 2027, tegen 28,2x voor XPO."
+    },
+    {
+      "ticker": "QXO",
+      "sentiment": "positive",
+      "note_nl": "Tom noemt het een multibagger met $50-60+ per aandeel mogelijk.",
+      "theme": "huizenmarkt",
+      "detail_nl": "Het derde kwartaal gaf $4,9 miljard omzet en $557 miljoen aangepaste EBITDA met een marge van 11,4%. De prijzen in roofing draaiden van -1,1% in april naar +4,1% in september. Het management mikt op $4 miljard EBITDA in 2030 en er is een buyback van $500 miljoen goedgekeurd, die Tom graag benut ziet. Tom ziet het als zijn voorkeursmanier om huizenmarktblootstelling toe te voegen."
+    },
+    {
+      "ticker": "CPS",
+      "sentiment": "positive",
+      "note_nl": "Tom heeft alle verkochte aandelen en meer teruggekocht onder $20.",
+      "theme": "autoleverancier",
+      "detail_nl": "Tom kocht in 2022 rond $5, zag het naar $45 lopen en trimde toen de positie te groot werd. Nu het aandeel onder $20 staat, heeft hij alles teruggekocht en ook nieuwe rekeningen erin gezet. Hij noemt de schuld gerisked, met geen aflossingen tot 2030 en ongeveer $600 miljoen aan kosten verwijderd. Hybrides hebben ongeveer 80% meer content dan verbrandingsmotoren."
+    },
+    {
+      "ticker": "ETSY",
+      "sentiment": "positive",
+      "note_nl": "Tom gebruikte Etsy om een punt over positiegrootte te maken.",
+      "detail_nl": "Het aandeel was onder $50 niet weg te geven, liep naar $97 en staat nu op $73. Tom noemt ongeveer $600 miljoen vrije kasstroom, een lager aantal aandelen (van 123 naar 86 miljoen) en marges en actieve gebruikers die weer versnellen."
+    },
+    {
+      "ticker": "AAP",
+      "sentiment": "positive",
+      "note_nl": "Tom koopt bij; vrije kasstroom is positief geworden.",
+      "detail_nl": "Tom ziet de omslag in vrije kasstroom als een keerpunt, vergelijkbaar met 2000-2005. De ombouw onder Shane O'Kelly ligt op schema. Hij verwacht dat het aandeel over twee tot drie jaar veel hoger staat en verkiest het boven LKQ, dat hij wat te veel geleverd vindt."
+    },
+    {
+      "ticker": "BABA",
+      "sentiment": "positive",
+      "note_nl": "Tom vindt het aandeel verder gestegen dan hij zou willen, maar ziet een volgende stap omhoog.",
+      "detail_nl": "Na de run van $60 naar $195 ziet Tom een patroon zoals 2016-2018: eerst een shakeout, dan een eerste rally en daarna de volgende stap omhoog. Hij noemt driecijferige AI-omzetgroei voor 13 kwartalen op rij en belangen in MiniMax, CXMT en T-Head die niet in de koers zitten."
+    },
+    {
+      "ticker": "BA",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet een aandeel van $300+ en wil bijkopen bij dalingen.",
+      "detail_nl": "Boeing heeft een duopolie en een orderboek van ongeveer $750 miljard. Tom verwacht over ongeveer een jaar $10 miljard of meer aan vrije kasstroom, mogelijk eerder. Het probleem met de afdichting van de 777X-motor ziet hij als kans om bij te kopen."
+    },
+    {
+      "ticker": "BAX",
+      "sentiment": "positive",
+      "note_nl": "Tom verwacht een pauze en een kans om bij te kopen.",
+      "detail_nl": "Het aandeel herstelde van ongeveer $15 naar $25. Andrew Hider volgt het draaiboek van zijn eerdere turnaround. Vrije kasstroom en omzet versnellen weer."
+    },
+    {
+      "ticker": "CRK",
+      "sentiment": "positive",
+      "note_nl": "Tom waardeert Comstock op reserves en verkiest het boven EQT.",
+      "detail_nl": "Het bedrijf wordt gewaardeerd op bewezen en onbewezen reserves, niet op de nu negatieve kasstroom. Tom noemt de samenwerking met Jerry Jones en de ligging bij exportterminals en datacenters."
+    },
+    {
+      "ticker": "DEO",
+      "sentiment": "positive",
+      "note_nl": "Kostenbesparingen en ready-to-drink werken volgens Tom.",
+      "detail_nl": "Het aandeel liep van ongeveer $70 naar $110 en ligt nu rond $98. De vrije kasstroom steeg van $2,2 miljard in 2023 naar $3,2 miljard."
+    },
+    {
+      "ticker": "DIS",
+      "sentiment": "positive",
+      "note_nl": "Tom verwacht een dip richting $110 en daarna $150.",
+      "detail_nl": "Niemand wilde het onder $80 en iedereen wil het op $130. Tom ziet bijna recordomzet en vrije kasstroom."
+    },
+    {
+      "ticker": "EL",
+      "sentiment": "positive",
+      "note_nl": "Tom zegt dat de beweging nog niet eens is begonnen.",
+      "detail_nl": "Het aandeel steeg ongeveer 140% van $47 naar circa $120 en consolideert. Vrije kasstroom, omzet en marges draaien omhoog."
+    },
+    {
+      "ticker": "GOOS",
+      "sentiment": "positive",
+      "note_nl": "Kleine positie die groter kan worden; Tom wil eerst het kerstkwartaal in China zien.",
+      "detail_nl": "Het aandeel daalde 90% van $70 naar ongeveer $7 en staat op circa 8x vrije kasstroom met een brutomarge van 69%."
+    },
+    {
+      "ticker": "CCI",
+      "sentiment": "positive",
+      "note_nl": "Crown Castle is nu de grootste pure-play torenbedrijf; Tom verwacht Starlink als vierde huurder."
+    },
+    {
+      "ticker": "PYPL",
+      "sentiment": "positive",
+      "note_nl": "Tom noemt het de enige financial die hij nu wil bezitten, een mening die kan veranderen."
+    },
+    {
+      "ticker": "PZZA",
+      "sentiment": "positive",
+      "note_nl": "Tom kocht deze week een beetje."
+    },
+    {
+      "ticker": "PFE",
+      "sentiment": "positive",
+      "note_nl": "Tom kocht na de daling een beetje bij, 'waarschijnlijk te vroeg'."
+    },
+    {
+      "ticker": "XRAY",
+      "sentiment": "positive",
+      "note_nl": "Tom koopt; GLP-1-droge mond kan meer gaatjes geven."
+    },
+    {
+      "ticker": "VFC",
+      "sentiment": "positive",
+      "note_nl": "Tom zegt dat Vans populair is en noemt Bracken Darrell een AI-profiteur."
+    },
+    {
+      "ticker": "CMG",
+      "sentiment": "positive",
+      "note_nl": "In de vragenronde antwoordde Tom ja op Chipotle."
+    },
+    {
+      "ticker": "LEN",
+      "sentiment": "positive",
+      "note_nl": "In de vragenronde antwoordde Tom ja op Lennar."
+    },
+    {
+      "ticker": "RL",
+      "sentiment": "neutral",
+      "note_nl": "Tom heeft geen bezwaar tegen Ralph Lauren."
+    },
+    {
+      "ticker": "EMN",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet Eastman Chemical als manier om chemieblootstelling toe te voegen."
+    },
+    {
+      "ticker": "NVDA",
+      "sentiment": "neutral",
+      "note_nl": "Tom noemt mogelijk $180-200 bij een tegentrendrally, maar zegt het niet te weten.",
+      "detail_nl": "Tom ziet een mogelijke hevige rally van drie tot vier weken. Volgens de FT gaf Nvidia Amazon tot 364 dagen om te betalen."
+    },
+    {
+      "ticker": "LKQ",
+      "sentiment": "neutral",
+      "note_nl": "Tom verkiest Advance Auto Parts boven LKQ, dat hij wat te veel geleverd vindt."
+    },
+    {
+      "ticker": "EQT",
+      "sentiment": "neutral",
+      "note_nl": "Tom verkiest Comstock boven EQT, dat al ongeveer 15x is gestegen vanaf de bodem."
+    },
+    {
+      "ticker": "XPO",
+      "sentiment": "neutral",
+      "note_nl": "XPO staat op 28,2x de winst van 2027, tegenover 15,3x voor GXO."
+    },
+    {
+      "ticker": "KRE",
+      "sentiment": "neutral",
+      "note_nl": "Put-kopen op regionale banken is het zwaarst sinds 2023."
+    },
+    {
+      "ticker": "MU",
+      "sentiment": "negative",
+      "note_nl": "Tom noemde een Uber-chauffeur die Micron pitchte vlak bij de top van geheugen."
+    }
+  ],
+  "sectors": [
+    {
+      "sector": "semiconductors",
+      "sentiment": "negative",
+      "horizon": "2027",
+      "note_nl": "Tom verwacht een korte felle rally en daarna een daling tot een moedeloos niveau in 2027, waar hij dan wil kopen."
+    },
+    {
+      "sector": "technology",
+      "sentiment": "neutral",
+      "horizon": "2027",
+      "note_nl": "Tech en halfgeleiders rallyen eerst, daarna de rest van de markt; het thema verschuift naar bedrijven die AI gebruiken."
+    },
+    {
+      "sector": "healthcare",
+      "sentiment": "neutral",
+      "horizon": "Q1",
+      "note_nl": "Beleggers zijn te zwaar in zorg gestapt; Tom verwacht rust, met een nieuwe stap omhoog voor defensieve sectoren in Q1."
+    },
+    {
+      "sector": "consumer discretionary",
+      "sentiment": "positive",
+      "horizon": "2027",
+      "note_nl": "Tom ziet kansen en noemt 2027 het jaar van 'forks and sneakers'."
+    },
+    {
+      "sector": "real estate",
+      "sentiment": "neutral",
+      "note_nl": "Bestaande woningverkopen zijn de laagste sinds 2010, maar lagere prijzen verbeteren de betaalbaarheid."
+    },
+    {
+      "sector": "autos",
+      "sentiment": "positive",
+      "horizon": "2027",
+      "note_nl": "Hybrides winnen marktaandeel en het wagenpark is het oudste ooit."
+    },
+    {
+      "sector": "banks",
+      "sentiment": "neutral",
+      "note_nl": "Put-kopen op regionale banken is het zwaarst sinds 2023."
+    }
+  ]
 }
