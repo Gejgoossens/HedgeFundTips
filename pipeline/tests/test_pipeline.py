@@ -366,7 +366,8 @@ class LinkedArticleTest(unittest.TestCase):
         links = ["/ready-set-demo", "https://hedgefundtips.com/ready-set-demo/", "https://www.hedgefundtips.com/tag/x/",
                  "https://evil.example/www.hedgefundtips.com/a/", "https://www.hedgefundtips.com/b/",
                  "https://www.hedgefundtips.com/terms-of-use/", "https://www.hedgefundtips.com/privacy-policy",
-                 "https://www.hedgefundtips.com/my-account/orders/",
+                 "https://www.hedgefundtips.com/my-account/orders/", "/disclaimer/", "/contact-us/", "/about",
+                 "/subscribe/", "/membership/",
                  "https://www.hedgefundtips.com/c/", "mailto:tom@example.com"]
         self.assertEqual(["https://www.hedgefundtips.com/ready-set-demo/", "https://www.hedgefundtips.com/b/"],
                          article_urls(links))
