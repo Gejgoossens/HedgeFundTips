@@ -21,7 +21,7 @@ Out of scope: broker API connections, buy/sell signals, per-transaction history 
 ## Episode data (cloud)
 
 - Source: the FeedBurner RSS feed `https://feeds.feedburner.com/HedgeFundTips` and each episode's show notes on hedgefundtips.com. No video, no transcripts.
-- Linked articles (#41): many videocast posts have only the video and a link to Tom's written article for that week. The pipeline also reads up to 2 articles on hedgefundtips.com that the post links to (not category, tag or author pages, and not other episode posts) and gives their text to Claude next to the show notes. An unreadable article is left out.
+- Linked articles (#41): many videocast posts have only the video and a link to Tom's written article for that week. The pipeline also reads up to 2 articles on hedgefundtips.com that the post links to (not category, tag or author pages, site pages such as terms of use or privacy, and not other episode posts) and gives their text to Claude next to the show notes. An unreadable article is left out.
 - A summary that talks about the sources ("the show notes contain no details") instead of what Tom said is not published: a title or summary point mentioning the show notes fails the episode, which is retried on the next run (#41).
 - Redo (#41): the Episodes workflow has a `redo` input (an episode number). It summarises that published episode again and replaces it entirely, tickers and sentiments included; on failure the published file stays. The app picks up the new version through its changed sha.
 - A GitHub Actions workflow runs daily. For each episode not yet in `index.json` it runs Claude (subscription, `CLAUDE_CODE_OAUTH_TOKEN`) with the prompt in `pipeline/` and writes `episodes/<n>.json`.
