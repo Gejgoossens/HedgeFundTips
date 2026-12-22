@@ -1,0 +1,261 @@
+{
+  "episode": 375,
+  "date": "2026-12-22",
+  "url": "https://www.hedgefundtips.com/hedge-fund-tips-with-tom-hayes-videocast-episode-375/",
+  "title_nl": "Geduld in de sentimentcyclus: Comstock, PayPal en een voorzichtige blik op chips",
+  "summary_nl": [
+    "Tom loopt met de sentimentcyclus van Mamis door de portefeuille en stelt dat de koers bij meerdere aandelen losstaat van de fundamentals.",
+    "Hij ziet een contrarisch koopsignaal in de breadth-indicator van Bank of America, lage blootstelling bij actieve beheerders en een rentecurve die bijna omkeerde maar dat niet deed.",
+    "Tom verwacht een hevige bounce in halfgeleiders en geheugen in de komende maanden, maar vindt de AI-trend pas later in 2027 weer aantrekkelijk geprijsd.",
+    "Hij verwacht dat de brede 'everything trade' voor Main Street in 2027 doorzet, met cyclische aandelen en huizenbouw-toeleveranciers als thema.",
+    "Hij kocht bij op lage koersen, onder meer Dentsply Sirona, Comstock en Papa John's, en blikt terug op Buffetts partnerschapsbrief over 1958."
+  ],
+  "tickers": [
+    {
+      "ticker": "CRK",
+      "sentiment": "positive",
+      "note_nl": "Tom is positief over Comstock en kocht mee met grootaandeelhouder Jerry Jones.",
+      "theme": "natural gas",
+      "detail_nl": "De koers staat ongeveer 65% onder het hoogtepunt van 2025 door zorgen over weer en gasopslag. Q3-productie was 1,33 Bcfe/d (+9,5% op jaarbasis) met productiekosten van $0,80/Mcfe. De SOCAR-deal van $1,65 miljard verlaagt de schuldratio van 3,2x naar 2,0x. Jones kocht voor $8,3 miljoen tegen ongeveer $9,99 en Tom kocht mee."
+    },
+    {
+      "ticker": "XRAY",
+      "sentiment": "positive",
+      "note_nl": "Tom koopt bij in Dentsply Sirona, ongeveer 88% onder de top.",
+      "theme": "turnaround",
+      "detail_nl": "Het aandeel staat rond $7. Tom schat de Wellspect-eenheid op ongeveer $1,5 miljard tegen circa $1,6 miljard voor het hele bedrijf. Hij koopt bij en wil de gemiddelde aankoopprijs, nog in de $10s, verlagen; hij zou graag aandelen krijgen in de hoge $9. Over tijd ziet hij in zijn eigen mening $30, $40 en $50."
+    },
+    {
+      "ticker": "PZZA",
+      "sentiment": "positive",
+      "note_nl": "Tom is meer overtuigd na extra onderzoek en koopt een paar aandelen bij.",
+      "theme": "turnaround",
+      "detail_nl": "Het aandeel staat rond $16 na een eerder bod van $47. Todd Penegor voert uit, met lokale advertentiecoöperaties die terugkeren naar de VS. Tom noemt het bedrijf zeer cyclisch."
+    },
+    {
+      "ticker": "PYPL",
+      "sentiment": "positive",
+      "note_nl": "Tom verwacht een stijging na de terugval naar de lage $50.",
+      "theme": "value",
+      "detail_nl": "Recordomzet, trailing vrije kasstroom van $6,3 miljard en een aantal aandelen dat in ruim twee jaar met circa 25% daalde. Het aandeel handelt op ongeveer 7x FCF. Zijn portefeuille-basis ligt rond $49 en hij verwacht na een denialfase rond $65 een hogere koers."
+    },
+    {
+      "ticker": "BABA",
+      "sentiment": "positive",
+      "note_nl": "Tom houdt alle aandelen en heeft ook een langlopende opties­positie.",
+      "theme": "AI",
+      "detail_nl": "Het AI-omzetdoel werd drie maanden eerder gehaald en China belooft steun voor aandelen. Tom denkt dat het aandeel de ~$195 binnen twee jaar kan heroveren."
+    },
+    {
+      "ticker": "CPS",
+      "sentiment": "positive",
+      "note_nl": "Tom kocht het eerder verkochte aandeel terug, plus meer.",
+      "theme": "cyclical",
+      "detail_nl": "Het aandeel staat onder druk door kleine omvang, belastingverliesverkopen, schuld, cyclisch karakter en een kwartaal vertraging in OEM-betalingen. Er zijn geen grote aflossingen vóór 2030."
+    },
+    {
+      "ticker": "NOV",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet een denialfase voor terugkerend vertrouwen, vroeg in een commodity-supercyclus.",
+      "theme": "energy",
+      "detail_nl": "Q3-omzet +2% en aangepaste EBITDA +9% op jaarbasis. Vrije kasstroom was -$47 miljoen door extra werkkapitaal. Het aantal aandelen daalde van bijna 400 miljoen naar circa 350 miljoen."
+    },
+    {
+      "ticker": "HRL",
+      "sentiment": "positive",
+      "note_nl": "Tom zegt dat Hormel verhandeld wordt alsof het failliet gaat, terwijl de kasstroom aantrekt.",
+      "theme": "dividend",
+      "detail_nl": "Het aandeel staat rond $18 tegen $46 eerder, terwijl de omzet (~$12,1 miljard) maar weinig onder de piek ligt. Trailing FCF is $811 miljoen, het dividendrendement meer dan 5% en er zijn meer dan 60 jaar op rij dividendverhogingen."
+    },
+    {
+      "ticker": "DIS",
+      "sentiment": "positive",
+      "note_nl": "Disney is volgens Tom doorgebroken naar terugkerend vertrouwen.",
+      "theme": "consumer"
+    },
+    {
+      "ticker": "VFC",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet de vrije kasstroom keren en verwacht een Vans-herstel, zichtbaar in Q4.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "SWK",
+      "sentiment": "positive",
+      "note_nl": "Tom verwacht meer opwaarts potentieel in 2027 en noemt het een manier om op huizenmarktherstel te spelen.",
+      "theme": "housing"
+    },
+    {
+      "ticker": "QXO",
+      "sentiment": "positive",
+      "note_nl": "Tom noemt het een zeldzame kans om Brad Jacobs op deze niveaus te bezitten.",
+      "theme": "housing"
+    },
+    {
+      "ticker": "PFE",
+      "sentiment": "positive",
+      "note_nl": "Turnaround met herstellende kasstroom en een gratis optie op een maandelijks obesitasmiddel.",
+      "theme": "turnaround"
+    },
+    {
+      "ticker": "BAX",
+      "sentiment": "neutral",
+      "note_nl": "Tom verwacht een stap naar denial, consolidatie en dan terugkerend vertrouwen."
+    },
+    {
+      "ticker": "AAP",
+      "sentiment": "neutral",
+      "note_nl": "Na een rally in aversion; Tom verwacht een terugkeer naar anxiety en daarna verder."
+    },
+    {
+      "ticker": "GXO",
+      "sentiment": "neutral",
+      "note_nl": "Tom verwacht schommelende consolidatie rond $65-70 voor terugkerend vertrouwen."
+    },
+    {
+      "ticker": "ETSY",
+      "sentiment": "neutral",
+      "note_nl": "Kan terugvallen naar aversion of zit al in denial richting terugkerend vertrouwen."
+    },
+    {
+      "ticker": "BA",
+      "sentiment": "positive",
+      "note_nl": "Zit in denial en beweegt zijwaarts; Tom denkt dat Boeing geweldig wordt."
+    },
+    {
+      "ticker": "CCI",
+      "sentiment": "positive",
+      "note_nl": "Volgens Tom is Starlink een klant en geen concurrent; hij verwacht terugbetaling in het Dish Wireless-faillissement."
+    },
+    {
+      "ticker": "DEO",
+      "sentiment": "neutral",
+      "note_nl": "Profiteert van sterke horeca en ready-to-drink; kan in 2027 terugvallen naar aversion."
+    },
+    {
+      "ticker": "EL",
+      "sentiment": "positive",
+      "note_nl": "Verdubbeld vanaf het dieptepunt; Tom verwacht wat schommeling voor terugkerend vertrouwen."
+    },
+    {
+      "ticker": "GOOS",
+      "sentiment": "positive",
+      "note_nl": "In discouragement; Tom blijft vrij zeker na de cijfers van vorige week."
+    },
+    {
+      "ticker": "GNTX",
+      "sentiment": "neutral",
+      "note_nl": "Een redelijk bedrijf voor een redelijke prijs, geen makkelijke verdubbeling."
+    },
+    {
+      "ticker": "LZB",
+      "sentiment": "neutral",
+      "note_nl": "Ongeveer $250 miljoen cash en geen schuld; Tom wil dat het goedkoper was."
+    },
+    {
+      "ticker": "WSC",
+      "sentiment": "neutral",
+      "note_nl": "Tom houdt van het verhaal, maar het herstel gaat trager en er is $3,7 miljard schuld."
+    },
+    {
+      "ticker": "ALB",
+      "sentiment": "neutral",
+      "note_nl": "Tom denkt dat het weinig kan schaden, maar het is nog vroeg om terug te keren."
+    },
+    {
+      "ticker": "NKE",
+      "sentiment": "neutral",
+      "note_nl": "Tom zegt: 'hold your nose and buy it'."
+    },
+    {
+      "ticker": "CIEN",
+      "sentiment": "negative",
+      "note_nl": "Een duidelijk nee; Tom ziet de rally als een tegentrend in een bearmarkt."
+    },
+    {
+      "ticker": "NFLX",
+      "sentiment": "negative",
+      "note_nl": "Lijkt goedkoop, maar Tom kan het bedrijf over tien jaar niet beoordelen door concurrentie, sportrechten en AI-films."
+    },
+    {
+      "ticker": "CRM",
+      "sentiment": "neutral",
+      "note_nl": "Mogelijk goedkoop genoeg, maar Tom kan AI-verstoring niet voorspellen."
+    },
+    {
+      "ticker": "ADBE",
+      "sentiment": "neutral",
+      "note_nl": "Mogelijk goedkoop genoeg, maar Tom kan AI-verstoring niet voorspellen."
+    },
+    {
+      "ticker": "NOW",
+      "sentiment": "neutral",
+      "note_nl": "Mogelijk goedkoop genoeg, maar Tom kan AI-verstoring niet voorspellen."
+    },
+    {
+      "ticker": "INTU",
+      "sentiment": "neutral",
+      "note_nl": "Mogelijk goedkoop genoeg, maar Tom kan AI-verstoring niet voorspellen."
+    },
+    {
+      "ticker": "LULU",
+      "sentiment": "negative",
+      "note_nl": "Een binaire turnaround met één merk; Tom kan die gok niet maken."
+    },
+    {
+      "ticker": "NXH",
+      "sentiment": "negative",
+      "note_nl": "Tom mag Marcus Lemonis als ondernemer, maar negatieve FCF past niet in zijn kader."
+    },
+    {
+      "ticker": "HROW",
+      "sentiment": "negative",
+      "note_nl": "Speculatief en al flink gestegen; Tom past."
+    },
+    {
+      "ticker": "BDORY",
+      "sentiment": "negative",
+      "note_nl": "Beperkte transparantie over de consumentenleningen; Tom past."
+    }
+  ],
+  "sectors": [
+    {
+      "sector": "semiconductors",
+      "sentiment": "negative",
+      "horizon": "2027",
+      "note_nl": "Tom verwacht een hevige bounce, daarna een terugval; betere instap later in 2027."
+    },
+    {
+      "sector": "software",
+      "sentiment": "neutral",
+      "note_nl": "Sommige namen zijn mogelijk goedkoop, maar AI-verstoring is voor Tom niet te voorspellen."
+    },
+    {
+      "sector": "real estate",
+      "sentiment": "positive",
+      "horizon": "2027",
+      "note_nl": "Tom denkt dat een nieuwe huizencyclus nabij is en verkiest leveranciers boven huizenbouwers."
+    },
+    {
+      "sector": "energy",
+      "sentiment": "positive",
+      "note_nl": "Tom ziet een vroege fase van een commodity-supercyclus."
+    },
+    {
+      "sector": "healthcare",
+      "sentiment": "positive",
+      "note_nl": "Profiteert van AI-toepassingen in medicijnonderzoek en radiologie."
+    },
+    {
+      "sector": "consumer staples",
+      "sentiment": "positive",
+      "note_nl": "Defensief thema dat dit jaar goed liep; kan zijwaarts bewegen terwijl cyclische aandelen het overnemen."
+    },
+    {
+      "sector": "industrials",
+      "sentiment": "positive",
+      "horizon": "2027",
+      "note_nl": "Tom verwacht dat cyclische aandelen na een grote terugval een bod krijgen."
+    }
+  ]
+}
